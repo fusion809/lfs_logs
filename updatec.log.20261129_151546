@@ -1,0 +1,33 @@
+===== Update check started: 2026-11-29 15:15:46 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261129_151546
+Packages needing attention: which
+===== Starting updatec: 2026-11-29 15:15:49 AEST =====
+Checking for packages with missing file inventories...
+Applying updates in dependency order:
+  - which
+
+Building custom package which...
+[15:15:51] Found custom package for which, bypassing BLFS aliases.
+[15:15:51] Custom package detected at /home/fusion809/lfs_packaging/which (package: which)
+[15:15:51] Extracting dependencies for custom package 'which'...
+[15:15:51] Required deps: glibc 
+[15:15:51] Dependency 'glibc' already installed.
+[VERSION] which: 2.26
+[15:15:52] Installing which version: 2.26
+[15:15:52] Starting remote custom build for which...
+--2026-11-29 15:15:57--  https://mirror.freedif.org/pub/blfs/development/w/which-2.26.tar.gz
+Resolving mirror.freedif.org (mirror.freedif.org)... 132.147.107.5, 2001:d98:b3b0:300::10
+Connecting to mirror.freedif.org (mirror.freedif.org)|132.147.107.5|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-11-29 15:15:57 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for which
+[ERROR] Custom build failed for which
+[15:15:57] ========================================
+[15:15:57] Build completed with 1 failure(s):
+[15:15:57]   - which
+[15:15:57] ========================================
+Error: Build failed for which. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-11-29 15:15:57 AEST
+Exit status: 1
