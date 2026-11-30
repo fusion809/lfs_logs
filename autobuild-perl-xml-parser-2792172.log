@@ -1,0 +1,186 @@
+[12:01:02] Found custom package for perl-xml-parser, bypassing BLFS aliases.
+[12:01:02] Custom package detected at /home/fusion809/lfs_packaging/perl-xml-parser (package: perl-xml-parser)
+[12:01:02] Extracting dependencies for custom package 'perl-xml-parser'...
+[12:01:02] Required deps: perl-file-sharedir 
+[12:01:02] Dependency 'perl-file-sharedir' already installed.
+[VERSION] perl-xml-parser: 2.61
+[12:01:05] Installing perl-xml-parser version: 2.61
+[12:01:05] Starting remote custom build for perl-xml-parser...
+--2026-11-30 12:01:40--  https://www.cpan.org/authors/id/T/TO/TODDR/XML-Parser-2.61.tar.gz
+Resolving www.cpan.org (www.cpan.org)... 151.101.129.55, 151.101.1.55, 151.101.193.55, ...
+Connecting to www.cpan.org (www.cpan.org)|151.101.129.55|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 484123 (473K) [application/x-gzip]
+Saving to: ‘XML-Parser-2.61.tar.gz’
+
+XML-Parser-2.61.tar   0%[                    ]       0  --.-KB/s               XML-Parser-2.61.tar 100%[===================>] 472.78K  --.-KB/s    in 0.07s   
+
+2026-11-30 12:01:41 (6.84 MB/s) - ‘XML-Parser-2.61.tar.gz’ saved [484123/484123]
+
+Checking if your kit is complete...
+Looks good
+Writing MYMETA.yml and MYMETA.json
+Generating a Unix-style Makefile
+Writing Makefile for XML::Parser
+Writing MYMETA.yml and MYMETA.json
+make[1]: Entering directory '/home/fusion809/lfs_packaging/perl-xml-parser/XML-Parser-2.61/Expat'
+cp Parser/Encodings/Japanese_Encodings.msg blib/lib/XML/Parser/Encodings/Japanese_Encodings.msg
+cp Parser/Encodings/README blib/lib/XML/Parser/Encodings/README
+cp Parser/LWPExternEnt.pl blib/lib/XML/Parser/LWPExternEnt.pl
+cp Parser/Style/Tree.pm blib/lib/XML/Parser/Style/Tree.pm
+cp Parser/Style/Debug.pm blib/lib/XML/Parser/Style/Debug.pm
+cp Parser/Style/Objects.pm blib/lib/XML/Parser/Style/Objects.pm
+cp Parser/Style/Stream.pm blib/lib/XML/Parser/Style/Stream.pm
+cp Parser.pm blib/lib/XML/Parser.pm
+cp Parser/Style/Subs.pm blib/lib/XML/Parser/Style/Subs.pm
+cp share/windows-1252.enc blib/lib/auto/share/dist/XML-Parser/windows-1252.enc
+cp share/windows-1255.enc blib/lib/auto/share/dist/XML-Parser/windows-1255.enc
+cp share/x-euc-jp-unicode.enc blib/lib/auto/share/dist/XML-Parser/x-euc-jp-unicode.enc
+cp share/iso-8859-4.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-4.enc
+cp share/iso-8859-15.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-15.enc
+cp share/iso-8859-5.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-5.enc
+cp share/iso-8859-3.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-3.enc
+cp share/ibm866.enc blib/lib/auto/share/dist/XML-Parser/ibm866.enc
+cp share/iso-8859-9.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-9.enc
+cp share/iso-8859-8.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-8.enc
+cp share/x-sjis-jdk117.enc blib/lib/auto/share/dist/XML-Parser/x-sjis-jdk117.enc
+cp share/iso-8859-2.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-2.enc
+cp share/iso-8859-7.enc blib/lib/auto/share/dist/XML-Parser/iso-8859-7.enc
+cp share/big5.enc blib/lib/auto/share/dist/XML-Parser/big5.enc
+cp share/windows-1250.enc blib/lib/auto/share/dist/XML-Parser/windows-1250.enc
+cp share/euc-kr.enc blib/lib/auto/share/dist/XML-Parser/euc-kr.enc
+cp share/koi8-r.enc blib/lib/auto/share/dist/XML-Parser/koi8-r.enc
+cp share/x-sjis-jisx0221.enc blib/lib/auto/share/dist/XML-Parser/x-sjis-jisx0221.enc
+cp share/x-sjis-cp932.enc blib/lib/auto/share/dist/XML-Parser/x-sjis-cp932.enc
+cp share/windows-1251.enc blib/lib/auto/share/dist/XML-Parser/windows-1251.enc
+cp share/x-sjis-unicode.enc blib/lib/auto/share/dist/XML-Parser/x-sjis-unicode.enc
+cp share/x-euc-jp-jisx0221.enc blib/lib/auto/share/dist/XML-Parser/x-euc-jp-jisx0221.enc
+Running Mkbootstrap for Expat ()
+"/usr/bin/perl" "/usr/lib/perl5/5.44/core_perl/ExtUtils/xsubpp" -noprototypes -typemap '/usr/lib/perl5/5.44/core_perl/ExtUtils/typemap' -typemap '/home/fusion809/lfs_packaging/perl-xml-parser/XML-Parser-2.61/Expat/typemap'  Expat.xs > Expat.xsc
+cp Expat.pm ../blib/lib/XML/Parser/Expat.pm
+chmod 644 "Expat.bs"
+"/usr/bin/perl" -MExtUtils::Command::MM -e 'cp_nonempty' -- Expat.bs ../blib/arch/auto/XML/Parser/Expat/Expat.bs 644
+mv Expat.xsc Expat.c
+cc -c   -D_REENTRANT -D_GNU_SOURCE -fwrapv -fno-strict-aliasing -pipe -fstack-protector-strong -I/usr/local/include -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_FORTIFY_SOURCE=2 -O2   -DVERSION=\"2.61\" -DXS_VERSION=\"2.61\" -fPIC "-I/usr/lib/perl5/5.44/core_perl/CORE"   Expat.c
+Expat.xs: In function ‘append_error’:
+Expat.xs:252:15: warning: ‘XML_GetCurrentLineNumber’ is deprecated: please use XML_GetCurrentLineNumber64 instead [-Wdeprecated-declarations]
+  252 |               (UV)XML_GetCurrentLineNumber(parser),
+      |               ^
+In file included from Expat.xs:12:
+/usr/include/expat.h:973:23: note: declared here
+  973 | XMLPARSEAPI(XML_Size) XML_GetCurrentLineNumber(XML_Parser parser);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~
+Expat.xs:253:15: warning: ‘XML_GetCurrentColumnNumber’ is deprecated: please use XML_GetCurrentColumnNumber64 instead [-Wdeprecated-declarations]
+  253 |               (UV)XML_GetCurrentColumnNumber(parser),
+      |               ^
+/usr/include/expat.h:976:23: note: declared here
+  976 | XMLPARSEAPI(XML_Size) XML_GetCurrentColumnNumber(XML_Parser parser);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~
+Expat.xs:254:15: warning: ‘XML_GetCurrentByteIndex’ is deprecated: please use XML_GetCurrentByteIndex64 instead [-Wdeprecated-declarations]
+  254 |               (IV)XML_GetCurrentByteIndex(parser),
+      |               ^
+/usr/include/expat.h:979:24: note: declared here
+  979 | XMLPARSEAPI(XML_Index) XML_GetCurrentByteIndex(XML_Parser parser);
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~
+Expat.xs: In function ‘gen_ns_name’:
+Expat.xs:475:16: warning: initialization discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  475 |   char  *pos = strchr(name, NSDELIM);
+      |                ^~~~~~
+Expat.xs: In function ‘XS_XML__Parser__Expat_PositionContext’:
+Expat.xs:1905:9: warning: ‘XML_GetInputContext’ is deprecated: please use XML_GetInputContext64 instead [-Wdeprecated-declarations]
+ 1905 |         const char *pos = XML_GetInputContext(parser, &parsepos, &size);
+      |         ^~~~~
+/usr/include/expat.h:1003:1: note: declared here
+ 1003 | XML_GetInputContext(XML_Parser parser, int *offset, int *size);
+      | ^~~~~~~~~~~~~~~~~~~
+Expat.xs: In function ‘XS_XML__Parser__Expat_GetCurrentLineNumber’:
+Expat.xs:2041:13: warning: ‘XML_GetCurrentLineNumber’ is deprecated: please use XML_GetCurrentLineNumber64 instead [-Wdeprecated-declarations]
+ 2041 |             XML_Size line = XML_GetCurrentLineNumber(parser);
+      |             ^~~~~~~~
+/usr/include/expat.h:973:23: note: declared here
+  973 | XMLPARSEAPI(XML_Size) XML_GetCurrentLineNumber(XML_Parser parser);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~
+Expat.xs: In function ‘XS_XML__Parser__Expat_GetCurrentColumnNumber’:
+Expat.xs:2058:13: warning: ‘XML_GetCurrentColumnNumber’ is deprecated: please use XML_GetCurrentColumnNumber64 instead [-Wdeprecated-declarations]
+ 2058 |             XML_Size col = XML_GetCurrentColumnNumber(parser);
+      |             ^~~~~~~~
+/usr/include/expat.h:976:23: note: declared here
+  976 | XMLPARSEAPI(XML_Size) XML_GetCurrentColumnNumber(XML_Parser parser);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~
+Expat.xs: In function ‘XS_XML__Parser__Expat_GetCurrentByteIndex’:
+Expat.xs:2074:13: warning: ‘XML_GetCurrentByteIndex’ is deprecated: please use XML_GetCurrentByteIndex64 instead [-Wdeprecated-declarations]
+ 2074 |             XML_Index byte_index = XML_GetCurrentByteIndex(parser);
+      |             ^~~~~~~~~
+/usr/include/expat.h:979:24: note: declared here
+  979 | XMLPARSEAPI(XML_Index) XML_GetCurrentByteIndex(XML_Parser parser);
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~
+Expat.c: In function ‘XS_XML__Parser__Expat_GetCurrentByteCount’:
+Expat.c:2684:9: warning: ‘XML_GetCurrentByteCount’ is deprecated: please use XML_GetCurrentByteCount64 instead [-Wdeprecated-declarations]
+ 2684 |         RETVAL = XML_GetCurrentByteCount(parser);
+      |         ^~~~~~
+/usr/include/expat.h:987:1: note: declared here
+  987 | XML_GetCurrentByteCount(XML_Parser parser);
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+Expat.xs: In function ‘XS_XML__Parser__Expat_OriginalString’:
+Expat.xs:2277:11: warning: ‘XML_GetInputContext’ is deprecated: please use XML_GetInputContext64 instead [-Wdeprecated-declarations]
+ 2277 |           const char *buff = XML_GetInputContext(parser, &parsepos, &size);
+      |           ^~~~~
+/usr/include/expat.h:1003:1: note: declared here
+ 1003 | XML_GetInputContext(XML_Parser parser, int *offset, int *size);
+      | ^~~~~~~~~~~~~~~~~~~
+Expat.xs:2279:13: warning: ‘XML_GetCurrentByteCount’ is deprecated: please use XML_GetCurrentByteCount64 instead [-Wdeprecated-declarations]
+ 2279 |             RETVAL = newSVpvn(&buff[parsepos],
+      |             ^~~~~~
+/usr/include/expat.h:987:1: note: declared here
+  987 | XML_GetCurrentByteCount(XML_Parser parser);
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+rm -f ../blib/arch/auto/XML/Parser/Expat/Expat.so
+LD_RUN_PATH="/usr/lib" cc  -shared -O2 -L/usr/local/lib -fstack-protector-strong  Expat.o  -o ../blib/arch/auto/XML/Parser/Expat/Expat.so  \
+   -L/usr/lib -lexpat   \
+  
+chmod 755 ../blib/arch/auto/XML/Parser/Expat/Expat.so
+Manifying 1 pod document
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/perl-xml-parser/XML-Parser-2.61/Expat'
+Manifying 6 pod documents
+Skip blib/lib/auto/share/dist/XML-Parser/windows-1252.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/windows-1250.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/euc-kr.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/x-sjis-unicode.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/windows-1255.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/x-sjis-jisx0221.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/koi8-r.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/big5.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-2.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-4.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-9.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/x-sjis-jdk117.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-5.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/x-sjis-cp932.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/ibm866.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-8.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/windows-1251.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/x-euc-jp-unicode.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-7.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-3.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/x-euc-jp-jisx0221.enc (unchanged)
+Skip blib/lib/auto/share/dist/XML-Parser/iso-8859-15.enc (unchanged)
+make[1]: Entering directory '/home/fusion809/lfs_packaging/perl-xml-parser/XML-Parser-2.61/Expat'
+"/usr/bin/perl" -MExtUtils::Command::MM -e 'cp_nonempty' -- Expat.bs ../blib/arch/auto/XML/Parser/Expat/Expat.bs 644
+Manifying 1 pod document
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/perl-xml-parser/XML-Parser-2.61/Expat'
+Manifying 6 pod documents
+Files found in blib/arch: installing files in blib/lib into architecture dependent library tree
+Installing /usr/lib/perl5/5.44/site_perl/auto/XML/Parser/Expat/Expat.so
+Installing /usr/lib/perl5/5.44/site_perl/XML/Parser.pm
+Installing /usr/lib/perl5/5.44/site_perl/XML/Parser/Expat.pm
+Installing /usr/lib/perl5/5.44/site_perl/XML/Parser/LWPExternEnt.pl
+Installing /usr/lib/perl5/5.44/site_perl/XML/Parser/Style/Stream.pm
+Installing /usr/share/man/man3/XML::Parser::Expat.3
+Installing /usr/share/man/man3/XML::Parser.3
+Installing /usr/share/man/man3/XML::Parser::Style::Stream.3
+Appending installation info to /usr/lib/perl5/5.44/core_perl/perllocal.pod
+2.61
+Updated registry for perl-xml-parser to version 2.61
+[VERSION] perl-xml-parser: 2.61
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package perl-xml-parser in /var/lib/custom-packages/
