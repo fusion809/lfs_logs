@@ -1,0 +1,923 @@
+===== Update check started: 2026-12-01 15:05:07 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261201_150507
+Packages needing attention: reshiki-git samba spirv-llvm-translator woff2
+===== Starting updatec: 2026-12-01 15:05:11 AEST =====
+Checking for packages with missing file inventories...
+name=reshiki-git
+local_ver=efb4ed8
+remote_ver=089c0cb
+name=samba
+local_ver=4.25.1
+remote_ver=4.25.2
+name=spirv-llvm-translator
+local_ver=23.1.3
+remote_ver=23.1.4
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - reshiki-git
+  - samba
+  - spirv-llvm-translator
+  - woff2
+
+Building custom package reshiki-git...
+[15:05:12] Found custom package for reshiki-git, bypassing BLFS aliases.
+[15:05:12] Custom package detected at /home/fusion809/lfs_packaging/reshiki-git (package: reshiki-git)
+[15:05:12] Extracting dependencies for custom package 'reshiki-git'...
+[15:05:12] Required deps: acl at-spi2-core brotli bzip2 cairo dbus expat fontconfig freetype fribidi gcc gdk-pixbuf glib2 glibc glycin graphite2 gtk3 harfbuzz libcanberra libepoxy libffi libice libogg libpng libseccomp libselinux libsm libtool libvorbis libx11 libxau libxcb libxcomposite libxcursor libxdamage libxdmcp libxext libxfixes libxi libxinerama libxkbcommon libxrandr libxrender libxres libxt ncurses pango pcre2 pixman systemd util-linux wayland zlib 
+[15:05:12] Dependency 'acl' already installed.
+[15:05:12] Dependency 'at-spi2-core' already installed.
+[15:05:12] Dependency 'brotli' already installed.
+[15:05:12] Dependency 'bzip2' already installed.
+[15:05:12] Dependency 'cairo' already installed.
+[15:05:12] Dependency 'dbus' already installed.
+[15:05:12] Dependency 'expat' already installed.
+[15:05:12] Dependency 'fontconfig' already installed.
+[15:05:12] Dependency 'freetype' already installed.
+[15:05:12] Dependency 'fribidi' already installed.
+[15:05:12] Dependency 'gcc' already installed.
+[15:05:12] Dependency 'gdk-pixbuf' already installed.
+[15:05:12] Dependency 'glib2' already installed.
+[15:05:12] Dependency 'glibc' already installed.
+[15:05:12] Dependency 'glycin' already installed.
+[15:05:12] Dependency 'graphite2' already installed.
+[15:05:12] Dependency 'gtk3' already installed.
+[15:05:12] Dependency 'harfbuzz' already installed.
+[15:05:12] Dependency 'libcanberra' already installed.
+[15:05:12] Dependency 'libepoxy' already installed.
+[15:05:12] Dependency 'libffi' already installed.
+[15:05:12] Dependency 'libice' already installed.
+[15:05:12] Dependency 'libogg' already installed.
+[15:05:12] Dependency 'libpng' already installed.
+[15:05:12] Dependency 'libseccomp' already installed.
+[15:05:12] Dependency 'libselinux' already installed.
+[15:05:12] Dependency 'libsm' already installed.
+[15:05:12] Dependency 'libtool' already installed.
+[15:05:12] Dependency 'libvorbis' already installed.
+[15:05:12] Dependency 'libx11' already installed.
+[15:05:12] Dependency 'libxau' already installed.
+[15:05:12] Dependency 'libxcb' already installed.
+[15:05:12] Dependency 'libxcomposite' already installed.
+[15:05:13] Dependency 'libxcursor' already installed.
+[15:05:13] Dependency 'libxdamage' already installed.
+[15:05:13] Dependency 'libxdmcp' already installed.
+[15:05:13] Dependency 'libxext' already installed.
+[15:05:13] Dependency 'libxfixes' already installed.
+[15:05:13] Dependency 'libxi' already installed.
+[15:05:13] Dependency 'libxinerama' already installed.
+[15:05:13] Dependency 'libxkbcommon' already installed.
+[15:05:13] Dependency 'libxrandr' already installed.
+[15:05:13] Dependency 'libxrender' already installed.
+[15:05:13] Dependency 'libxres' already installed.
+[15:05:13] Dependency 'libxt' already installed.
+[15:05:13] Dependency 'ncurses' already installed.
+[15:05:13] Dependency 'pango' already installed.
+[15:05:13] Dependency 'pcre2' already installed.
+[15:05:13] Dependency 'pixman' already installed.
+[15:05:13] Dependency 'systemd' already installed.
+[15:05:13] Dependency 'util-linux' already installed.
+[15:05:13] Dependency 'wayland' already installed.
+[15:05:13] Dependency 'zlib' already installed.
+[VERSION] reshiki-git: 089c0cbb869f359dea35cbae6ef6dde6d8b1a14a
+[15:05:14] Installing reshiki-git version: 089c0cbb869f359dea35cbae6ef6dde6d8b1a14a
+[15:05:14] Starting remote custom build for reshiki-git...
+From https://github.com/Ameyanagi/ReShiki
+ * [new branch]          docs/orca-transparent-figures -> origin/docs/orca-transparent-figures
+   b05f2d826..1d703584e  feat/3d-model-export -> origin/feat/3d-model-export
+ * [new branch]          feat/copy-3d-model-files -> origin/feat/copy-3d-model-files
+ * [new branch]          fix/windows-reference-cleanup -> origin/fix/windows-reference-cleanup
+   efb4ed8a0..089c0cbb8  main                 -> origin/main
+Previous HEAD position was efb4ed8a0 Merge pull request #1500 from Ameyanagi/fix/canvas-selection-and-model-views
+HEAD is now at 089c0cbb8 Merge pull request #1504 from Ameyanagi/fix/windows-reference-cleanup
+   Compiling reshiki-model v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/model)
+warning: use of deprecated constant `std::f32::INFINITY`: replaced by the `INFINITY` associated constant on `f32`
+   --> vendor/iced_widget/src/pick_list.rs:375:22
+    |
+375 |                 f32::INFINITY,
+    |                      ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: `iced_widget` (lib) generated 1 warning
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:612:55
+    |
+612 |         let event = if let Ok(event) = event_receiver.try_next() {
+    |                                                       ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:312:64
+    |
+312 |                     task::Poll::Pending => match self.receiver.try_next() {
+    |                                                                ^^^^^^^^
+
+warning: `iced_winit` (lib) generated 2 warnings
+   Compiling reshiki v0.17.1 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki)
+   Compiling reshiki-linux v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/native/linux)
+   Compiling reshiki-io v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/io)
+   Compiling reshiki-agent v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/agent)
+   Compiling reshiki-mcp v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/mcp)
+   Compiling reshiki-xtb-jobs v0.17.1 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/xtb-jobs)
+    Finished `release` profile [optimized + debuginfo] target(s) in 32m 35s
+[Desktop Entry]
+Name=ReShiki (git)
+Type=Application
+Exec=/usr/bin/reshiki-git %U
+TryExec=/usr/bin/reshiki-git
+Icon=reshiki-git
+MimeType=chemical/x-mdl-molfile;chemical/x-mdl-rxnfile;chemical/x-smiles;chemical/x-cml;chemical/x-inchi;
+StartupNotify=true
+Categories=Education;Science;Chemistry;
+StartupWMClass=reshiki-git
+Saved working directory and index state WIP on (no branch): 089c0cbb8 Merge pull request #1504 from Ameyanagi/fix/windows-reference-cleanup
+089c0cbb869f359dea35cbae6ef6dde6d8b1a14a
+Updated registry for reshiki-git to version 089c0cbb869f359dea35cbae6ef6dde6d8b1a14a
+[VERSION] reshiki-git: 089c0cbb869f359dea35cbae6ef6dde6d8b1a14a
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package reshiki-git in /var/lib/custom-packages/
+Building custom package samba...
+[15:38:42] Found custom package for samba, bypassing BLFS aliases.
+[15:38:42] Custom package detected at /home/fusion809/lfs_packaging/samba (package: samba)
+[15:38:42] Extracting dependencies for custom package 'samba'...
+[15:38:42] Required deps: acl avahi bzip2 cups cyrus-sasl dbus e2fsprogs gcc gdbm glibc gmp gnutls icu jansson keyutils libarchive libcap libffi libidn2 libselinux libsepol libtasn1 libtirpc libunistring libxcrypt libxml2 linux-pam lmdb lz4 mitkrb ncurses nettle openldap openssl p11-kit pcre2 popt python readline systemd xz zlib zstd 
+[15:38:42] Dependency 'acl' already installed.
+[15:38:42] Dependency 'avahi' already installed.
+[15:38:42] Dependency 'bzip2' already installed.
+[15:38:42] Dependency 'cups' already installed.
+[15:38:42] Dependency 'cyrus-sasl' already installed.
+[15:38:42] Dependency 'dbus' already installed.
+[15:38:42] Dependency 'e2fsprogs' already installed.
+[15:38:42] Dependency 'gcc' already installed.
+[15:38:42] Dependency 'gdbm' already installed.
+[15:38:42] Dependency 'glibc' already installed.
+[15:38:42] Dependency 'gmp' already installed.
+[15:38:42] Dependency 'gnutls' already installed.
+[15:38:42] Dependency 'icu' already installed.
+[15:38:42] Dependency 'jansson' already installed.
+[15:38:42] Dependency 'keyutils' already installed.
+[15:38:42] Dependency 'libarchive' already installed.
+[15:38:42] Dependency 'libcap' already installed.
+[15:38:42] Dependency 'libffi' already installed.
+[15:38:42] Dependency 'libidn2' already installed.
+[15:38:42] Dependency 'libselinux' already installed.
+[15:38:42] Dependency 'libsepol' already installed.
+[15:38:42] Dependency 'libtasn1' already installed.
+[15:38:42] Dependency 'libtirpc' already installed.
+[15:38:42] Dependency 'libunistring' already installed.
+[15:38:42] Dependency 'libxcrypt' already installed.
+[15:38:42] Dependency 'libxml2' already installed.
+[15:38:42] Dependency 'linux-pam' already installed.
+[15:38:42] Dependency 'lmdb' already installed.
+[15:38:42] Dependency 'lz4' already installed.
+[15:38:42] Dependency 'mitkrb' already installed.
+[15:38:42] Dependency 'ncurses' already installed.
+[15:38:42] Dependency 'nettle' already installed.
+[15:38:42] Dependency 'openldap' already installed.
+[15:38:42] Dependency 'openssl' already installed.
+[15:38:42] Dependency 'p11-kit' already installed.
+[15:38:42] Dependency 'pcre2' already installed.
+[15:38:42] Dependency 'popt' already installed.
+[15:38:42] Dependency 'python' already installed.
+[15:38:42] Dependency 'readline' already installed.
+[15:38:42] Dependency 'systemd' already installed.
+[15:38:42] Dependency 'xz' already installed.
+[15:38:42] Dependency 'zlib' already installed.
+[15:38:42] Dependency 'zstd' already installed.
+[15:38:44] [LFS-AUTOBUILD] Skipping custom package samba: version 4.25.2 already installed (use -f to force build).
+Building custom package spirv-llvm-translator...
+[15:38:45] Found custom package for spirv-llvm-translator, bypassing BLFS aliases.
+[15:38:45] Custom package detected at /home/fusion809/lfs_packaging/spirv-llvm-translator (package: spirv-llvm-translator)
+[15:38:45] Extracting dependencies for custom package 'spirv-llvm-translator'...
+[15:38:45] Required deps: gcc glibc icu libffi libxml2 llvm spirv-tools zlib zstd 
+[15:38:45] Dependency 'gcc' already installed.
+[15:38:45] Dependency 'glibc' already installed.
+[15:38:45] Dependency 'icu' already installed.
+[15:38:45] Dependency 'libffi' already installed.
+[15:38:45] Dependency 'libxml2' already installed.
+[15:38:45] Dependency 'llvm' already installed.
+[15:38:45] Dependency 'spirv-tools' already installed.
+[15:38:45] Dependency 'zlib' already installed.
+[15:38:45] Dependency 'zstd' already installed.
+[VERSION] spirv-llvm-translator: 23.1.4
+[15:38:45] Installing spirv-llvm-translator version: 23.1.4
+[15:38:45] Starting remote custom build for spirv-llvm-translator...
+--2026-12-01 15:38:50--  https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/v23.1.4.tar.gz
+Resolving github.com (github.com)... 4.196.32.112
+Connecting to github.com (github.com)|4.196.32.112|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/KhronosGroup/SPIRV-LLVM-Translator/tar.gz/refs/tags/v23.1.4 [following]
+--2026-12-01 15:38:50--  https://codeload.github.com/KhronosGroup/SPIRV-LLVM-Translator/tar.gz/refs/tags/v23.1.4
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘SPIRV-LLVM-Translator-23.1.4.tar.gz’
+
+          SPIRV-LLV     [<=>                 ]       0  --.-KB/s                        SPIRV-LLVM     [ <=>                ] 864.21K  4.22MB/s               SPIRV-LLVM-Translat     [  <=>               ]   1.86M  5.33MB/s    in 0.3s    
+
+2026-12-01 15:38:51 (5.33 MB/s) - ‘SPIRV-LLVM-Translator-23.1.4.tar.gz’ saved [1946409]
+
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- SPIR-V Headers location is not specified. Will try to download
+          spirv.hpp from https://github.com/KhronosGroup/SPIRV-Headers into
+          /tmp/spirv-llvm-translator.Gf2F6l/build/SPIRV-Headers
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test HAVE_FFI_CALL
+-- Performing Test HAVE_FFI_CALL - Success
+-- Found FFI: /usr/lib/libffi.so
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found zstd: /usr/lib/libzstd.so
+-- Found LibXml2: /usr/lib/libxml2.so (found version "2.15.4")
+-- Linker detection: GNU ld
+-- Performing Test LLVM_USES_LIBSTDCXX
+-- Performing Test LLVM_USES_LIBSTDCXX - Success
+-- Performing Test LLVM_DEFAULT_TO_GLIBCXX_USE_CXX11_ABI
+-- Performing Test LLVM_DEFAULT_TO_GLIBCXX_USE_CXX11_ABI - Success
+-- Performing Test C_SUPPORTS_FPIC
+-- Performing Test C_SUPPORTS_FPIC - Success
+-- Performing Test CXX_SUPPORTS_FPIC
+-- Performing Test CXX_SUPPORTS_FPIC - Success
+-- Building with -fPIC
+-- Performing Test C_SUPPORTS_FNO_SEMANTIC_INTERPOSITION
+-- Performing Test C_SUPPORTS_FNO_SEMANTIC_INTERPOSITION - Success
+-- Performing Test CXX_SUPPORTS_FNO_SEMANTIC_INTERPOSITION
+-- Performing Test CXX_SUPPORTS_FNO_SEMANTIC_INTERPOSITION - Success
+-- Performing Test SUPPORTS_FVISIBILITY_INLINES_HIDDEN_FLAG
+-- Performing Test SUPPORTS_FVISIBILITY_INLINES_HIDDEN_FLAG - Success
+-- Performing Test CXX_SUPPORTS_SUGGEST_OVERRIDE_FLAG
+-- Performing Test CXX_SUPPORTS_SUGGEST_OVERRIDE_FLAG - Success
+-- Performing Test CXX_WSUGGEST_OVERRIDE_ALLOWS_ONLY_FINAL
+-- Performing Test CXX_WSUGGEST_OVERRIDE_ALLOWS_ONLY_FINAL - Success
+CMake Warning (policy) at /usr/lib64/cmake/llvm/HandleLLVMOptions.cmake:945 (CHECK_C_SOURCE_COMPILES):
+  Policy CMP0219 is not set: Macro invocations preserve backslashes in
+  arguments.  Run "cmake --help-policy CMP0219" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  Command "CHECK_C_SOURCE_COMPILES" called with arguments containing
+  backslashes.
+
+  Since the policy is not set, backslashes in the arguments:
+
+   "// \\\n//\nint main(void) {return 0;}"
+
+  will be interpreted as escape sequences for compatibility.
+
+  Set the policy to NEW to instead pass
+
+   "// \\\\\\n//\\nint main(void) {return 0;}"
+
+  so that argument parsing will preserve the original values.
+Call Stack (most recent call first):
+  CMakeLists.txt:100 (include)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Performing Test C_WCOMMENT_ALLOWS_LINE_WRAP
+-- Performing Test C_WCOMMENT_ALLOWS_LINE_WRAP - Failed
+-- Performing Test C_SUPPORTS_CTAD_MAYBE_UNSUPPORTED_FLAG
+-- Performing Test C_SUPPORTS_CTAD_MAYBE_UNSUPPORTED_FLAG - Failed
+-- Performing Test CXX_SUPPORTS_CTAD_MAYBE_UNSUPPORTED_FLAG
+-- Performing Test CXX_SUPPORTS_CTAD_MAYBE_UNSUPPORTED_FLAG - Success
+-- Performing Test LINKER_SUPPORTS_COLOR_DIAGNOSTICS
+-- Performing Test LINKER_SUPPORTS_COLOR_DIAGNOSTICS - Failed
+Precompiled headers are disabled by default with GCC. Pass -DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF to override.
+-- Precompiled headers disabled.
+-- Looking for os_signpost_interval_begin
+-- Looking for os_signpost_interval_begin - not found
+-- Looking for flock
+-- Looking for flock - found
+-- Found LLVM: 23.1.6
+-- Checking for one of the modules 'SPIRV-Tools'
+-- Performing Test LLVM_LINKER_SUPPORTS_B_SYMBOLIC_FUNCTIONS
+-- Performing Test LLVM_LINKER_SUPPORTS_B_SYMBOLIC_FUNCTIONS - Success
+-- Configuring done (10.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/spirv-llvm-translator.Gf2F6l/build
+[0/1] Re-running CMake...
+-- SPIR-V Headers location is not specified. Will try to download
+          spirv.hpp from https://github.com/KhronosGroup/SPIRV-Headers into
+          /tmp/spirv-llvm-translator.Gf2F6l/build/SPIRV-Headers
+-- Building with -fPIC
+CMake Warning (policy) at /usr/lib64/cmake/llvm/HandleLLVMOptions.cmake:945 (CHECK_C_SOURCE_COMPILES):
+  Policy CMP0219 is not set: Macro invocations preserve backslashes in
+  arguments.  Run "cmake --help-policy CMP0219" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  Command "CHECK_C_SOURCE_COMPILES" called with arguments containing
+  backslashes.
+
+  Since the policy is not set, backslashes in the arguments:
+
+   "// \\\n//\nint main(void) {return 0;}"
+
+  will be interpreted as escape sequences for compatibility.
+
+  Set the policy to NEW to instead pass
+
+   "// \\\\\\n//\\nint main(void) {return 0;}"
+
+  so that argument parsing will preserve the original values.
+Call Stack (most recent call first):
+  CMakeLists.txt:100 (include)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+Precompiled headers are disabled by default with GCC. Pass -DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF to override.
+-- Precompiled headers disabled.
+-- Found LLVM: 23.1.6
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/spirv-llvm-translator.Gf2F6l/build
+[1/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/Mangler/FunctionDescriptor.cpp.o
+[2/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/Mangler/Mangler.cpp.o
+[3/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/Mangler/ManglingUtils.cpp.o
+[4/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/Mangler/ParameterType.cpp.o
+[5/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/LLVMSPIRVOpts.cpp.o
+[6/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/OCLTypeToSPIRV.cpp.o
+[7/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/LLVMToSPIRVDbgTran.cpp.o
+[8/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/OCLToSPIRV.cpp.o
+[9/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/VectorComputeUtil.cpp.o
+[10/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/OCLUtil.cpp.o
+[11/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVBuiltinHelper.cpp.o
+[12/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVLowerBitCastToNonStandardType.cpp.o
+[13/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVLowerBool.cpp.o
+[14/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVLowerConstExpr.cpp.o
+[15/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVLowerMemmove.cpp.o
+[16/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVLowerOCLBlocks.cpp.o
+[17/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVLowerLLVMIntrinsic.cpp.o
+[18/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVRegularizeLLVM.cpp.o
+[19/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVToLLVMDbgTran.cpp.o
+[20/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVToOCL.cpp.o
+[21/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVToOCL12.cpp.o
+[22/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVReader.cpp.o
+[23/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVToOCL20.cpp.o
+[24/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVTypeScavenger.cpp.o
+[25/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVWriterPass.cpp.o
+[26/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/PassPlugin.cpp.o
+[27/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVUtil.cpp.o
+[28/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/PreprocessMetadata.cpp.o
+[29/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVDebug.cpp.o
+[30/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVBasicBlock.cpp.o
+[31/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVDecorate.cpp.o
+[32/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/SPIRVWriter.cpp.o
+[33/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVFunction.cpp.o
+[34/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVInstruction.cpp.o
+[35/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVEntry.cpp.o
+[36/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVStream.cpp.o
+[37/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVType.cpp.o
+[38/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVModule.cpp.o
+[39/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVError.cpp.o
+[40/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVValue.cpp.o
+[41/46] Building CXX object tools/llvm-spirv/CMakeFiles/llvm-spirv.dir/llvm-spirv.cpp.o
+[42/46] Building CXX object lib/SPIRV/CMakeFiles/LLVMSPIRVLib.dir/libSPIRV/SPIRVFnVar.cpp.o
+[43/46] Linking CXX shared library lib/SPIRV/libLLVMSPIRVLib.so.23.1
+[44/46] Creating library symlink lib/SPIRV/libLLVMSPIRVLib.so
+[45/46] Linking CXX executable tools/llvm-spirv/llvm-spirv
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/include/LLVMSPIRVLib/LLVMSPIRVLib.h
+-- Installing: /usr/include/LLVMSPIRVLib/LLVMSPIRVOpts.h
+-- Installing: /usr/include/LLVMSPIRVLib/LLVMSPIRVExtensions.inc
+-- Installing: /usr/lib/pkgconfig/LLVMSPIRVLib.pc
+-- Installing: /usr/lib/libLLVMSPIRVLib.so.23.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libLLVMSPIRVLib.so.23.1" to ""
+-- Up-to-date: /usr/lib/libLLVMSPIRVLib.so
+-- Installing: /usr/bin/llvm-spirv
+-- Set non-toolchain portion of runtime path of "/usr/bin/llvm-spirv" to ""
+23.1.4
+Updated registry for spirv-llvm-translator to version 23.1.4
+[VERSION] spirv-llvm-translator: 23.1.4
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package spirv-llvm-translator in /var/lib/custom-packages/
+Building custom package woff2...
+[15:45:22] Found custom package for woff2, bypassing BLFS aliases.
+[15:45:22] Custom package detected at /home/fusion809/lfs_packaging/woff2 (package: woff2)
+[15:45:22] Extracting dependencies for custom package 'woff2'...
+[15:45:22] Required deps: brotli gcc glibc 
+[15:45:22] Dependency 'brotli' already installed.
+[15:45:22] Dependency 'gcc' already installed.
+[15:45:22] Dependency 'glibc' already installed.
+[VERSION] woff2: 1.0.3
+[15:45:22] Installing woff2 version: 1.0.3
+[15:45:22] Starting remote custom build for woff2...
+--2026-12-01 15:45:26--  https://github.com/google/woff2/archive/v1.0.3.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/google/woff2/tar.gz/refs/tags/v1.0.3 [following]
+--2026-12-01 15:45:27--  https://codeload.github.com/google/woff2/tar.gz/refs/tags/v1.0.3
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘woff2-1.0.3.tar.gz’
+
+woff2-1.0.3.tar.gz      [<=>                 ]       0  --.-KB/s               woff2-1.0.3.tar.gz      [ <=>                ]  38.22K  --.-KB/s    in 0.03s   
+
+2026-12-01 15:45:28 (1.24 MB/s) - ‘woff2-1.0.3.tar.gz’ saved [39135]
+
+CMake Warning (deprecated) at CMakeLists.txt:6 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for module 'libbrotlidec'
+--   Found libbrotlidec, version 1.2.1
+-- Found BrotliDec: /usr/include (found version "1.2.1")
+-- Checking for module 'libbrotlienc'
+--   Found libbrotlienc, version 1.2.1
+-- Found BrotliEnc: /usr/include (found version "1.2.1")
+-- Configuring done (1.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/woff2/woff2-1.0.3/build
+[  4%] Building CXX object CMakeFiles/woff2common.dir/src/variable_length.cc.o
+[  8%] Building CXX object CMakeFiles/woff2common.dir/src/table_tags.cc.o
+[ 13%] Building CXX object CMakeFiles/woff2common.dir/src/woff2_common.cc.o
+[ 17%] Linking CXX shared library libwoff2common.so
+[ 17%] Built target woff2common
+[ 21%] Building CXX object CMakeFiles/woff2enc.dir/src/font.cc.o
+[ 26%] Building CXX object CMakeFiles/woff2dec.dir/src/woff2_dec.cc.o
+[ 30%] Building CXX object CMakeFiles/woff2_info.dir/src/woff2_info.cc.o
+[ 34%] Linking CXX executable woff2_info
+[ 34%] Built target woff2_info
+[ 39%] Building CXX object CMakeFiles/woff2dec.dir/src/woff2_out.cc.o
+[ 43%] Building CXX object CMakeFiles/woff2enc.dir/src/glyph.cc.o
+[ 47%] Building CXX object CMakeFiles/woff2enc.dir/src/normalize.cc.o
+[ 52%] Building CXX object CMakeFiles/woff2enc.dir/src/transform.cc.o
+[ 56%] Building CXX object CMakeFiles/woff2enc.dir/src/woff2_enc.cc.o
+[ 60%] Linking CXX shared library libwoff2dec.so
+[ 60%] Built target woff2dec
+[ 65%] Building CXX object CMakeFiles/woff2_decompress.dir/src/woff2_decompress.cc.o
+[ 69%] Building CXX object CMakeFiles/convert_woff2ttf_fuzzer.dir/src/convert_woff2ttf_fuzzer.cc.o
+[ 73%] Linking CXX shared library libwoff2enc.so
+[ 73%] Built target woff2enc
+[ 78%] Building CXX object CMakeFiles/convert_woff2ttf_fuzzer_new_entry.dir/src/convert_woff2ttf_fuzzer_new_entry.cc.o
+[ 82%] Linking CXX executable woff2_decompress
+[ 86%] Linking CXX static library libconvert_woff2ttf_fuzzer.a
+[ 86%] Built target convert_woff2ttf_fuzzer
+[ 86%] Built target woff2_decompress
+[ 91%] Building CXX object CMakeFiles/woff2_compress.dir/src/woff2_compress.cc.o
+[ 95%] Linking CXX static library libconvert_woff2ttf_fuzzer_new_entry.a
+[ 95%] Built target convert_woff2ttf_fuzzer_new_entry
+[100%] Linking CXX executable woff2_compress
+[100%] Built target woff2_compress
+[  4%] Building CXX object CMakeFiles/woff2common.dir/src/variable_length.cc.o
+[  8%] Building CXX object CMakeFiles/woff2common.dir/src/woff2_common.cc.o
+[ 13%] Linking CXX shared library libwoff2common.so
+[ 17%] Built target woff2common
+[ 21%] Linking CXX shared library libwoff2dec.so
+[ 30%] Built target woff2dec
+[ 34%] Linking CXX executable woff2_decompress
+[ 39%] Built target woff2_decompress
+[ 43%] Linking CXX shared library libwoff2enc.so
+[ 65%] Built target woff2enc
+[ 69%] Linking CXX executable woff2_compress
+[ 73%] Built target woff2_compress
+[ 78%] Linking CXX executable woff2_info
+[ 82%] Built target woff2_info
+[ 91%] Built target convert_woff2ttf_fuzzer
+[100%] Built target convert_woff2ttf_fuzzer_new_entry
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/libwoff2common.so.1.0.3
+-- Installing: /usr/lib/libwoff2common.so
+-- Installing: /usr/lib/libwoff2dec.so.1.0.3
+-- Set non-toolchain portion of runtime path of "/usr/lib/libwoff2dec.so.1.0.3" to ""
+-- Installing: /usr/lib/libwoff2dec.so
+-- Installing: /usr/lib/libwoff2enc.so.1.0.3
+-- Set non-toolchain portion of runtime path of "/usr/lib/libwoff2enc.so.1.0.3" to ""
+-- Installing: /usr/lib/libwoff2enc.so
+-- Up-to-date: /usr/include/woff2
+-- Installing: /usr/include/woff2/output.h
+-- Installing: /usr/include/woff2/decode.h
+-- Installing: /usr/include/woff2/encode.h
+-- Installing: /usr/lib/pkgconfig/libwoff2common.pc
+-- Installing: /usr/lib/pkgconfig/libwoff2dec.pc
+-- Installing: /usr/lib/pkgconfig/libwoff2enc.pc
+1.0.3
+Updated registry for woff2 to version 1.0.3
+[VERSION] woff2: 1.0.3
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package woff2 in /var/lib/custom-packages/
+Updating Python packages via pip...
+Requirement already satisfied: affine in /usr/lib/python3.15/site-packages (3.0.1)
+Requirement already satisfied: alabaster in /usr/lib/python3.15/site-packages (1.0.0)
+Requirement already satisfied: anyio in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: appdirs in /usr/lib/python3.15/site-packages (1.4.4)
+Requirement already satisfied: argcomplete in /usr/lib/python3.15/site-packages (3.7.2)
+Collecting argcomplete
+  Using cached argcomplete-3.8.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: arrow in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: asgiref in /usr/lib/python3.15/site-packages (3.13.0)
+Requirement already satisfied: astroid in /usr/lib/python3.15/site-packages (4.3.4)
+Collecting astroid
+  Downloading astroid-4.4.0-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: asttokens in /usr/lib/python3.15/site-packages (3.0.2)
+Requirement already satisfied: attrs in /usr/lib/python3.15/site-packages (26.1.0)
+Requirement already satisfied: babel in /usr/lib/python3.15/site-packages (2.18.0)
+Collecting babel
+  Using cached babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: beautifulsoup4 in /usr/lib/python3.15/site-packages (4.15.0)
+Requirement already satisfied: black in /usr/lib/python3.15/site-packages (26.10.1)
+Requirement already satisfied: bleach in /usr/lib/python3.15/site-packages (6.4.0)
+Requirement already satisfied: brotli in /usr/lib/python3.15/site-packages (1.2.1)
+Requirement already satisfied: build in /usr/lib/python3.15/site-packages (1.6.1)
+Requirement already satisfied: cclib in /usr/lib/python3.15/site-packages (1.8.1)
+Requirement already satisfied: certifi in /usr/lib/python3.15/site-packages (2026.10.23)
+Collecting certifi
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: cffi in /usr/lib/python3.15/site-packages (2.1.1)
+Requirement already satisfied: chardet in /usr/lib/python3.15/site-packages (5.2.0)
+Collecting chardet
+  Using cached chardet-7.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Requirement already satisfied: click in /usr/lib/python3.15/site-packages (8.5.1)
+Requirement already satisfied: colorama in /usr/lib/python3.15/site-packages (0.4.6)
+Requirement already satisfied: columnize in /usr/lib/python3.15/site-packages (0.3.11)
+Requirement already satisfied: comm in /usr/lib/python3.15/site-packages (0.2.3)
+Requirement already satisfied: contourpy in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: cryptography in /usr/lib/python3.15/site-packages (50.0.2)
+Requirement already satisfied: cssselect in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: cycler in /usr/lib/python3.15/site-packages (0.12.1)
+Requirement already satisfied: dateutils in /usr/lib/python3.15/site-packages (0.6.12)
+Requirement already satisfied: debugpy in /usr/lib/python3.15/site-packages (1.8.22)
+Requirement already satisfied: decorator in /usr/lib/python3.15/site-packages (5.3.2)
+Requirement already satisfied: defusedxml in /usr/lib/python3.15/site-packages (0.7.1)
+Requirement already satisfied: dill in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: docutils in /usr/lib/python3.15/site-packages (0.22.4)
+Collecting docutils
+  Using cached docutils-0.23-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: doxypypy in /usr/lib/python3.15/site-packages (0.8.8.7)
+Requirement already satisfied: doxyqml in /usr/lib/python3.15/site-packages (0.6.0)
+Requirement already satisfied: editables in /usr/lib/python3.15/site-packages (0.6)
+Requirement already satisfied: executing in /usr/lib/python3.15/site-packages (2.3.0)
+Requirement already satisfied: fastjsonschema in /usr/lib/python3.15/site-packages (2.22.3)
+Requirement already satisfied: flake8 in /usr/lib/python3.15/site-packages (7.5.0)
+Requirement already satisfied: flexcache in /usr/lib/python3.15/site-packages (0.3)
+Requirement already satisfied: flexparser in /usr/lib/python3.15/site-packages (0.4)
+Requirement already satisfied: flit_core in /usr/lib/python3.15/site-packages (4.2.0)
+Requirement already satisfied: fonttools in /usr/lib/python3.15/site-packages (4.68.0)
+Collecting fonttools
+  Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Requirement already satisfied: fqdn in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: gobject in /usr/lib/python3.15/site-packages (0.1.0)
+Requirement already satisfied: h11 in /usr/lib/python3.15/site-packages (0.16.0)
+Requirement already satisfied: hatchling in /usr/lib/python3.15/site-packages (1.33.0)
+Requirement already satisfied: html5lib in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: httpcore in /usr/lib/python3.15/site-packages (1.0.9)
+Requirement already satisfied: httpx in /usr/lib/python3.15/site-packages (0.28.1)
+Collecting httpx
+  Using cached httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: idna in /usr/lib/python3.15/site-packages (3.20)
+Requirement already satisfied: imagesize in /usr/lib/python3.15/site-packages (2.0.1)
+Requirement already satisfied: installer in /usr/lib/python3.15/site-packages (1.1.0)
+Requirement already satisfied: ipykernel in /usr/lib/python3.15/site-packages (7.4.0)
+Requirement already satisfied: ipython in /usr/lib/python3.15/site-packages (9.18.1)
+Collecting ipython
+  Using cached ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: ipython_pygments_lexers in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: isoduration in /usr/lib/python3.15/site-packages (20.11.0)
+Requirement already satisfied: isort in /usr/lib/python3.15/site-packages (9.0.2)
+Requirement already satisfied: jedi in /usr/lib/python3.15/site-packages (0.20.1)
+Requirement already satisfied: json5 in /usr/lib/python3.15/site-packages (0.17.3)
+Requirement already satisfied: jsonpointer in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: jsonschema in /usr/lib/python3.15/site-packages (4.26.0)
+Requirement already satisfied: jupyter_builder in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting jupyter_builder
+  Using cached jupyter_builder-1.3.1-py3-none-any.whl.metadata (8.5 kB)
+Requirement already satisfied: jupyter_client in /usr/lib/python3.15/site-packages (8.10.0)
+Requirement already satisfied: jupyter_core in /usr/lib/python3.15/site-packages (5.9.1)
+Requirement already satisfied: jupyter_server in /usr/lib/python3.15/site-packages (2.21.1)
+Requirement already satisfied: jupyter_server_terminals in /usr/lib/python3.15/site-packages (0.5.4)
+Requirement already satisfied: jupyterlab in /usr/lib/python3.15/site-packages (4.6.6)
+Requirement already satisfied: jupyterlab_pygments in /usr/lib/python3.15/site-packages (0.3.0)
+Requirement already satisfied: jupyterlab_server in /usr/lib/python3.15/site-packages (2.28.1)
+Requirement already satisfied: kiwisolver in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: lark in /usr/lib/python3.15/site-packages (1.3.1)
+Requirement already satisfied: lxml in /usr/lib/python3.15/site-packages (6.1.3)
+Collecting lxml
+  Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+Requirement already satisfied: mathics3_notebook_frontends in /usr/lib/python3.15/site-packages (1.0.1)
+Requirement already satisfied: mathicsscript in /usr/lib/python3.15/site-packages (10.0.0)
+Requirement already satisfied: matplotlib in /usr/lib/python3.15/site-packages (3.11.2)
+Requirement already satisfied: mccabe in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: meson in /usr/lib/python3.15/site-packages (1.12.1)
+Requirement already satisfied: metakernel in /usr/lib/python3.15/site-packages (1.0.7)
+Requirement already satisfied: mistune in /usr/lib/python3.15/site-packages (3.4.0)
+Requirement already satisfied: mpmath in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting mpmath
+  Using cached mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Requirement already satisfied: msgpack in /usr/lib/python3.15/site-packages (1.2.4)
+Requirement already satisfied: mypy_extensions in /usr/lib/python3.15/site-packages (1.2.0)
+Requirement already satisfied: narwhals in /usr/lib/python3.15/site-packages (2.29.0)
+Collecting narwhals
+  Using cached narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: nbclient in /usr/lib/python3.15/site-packages (0.11.0)
+Requirement already satisfied: nbconvert in /usr/lib/python3.15/site-packages (7.17.2)
+Requirement already satisfied: nbformat in /usr/lib/python3.15/site-packages (5.11.1)
+Requirement already satisfied: networkx in /usr/lib/python3.15/site-packages (3.7)
+Requirement already satisfied: notebook_shim in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: numpy in /usr/lib/python3.15/site-packages (2.5.5)
+Requirement already satisfied: octave_kernel in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: packaging in /usr/lib/python3.15/site-packages (26.3)
+Collecting packaging
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: palettable in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pandocfilters in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: parameterized in /usr/lib/python3.15/site-packages (0.9.0)
+Requirement already satisfied: parso in /usr/lib/python3.15/site-packages (0.8.7)
+Requirement already satisfied: pathspec in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: periodictable in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: pexpect in /usr/lib/python3.15/site-packages (4.9.0)
+Requirement already satisfied: pillow in /usr/lib/python3.15/site-packages (13.0.0)
+Requirement already satisfied: pip in /usr/lib/python3.15/site-packages (26.3)
+Requirement already satisfied: platformdirs in /usr/lib/python3.15/site-packages (4.14.8)
+Collecting platformdirs
+  Using cached platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+Requirement already satisfied: pluggy in /usr/lib/python3.15/site-packages (1.7.0)
+Requirement already satisfied: prometheus_client in /usr/lib/python3.15/site-packages (0.26.0)
+Requirement already satisfied: prompt_toolkit in /usr/lib/python3.15/site-packages (3.0.53)
+Requirement already satisfied: psutil in /usr/lib/python3.15/site-packages (7.2.2)
+Requirement already satisfied: ptyprocess in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: pure_eval in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: pyasn1 in /usr/lib/python3.15/site-packages (0.6.5)
+Requirement already satisfied: pybind11 in /usr/lib/python3.15/site-packages (3.1.0)
+Requirement already satisfied: pycairo in /usr/lib/python3.15/site-packages (1.29.2)
+Requirement already satisfied: pycodestyle in /usr/lib/python3.15/site-packages (2.15.0)
+Requirement already satisfied: pycparser in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: pydeck in /usr/lib/python3.15/site-packages (0.9.3)
+Requirement already satisfied: pyelftools in /usr/lib/python3.15/site-packages (0.33)
+Requirement already satisfied: pyflakes in /usr/lib/python3.15/site-packages (4.1.0)
+Requirement already satisfied: pygdbmi in /usr/lib/python3.15/site-packages (0.11.0.0)
+Requirement already satisfied: pylint in /usr/lib/python3.15/site-packages (4.1.4)
+Collecting pylint
+  Using cached pylint-4.1.5-py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: Pympler in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: pyparsing in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pyproject_hooks in /usr/lib/python3.15/site-packages (1.3.3)
+Requirement already satisfied: pyserial in /usr/lib/python3.15/site-packages (3.5)
+Requirement already satisfied: pyte in /usr/lib/python3.15/site-packages (0.8.2)
+Requirement already satisfied: pytokens in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: pytz in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: pyzmq in /usr/lib/python3.15/site-packages (27.3.0)
+Requirement already satisfied: rasterio in /usr/lib/python3.15/site-packages (1.5.2)
+Requirement already satisfied: rdflib in /usr/lib/python3.15/site-packages (7.6.0)
+Requirement already satisfied: referencing in /usr/lib/python3.15/site-packages (0.37.0)
+Requirement already satisfied: requests in /usr/lib/python3.15/site-packages (2.34.2)
+Requirement already satisfied: rnc2rng in /usr/lib/python3.15/site-packages (2.8.0)
+Collecting rnc2rng
+  Using cached rnc2rng-2.9.0-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: rply in /usr/lib/python3.15/site-packages (0.7.8)
+Requirement already satisfied: scikit_build_core in /usr/lib/python3.15/site-packages (1.1.2)
+Requirement already satisfied: scipy in /usr/lib/python3.15/site-packages (1.18.1)
+Requirement already satisfied: scour in /usr/lib/python3.15/site-packages (0.38.2)
+Requirement already satisfied: setuptools in /usr/lib/python3.15/site-packages (84.2.1)
+Requirement already satisfied: sip in /usr/lib/python3.15/site-packages (6.17.3)
+Requirement already satisfied: six in /usr/lib/python3.15/site-packages (1.17.0)
+Requirement already satisfied: smartypants in /usr/lib/python3.15/site-packages (2.0.2)
+Requirement already satisfied: snowballstemmer in /usr/lib/python3.15/site-packages (3.1.1)
+Requirement already satisfied: soupsieve in /usr/lib/python3.15/site-packages (4.1.3)
+Requirement already satisfied: sphinx_lv2_theme in /usr/lib/python3.15/site-packages (1.4.6)
+Requirement already satisfied: sphinxygen in /usr/lib/python3.15/site-packages (1.0.12)
+Requirement already satisfied: sqlparse in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: sympy in /usr/lib/python3.15/site-packages (1.14.0)
+Requirement already satisfied: terminado in /usr/lib/python3.15/site-packages (0.18.1)
+Requirement already satisfied: tinycss2 in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: tomlkit in /usr/lib/python3.15/site-packages (0.15.2)
+Collecting tomlkit
+  Using cached tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Requirement already satisfied: tornado in /usr/lib/python3.15/site-packages (6.6.1)
+Requirement already satisfied: traitlets in /usr/lib/python3.15/site-packages (5.16.1)
+Requirement already satisfied: typing_extensions in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: typogrify in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: tzdata in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: urllib3 in /usr/lib/python3.15/site-packages (2.8.0)
+Requirement already satisfied: wcwidth in /usr/lib/python3.15/site-packages (0.9.4)
+Collecting wcwidth
+  Using cached wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Requirement already satisfied: webcolors in /usr/lib/python3.15/site-packages (25.10.0)
+Requirement already satisfied: webencodings in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: wheel in /usr/lib/python3.15/site-packages (0.48.0)
+Requirement already satisfied: python-dateutil>=2.7.0 in /usr/lib/python3.15/site-packages (from arrow) (3.0.0)
+Requirement already satisfied: trove-classifiers in /usr/lib/python3.15/site-packages (from hatchling) (2026.6.1.19)
+Requirement already satisfied: matplotlib-inline>=0.1 in /usr/lib/python3.15/site-packages (from ipykernel) (0.2.2)
+Requirement already satisfied: nest-asyncio2>=1.7.0 in /usr/lib/python3.15/site-packages (from ipykernel) (1.7.4)
+Requirement already satisfied: pygments>=2.14.0 in /usr/lib/python3.15/site-packages (from ipython) (2.21.0)
+Requirement already satisfied: stack_data>=0.6.0 in /usr/lib/python3.15/site-packages (from ipython) (0.6.3)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /usr/lib/python3.15/site-packages (from jsonschema) (2025.9.1)
+Requirement already satisfied: rpds-py>=0.25.0 in /usr/lib/python3.15/site-packages (from jsonschema) (2026.9.1)
+Requirement already satisfied: argon2-cffi>=21.1 in /usr/lib/python3.15/site-packages (from jupyter_server) (25.1.0)
+Requirement already satisfied: jinja2>=3.0.3 in /usr/lib/python3.15/site-packages (from jupyter_server) (3.1.6)
+Requirement already satisfied: jupyter-events>=0.11.0 in /usr/lib/python3.15/site-packages (from jupyter_server) (0.12.1)
+Requirement already satisfied: send2trash>=1.8.2 in /usr/lib/python3.15/site-packages (from jupyter_server) (2.1.0)
+Requirement already satisfied: websocket-client>=1.7 in /usr/lib/python3.15/site-packages (from jupyter_server) (1.9.2)
+Requirement already satisfied: async-lru>=1.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.4.0)
+Requirement already satisfied: jupyter-lsp>=2.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.3.1)
+Requirement already satisfied: Mathics3>=10.0.1 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (10.0.1)
+Requirement already satisfied: charset-normalizer<4.0.0,>=2.0.0 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (3.5.2)
+Requirement already satisfied: Mathics3_Scanner>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.1)
+Requirement already satisfied: Mathics3_pygments>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.0)
+Requirement already satisfied: term-background>=1.0.5 in /usr/lib/python3.15/site-packages (from mathicsscript) (1.0.5)
+Requirement already satisfied: markupsafe>=2.0 in /usr/lib/python3.15/site-packages (from nbconvert) (3.0.4)
+Requirement already satisfied: sphinx in /usr/lib/python3.15/site-packages (from sphinx_lv2_theme) (9.1.0)
+Requirement already satisfied: argon2-cffi-bindings in /usr/lib/python3.15/site-packages (from argon2-cffi>=21.1->jupyter_server) (26.1.0)
+Requirement already satisfied: python-json-logger>=2.0.4 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (4.2.0)
+Requirement already satisfied: pyyaml>=5.3 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (6.0.3)
+Requirement already satisfied: rfc3339-validator in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.4)
+Requirement already satisfied: rfc3986-validator>=0.1.1 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.1)
+Requirement already satisfied: rfc3987-syntax>=1.1.0 in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.1.0)
+Requirement already satisfied: uri-template in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.3.0)
+Requirement already satisfied: pint>=0.24 in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (0.26.2)
+Requirement already satisfied: Timed-Threads in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (2.0.0)
+Requirement already satisfied: sphinxcontrib-applehelp>=1.0.7 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-devhelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-htmlhelp>=2.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.1.0)
+Requirement already satisfied: sphinxcontrib-jsmath>=1.0.1 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (1.0.1)
+Requirement already satisfied: sphinxcontrib-qthelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-serializinghtml>=1.1.9 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: roman-numerals>=1.0.0 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (4.1.0)
+Using cached argcomplete-3.8.0-py3-none-any.whl (45 kB)
+Downloading astroid-4.4.0-py3-none-any.whl (303 kB)
+Using cached babel-2.19.0-py3-none-any.whl (11.0 MB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+Using cached httpx-0.29.0-py3-none-any.whl (73 kB)
+Using cached ipython-9.19.1-py3-none-any.whl (649 kB)
+Using cached jupyter_builder-1.3.1-py3-none-any.whl (950 kB)
+Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+Using cached narwhals-2.30.0-py3-none-any.whl (510 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached platformdirs-4.14.9-py3-none-any.whl (94 kB)
+Using cached pylint-4.1.5-py3-none-any.whl (591 kB)
+Using cached rnc2rng-2.9.0-py3-none-any.whl (16 kB)
+Using cached tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Using cached wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (822 kB)
+WARNING: Error parsing dependencies of certifi: No package metadata was found.
+WARNING: Error parsing dependencies of wcwidth: No package metadata was found.
+Installing collected packages: wcwidth, tomlkit, platformdirs, packaging, narwhals, lxml, fonttools, certifi, babel, astroid, argcomplete, rnc2rng, pylint, jupyter_builder, ipython, httpx
+  Attempting uninstall: wcwidth
+ERROR: Could not install packages due to an OSError: No package metadata was found.
+
+
+Checking system health before committing updates...
+System healthy. Triggering automated registry commit...
+Committing updates in /var/lib/custom-packages: Updating packages
+[master 31b7431] Updating packages
+ 8 files changed, 757 insertions(+), 994 deletions(-)
+Pushing changes in /var/lib/custom-packages...
+Committing changes in ~/build_duration: Updating packages
+[master dc0b8db] Updating packages
+ 8 files changed, 8 insertions(+)
+Pushing changes in ~/build_duration...
+r13.1-44
+r13.1-725
+[LFS-AUTOBUILD] Generating dependency and package caches. This ensures accurate and fast cleanup...
+Building dependency cache (searching )...
+Dependency cache built.
+[LFS-AUTOBUILD] Caches generated. Evaluating system libraries...
+cand_dir=/usr/lib
+cand_base=libgpg-error.so.0.42.1
+cand_sobase=libgpg-error.so
+search_base=libgpg-error
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libgsl.so.28.0.0
+cand_sobase=libgsl.so
+search_base=libgsl
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libndr.so.6.1.0
+cand_sobase=libndr.so
+search_base=libndr
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libwoff2common.so.1.0.2
+cand_sobase=libwoff2common.so
+search_base=libwoff2common
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libwoff2dec.so.1.0.2
+cand_sobase=libwoff2dec.so
+search_base=libwoff2dec
+replacement_found=true
+Skipping registered directory: /usr/lib/gnome-settings-daemon-3.0 (belongs to an installed package)
+Skipping registered directory: /usr/lib/gtk-3.0 (belongs to an installed package)
+------------------------------------------------
+Checking obsolete version (file): libgpg-error.so.0.42.1
+Path: /usr/lib/libgpg-error.so.0.42.1
+Skipping generic/unsafe name 'libgpg-error.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 16 remaining dependents.
+Names tracked: libgpg-error.so.0 libgpg-error.so.0.42.1
+Example dependents: ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/src/.libs/gpg-error ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-argparse ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-b64 ...
+Warning: No parent package found for ANY of the 16 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libgpg-error.so.0.42.1:
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/src/.libs/gpg-error
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-argparse
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-b64
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-lock
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-lock-single-posix
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-logging
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-malloc
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-name-value
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-poll
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-printf
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-spawn
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-strerror
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-stringutils
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-strlist
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-syserror
+  - ./lfs_packaging/libgpg-error/libgpg-error-libgpg-error-1.62/tests/t-version
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libgpg-error.so.0.42.1.
+------------------------------------------------
+Checking obsolete version (file): libgsl.so.28.0.0
+Path: /usr/lib/libgsl.so.28.0.0
+Skipping generic/unsafe name 'libgsl.so.' to prevent false positive matches.
+i_dir=/usr/lib
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libgsl.so.28.0.0...
+------------------------------------------------
+Checking obsolete version (file): libndr.so.6.1.0
+Path: /usr/lib/libndr.so.6.1.0
+Skipping generic/unsafe name 'libndr.so.' to prevent false positive matches.
+i_dir=/usr/lib
+i_base=libgsl.so.28.0.0
+i_sobase=libgsl.so
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libndr.so.6.1.0...
+------------------------------------------------
+Checking obsolete version (file): libwoff2common.so.1.0.2
+Path: /usr/lib/libwoff2common.so.1.0.2
+Skipping generic/unsafe name 'libwoff2common.so.' to prevent false positive matches.
+i_dir=/usr/lib
+i_base=libndr.so.6.1.0
+i_sobase=libndr.so
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libwoff2common.so.1.0.2...
+------------------------------------------------
+Checking obsolete version (file): libwoff2dec.so.1.0.2
+Path: /usr/lib/libwoff2dec.so.1.0.2
+Skipping generic/unsafe name 'libwoff2dec.so.' to prevent false positive matches.
+i_dir=/usr/lib
+i_base=libwoff2common.so.1.0.2
+i_sobase=libwoff2common.so
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libwoff2dec.so.1.0.2...
+------------------------------------------------
+Checking obsolete version (file): libwoff2enc.so.1.0.2
+Path: /usr/lib/libwoff2enc.so.1.0.2
+Skipping generic/unsafe name 'libwoff2enc.so.' to prevent false positive matches.
+i_dir=/usr/lib
+i_base=libwoff2dec.so.1.0.2
+i_sobase=libwoff2dec.so
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libwoff2enc.so.1.0.2...
+Scanning /usr/share/doc for stale old-version directories...
+Removing stale: libgpg-error-1.61  (newer: libgpg-error-1.62)
+---
+Removed : 1
+Kept    : 0
+Deleting kernels older than 7.3.6...
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.3.7-lfs-r13.1-44
+Found linux image: /boot/vmlinuz-7.3.6-lfs-r13.1-42
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Scanning /usr/share for orphaned directories...
+No orphaned versioned directories were found to delete.
+Cleanup of /usr/share complete.
+~
+~/logs ~ ~/lfs_packaging

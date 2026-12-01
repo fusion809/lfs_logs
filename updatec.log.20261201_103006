@@ -1,0 +1,46 @@
+===== Update check started: 2026-12-01 10:30:06 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261201_103006
+Packages needing attention: libgpg-error reshiki-git samba spirv-llvm-translator
+===== Starting updatec: 2026-12-01 10:30:09 AEST =====
+Checking for packages with missing file inventories...
+name=libgpg-error
+local_ver=1.61
+remote_ver=1.62
+name=reshiki-git
+local_ver=efb4ed8
+remote_ver=6b5c160
+name=samba
+local_ver=4.25.1
+remote_ver=4.25.2
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - libgpg-error
+  - reshiki-git
+  - samba
+  - spirv-llvm-translator
+
+Building custom package libgpg-error...
+[10:30:11] Found custom package for libgpg-error, bypassing BLFS aliases.
+[10:30:11] Custom package detected at /home/fusion809/lfs_packaging/libgpg-error (package: libgpg-error)
+[10:30:11] Extracting dependencies for custom package 'libgpg-error'...
+[10:30:11] Required deps: glibc 
+[10:30:11] Dependency 'glibc' already installed.
+[VERSION] libgpg-error: 1.62
+[10:30:11] Installing libgpg-error version: 1.62
+[10:30:11] Starting remote custom build for libgpg-error...
+--2026-12-01 10:30:16--  https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2
+Resolving www.gnupg.org (www.gnupg.org)... 5.9.17.227, 2a01:4f8:160:91ea::2
+Connecting to www.gnupg.org (www.gnupg.org)|5.9.17.227|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-01 10:30:17 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for libgpg-error
+[ERROR] Custom build failed for libgpg-error
+[10:30:17] ========================================
+[10:30:17] Build completed with 1 failure(s):
+[10:30:17]   - libgpg-error
+[10:30:17] ========================================
+Error: Build failed for libgpg-error. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-01 10:30:17 AEST
+Exit status: 1
