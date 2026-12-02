@@ -1,0 +1,890 @@
+[11:46:22] Found custom package for union, bypassing BLFS aliases.
+[11:46:22] Custom package detected at /home/fusion809/lfs_packaging/union (package: union)
+[11:46:22] Extracting dependencies for custom package 'union'...
+[11:46:22] Required deps: cxx-rust-cssparser 
+[11:46:22] Dependency 'cxx-rust-cssparser' already installed.
+[VERSION] union: 6.8.4
+[11:46:24] Installing union version: 6.8.4
+[11:46:24] Starting remote custom build for union...
+--2026-12-02 11:46:30--  https://github.com/KDE/union/archive/v6.8.4.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/KDE/union/tar.gz/refs/tags/v6.8.4 [following]
+--2026-12-02 11:46:31--  https://codeload.github.com/KDE/union/tar.gz/refs/tags/v6.8.4
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘union-6.8.4.tar.gz’
+
+union-6.8.4.tar.gz      [<=>                 ]       0  --.-KB/s               union-6.8.4.tar.gz      [ <=>                ] 384.16K  --.-KB/s    in 0.1s    
+
+2026-12-02 11:46:32 (2.78 MB/s) - ‘union-6.8.4.tar.gz’ saved [393377]
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- 
+
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBEXECDIR got its value from CMAKE_INSTALL_LIBEXECDIR.  In
+  most cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBEXECDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBEXECDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:270 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:19 (include)
+
+
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.2") found components: Interpreter
+Installing in /usr. Run /home/fusion809/lfs_packaging/union/union-6.8.4/build/prefix.sh to set the environment for Union.
+fatal: no upstream configured for branch 'master'
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test _OFFT_IS_64BIT
+-- Performing Test _OFFT_IS_64BIT - Success
+-- Performing Test HAVE_DATE_TIME
+-- Performing Test HAVE_DATE_TIME - Success
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Found WrapVulkanHeaders: /usr/include
+-- Found KF6CoreAddons: /usr/lib64/cmake/KF6CoreAddons/KF6CoreAddonsConfig.cmake (found version "6.32.0")
+-- Found KF6GuiAddons: /usr/lib64/cmake/KF6GuiAddons/KF6GuiAddonsConfig.cmake (found version "6.32.0")
+-- Found KF6Config: /usr/lib64/cmake/KF6Config/KF6ConfigConfig.cmake (found version "6.32.0")
+-- Found KF6IconThemes: /usr/lib64/cmake/KF6IconThemes/KF6IconThemesConfig.cmake (found version "6.32.0")
+-- Found KF6ColorScheme: /usr/lib64/cmake/KF6ColorScheme/KF6ColorSchemeConfig.cmake (found version "6.32.0")
+-- Found KF6: success (found suitable version "6.32.0", minimum required is "6.30.0") found components: CoreAddons GuiAddons Config IconThemes ColorScheme
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+CMake Warning (author) at /opt/qt6/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:3670 (message):
+  Qt policy QTP0004 is not set: You need qmldir files for each extra
+  directory that contains .qml files for your module.  Check
+  https://doc.qt.io/qt-6/qt-cmake-policy-qtp0004.html for policy details.
+  Use the qt_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /opt/qt6/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake:4162 (__qt_internal_setup_policy)
+  /usr/share/ECM/modules/ECMQmlModule6.cmake:165 (qt6_target_qml_sources)
+  src/output/qtquick/CMakeLists.txt:83 (ecm_target_qml_sources)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- The following OPTIONAL packages have been found:
+
+ * Python3
+ * OpenGL
+ * Qt6Gui (required version >= 6.10.0)
+ * WrapVulkanHeaders
+ * Qt6ShaderToolsTools (required version >= 6.12.1)
+ * Qt6GuiTools (required version >= 6.12.1)
+ * Qt6WidgetsTools (required version >= 6.12.1)
+ * Qt6QmlTools (required version >= 6.12.1)
+ * Qt6QuickTools (required version >= 6.12.1)
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6DBusTools (required version >= 6.12.1)
+
+-- The following REQUIRED packages have been found:
+
+ * KF6CoreAddons (required version >= 6.30.0)
+ * KF6GuiAddons (required version >= 6.30.0)
+ * KF6IconThemes (required version >= 6.30.0)
+   KIconThemes is used for icon recoloring
+ * KF6Config (required version >= 6.32.0)
+   KConfig is used for reading global Plasma configuration
+ * KF6ColorScheme (required version >= 6.30.0)
+   KColorScheme is used to read system colors
+ * KF6 (required version >= 6.30.0)
+ * Qt6QuickControls2 (required version >= 6.9.0)
+ * Qt6ShaderTools (required version >= 6.9.0)
+ * Qt6Widgets (required version >= 6.9.0)
+ * Qt6Core (required version >= 6.10.0)
+ * Qt6Qml (required version >= 6.10.0)
+ * Qt6Quick (required version >= 6.10.0)
+ * KF6KirigamiPlatform (required version >= 6.30.0)
+   KirigamiPlatform provides the integration interface required by the Kirigami output
+ * ECM (required version >= 6.10.0), Extra CMake Modules., <https://commits.kde.org/extra-cmake-modules>
+ * cxx-rust-cssparser (required version >= 1.1.0)
+ * Qt6DBus (required version >= 6.9.0)
+ * ZLIB
+ * Qt6
+
+-- Configuring done (8.6s)
+CMake Warning (author) at /usr/share/ECM/modules/ECMQmlModule6.cmake:237 (install):
+  An install rule installs or depends on file
+
+    /home/fusion809/lfs_packaging/union/union-6.8.4/build/bin/org/kde/union/UnionQuickStyle.qmltypes
+
+  which is generated but is not the unique output of a build target, so
+  "install_prep/" targets cannot build it with this generator.  Produce the
+  file with a custom command attached to a single target, or name the target
+  that produces it with BUILD_DEPENDS, to prepare it.
+Call Stack (most recent call first):
+  src/output/qtquick/CMakeLists.txt:97 (ecm_finalize_qml_module)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+CMake Warning (author) at /usr/share/ECM/modules/ECMQmlModule6.cmake:237 (install):
+  An install rule installs or depends on file
+
+    /home/fusion809/lfs_packaging/union/union-6.8.4/build/bin/org/kde/union/impl/UnionQuickImpl.qmltypes
+
+  which is generated but is not the unique output of a build target, so
+  "install_prep/" targets cannot build it with this generator.  Produce the
+  file with a custom command attached to a single target, or name the target
+  that produces it with BUILD_DEPENDS, to prepare it.
+Call Stack (most recent call first):
+  src/output/qtquick/plugin/CMakeLists.txt:84 (ecm_finalize_qml_module)
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- Generating done (0.5s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_QT5
+
+
+-- Build files have been written to: /home/fusion809/lfs_packaging/union/union-6.8.4/build
+[  0%] Built target Union_autogen_timestamp_deps
+[  0%] Populating .qmlls.build.ini file at /home/fusion809/lfs_packaging/union/union-6.8.4/build/.qt/.qmlls.build.ini
+[  0%] Copying UnionQuickImpl qml resources into build dir
+[  0%] Copying UnionQuickImpl qml sources into build dir
+[  0%] Built target UnionQuickImpl_copy_res
+[  0%] Built target UnionQuickImpl_copy_qml
+[  0%] Copying UnionQuickStyle qml sources into build dir
+[  0%] Copying UnionQuickStyle qml resources into build dir
+[  0%] Built target UnionQuickStyle_copy_qml
+[  0%] Built target generate_qmlls_build_ini_file
+[  0%] Built target UnionQuickStyle_copy_res
+[  0%] Automatic MOC for target Union
+[  0%] Built target Union_autogen
+[  0%] Running AUTOMOC file extraction for target Union
+[  0%] Running moc --collect-json for target Union
+[  0%] Building CXX object src/CMakeFiles/Union.dir/Union_autogen/mocs_compilation.cpp.o
+[  0%] Building CXX object src/CMakeFiles/Union.dir/StyleRegistry.cpp.o
+[  1%] Building CXX object src/CMakeFiles/Union.dir/Style.cpp.o
+[  1%] Building CXX object src/CMakeFiles/Union.dir/StyleRule.cpp.o
+[  1%] Building CXX object src/CMakeFiles/Union.dir/Element.cpp.o
+[  1%] Building CXX object src/CMakeFiles/Union.dir/ElementQuery.cpp.o
+[  1%] Building CXX object src/CMakeFiles/Union.dir/InputPlugin.cpp.o
+[  2%] Building CXX object src/CMakeFiles/Union.dir/Selector.cpp.o
+[  2%] Building CXX object src/CMakeFiles/Union.dir/Color.cpp.o
+[  2%] Building CXX object src/CMakeFiles/Union.dir/PlatformPlugin.cpp.o
+[  2%] Building CXX object src/CMakeFiles/Union.dir/StyleCache.cpp.o
+[  3%] Building CXX object src/CMakeFiles/Union.dir/StylePackage.cpp.o
+[  3%] Building CXX object src/CMakeFiles/Union.dir/PackageHandler.cpp.o
+[  3%] Building CXX object src/CMakeFiles/Union.dir/union_logging.cpp.o
+[  3%] Building CXX object src/CMakeFiles/Union.dir/union_query_logging.cpp.o
+[  3%] Building CXX object src/CMakeFiles/Union.dir/properties/StylePropertyGroup.cpp.o
+[  4%] Building CXX object src/CMakeFiles/Union.dir/properties/SizePropertyGroup.cpp.o
+[  4%] Building CXX object src/CMakeFiles/Union.dir/properties/AlignmentPropertyGroup.cpp.o
+[  4%] Building CXX object src/CMakeFiles/Union.dir/properties/ImagePropertyGroup.cpp.o
+[  4%] Building CXX object src/CMakeFiles/Union.dir/properties/LinePropertyGroup.cpp.o
+[  5%] Building CXX object src/CMakeFiles/Union.dir/properties/CornerPropertyGroup.cpp.o
+[  5%] Building CXX object src/CMakeFiles/Union.dir/properties/DisplayPropertyGroup.cpp.o
+[  5%] Building CXX object src/CMakeFiles/Union.dir/properties/LayoutPropertyGroup.cpp.o
+[  5%] Building CXX object src/CMakeFiles/Union.dir/properties/TextPropertyGroup.cpp.o
+[  5%] Building CXX object src/CMakeFiles/Union.dir/properties/IconPropertyGroup.cpp.o
+[  6%] Building CXX object src/CMakeFiles/Union.dir/properties/BackgroundPropertyGroup.cpp.o
+[  6%] Building CXX object src/CMakeFiles/Union.dir/properties/BorderPropertyGroup.cpp.o
+[  6%] Building CXX object src/CMakeFiles/Union.dir/properties/OutlinePropertyGroup.cpp.o
+[  6%] Building CXX object src/CMakeFiles/Union.dir/properties/CornersPropertyGroup.cpp.o
+[  7%] Building CXX object src/CMakeFiles/Union.dir/properties/ShadowPropertyGroup.cpp.o
+[  7%] Building CXX object src/CMakeFiles/Union.dir/properties/OffsetPropertyGroup.cpp.o
+[  7%] Linking CXX shared library ../bin/libUnion.so
+[  7%] Built target Union
+[  7%] Built target union-input-css_autogen_timestamp_deps
+[  7%] Built target UnionQuickImpl_autogen_timestamp_deps
+[  7%] Built target UnionWidgetsStyle_autogen_timestamp_deps
+[  7%] Built target union-platform-plasma_autogen_timestamp_deps
+[  7%] Built target union-colorprovider-kcolorscheme_autogen_timestamp_deps
+[  7%] Built target union-styletool_autogen_timestamp_deps
+[  9%] Automatic MOC for target union-input-css
+[  9%] Built target union-ruleinspector_autogen_timestamp_deps
+[  9%] Automatic MOC for target UnionQuickImpl
+[  9%] Automatic MOC for target UnionWidgetsStyle
+[  9%] Built target union-input-css_autogen
+[  9%] Automatic MOC for target union-colorprovider-kcolorscheme
+[  9%] Built target union-colorprovider-kcolorscheme_autogen
+[ 10%] Automatic MOC for target union-platform-plasma
+[ 10%] Built target union-platform-plasma_autogen
+[ 10%] Automatic MOC for target union-ruleinspector
+[ 10%] Built target union-ruleinspector_autogen
+[ 11%] Automatic MOC for target union-styletool
+[ 11%] Built target union-styletool_autogen
+[ 12%] Building CXX object src/input/css/CMakeFiles/union-input-css.dir/union-input-css_autogen/mocs_compilation.cpp.o
+[ 12%] Building CXX object src/input/css/CMakeFiles/union-input-css.dir/CssPlugin.cpp.o
+[ 12%] Built target UnionQuickImpl_autogen
+[ 12%] Building CXX object src/platform/kcolorschemeprovider/CMakeFiles/union-colorprovider-kcolorscheme.dir/union-colorprovider-kcolorscheme_autogen/mocs_compilation.cpp.o
+[ 13%] Building CXX object src/platform/kcolorschemeprovider/CMakeFiles/union-colorprovider-kcolorscheme.dir/KColorSchemeProvider.cpp.o
+[ 13%] Built target UnionWidgetsStyle_autogen
+[ 13%] Building CXX object src/platform/plasma/CMakeFiles/union-platform-plasma.dir/union-platform-plasma_autogen/mocs_compilation.cpp.o
+[ 13%] Building CXX object src/input/css/CMakeFiles/union-input-css.dir/CssLoader.cpp.o
+[ 13%] Building CXX object src/platform/plasma/CMakeFiles/union-platform-plasma.dir/PlasmaPlatformPlugin.cpp.o
+[ 13%] Building CXX object src/platform/kcolorschemeprovider/CMakeFiles/union-colorprovider-kcolorscheme.dir/kcolorscheme_logging.cpp.o
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/input/css/CssLoader.cpp: In member function ‘Union::Selector CssLoader::createSelector(const cssparser::SelectorPart&)’:
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/input/css/CssLoader.cpp:263:12: warning: enumeration value ‘Part’ not handled in switch [-Wswitch]
+  263 |     switch (part.kind()) {
+      |            ^
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/input/css/CssLoader.cpp:263:12: warning: enumeration value ‘PartCombinator’ not handled in switch [-Wswitch]
+[ 13%] Linking CXX shared module ../../../bin/union/union-colorprovider-kcolorscheme.so
+[ 13%] Built target union-colorprovider-kcolorscheme
+[ 13%] Building CXX object tools/ruleinspector/CMakeFiles/union-ruleinspector.dir/union-ruleinspector_autogen/mocs_compilation.cpp.o
+[ 13%] Building CXX object tools/ruleinspector/CMakeFiles/union-ruleinspector.dir/main.cpp.o
+[ 13%] Linking CXX shared module ../../../bin/union/union-platform-plasma.so
+[ 13%] Built target union-platform-plasma
+[ 14%] Building CXX object tools/styletool/CMakeFiles/union-styletool.dir/union-styletool_autogen/mocs_compilation.cpp.o
+[ 14%] Building CXX object tools/styletool/CMakeFiles/union-styletool.dir/styletool.cpp.o
+[ 14%] Linking CXX executable ../../bin/union-ruleinspector
+[ 14%] Built target union-ruleinspector
+[ 14%] Running AUTOMOC file extraction for target UnionQuickImpl
+[ 15%] Generating .qsb/rectangle-invertedmask.frag.qsb
+[ 15%] Generating .qsb/rectangle-invertedmask.vert.qsb
+[ 15%] Generating .qsb/rectangle-mask.frag.qsb
+[ 15%] Generating .qsb/rectangle-mask.vert.qsb
+[ 15%] Generating .qsb/rectangle-texture.frag.qsb
+[ 15%] Generating .qsb/rectangle-texture.vert.qsb
+[ 15%] Generating .qsb/rectangle.frag.qsb
+[ 17%] Generating .qsb/rectangle.vert.qsb
+[ 17%] Generating .qsb/rectangleshadow.frag.qsb
+[ 17%] Generating .qsb/rectangleshadow.vert.qsb
+[ 17%] Generating .qsb/styledrectangle-border-outline-texture-invertedmask.frag.qsb
+[ 17%] Generating .qsb/styledrectangle-border-outline-texture-invertedmask.vert.qsb
+[ 17%] Generating .qsb/styledrectangle-border-outline-texture-mask.frag.qsb
+[ 17%] Generating .qsb/styledrectangle-border-outline-texture-mask.vert.qsb
+[ 17%] Generating .qsb/styledrectangle-border-outline-texture.frag.qsb
+[ 17%] Building CXX object tools/styletool/CMakeFiles/union-styletool.dir/TarArchive.cpp.o
+[ 17%] Generating .qsb/styledrectangle-border-outline-texture.vert.qsb
+[ 17%] Generating .qsb/styledrectangle-border-outline.frag.qsb
+[ 17%] Generating .qsb/styledrectangle-border-outline.vert.qsb
+[ 17%] Generating .qsb/styledrectangle-border-texture-invertedmask.frag.qsb
+[ 18%] Generating .qsb/styledrectangle-border-texture-invertedmask.vert.qsb
+[ 19%] Generating .qsb/styledrectangle-border-texture-mask.frag.qsb
+[ 19%] Building CXX object src/input/css/CMakeFiles/union-input-css.dir/css_logging.cpp.o
+[ 19%] Generating .qsb/styledrectangle-border-texture-mask.vert.qsb
+[ 20%] Generating .qsb/styledrectangle-border-texture.frag.qsb
+[ 20%] Generating .qsb/styledrectangle-border-texture.vert.qsb
+[ 20%] Generating .qsb/styledrectangle-border.frag.qsb
+[ 20%] Generating .qsb/styledrectangle-border.vert.qsb
+[ 21%] Generating .qsb/styledrectangle-invertedmask.frag.qsb
+[ 21%] Generating .qsb/styledrectangle-invertedmask.vert.qsb
+[ 21%] Generating .qsb/styledrectangle-mask.frag.qsb
+[ 21%] Generating .qsb/styledrectangle-mask.vert.qsb
+[ 21%] Generating .qsb/styledrectangle-outline-texture.frag.qsb
+[ 21%] Generating .qsb/styledrectangle-outline-texture.vert.qsb
+[ 22%] Generating .qsb/styledrectangle-outline.frag.qsb
+[ 22%] Generating .qsb/styledrectangle-outline.vert.qsb
+[ 22%] Generating .qsb/styledrectangle-texture-invertedmask.frag.qsb
+[ 22%] Generating .qsb/styledrectangle-texture-invertedmask.vert.qsb
+[ 22%] Generating .qsb/styledrectangle-texture-mask.frag.qsb
+[ 22%] Generating .qsb/styledrectangle-texture-mask.vert.qsb
+[ 22%] Generating .qsb/styledrectangle-texture.frag.qsb
+[ 23%] Generating .qsb/styledrectangle-texture.vert.qsb
+[ 23%] Generating .qsb/styledrectangle.frag.qsb
+[ 25%] Generating .qsb/styledrectangle.vert.qsb
+[ 26%] Running rcc for resource qmake_org_kde_union_impl
+[ 26%] Running rcc for resource rectangle-invertedmask
+[ 26%] Running rcc for resource rectangle-mask
+[ 26%] Running rcc for resource rectangle-texture
+[ 27%] Running rcc for resource rectangle
+[ 27%] Running rcc for resource rectangleshadow
+[ 27%] Running rcc for resource styledrectangle-border-outline-texture-invertedmask
+[ 27%] Running rcc for resource styledrectangle-border-outline-texture-mask
+[ 27%] Running rcc for resource styledrectangle-border-outline-texture
+[ 27%] Running rcc for resource styledrectangle-border-outline
+[ 27%] Linking CXX shared module ../../../bin/union/union-input-css.so
+[ 27%] Running rcc for resource styledrectangle-border-texture-invertedmask
+[ 27%] Running rcc for resource styledrectangle-border-texture-mask
+[ 28%] Running rcc for resource styledrectangle-border-texture
+[ 28%] Running rcc for resource styledrectangle-border
+[ 29%] Running rcc for resource styledrectangle-invertedmask
+[ 29%] Running rcc for resource styledrectangle-mask
+[ 29%] Running rcc for resource styledrectangle-outline-texture
+[ 29%] Running rcc for resource styledrectangle-outline
+[ 29%] Running rcc for resource styledrectangle-texture-invertedmask
+[ 29%] Built target union-input-css
+[ 29%] Running rcc for resource styledrectangle-texture-mask
+[ 29%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/UnionWidgetsStyle_autogen/mocs_compilation.cpp.o
+[ 30%] Running rcc for resource styledrectangle-texture
+[ 30%] Running rcc for resource styledrectangle
+[ 30%] Running moc --collect-json for target UnionQuickImpl
+[ 31%] Generating meta_types/qt6unionquickimpl_metatypes.json
+[ 31%] Automatic QML type registration for target UnionQuickImpl
+make[2]: Warning: File 'src/output/qtquick/plugin/unionquickimpl_qmltyperegistrations.cpp' has modification time 0.057 s in the future
+[ 31%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/UnionQuickImpl_autogen/mocs_compilation.cpp.o
+[ 31%] Linking CXX executable ../../bin/union-styletool
+[ 31%] Built target union-styletool
+[ 31%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/unionquickimpl_qmltyperegistrations.cpp.o
+[ 32%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_qmake_org_kde_union_impl.cpp.o
+[ 34%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/qtwidgets_logging.cpp.o
+[ 34%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/BackgroundDrawing.cpp.o
+[ 34%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/StyleUtils.cpp.o
+[ 34%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/QuickElement.cpp.o
+[ 34%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/UnionStyle.cpp.o
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/StyleUtils.cpp: In function ‘Qt::TextElideMode toQtElideMode(Union::Properties::TextElide)’:
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/StyleUtils.cpp:78:12: warning: ‘elide’ may be used uninitialized [-Wmaybe-uninitialized]
+   78 |     return elide;
+      |            ^~~~~
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/StyleUtils.cpp:63:23: note: ‘elide’ was declared here
+   63 |     Qt::TextElideMode elide;
+      |                       ^~~~~
+[ 34%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/UnionStylePlugin.cpp.o
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/UnionStyle.cpp: In member function ‘virtual QStyle::SubControl UnionStyle::hitTestComplexControl(QStyle::ComplexControl, const QStyleOptionComplex*, const QPoint&, const QWidget*) const’:
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/UnionStyle.cpp:263:5: warning: this statement may fall through [-Wimplicit-fallthrough=]
+  263 |     }
+      |     ^
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/UnionStyle.cpp:264:5: note: here
+  264 |     default:
+      |     ^~~~~~~
+[ 34%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/QuickStyle.cpp.o
+[ 35%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/AbstractElement.cpp.o
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/elements/AbstractElement.cpp: In member function ‘QSizeF AbstractElement::applyPaddingToSize(QSizeF, PaddingDirection, const Union::StylePropertyGroupPtr&) const’:
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtwidgets/elements/AbstractElement.cpp:207:77: warning: unused parameter ‘direction’ [-Wunused-parameter]
+  207 | QSizeF AbstractElement::applyPaddingToSize(QSizeF oldSize, PaddingDirection direction, const Union::StylePropertyGroupPtr &properties) const
+      |                                                            ~~~~~~~~~~~~~~~~~^~~~~~~~~
+[ 35%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/Types.cpp.o
+[ 35%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ButtonElement.cpp.o
+[ 35%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/CheckBoxElement.cpp.o
+[ 35%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/StyledRectangle.cpp.o
+[ 36%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/Mnemonics.cpp.o
+[ 36%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ComboBoxElement.cpp.o
+[ 36%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/Positioner.cpp.o
+[ 36%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/Icon.cpp.o
+[ 36%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/DockWidgetElement.cpp.o
+[ 36%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/StyleHints.cpp.o
+[ 37%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/WheelHandler.cpp.o
+[ 38%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/MenuElement.cpp.o
+[ 38%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/WindowHandler.cpp.o
+[ 38%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/positioner/PositionerLayout.cpp.o
+[ 38%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/MenuBarElement.cpp.o
+[ 38%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/scenegraph/ShaderNode.cpp.o
+[ 38%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/MenuBarItemElement.cpp.o
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtquick/plugin/positioner/PositionerLayout.cpp: In member function ‘virtual void Union::Quick::PositionerLayout::updatePolish()’:
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtquick/plugin/positioner/PositionerLayout.cpp:235:9: warning: ‘alignment’ may be used uninitialized [-Wmaybe-uninitialized]
+  235 |         if (!alignment) {
+      |         ^~
+/home/fusion809/lfs_packaging/union/union-6.8.4/src/output/qtquick/plugin/positioner/PositionerLayout.cpp:222:52: note: ‘alignment’ was declared here
+  222 |         Union::Properties::AlignmentPropertyGroup *alignment;
+      |                                                    ^~~~~~~~~
+[ 38%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/scenegraph/ShaderMaterial.cpp.o
+[ 39%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/scenegraph/TextureCache.cpp.o
+[ 39%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/FrameElement.cpp.o
+[ 39%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/scenegraph/RectangleShadowNode.cpp.o
+[ 39%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/scenegraph/OutlineBorderRectangleNode.cpp.o
+[ 40%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/FocusElement.cpp.o
+[ 40%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/scenegraph/RectangleNode.cpp.o
+[ 40%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/GroupBoxElement.cpp.o
+[ 40%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/StylePropertyGroupQuick.cpp.o
+[ 42%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/SizePropertyGroupQuick.cpp.o
+[ 42%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/HeaderElement.cpp.o
+[ 42%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/AlignmentPropertyGroupQuick.cpp.o
+[ 42%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/ImagePropertyGroupQuick.cpp.o
+[ 42%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ItemViewElement.cpp.o
+[ 42%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/LinePropertyGroupQuick.cpp.o
+[ 43%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/CornerPropertyGroupQuick.cpp.o
+[ 43%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/LineEditElement.cpp.o
+[ 43%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/DisplayPropertyGroupQuick.cpp.o
+[ 44%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/MenuItemElement.cpp.o
+[ 44%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/LayoutPropertyGroupQuick.cpp.o
+[ 44%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ProgressBarElement.cpp.o
+[ 44%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/RadioButtonElement.cpp.o
+[ 44%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/TextPropertyGroupQuick.cpp.o
+[ 44%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/RubberBandElement.cpp.o
+[ 44%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/IconPropertyGroupQuick.cpp.o
+[ 45%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/BackgroundPropertyGroupQuick.cpp.o
+[ 46%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ScrollBarElement.cpp.o
+[ 46%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/BorderPropertyGroupQuick.cpp.o
+[ 46%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/OutlinePropertyGroupQuick.cpp.o
+[ 46%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/CornersPropertyGroupQuick.cpp.o
+[ 46%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ScrollAreaCornerElement.cpp.o
+[ 47%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/ShadowPropertyGroupQuick.cpp.o
+[ 47%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/properties/OffsetPropertyGroupQuick.cpp.o
+[ 47%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/SliderElement.cpp.o
+[ 47%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_rectangleshadow.cpp.o
+[ 47%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle.cpp.o
+[ 47%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border.cpp.o
+[ 48%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border-outline.cpp.o
+[ 48%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border-texture.cpp.o
+[ 48%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border-outline-texture.cpp.o
+[ 48%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/SizeGripElement.cpp.o
+[ 48%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-outline.cpp.o
+[ 50%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-outline-texture.cpp.o
+[ 50%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-texture.cpp.o
+[ 50%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-mask.cpp.o
+[ 50%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-texture-mask.cpp.o
+[ 50%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border-texture-mask.cpp.o
+[ 51%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border-outline-texture-mask.cpp.o
+[ 51%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-invertedmask.cpp.o
+[ 51%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-texture-invertedmask.cpp.o
+[ 51%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border-texture-invertedmask.cpp.o
+[ 51%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_styledrectangle-border-outline-texture-invertedmask.cpp.o
+[ 52%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_rectangle.cpp.o
+[ 52%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_rectangle-texture.cpp.o
+[ 52%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_rectangle-mask.cpp.o
+[ 52%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/.qt/rcc/qrc_rectangle-invertedmask.cpp.o
+[ 53%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImpl.dir/qtquick_logging.cpp.o
+[ 53%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/SpinBoxElement.cpp.o
+[ 54%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/SplitterElement.cpp.o
+[ 54%] Linking CXX shared library ../../../../bin/libUnionQuickImpl.so
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 54%] Built target UnionQuickImpl
+[ 54%] Built target UnionQuickStyle_autogen_timestamp_deps
+[ 54%] Built target UnionQuickImplplugin_autogen_timestamp_deps
+[ 54%] Built target org.kde.union_autogen_timestamp_deps
+[ 54%] Automatic MOC for target UnionQuickStyle
+[ 54%] Built target UnionQuickStyle_autogen
+[ 54%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/StatusBarElement.cpp.o
+[ 54%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/TabElement.cpp.o
+[ 55%] Automatic MOC for target UnionQuickImplplugin
+[ 55%] Built target UnionQuickImplplugin_autogen
+[ 55%] Automatic MOC for target org.kde.union
+[ 55%] Built target org.kde.union_autogen
+[ 55%] Running AUTOMOC file extraction for target UnionQuickStyle
+[ 55%] Running rcc for resource UnionQuickStyle_raw_qml_0
+[ 55%] Running rcc for resource UnionQuickStyle_raw_qml_1
+[ 55%] Running rcc for resource qmake_org_kde_union
+[ 55%] Generating .rcc/qmlcache/UnionQuickStyle_qmlcache_loader.cpp
+[ 55%] Running moc --collect-json for target UnionQuickStyle
+[ 56%] Generating meta_types/qt6unionquickstyle_metatypes.json
+[ 56%] Automatic QML type registration for target UnionQuickStyle
+[ 56%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/TabCloseButtonElement.cpp.o
+[ 57%] Generating .rcc/qmlcache/UnionQuickStyle_style_AbstractButton_qml.cpp
+[ 57%] Generating .rcc/qmlcache/UnionQuickStyle_style_ActionGroup_qml.cpp
+[ 57%] Generating .rcc/qmlcache/UnionQuickStyle_style_Action_qml.cpp
+[ 57%] Generating .rcc/qmlcache/UnionQuickStyle_style_ApplicationWindow_qml.cpp
+[ 59%] Generating .rcc/qmlcache/UnionQuickStyle_style_BusyIndicator_qml.cpp
+[ 59%] Generating .rcc/qmlcache/UnionQuickStyle_style_Button_qml.cpp
+[ 59%] Generating .rcc/qmlcache/UnionQuickStyle_style_Calendar_qml.cpp
+[ 59%] Generating .rcc/qmlcache/UnionQuickStyle_style_CheckBox_qml.cpp
+[ 59%] Generating .rcc/qmlcache/UnionQuickStyle_style_CheckDelegate_qml.cpp
+[ 60%] Generating .rcc/qmlcache/UnionQuickStyle_style_ComboBox_qml.cpp
+[ 60%] Generating .rcc/qmlcache/UnionQuickStyle_style_Container_qml.cpp
+[ 60%] Generating .rcc/qmlcache/UnionQuickStyle_style_Control_qml.cpp
+[ 60%] Generating .rcc/qmlcache/UnionQuickStyle_style_DayOfWeekRow_qml.cpp
+[ 61%] Generating .rcc/qmlcache/UnionQuickStyle_style_DelayButton_qml.cpp
+[ 61%] Generating .rcc/qmlcache/UnionQuickStyle_style_Dial_qml.cpp
+[ 61%] Generating .rcc/qmlcache/UnionQuickStyle_style_DialogButtonBox_qml.cpp
+[ 61%] Generating .rcc/qmlcache/UnionQuickStyle_style_Dialog_qml.cpp
+[ 61%] Generating .rcc/qmlcache/UnionQuickStyle_style_DoubleSpinBox_qml.cpp
+[ 62%] Generating .rcc/qmlcache/UnionQuickStyle_style_Drawer_qml.cpp
+[ 62%] Generating .rcc/qmlcache/UnionQuickStyle_style_Frame_qml.cpp
+[ 62%] Generating .rcc/qmlcache/UnionQuickStyle_style_GroupBox_qml.cpp
+[ 62%] Generating .rcc/qmlcache/UnionQuickStyle_style_HorizontalHeaderViewDelegate_qml.cpp
+[ 62%] Generating .rcc/qmlcache/UnionQuickStyle_style_HorizontalHeaderView_qml.cpp
+[ 63%] Generating .rcc/qmlcache/UnionQuickStyle_style_ItemDelegate_qml.cpp
+[ 63%] Generating .rcc/qmlcache/UnionQuickStyle_style_Label_qml.cpp
+[ 64%] Generating .rcc/qmlcache/UnionQuickStyle_style_MenuBarItem_qml.cpp
+[ 64%] Generating .rcc/qmlcache/UnionQuickStyle_style_MenuBar_qml.cpp
+[ 64%] Generating .rcc/qmlcache/UnionQuickStyle_style_MenuItem_qml.cpp
+[ 64%] Generating .rcc/qmlcache/UnionQuickStyle_style_MenuSeparator_qml.cpp
+[ 65%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/TabBarElement.cpp.o
+[ 65%] Generating .rcc/qmlcache/UnionQuickStyle_style_Menu_qml.cpp
+[ 65%] Generating .rcc/qmlcache/UnionQuickStyle_style_MonthGrid_qml.cpp
+[ 67%] Generating .rcc/qmlcache/UnionQuickStyle_style_PageIndicator_qml.cpp
+[ 67%] Generating .rcc/qmlcache/UnionQuickStyle_style_Page_qml.cpp
+[ 67%] Generating .rcc/qmlcache/UnionQuickStyle_style_Pane_qml.cpp
+[ 67%] Generating .rcc/qmlcache/UnionQuickStyle_style_Popup_qml.cpp
+[ 67%] Generating .rcc/qmlcache/UnionQuickStyle_style_ProgressBar_qml.cpp
+[ 68%] Generating .rcc/qmlcache/UnionQuickStyle_style_RadioButton_qml.cpp
+[ 68%] Generating .rcc/qmlcache/UnionQuickStyle_style_RadioDelegate_qml.cpp
+[ 68%] Generating .rcc/qmlcache/UnionQuickStyle_style_RangeSlider_qml.cpp
+[ 68%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/TabWidgetElement.cpp.o
+[ 68%] Generating .rcc/qmlcache/UnionQuickStyle_style_RoundButton_qml.cpp
+[ 68%] Generating .rcc/qmlcache/UnionQuickStyle_style_ScrollBar_qml.cpp
+[ 69%] Generating .rcc/qmlcache/UnionQuickStyle_style_ScrollIndicator_qml.cpp
+[ 69%] Generating .rcc/qmlcache/UnionQuickStyle_style_ScrollView_qml.cpp
+[ 69%] Generating .rcc/qmlcache/UnionQuickStyle_style_SearchField_qml.cpp
+[ 69%] Generating .rcc/qmlcache/UnionQuickStyle_style_SelectionRectangle_qml.cpp
+[ 70%] Generating .rcc/qmlcache/UnionQuickStyle_style_Slider_qml.cpp
+[ 70%] Generating .rcc/qmlcache/UnionQuickStyle_style_SpinBox_qml.cpp
+[ 70%] Generating .rcc/qmlcache/UnionQuickStyle_style_SplitView_qml.cpp
+[ 70%] Generating .rcc/qmlcache/UnionQuickStyle_style_StackView_qml.cpp
+[ 70%] Generating .rcc/qmlcache/UnionQuickStyle_style_SwipeDelegate_qml.cpp
+[ 71%] Generating .rcc/qmlcache/UnionQuickStyle_style_SwipeView_qml.cpp
+[ 71%] Generating .rcc/qmlcache/UnionQuickStyle_style_SwitchDelegate_qml.cpp
+[ 71%] Generating .rcc/qmlcache/UnionQuickStyle_style_Switch_qml.cpp
+[ 71%] Generating .rcc/qmlcache/UnionQuickStyle_style_TabBar_qml.cpp
+[ 71%] Generating .rcc/qmlcache/UnionQuickStyle_style_TabButton_qml.cpp
+[ 72%] Generating .rcc/qmlcache/UnionQuickStyle_style_TableViewDelegate_qml.cpp
+[ 72%] Generating .rcc/qmlcache/UnionQuickStyle_style_TextArea_qml.cpp
+[ 72%] Generating .rcc/qmlcache/UnionQuickStyle_style_TextField_qml.cpp
+[ 73%] Generating .rcc/qmlcache/UnionQuickStyle_style_ToolBar_qml.cpp
+[ 73%] Generating .rcc/qmlcache/UnionQuickStyle_style_ToolButton_qml.cpp
+[ 73%] Generating .rcc/qmlcache/UnionQuickStyle_style_ToolSeparator_qml.cpp
+[ 73%] Generating .rcc/qmlcache/UnionQuickStyle_style_ToolTip_qml.cpp
+[ 73%] Generating .rcc/qmlcache/UnionQuickStyle_style_TreeViewDelegate_qml.cpp
+[ 73%] Generating .rcc/qmlcache/UnionQuickStyle_style_Tumbler_qml.cpp
+[ 73%] Generating .rcc/qmlcache/UnionQuickStyle_style_VerticalHeaderViewDelegate_qml.cpp
+[ 75%] Generating .rcc/qmlcache/UnionQuickStyle_style_VerticalHeaderView_qml.cpp
+[ 75%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImplplugin.dir/UnionQuickImplplugin_autogen/mocs_compilation.cpp.o
+[ 75%] Building CXX object src/output/qtquick/plugin/CMakeFiles/UnionQuickImplplugin.dir/UnionPlugin.cpp.o
+[ 75%] Generating .rcc/qmlcache/UnionQuickStyle_style_WeekNumberColumn_qml.cpp
+[ 76%] Generating .rcc/qmlcache/UnionQuickStyle_style_private_DefaultContentItem_qml.cpp
+[ 76%] Generating .rcc/qmlcache/UnionQuickStyle_style_private_DisplayAttribute_qml.cpp
+[ 76%] Generating .rcc/qmlcache/UnionQuickStyle_style_private_TextFieldContextMenu_qml.cpp
+[ 76%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/UnionQuickStyle_autogen/mocs_compilation.cpp.o
+[ 76%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/unionquickstyle_qmltyperegistrations.cpp.o
+[ 76%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/TitleBarElement.cpp.o
+[ 76%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.qt/rcc/qrc_qmake_org_kde_union.cpp.o
+[ 77%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_qmlcache_loader.cpp.o
+[ 77%] Linking CXX shared module ../../../../bin/org/kde/union/impl/libUnionQuickImplplugin.so
+[ 77%] Built target UnionQuickImplplugin
+[ 77%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ToolBarElement.cpp.o
+[ 77%] Building CXX object src/output/kirigami/CMakeFiles/org.kde.union.dir/org.kde.union_autogen/mocs_compilation.cpp.o
+[ 77%] Building CXX object src/output/kirigami/CMakeFiles/org.kde.union.dir/PluginFactory.cpp.o
+[ 77%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_AbstractButton_qml.cpp.o
+[ 77%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ToolBoxTabElement.cpp.o
+[ 78%] Building CXX object src/output/kirigami/CMakeFiles/org.kde.union.dir/PlatformTheme.cpp.o
+[ 78%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Action_qml.cpp.o
+[ 79%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ToolButtonElement.cpp.o
+[ 79%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ActionGroup_qml.cpp.o
+[ 79%] Building CXX object src/output/kirigami/CMakeFiles/org.kde.union.dir/Units.cpp.o
+[ 79%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ApplicationWindow_qml.cpp.o
+[ 79%] Linking CXX shared module ../../../bin/org.kde.union.so
+[ 79%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/ToolTipElement.cpp.o
+[ 79%] Built target org.kde.union
+[ 80%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_BusyIndicator_qml.cpp.o
+[ 80%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Button_qml.cpp.o
+[ 80%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/WidgetElement.cpp.o
+[ 80%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Calendar_qml.cpp.o
+[ 80%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_CheckBox_qml.cpp.o
+[ 80%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/IndicatorElement.cpp.o
+[ 81%] Building CXX object src/output/qtwidgets/CMakeFiles/UnionWidgetsStyle.dir/elements/TreeViewElement.cpp.o
+[ 82%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_CheckDelegate_qml.cpp.o
+[ 82%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ComboBox_qml.cpp.o
+[ 82%] Linking CXX shared module ../../../bin/UnionWidgetsStyle.so
+[ 82%] Built target UnionWidgetsStyle
+[ 82%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Container_qml.cpp.o
+[ 82%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Control_qml.cpp.o
+[ 82%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_DayOfWeekRow_qml.cpp.o
+[ 84%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_DelayButton_qml.cpp.o
+[ 84%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Dial_qml.cpp.o
+[ 84%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Dialog_qml.cpp.o
+[ 84%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_DialogButtonBox_qml.cpp.o
+[ 84%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_DoubleSpinBox_qml.cpp.o
+[ 85%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Drawer_qml.cpp.o
+[ 85%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Frame_qml.cpp.o
+[ 85%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_GroupBox_qml.cpp.o
+[ 85%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_HorizontalHeaderView_qml.cpp.o
+[ 86%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_HorizontalHeaderViewDelegate_qml.cpp.o
+[ 86%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ItemDelegate_qml.cpp.o
+[ 86%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Label_qml.cpp.o
+[ 86%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Menu_qml.cpp.o
+[ 86%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_MenuBar_qml.cpp.o
+[ 87%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_MenuBarItem_qml.cpp.o
+[ 87%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_MenuItem_qml.cpp.o
+[ 87%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_MenuSeparator_qml.cpp.o
+[ 87%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_MonthGrid_qml.cpp.o
+[ 88%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Page_qml.cpp.o
+[ 88%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_PageIndicator_qml.cpp.o
+[ 88%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Pane_qml.cpp.o
+[ 88%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Popup_qml.cpp.o
+[ 88%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ProgressBar_qml.cpp.o
+[ 89%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_RadioButton_qml.cpp.o
+[ 89%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_RadioDelegate_qml.cpp.o
+[ 89%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_RangeSlider_qml.cpp.o
+[ 89%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_RoundButton_qml.cpp.o
+[ 90%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ScrollBar_qml.cpp.o
+[ 90%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ScrollIndicator_qml.cpp.o
+[ 90%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ScrollView_qml.cpp.o
+[ 90%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_SearchField_qml.cpp.o
+[ 90%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_SelectionRectangle_qml.cpp.o
+[ 92%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Slider_qml.cpp.o
+[ 92%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_SpinBox_qml.cpp.o
+[ 92%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_SplitView_qml.cpp.o
+[ 92%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_StackView_qml.cpp.o
+[ 93%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_SwipeDelegate_qml.cpp.o
+[ 93%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_SwipeView_qml.cpp.o
+[ 93%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Switch_qml.cpp.o
+[ 93%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_SwitchDelegate_qml.cpp.o
+[ 93%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_TabBar_qml.cpp.o
+[ 94%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_TabButton_qml.cpp.o
+[ 94%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_TableViewDelegate_qml.cpp.o
+[ 94%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_TreeViewDelegate_qml.cpp.o
+[ 94%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_TextArea_qml.cpp.o
+[ 94%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_TextField_qml.cpp.o
+[ 95%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ToolBar_qml.cpp.o
+[ 95%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ToolButton_qml.cpp.o
+[ 95%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ToolSeparator_qml.cpp.o
+[ 95%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_ToolTip_qml.cpp.o
+[ 96%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_Tumbler_qml.cpp.o
+[ 96%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_VerticalHeaderView_qml.cpp.o
+[ 96%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_WeekNumberColumn_qml.cpp.o
+[ 96%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_VerticalHeaderViewDelegate_qml.cpp.o
+[ 96%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.qt/rcc/qrc_UnionQuickStyle_raw_qml_0.cpp.o
+[ 97%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_private_DefaultContentItem_qml.cpp.o
+[ 97%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_private_TextFieldContextMenu_qml.cpp.o
+[ 97%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.rcc/qmlcache/UnionQuickStyle_style_private_DisplayAttribute_qml.cpp.o
+[ 97%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyle.dir/.qt/rcc/qrc_UnionQuickStyle_raw_qml_1.cpp.o
+[ 98%] Linking CXX shared library ../../../bin/libUnionQuickStyle.so
+[ 98%] Built target UnionQuickStyle
+[ 98%] Built target UnionQuickStyleplugin_autogen_timestamp_deps
+[ 98%] Automatic MOC for target UnionQuickStyleplugin
+[ 98%] Built target UnionQuickStyleplugin_autogen
+[ 98%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyleplugin.dir/UnionQuickStyleplugin_autogen/mocs_compilation.cpp.o
+[100%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyleplugin.dir/UnionQuickStyleplugin_org_kde_unionPlugin.cpp.o
+[100%] Linking CXX shared module ../../../bin/org/kde/union/libUnionQuickStyleplugin.so
+[100%] Built target UnionQuickStyleplugin
+[  0%] Built target Union_autogen_timestamp_deps
+[  0%] Built target Union_autogen
+make[2]: Warning: File 'src/CMakeFiles/Union.dir/compiler_depend.make' has modification time 0.095 s in the future
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[  7%] Built target Union
+[  7%] Built target union-input-css_autogen_timestamp_deps
+[  9%] Built target union-input-css_autogen
+[ 10%] Built target union-input-css
+[ 10%] Built target UnionQuickImpl_copy_res
+[ 10%] Built target generate_qmlls_build_ini_file
+[ 10%] Built target UnionQuickImpl_copy_qml
+[ 10%] Built target UnionQuickImpl_autogen_timestamp_deps
+[ 10%] Built target UnionQuickImpl_autogen
+[ 42%] Built target UnionQuickImpl
+[ 42%] Built target UnionQuickStyle_copy_qml
+[ 42%] Built target UnionQuickStyle_copy_res
+[ 42%] Built target UnionQuickStyle_autogen_timestamp_deps
+[ 42%] Built target UnionQuickStyle_autogen
+[ 80%] Built target UnionQuickStyle
+[ 80%] Built target UnionQuickStyleplugin_autogen_timestamp_deps
+[ 80%] Automatic MOC for target UnionQuickStyleplugin
+[ 80%] Built target UnionQuickStyleplugin_autogen
+[ 81%] Building CXX object src/output/qtquick/CMakeFiles/UnionQuickStyleplugin.dir/UnionQuickStyleplugin_org_kde_unionPlugin.cpp.o
+[ 81%] Linking CXX shared module ../../../bin/org/kde/union/libUnionQuickStyleplugin.so
+[ 81%] Built target UnionQuickStyleplugin
+[ 81%] Built target UnionQuickImplplugin_autogen_timestamp_deps
+[ 82%] Built target UnionQuickImplplugin_autogen
+[ 82%] Built target UnionQuickImplplugin
+[ 82%] Built target UnionWidgetsStyle_autogen_timestamp_deps
+[ 82%] Built target UnionWidgetsStyle_autogen
+[ 94%] Built target UnionWidgetsStyle
+[ 94%] Built target org.kde.union_autogen_timestamp_deps
+[ 94%] Built target org.kde.union_autogen
+[ 95%] Built target org.kde.union
+[ 95%] Built target union-colorprovider-kcolorscheme_autogen_timestamp_deps
+[ 95%] Built target union-colorprovider-kcolorscheme_autogen
+[ 96%] Built target union-colorprovider-kcolorscheme
+[ 96%] Built target union-platform-plasma_autogen_timestamp_deps
+[ 97%] Built target union-platform-plasma_autogen
+[ 97%] Built target union-platform-plasma
+[ 97%] Built target union-ruleinspector_autogen_timestamp_deps
+[ 97%] Built target union-ruleinspector_autogen
+[ 97%] Built target union-ruleinspector
+[ 97%] Built target union-styletool_autogen_timestamp_deps
+[ 98%] Built target union-styletool_autogen
+[100%] Built target union-styletool
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/plugins/union/union-input-css.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/plugins/union/union-input-css.so" to "/opt/qt6/lib"
+-- Up-to-date: /usr/share/union/css/defaults
+-- Installing: /usr/share/union/css/defaults/default.css
+-- Installing: /usr/share/union/css/defaults/generated-properties.css
+-- Up-to-date: /usr/share/union/styles
+-- Up-to-date: /usr/share/union/styles/breeze
+-- Up-to-date: /usr/share/union/styles/breeze/contents
+-- Up-to-date: /usr/share/union/styles/breeze/contents/images
+-- Installing: /usr/share/union/styles/breeze/contents/images/checkmark.svg
+-- Installing: /usr/share/union/styles/breeze/contents/images/indeterminate.svg
+-- Installing: /usr/share/union/styles/breeze/contents/images/radio.svg
+-- Up-to-date: /usr/share/union/styles/breeze/contents/css
+-- Installing: /usr/share/union/styles/breeze/contents/css/button.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/variables.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/widgets.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/kirigami.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/global.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/application.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/style.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/text.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/check.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/calendar.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/popup.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/bars.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/tables.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/tabs.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/defaults.css
+-- Installing: /usr/share/union/styles/breeze/contents/css/delegate.css
+-- Installing: /usr/share/union/styles/breeze/metadata.json
+-- Up-to-date: /usr/share/union/styles/breeze-rtl
+-- Up-to-date: /usr/share/union/styles/breeze-rtl/contents
+-- Up-to-date: /usr/share/union/styles/breeze-rtl/contents/css
+-- Installing: /usr/share/union/styles/breeze-rtl/contents/css/style.css
+-- Installing: /usr/share/union/styles/breeze-rtl/contents/css/overrides.css
+-- Installing: /usr/share/union/styles/breeze-rtl/metadata.json
+-- Up-to-date: /usr/share/union/styles/breeze-mobile
+-- Up-to-date: /usr/share/union/styles/breeze-mobile/contents
+-- Up-to-date: /usr/share/union/styles/breeze-mobile/contents/css
+-- Installing: /usr/share/union/styles/breeze-mobile/contents/css/style.css
+-- Installing: /usr/share/union/styles/breeze-mobile/contents/css/overrides.css
+-- Installing: /usr/share/union/styles/breeze-mobile/metadata.json
+-- Installing: /usr/lib/libUnionQuickImpl.so.6.8.4
+-- Installing: /usr/lib/libUnionQuickImpl.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libUnionQuickImpl.so.6.8.4" to "/opt/qt6/lib"
+-- Installing: /usr/lib/qml/org/kde/union/impl/libUnionQuickImplplugin.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/qml/org/kde/union/impl/libUnionQuickImplplugin.so" to "$ORIGIN/../../../../../lib:/opt/qt6/lib"
+-- Installing: /usr/lib/qml/org/kde/union/impl/qmldir
+-- Installing: /usr/lib/qml/org/kde/union/impl/UnionQuickImpl.qmltypes
+-- Installing: /usr/lib/qml/org/kde/union/impl/kde-qmlmodule.version
+-- Installing: /usr/lib/libUnionQuickStyle.so.6.8.4
+-- Installing: /usr/lib/libUnionQuickStyle.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libUnionQuickStyle.so.6.8.4" to "/opt/qt6/lib"
+-- Installing: /usr/lib/qml/org/kde/union/libUnionQuickStyleplugin.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/qml/org/kde/union/libUnionQuickStyleplugin.so" to "$ORIGIN/../../../../lib:/opt/qt6/lib"
+-- Installing: /usr/lib/qml/org/kde/union/qmldir
+-- Installing: /usr/lib/qml/org/kde/union/UnionQuickStyle.qmltypes
+-- Installing: /usr/lib/qml/org/kde/union/AbstractButton.qml
+-- Installing: /usr/lib/qml/org/kde/union/Action.qml
+-- Installing: /usr/lib/qml/org/kde/union/ActionGroup.qml
+-- Installing: /usr/lib/qml/org/kde/union/ApplicationWindow.qml
+-- Installing: /usr/lib/qml/org/kde/union/BusyIndicator.qml
+-- Installing: /usr/lib/qml/org/kde/union/Button.qml
+-- Installing: /usr/lib/qml/org/kde/union/Calendar.qml
+-- Installing: /usr/lib/qml/org/kde/union/CheckBox.qml
+-- Installing: /usr/lib/qml/org/kde/union/CheckDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/ComboBox.qml
+-- Installing: /usr/lib/qml/org/kde/union/Container.qml
+-- Installing: /usr/lib/qml/org/kde/union/Control.qml
+-- Installing: /usr/lib/qml/org/kde/union/DayOfWeekRow.qml
+-- Installing: /usr/lib/qml/org/kde/union/DelayButton.qml
+-- Installing: /usr/lib/qml/org/kde/union/Dial.qml
+-- Installing: /usr/lib/qml/org/kde/union/Dialog.qml
+-- Installing: /usr/lib/qml/org/kde/union/DialogButtonBox.qml
+-- Installing: /usr/lib/qml/org/kde/union/DoubleSpinBox.qml
+-- Installing: /usr/lib/qml/org/kde/union/Drawer.qml
+-- Installing: /usr/lib/qml/org/kde/union/Frame.qml
+-- Installing: /usr/lib/qml/org/kde/union/GroupBox.qml
+-- Installing: /usr/lib/qml/org/kde/union/HorizontalHeaderView.qml
+-- Installing: /usr/lib/qml/org/kde/union/HorizontalHeaderViewDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/ItemDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/Label.qml
+-- Installing: /usr/lib/qml/org/kde/union/Menu.qml
+-- Installing: /usr/lib/qml/org/kde/union/MenuBar.qml
+-- Installing: /usr/lib/qml/org/kde/union/MenuBarItem.qml
+-- Installing: /usr/lib/qml/org/kde/union/MenuItem.qml
+-- Installing: /usr/lib/qml/org/kde/union/MenuSeparator.qml
+-- Installing: /usr/lib/qml/org/kde/union/MonthGrid.qml
+-- Installing: /usr/lib/qml/org/kde/union/Page.qml
+-- Installing: /usr/lib/qml/org/kde/union/PageIndicator.qml
+-- Installing: /usr/lib/qml/org/kde/union/Pane.qml
+-- Installing: /usr/lib/qml/org/kde/union/Popup.qml
+-- Installing: /usr/lib/qml/org/kde/union/ProgressBar.qml
+-- Installing: /usr/lib/qml/org/kde/union/RadioButton.qml
+-- Installing: /usr/lib/qml/org/kde/union/RadioDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/RangeSlider.qml
+-- Installing: /usr/lib/qml/org/kde/union/RoundButton.qml
+-- Installing: /usr/lib/qml/org/kde/union/ScrollBar.qml
+-- Installing: /usr/lib/qml/org/kde/union/ScrollIndicator.qml
+-- Installing: /usr/lib/qml/org/kde/union/ScrollView.qml
+-- Installing: /usr/lib/qml/org/kde/union/SearchField.qml
+-- Installing: /usr/lib/qml/org/kde/union/SelectionRectangle.qml
+-- Installing: /usr/lib/qml/org/kde/union/Slider.qml
+-- Installing: /usr/lib/qml/org/kde/union/SpinBox.qml
+-- Installing: /usr/lib/qml/org/kde/union/SplitView.qml
+-- Installing: /usr/lib/qml/org/kde/union/StackView.qml
+-- Installing: /usr/lib/qml/org/kde/union/SwipeDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/SwipeView.qml
+-- Installing: /usr/lib/qml/org/kde/union/Switch.qml
+-- Installing: /usr/lib/qml/org/kde/union/SwitchDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/TabBar.qml
+-- Installing: /usr/lib/qml/org/kde/union/TabButton.qml
+-- Installing: /usr/lib/qml/org/kde/union/TableViewDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/TreeViewDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/TextArea.qml
+-- Installing: /usr/lib/qml/org/kde/union/TextField.qml
+-- Installing: /usr/lib/qml/org/kde/union/ToolBar.qml
+-- Installing: /usr/lib/qml/org/kde/union/ToolButton.qml
+-- Installing: /usr/lib/qml/org/kde/union/ToolSeparator.qml
+-- Installing: /usr/lib/qml/org/kde/union/ToolTip.qml
+-- Installing: /usr/lib/qml/org/kde/union/Tumbler.qml
+-- Installing: /usr/lib/qml/org/kde/union/VerticalHeaderView.qml
+-- Installing: /usr/lib/qml/org/kde/union/WeekNumberColumn.qml
+-- Installing: /usr/lib/qml/org/kde/union/VerticalHeaderViewDelegate.qml
+-- Installing: /usr/lib/qml/org/kde/union/private/DefaultContentItem.qml
+-- Installing: /usr/lib/qml/org/kde/union/private/TextFieldContextMenu.qml
+-- Installing: /usr/lib/qml/org/kde/union/private/DisplayAttribute.qml
+-- Installing: /usr/lib/qml/org/kde/union/kde-qmlmodule.version
+-- Installing: /usr/lib/plugins/styles/UnionWidgetsStyle.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/plugins/styles/UnionWidgetsStyle.so" to "/opt/qt6/lib"
+-- Installing: /usr/share/kstyle/themes/union.themerc
+-- Installing: /usr/lib/plugins/kf6/kirigami/platform/org.kde.union.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/plugins/kf6/kirigami/platform/org.kde.union.so" to "/opt/qt6/lib"
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/AbstractApplicationHeader.qml
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/AbstractCard.qml
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/Chip.qml
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/Heading.qml
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/InlineMessage.qml
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/NavigationTabBar.qml
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/NavigationTabButton.qml
+-- Installing: /usr/lib/qml/org/kde/kirigami/styles/org.kde.union/OverlayDrawer.qml
+-- Installing: /usr/lib/plugins/union/union-colorprovider-kcolorscheme.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/plugins/union/union-colorprovider-kcolorscheme.so" to "/opt/qt6/lib"
+-- Installing: /usr/lib/plugins/union/union-platform-plasma.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/plugins/union/union-platform-plasma.so" to "/opt/qt6/lib"
+-- Installing: /usr/share/qlogging-categories6/union.categories
+-- Installing: /usr/lib/libUnion.so.6.8.4
+-- Installing: /usr/lib/libUnion.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libUnion.so.6.8.4" to "/opt/qt6/lib"
+-- Up-to-date: /usr/lib/libUnion.so
+-- Installing: /usr/include/union/Union/StyleRegistry.h
+-- Installing: /usr/include/union/Union/Style.h
+-- Installing: /usr/include/union/Union/StyleLoader.h
+-- Installing: /usr/include/union/Union/StyleRule.h
+-- Installing: /usr/include/union/Union/Element.h
+-- Installing: /usr/include/union/Union/ElementQuery.h
+-- Installing: /usr/include/union/Union/InputPlugin.h
+-- Installing: /usr/include/union/Union/Selector.h
+-- Installing: /usr/include/union/Union/PropertiesTypes.h
+-- Installing: /usr/include/union/Union/Color.h
+-- Installing: /usr/include/union/Union/PluginRegistry.h
+-- Installing: /usr/include/union/Union/PlatformPlugin.h
+-- Installing: /usr/include/union/Union/StylePackage.h
+-- Installing: /usr/include/union/Union/PackageHandler.h
+-- Installing: /usr/include/union/Union/union_export.h
+-- Installing: /usr/include/union/Union/union_logging.h
+-- Installing: /usr/include/union/Union/properties/StylePropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/SizePropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/AlignmentPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/ImagePropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/LinePropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/CornerPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/DisplayPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/LayoutPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/TextPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/IconPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/BackgroundPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/BorderPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/OutlinePropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/CornersPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/ShadowPropertyGroup.h
+-- Installing: /usr/include/union/Union/properties/OffsetPropertyGroup.h
+-- Installing: /usr/bin/union-ruleinspector
+-- Set non-toolchain portion of runtime path of "/usr/bin/union-ruleinspector" to "/opt/qt6/lib"
+-- Installing: /usr/bin/union-styletool
+-- Set non-toolchain portion of runtime path of "/usr/bin/union-styletool" to "/opt/qt6/lib"
+-- Old export file "/usr/lib/cmake/Union/UnionTargets.cmake" will be replaced.  Removing files [/usr/lib/cmake/Union/UnionTargets-release.cmake].
+-- Installing: /usr/lib/cmake/Union/UnionTargets.cmake
+-- Installing: /usr/lib/cmake/Union/UnionTargets-release.cmake
+-- Installing: /usr/lib/cmake/Union/UnionConfig.cmake
+-- Installing: /usr/lib/cmake/Union/UnionConfigVersion.cmake
+6.8.4
+Updated registry for union to version 6.8.4
+[VERSION] union: 6.8.4
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package union in /var/lib/custom-packages/

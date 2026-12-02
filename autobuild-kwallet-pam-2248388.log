@@ -1,0 +1,98 @@
+[05:07:24] Found custom package for kwallet-pam, bypassing BLFS aliases.
+[05:07:24] Custom package detected at /home/fusion809/lfs_packaging/kwallet-pam (package: kwallet-pam)
+[05:07:24] Extracting dependencies for custom package 'kwallet-pam'...
+[05:07:24] Required deps: glibc libgcrypt libgpg-error linux-pam 
+[05:07:24] Dependency 'glibc' already installed.
+[05:07:24] Dependency 'libgcrypt' already installed.
+[05:07:24] Dependency 'libgpg-error' already installed.
+[05:07:24] Dependency 'linux-pam' already installed.
+[VERSION] kwallet-pam: 6.8.4
+[05:07:25] Installing kwallet-pam version: 6.8.4
+[05:07:25] Starting remote custom build for kwallet-pam...
+--2026-12-02 05:07:33--  https://github.com/KDE/kwallet-pam/archive/v6.8.4.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/KDE/kwallet-pam/tar.gz/refs/tags/v6.8.4 [following]
+--2026-12-02 05:07:34--  https://codeload.github.com/KDE/kwallet-pam/tar.gz/refs/tags/v6.8.4
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘kwallet-pam-6.8.4.tar.gz’
+
+kwallet-pam-6.8.4.t     [<=>                 ]       0  --.-KB/s               kwallet-pam-6.8.4.t     [ <=>                ]  24.24K  --.-KB/s    in 0.03s   
+
+2026-12-02 05:07:34 (798 KB/s) - ‘kwallet-pam-6.8.4.tar.gz’ saved [24826]
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBEXECDIR got its value from CMAKE_INSTALL_LIBEXECDIR.  In
+  most cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBEXECDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBEXECDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:270 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:14 (include)
+
+
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.2") found components: Interpreter
+Installing in /usr. Run /home/fusion809/lfs_packaging/kwallet-pam/kwallet-pam-6.8.4/build/prefix.sh to set the environment for pam_kwallet.
+-- Performing Test PAM_MESSAGE_CONST
+-- Performing Test PAM_MESSAGE_CONST - Success
+-- Found PAM: /usr/lib/libpam.so;/usr/lib/libdl.a
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for module 'libgcrypt'
+--   Found libgcrypt, version 1.12.4
+-- Found socat executable: /usr/bin/socat
+-- KWALLETD_BIN_PATH not set, trying KF6::Wallet
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Found WrapVulkanHeaders: /usr/include
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Found KF6Wallet: /usr/lib64/cmake/KF6Wallet/KF6WalletConfig.cmake (found version "6.32.0")
+-- Found KF6: success (found suitable version "6.32.0", minimum required is "6.30.0") found components: Wallet
+-- Looking for explicit_bzero
+-- Looking for explicit_bzero - found
+-- Configuring done (5.2s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_QT5
+    BUILD_TESTING
+
+
+-- Build files have been written to: /home/fusion809/lfs_packaging/kwallet-pam/kwallet-pam-6.8.4/build
+[ 50%] Building C object CMakeFiles/pam_kwallet5.dir/pam_kwallet.c.o
+[100%] Linking C shared library pam_kwallet5.so
+[100%] Built target pam_kwallet5
+[100%] Built target pam_kwallet5
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/security/pam_kwallet5.so
+-- Installing: /usr/libexec/pam_kwallet_init
+-- Installing: /etc/xdg/autostart/pam_kwallet_init.desktop
+-- Installing: /usr/lib/systemd/user/plasma-kwallet-pam.service
+6.8.4
+Updated registry for kwallet-pam to version 6.8.4
+[VERSION] kwallet-pam: 6.8.4
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package kwallet-pam in /var/lib/custom-packages/

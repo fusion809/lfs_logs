@@ -1,0 +1,1819 @@
+[04:22:57] Found custom package for neovim, bypassing BLFS aliases.
+[04:22:57] Custom package detected at /home/fusion809/lfs_packaging/neovim (package: neovim)
+[04:22:57] Extracting dependencies for custom package 'neovim'...
+[04:22:57] Required deps: gcc glibc 
+[04:22:57] Dependency 'gcc' already installed.
+[04:22:57] Dependency 'glibc' already installed.
+[VERSION] neovim: 0.12.7
+[04:22:58] Installing neovim version: 0.12.7
+[04:22:58] Starting remote custom build for neovim...
+--2026-12-02 04:23:05--  https://github.com/neovim/neovim/archive/v0.12.7.tar.gz
+Resolving github.com (github.com)... 4.196.32.112
+Connecting to github.com (github.com)|4.196.32.112|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/neovim/neovim/tar.gz/refs/tags/v0.12.7 [following]
+--2026-12-02 04:23:06--  https://codeload.github.com/neovim/neovim/tar.gz/refs/tags/v0.12.7
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 13723829 (13M) [application/x-gzip]
+Saving to: ‘neovim-0.12.7.tar.gz’
+
+neovim-0.12.7.tar.g   0%[                    ]       0  --.-KB/s               neovim-0.12.7.tar.g   6%[>                   ] 831.06K  4.04MB/s               neovim-0.12.7.tar.g  21%[===>                ]   2.86M  7.12MB/s               neovim-0.12.7.tar.g  38%[======>             ]   5.00M  8.30MB/s               neovim-0.12.7.tar.g  55%[==========>         ]   7.23M  9.00MB/s               neovim-0.12.7.tar.g  72%[=============>      ]   9.43M  9.40MB/s               neovim-0.12.7.tar.g  88%[================>   ]  11.61M  9.64MB/s               neovim-0.12.7.tar.g 100%[===================>]  13.09M  9.60MB/s    in 1.4s    
+
+2026-12-02 04:23:08 (9.60 MB/s) - ‘neovim-0.12.7.tar.gz’ saved [13723829/13723829]
+
+mkdir -p ".deps"
+/usr/bin/cmake -S /home/fusion809/lfs_packaging/neovim/neovim-0.12.7//cmake.deps -B ".deps" -G "Ninja" 
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found GNU Make at /usr/bin/make
+-- CMAKE_BUILD_TYPE=Release
+-- Performing Test HAS_OG_FLAG
+-- Performing Test HAS_OG_FLAG - Success
+-- Performing Test HAS_NO_STACK_CHECK
+-- Performing Test HAS_NO_STACK_CHECK - Success
+-- Configuring done (2.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps
+mkdir -p build
+touch "build/.ran-deps-cmake"
+/usr/bin/cmake --build ".deps"
+[1/112] Creating directories for 'unibilium'
+[2/112] Creating directories for 'libuv'
+[3/112] Creating directories for 'luajit'
+[4/112] Creating directories for 'lua_compat53'
+[5/112] Creating directories for 'treesitter_c'
+[6/112] Creating directories for 'treesitter_lua'
+[7/112] Creating directories for 'treesitter_vim'
+[8/112] Creating directories for 'treesitter_vimdoc'
+[9/112] Creating directories for 'treesitter_markdown'
+[10/112] Creating directories for 'treesitter_query'
+[11/112] Creating directories for 'treesitter'
+[12/112] Creating directories for 'utf8proc'
+[13/112] Performing download step (download, verify and extract) for 'lua_compat53'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/lua_compat53/v0.13.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/lunarmodules/lua-compat-5.3/archive/v0.13.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/lua_compat53/v0.13.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/lua_compat53/v0.13.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/lua_compat53'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[14/112] No update step for 'lua_compat53'
+[15/112] No patch step for 'lua_compat53'
+[16/112] Performing download step (download, verify and extract) for 'libuv'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/libuv/v1.52.1.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/libuv/libuv/archive/v1.52.1.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/libuv/v1.52.1.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/libuv/v1.52.1.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/libuv'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[17/112] No configure step for 'lua_compat53'
+[18/112] No build step for 'lua_compat53'
+[19/112] No update step for 'libuv'
+[20/112] No install step for 'lua_compat53'
+[21/112] Performing download step (download, verify and extract) for 'unibilium'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/unibilium/v2.1.2.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/neovim/unibilium/archive/v2.1.2.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/unibilium/v2.1.2.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/unibilium/v2.1.2.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/unibilium'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[22/112] No patch step for 'libuv'
+[23/112] Completed 'lua_compat53'
+[24/112] Performing download step (download, verify and extract) for 'treesitter_c'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_c/v0.24.1.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/tree-sitter/tree-sitter-c/archive/v0.24.1.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_c/v0.24.1.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_c/v0.24.1.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_c'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[25/112] Performing download step (download, verify and extract) for 'luajit'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/luajit/fbb36bb6bfa88716a47c58bcf9ce9f2ef752abac.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/luajit/luajit/archive/fbb36bb6bfa88716a47c58bcf9ce9f2ef752abac.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/luajit/fbb36bb6bfa88716a47c58bcf9ce9f2ef752abac.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/luajit/fbb36bb6bfa88716a47c58bcf9ce9f2ef752abac.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/luajit'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[26/112] No update step for 'luajit'
+[27/112] No patch step for 'luajit'
+[28/112] No configure step for 'luajit'
+[29/112] No build step for 'luajit'
+[30/112] Performing download step (download, verify and extract) for 'treesitter_lua'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_lua/v0.5.0.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/tree-sitter-grammars/tree-sitter-lua/archive/v0.5.0.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_lua/v0.5.0.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_lua/v0.5.0.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_lua'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[31/112] Performing download step (download, verify and extract) for 'treesitter_vimdoc'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_vimdoc/v4.1.0.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/neovim/tree-sitter-vimdoc/archive/v4.1.0.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_vimdoc/v4.1.0.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_vimdoc/v4.1.0.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_vimdoc'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[32/112] Performing download step (download, verify and extract) for 'treesitter_vim'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_vim/v0.8.1.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/tree-sitter-grammars/tree-sitter-vim/archive/v0.8.1.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_vim/v0.8.1.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_vim/v0.8.1.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_vim'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[33/112] Performing download step (download, verify and extract) for 'treesitter_query'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_query/v0.8.0.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/tree-sitter-grammars/tree-sitter-query/archive/v0.8.0.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_query/v0.8.0.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_query/v0.8.0.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_query'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[34/112] Performing download step (download, verify and extract) for 'treesitter_markdown'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_markdown/v0.5.3.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/tree-sitter-grammars/tree-sitter-markdown/archive/v0.5.3.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_markdown/v0.5.3.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter_markdown/v0.5.3.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_markdown'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[35/112] No update step for 'unibilium'
+[36/112] No update step for 'treesitter_c'
+[37/112] Performing download step (download, verify and extract) for 'treesitter'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter/v0.26.13.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/tree-sitter/tree-sitter/archive/v0.26.13.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter/v0.26.13.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/treesitter/v0.26.13.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[38/112] No update step for 'treesitter_lua'
+[39/112] No update step for 'treesitter_vim'
+[40/112] Performing download step (download, verify and extract) for 'utf8proc'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/utf8proc/v2.11.3.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/juliastrings/utf8proc/archive/v2.11.3.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/utf8proc/v2.11.3.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/utf8proc/v2.11.3.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/utf8proc'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[41/112] No update step for 'treesitter_vimdoc'
+[42/112] No update step for 'treesitter_query'
+[43/112] No update step for 'treesitter_markdown'
+[44/112] No update step for 'treesitter'
+[45/112] No update step for 'utf8proc'
+[46/112] No patch step for 'unibilium'
+[47/112] Performing patch step for 'treesitter_c'
+[48/112] Performing patch step for 'treesitter_lua'
+[49/112] Performing patch step for 'treesitter_vim'
+[50/112] Performing patch step for 'treesitter_vimdoc'
+[51/112] No patch step for 'treesitter'
+[52/112] Performing patch step for 'treesitter_query'
+[53/112] Performing patch step for 'treesitter_markdown'
+[54/112] No patch step for 'utf8proc'
+[55/112] Performing configure step for 'treesitter_c'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (7.4s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_c-build
+[56/112] Performing configure step for 'treesitter_lua'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (7.4s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_lua-build
+[57/112] Performing configure step for 'unibilium'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (8.1s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/unibilium-build
+[58/112] Performing configure step for 'treesitter_vimdoc'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (5.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_vimdoc-build
+[59/112] Performing configure step for 'treesitter_vim'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (4.9s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_vim-build
+[60/112] Performing configure step for 'treesitter_query'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (5.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_query-build
+[61/112] Performing configure step for 'libuv'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test UV_LINT_NO_UNUSED_PARAMETER_MSVC
+-- Performing Test UV_LINT_NO_UNUSED_PARAMETER_MSVC - Failed
+-- Performing Test UV_LINT_NO_CONDITIONAL_CONSTANT_MSVC
+-- Performing Test UV_LINT_NO_CONDITIONAL_CONSTANT_MSVC - Failed
+-- Performing Test UV_LINT_NO_NONSTANDARD_MSVC
+-- Performing Test UV_LINT_NO_NONSTANDARD_MSVC - Failed
+-- Performing Test UV_LINT_NO_NONSTANDARD_EMPTY_TU_MSVC
+-- Performing Test UV_LINT_NO_NONSTANDARD_EMPTY_TU_MSVC - Failed
+-- Performing Test UV_LINT_NO_NONSTANDARD_FILE_SCOPE_MSVC
+-- Performing Test UV_LINT_NO_NONSTANDARD_FILE_SCOPE_MSVC - Failed
+-- Performing Test UV_LINT_NO_NONSTANDARD_NONSTATIC_DLIMPORT_MSVC
+-- Performing Test UV_LINT_NO_NONSTANDARD_NONSTATIC_DLIMPORT_MSVC - Failed
+-- Performing Test UV_LINT_NO_HIDES_LOCAL
+-- Performing Test UV_LINT_NO_HIDES_LOCAL - Failed
+-- Performing Test UV_LINT_NO_HIDES_PARAM
+-- Performing Test UV_LINT_NO_HIDES_PARAM - Failed
+-- Performing Test UV_LINT_NO_HIDES_GLOBAL
+-- Performing Test UV_LINT_NO_HIDES_GLOBAL - Failed
+-- Performing Test UV_LINT_NO_CONDITIONAL_ASSIGNMENT_MSVC
+-- Performing Test UV_LINT_NO_CONDITIONAL_ASSIGNMENT_MSVC - Failed
+-- Performing Test UV_LINT_NO_UNSAFE_MSVC
+-- Performing Test UV_LINT_NO_UNSAFE_MSVC - Failed
+-- Performing Test UV_LINT_WALL
+-- Performing Test UV_LINT_WALL - Success
+-- Performing Test UV_LINT_NO_UNUSED_PARAMETER
+-- Performing Test UV_LINT_NO_UNUSED_PARAMETER - Success
+-- Performing Test UV_LINT_STRICT_PROTOTYPES
+-- Performing Test UV_LINT_STRICT_PROTOTYPES - Success
+-- Performing Test UV_LINT_EXTRA
+-- Performing Test UV_LINT_EXTRA - Success
+-- Performing Test UV_LINT_UTF8_MSVC
+-- Performing Test UV_LINT_UTF8_MSVC - Failed
+-- Performing Test UV_F_STRICT_ALIASING
+-- Performing Test UV_F_STRICT_ALIASING - Success
+-- summary of build options:
+    Install prefix:  /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr
+    Target system:   Linux
+    Compiler:
+      C compiler:    /usr/bin/cc (GNU)
+      CFLAGS:         
+
+-- clang-tidy not found: install clang-tidy or set -DCLANG_TIDY_EXE to run tidy analysis on this platform
+-- Configuring done (29.2s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/libuv-build
+[62/112] Performing configure step for 'treesitter'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (4.3s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter-build
+[63/112] Performing configure step for 'utf8proc'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (4.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/utf8proc-build
+[64/112] Performing configure step for 'treesitter_markdown'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (4.8s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/treesitter_markdown-build
+[65/112] Performing build step for 'treesitter_lua'
+[1/3] Building C object CMakeFiles/parser.dir/src/scanner.c.o
+[2/3] Building C object CMakeFiles/parser.dir/src/parser.c.o
+[3/3] Linking C shared module lua.so
+[66/112] Performing build step for 'treesitter_c'
+[1/2] Building C object CMakeFiles/parser.dir/src/parser.c.o
+[2/2] Linking C shared module c.so
+[67/112] Performing build step for 'unibilium'
+[1/4] Building C object CMakeFiles/unibilium.dir/uninames.c.o
+[2/4] Building C object CMakeFiles/unibilium.dir/uniutil.c.o
+[3/4] Building C object CMakeFiles/unibilium.dir/unibilium.c.o
+[4/4] Linking C static library libunibilium.a
+[68/112] Performing build step for 'treesitter_query'
+[1/2] Building C object CMakeFiles/parser.dir/src/parser.c.o
+[2/2] Linking C shared module query.so
+[69/112] Performing build step for 'treesitter_vimdoc'
+[1/2] Building C object CMakeFiles/parser.dir/src/parser.c.o
+[2/2] Linking C shared module vimdoc.so
+[70/112] Performing build step for 'treesitter_markdown'
+[1/6] Building C object CMakeFiles/markdown_inline.dir/tree-sitter-markdown-inline/src/scanner.c.o
+[2/6] Building C object CMakeFiles/markdown.dir/tree-sitter-markdown/src/parser.c.o
+[3/6] Building C object CMakeFiles/markdown_inline.dir/tree-sitter-markdown-inline/src/parser.c.o
+[4/6] Building C object CMakeFiles/markdown.dir/tree-sitter-markdown/src/scanner.c.o
+[5/6] Linking C shared module markdown_inline.so
+[6/6] Linking C shared module markdown.so
+[71/112] Performing build step for 'libuv'
+[1/36] Building C object CMakeFiles/uv_a.dir/src/strscpy.c.o
+[2/36] Building C object CMakeFiles/uv_a.dir/src/random.c.o
+[3/36] Building C object CMakeFiles/uv_a.dir/src/fs-poll.c.o
+[4/36] Building C object CMakeFiles/uv_a.dir/src/strtok.c.o
+[5/36] Building C object CMakeFiles/uv_a.dir/src/thread-common.c.o
+[6/36] Building C object CMakeFiles/uv_a.dir/src/inet.c.o
+[7/36] Building C object CMakeFiles/uv_a.dir/src/idna.c.o
+[8/36] Building C object CMakeFiles/uv_a.dir/src/threadpool.c.o
+[9/36] Building C object CMakeFiles/uv_a.dir/src/timer.c.o
+[10/36] Building C object CMakeFiles/uv_a.dir/src/version.c.o
+[11/36] Building C object CMakeFiles/uv_a.dir/src/uv-data-getter-setters.c.o
+[12/36] Building C object CMakeFiles/uv_a.dir/src/unix/async.c.o
+[13/36] Building C object CMakeFiles/uv_a.dir/src/unix/dl.c.o
+[14/36] Building C object CMakeFiles/uv_a.dir/src/unix/getaddrinfo.c.o
+[15/36] Building C object CMakeFiles/uv_a.dir/src/unix/getnameinfo.c.o
+[16/36] Building C object CMakeFiles/uv_a.dir/src/uv-common.c.o
+[17/36] Building C object CMakeFiles/uv_a.dir/src/unix/loop.c.o
+[18/36] Building C object CMakeFiles/uv_a.dir/src/unix/loop-watcher.c.o
+[19/36] Building C object CMakeFiles/uv_a.dir/src/unix/core.c.o
+[20/36] Building C object CMakeFiles/uv_a.dir/src/unix/pipe.c.o
+[21/36] Building C object CMakeFiles/uv_a.dir/src/unix/poll.c.o
+[22/36] Building C object CMakeFiles/uv_a.dir/src/unix/random-devurandom.c.o
+[23/36] Building C object CMakeFiles/uv_a.dir/src/unix/process.c.o
+[24/36] Building C object CMakeFiles/uv_a.dir/src/unix/fs.c.o
+[25/36] Building C object CMakeFiles/uv_a.dir/src/unix/tcp.c.o
+[26/36] Building C object CMakeFiles/uv_a.dir/src/unix/stream.c.o
+[27/36] Building C object CMakeFiles/uv_a.dir/src/unix/signal.c.o
+[28/36] Building C object CMakeFiles/uv_a.dir/src/unix/thread.c.o
+[29/36] Building C object CMakeFiles/uv_a.dir/src/unix/tty.c.o
+[30/36] Building C object CMakeFiles/uv_a.dir/src/unix/proctitle.c.o
+[31/36] Building C object CMakeFiles/uv_a.dir/src/unix/procfs-exepath.c.o
+[32/36] Building C object CMakeFiles/uv_a.dir/src/unix/random-getrandom.c.o
+[33/36] Building C object CMakeFiles/uv_a.dir/src/unix/random-sysctl-linux.c.o
+[34/36] Building C object CMakeFiles/uv_a.dir/src/unix/udp.c.o
+[35/36] Building C object CMakeFiles/uv_a.dir/src/unix/linux.c.o
+[36/36] Linking C static library libuv.a
+[72/112] Performing install step for 'libuv'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/aix.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/os390.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/posix.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/linux.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/threadpool.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/darwin.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/version.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/unix.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/sunos.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/win.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/tree.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/bsd.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv/errno.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/uv.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/doc/libuv/LICENSE
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/doc/libuv/LICENSE-extra
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/pkgconfig/libuv-static.pc
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libuv.a
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/cmake/libuv/libuvConfig.cmake
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/cmake/libuv/libuvConfig-release.cmake
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/cmake/libuv/libuvConfigVersion.cmake
+[73/112] Completed 'libuv'
+[74/112] Performing install step for 'unibilium'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libunibilium.a
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/unibilium.h
+[75/112] Performing install step for 'treesitter_c'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/nvim/parser/c.so
+[76/112] Performing install step for 'treesitter_lua'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/nvim/parser/lua.so
+[77/112] Performing install step for 'treesitter_vimdoc'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/nvim/parser/vimdoc.so
+[78/112] Performing install step for 'treesitter_query'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/nvim/parser/query.so
+[79/112] Performing install step for 'treesitter_markdown'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/nvim/parser/markdown.so
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/nvim/parser/markdown_inline.so
+[80/112] Completed 'unibilium'
+[81/112] Completed 'treesitter_c'
+[82/112] Completed 'treesitter_lua'
+[83/112] Completed 'treesitter_vimdoc'
+[84/112] Completed 'treesitter_query'
+[85/112] Completed 'treesitter_markdown'
+[86/112] Performing build step for 'treesitter_vim'
+[1/3] Building C object CMakeFiles/parser.dir/src/scanner.c.o
+[2/3] Building C object CMakeFiles/parser.dir/src/parser.c.o
+[3/3] Linking C shared module vim.so
+[87/112] Performing install step for 'treesitter_vim'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/nvim/parser/vim.so
+[88/112] Performing build step for 'utf8proc'
+[1/2] Building C object CMakeFiles/utf8proc.dir/utf8proc.c.o
+[2/2] Linking C static library libutf8proc.a
+[89/112] Completed 'treesitter_vim'
+[90/112] Performing install step for 'utf8proc'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/utf8proc.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libutf8proc.a
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/pkgconfig/libutf8proc.pc
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/cmake/utf8proc/utf8proc-targets.cmake
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/cmake/utf8proc/utf8proc-targets-release.cmake
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/cmake/utf8proc/utf8proc-config.cmake
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/cmake/utf8proc/utf8proc-config-version.cmake
+[91/112] Completed 'utf8proc'
+[92/112] Performing build step for 'treesitter'
+[1/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/alloc.c.o
+[2/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/language.c.o
+[3/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/lexer.c.o
+[4/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/point.c.o
+[5/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/get_changed_ranges.c.o
+[6/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/stack.c.o
+[7/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/node.c.o
+[8/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/tree.c.o
+[9/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/subtree.c.o
+[10/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/wasm_store.c.o
+[11/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/parser.c.o
+[12/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/tree_cursor.c.o
+[13/14] Building C object CMakeFiles/tree-sitter.dir/lib/src/query.c.o
+[14/14] Linking C static library libtree-sitter.a
+[93/112] Performing install step for 'treesitter'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/tree_sitter/api.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/pkgconfig/tree-sitter.pc
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libtree-sitter.a
+[94/112] Completed 'treesitter'
+[95/112] Performing install step for 'luajit'
+make[1]: Entering directory '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/luajit'
+==== Building LuaJIT 2.1 ====
+/usr/bin/make -C src
+make[2]: Entering directory '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/luajit/src'
+HOSTCC    host/buildvm_asm.o
+HOSTCC    host/buildvm_lib.o
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -I. -DLUAJIT_TARGET=LUAJIT_ARCH_x64 -DLJ_ARCH_HASFPU=1 -DLJ_ABI_SOFTFP=0  -c -o host/buildvm_asm.o host/buildvm_asm.c
+HOSTCC    host/buildvm_peobj.o
+CC        lj_assert.o
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -I. -DLUAJIT_TARGET=LUAJIT_ARCH_x64 -DLJ_ARCH_HASFPU=1 -DLJ_ABI_SOFTFP=0  -c -o host/buildvm_lib.o host/buildvm_lib.c
+CC        lj_gc.o
+CC        lj_udata.o
+HOSTCC    host/minilua.o
+CC        lj_func.o
+CC        lj_tab.o
+HOSTCC    host/buildvm_fold.o
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -I. -DLUAJIT_TARGET=LUAJIT_ARCH_x64 -DLJ_ARCH_HASFPU=1 -DLJ_ABI_SOFTFP=0  -c -o host/buildvm_fold.o host/buildvm_fold.c
+CC        lj_debug.o
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -I. -DLUAJIT_TARGET=LUAJIT_ARCH_x64 -DLJ_ARCH_HASFPU=1 -DLJ_ABI_SOFTFP=0  -c -o host/buildvm_peobj.o host/buildvm_peobj.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_assert_dyn.o lj_assert.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_gc_dyn.o lj_gc.c
+CC        lj_char.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_debug_dyn.o lj_debug.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_udata_dyn.o lj_udata.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_char_dyn.o lj_char.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -I. -DLUAJIT_TARGET=LUAJIT_ARCH_x64 -DLJ_ARCH_HASFPU=1 -DLJ_ABI_SOFTFP=0  -c -o host/minilua.o host/minilua.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_func_dyn.o lj_func.c
+CC        lj_str.o
+CC        lj_obj.o
+CC        lj_buf.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_obj_dyn.o lj_obj.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_buf_dyn.o lj_buf.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_str_dyn.o lj_str.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_tab_dyn.o lj_tab.c
+CC        lj_strfmt_num.o
+CC        lj_prng.o
+CC        lj_strfmt.o
+CC        lj_meta.o
+CC        lj_vmmath.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_vmmath_dyn.o lj_vmmath.c
+CC        lj_serialize.o
+CC        lj_vmevent.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_serialize_dyn.o lj_serialize.c
+CC        lj_lex.o
+CC        lj_api.o
+CC        lj_strscan.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_prng_dyn.o lj_prng.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_vmevent_dyn.o lj_vmevent.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_strscan_dyn.o lj_strscan.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_strfmt_dyn.o lj_strfmt.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_strfmt_num_dyn.o lj_strfmt_num.c
+CC        lj_opt_dce.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_meta_dyn.o lj_meta.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_api_dyn.o lj_api.c
+CC        lj_parse.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_lex_dyn.o lj_lex.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_parse_dyn.o lj_parse.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_dce_dyn.o lj_opt_dce.c
+CC        lj_opt_mem.o
+CC        lj_bcread.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_bcread_dyn.o lj_bcread.c
+CC        lj_ir.o
+CC        lj_gdbjit.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ir_dyn.o lj_ir.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_mem_dyn.o lj_opt_mem.c
+CC        lj_bcwrite.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_gdbjit_dyn.o lj_gdbjit.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_bcwrite_dyn.o lj_bcwrite.c
+CC        lj_opt_sink.o
+CC        lj_opt_narrow.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_sink_dyn.o lj_opt_sink.c
+CC        lj_mcode.o
+CC        lj_opt_loop.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_narrow_dyn.o lj_opt_narrow.c
+CC        lj_trace.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_loop_dyn.o lj_opt_loop.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_mcode_dyn.o lj_mcode.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_trace_dyn.o lj_trace.c
+CC        lj_ctype.o
+CC        lj_load.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_load_dyn.o lj_load.c
+CC        lj_asm.o
+CC        lj_opt_split.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_split_dyn.o lj_opt_split.c
+CC        lj_snap.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_asm_dyn.o lj_asm.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ctype_dyn.o lj_ctype.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_snap_dyn.o lj_snap.c
+CC        lj_cdata.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_cdata_dyn.o lj_cdata.c
+CC        lj_ccall.o
+CC        lj_clib.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ccall_dyn.o lj_ccall.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_clib_dyn.o lj_clib.c
+CC        lj_carith.o
+CC        lj_cconv.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_cconv_dyn.o lj_cconv.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_carith_dyn.o lj_carith.c
+CC        lj_ccallback.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ccallback_dyn.o lj_ccallback.c
+CC        lib_package.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_package_dyn.o lib_package.c
+CC        lj_cparse.o
+CC        lj_alloc.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_cparse_dyn.o lj_cparse.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_alloc_dyn.o lj_alloc.c
+CC        lj_lib.o
+CC        lib_aux.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_aux_dyn.o lib_aux.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_char.o lj_char.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_lib_dyn.o lj_lib.c
+CC        lib_init.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_init_dyn.o lib_init.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_split.o lj_opt_split.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_assert.o lj_assert.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_gdbjit.o lj_gdbjit.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_obj.o lj_obj.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_udata.o lj_udata.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_init.o lib_init.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_dce.o lj_opt_dce.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_prng.o lj_prng.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_vmmath.o lj_vmmath.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_vmevent.o lj_vmevent.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_func.o lj_func.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_mcode.o lj_mcode.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_load.o lj_load.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_clib.o lj_clib.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_sink.o lj_opt_sink.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_cdata.o lj_cdata.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_str.o lj_str.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_aux.o lib_aux.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_buf.o lj_buf.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ccallback.o lj_ccallback.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_package.o lib_package.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_bcread.o lj_bcread.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_narrow.o lj_opt_narrow.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ir.o lj_ir.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_lib.o lj_lib.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_loop.o lj_opt_loop.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_bcwrite.o lj_bcwrite.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ccall.o lj_ccall.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_meta.o lj_meta.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_carith.o lj_carith.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_serialize.o lj_serialize.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_lex.o lj_lex.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_debug.o lj_debug.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_trace.o lj_trace.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_strscan.o lj_strscan.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_strfmt.o lj_strfmt.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_tab.o lj_tab.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_gc.o lj_gc.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_cconv.o lj_cconv.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_mem.o lj_opt_mem.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ctype.o lj_ctype.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_strfmt_num.o lj_strfmt_num.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_alloc.o lj_alloc.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_snap.o lj_snap.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_api.o lj_api.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_cparse.o lj_cparse.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_parse.o lj_parse.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_asm.o lj_asm.c
+HOSTLINK  host/minilua
+/usr/bin/cc -g    -o host/minilua host/minilua.o -lm   
+VERSION   luajit.h
+[ -e ../.git ] && git show -s --format=%ct >luajit_relver.txt 2>/dev/null || cat ../.relver >luajit_relver.txt 2>/dev/null || :
+DYNASM    host/buildvm_arch.h
+host/minilua ../dynasm/dynasm.lua  -D ENDIAN_LE -D P64 -D JIT -D FFI -D FPU -D HFABI -D VER= -o host/buildvm_arch.h vm_x64.dasc
+host/minilua host/genversion.lua
+CC        lj_state.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_state_dyn.o lj_state.c
+CC        lj_profile.o
+CC        luajit.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_profile_dyn.o lj_profile.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o luajit.o luajit.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_profile.o lj_profile.c
+HOSTCC    host/buildvm.o
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -I. -DLUAJIT_TARGET=LUAJIT_ARCH_x64 -DLJ_ARCH_HASFPU=1 -DLJ_ABI_SOFTFP=0  -c -o host/buildvm.o host/buildvm.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_state.o lj_state.c
+HOSTLINK  host/buildvm
+/usr/bin/cc -g    -o host/buildvm host/buildvm.o host/buildvm_asm.o host/buildvm_peobj.o host/buildvm_lib.o host/buildvm_fold.o   
+BUILDVM   lj_bcdef.h
+host/buildvm -m bcdef -o lj_bcdef.h lib_base.c lib_math.c lib_bit.c lib_string.c lib_table.c lib_io.c lib_os.c lib_package.c lib_debug.c lib_jit.c lib_ffi.c lib_buffer.c
+BUILDVM   lj_vm.S
+host/buildvm -m elfasm -o lj_vm.S
+BUILDVM   lj_ffdef.h
+host/buildvm -m ffdef -o lj_ffdef.h lib_base.c lib_math.c lib_bit.c lib_string.c lib_table.c lib_io.c lib_os.c lib_package.c lib_debug.c lib_jit.c lib_ffi.c lib_buffer.c
+BUILDVM   lj_recdef.h
+BUILDVM   lj_folddef.h
+host/buildvm -m recdef -o lj_recdef.h lib_base.c lib_math.c lib_bit.c lib_string.c lib_table.c lib_io.c lib_os.c lib_package.c lib_debug.c lib_jit.c lib_ffi.c lib_buffer.c
+BUILDVM   lj_libdef.h
+BUILDVM   jit/vmdef.lua
+host/buildvm -m folddef -o lj_folddef.h lj_opt_fold.c
+host/buildvm -m libdef -o lj_libdef.h lib_base.c lib_math.c lib_bit.c lib_string.c lib_table.c lib_io.c lib_os.c lib_package.c lib_debug.c lib_jit.c lib_ffi.c lib_buffer.c
+host/buildvm -m vmdef -o jit/vmdef.lua lib_base.c lib_math.c lib_bit.c lib_string.c lib_table.c lib_io.c lib_os.c lib_package.c lib_debug.c lib_jit.c lib_ffi.c lib_buffer.c
+CC        lj_bc.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_bc_dyn.o lj_bc.c
+CC        lj_err.o
+ASM       lj_vm.o
+CC        lj_record.o
+/usr/bin/cc -fPIC -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_vm_dyn.o lj_vm.S
+CC        lj_dispatch.o
+CC        lj_crecord.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_record_dyn.o lj_record.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_crecord_dyn.o lj_crecord.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_err_dyn.o lj_err.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_dispatch_dyn.o lj_dispatch.c
+CC        lj_ffrecord.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ffrecord_dyn.o lj_ffrecord.c
+CC        lib_base.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_base_dyn.o lib_base.c
+CC        lib_bit.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_bit_dyn.o lib_bit.c
+CC        lib_table.o
+CC        lib_math.o
+CC        lib_string.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_math_dyn.o lib_math.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_string_dyn.o lib_string.c
+CC        lib_buffer.o
+CC        lib_io.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_table_dyn.o lib_table.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_io_dyn.o lib_io.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_buffer_dyn.o lib_buffer.c
+CC        lib_jit.o
+CC        lib_os.o
+CC        lib_debug.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_jit_dyn.o lib_jit.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_os_dyn.o lib_os.c
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_debug_dyn.o lib_debug.c
+CC        lib_ffi.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_ffi_dyn.o lib_ffi.c
+/usr/bin/cc -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_vm.o lj_vm.S
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_bc.o lj_bc.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_bit.o lib_bit.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_math.o lib_math.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_table.o lib_table.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_os.o lib_os.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_debug.o lib_debug.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_buffer.o lib_buffer.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_io.o lib_io.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_base.o lib_base.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_err.o lj_err.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_dispatch.o lj_dispatch.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_jit.o lib_jit.c
+CC        lj_opt_fold.o
+/usr/bin/cc -fPIC -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_fold_dyn.o lj_opt_fold.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_string.o lib_string.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lib_ffi.o lib_ffi.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_ffrecord.o lj_ffrecord.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_opt_fold.o lj_opt_fold.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_crecord.o lj_crecord.c
+/usr/bin/cc -g -O2 -fomit-frame-pointer -Wall  -fPIC -DLUA_USE_APICHECK -funwind-tables -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -U_FORTIFY_SOURCE  -DLUA_ROOT=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr\" -DLUA_MULTILIB=\"lib\" -DLUA_LJDIR=\"/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1\" -fno-stack-protector -DLUAJIT_UNWIND_EXTERNAL   -c -o lj_record.o lj_record.c
+DYNLINK   libluajit.so
+/usr/bin/cc -g  -shared -fPIC -Wl,-soname,libluajit-5.1.so.2   -o libluajit.so lj_vm_dyn.o lj_assert_dyn.o lj_gc_dyn.o lj_err_dyn.o lj_char_dyn.o lj_bc_dyn.o lj_obj_dyn.o lj_buf_dyn.o lj_str_dyn.o lj_tab_dyn.o lj_func_dyn.o lj_udata_dyn.o lj_meta_dyn.o lj_debug_dyn.o lj_prng_dyn.o lj_state_dyn.o lj_dispatch_dyn.o lj_vmevent_dyn.o lj_vmmath_dyn.o lj_strscan_dyn.o lj_strfmt_dyn.o lj_strfmt_num_dyn.o lj_serialize_dyn.o lj_api_dyn.o lj_profile_dyn.o lj_lex_dyn.o lj_parse_dyn.o lj_bcread_dyn.o lj_bcwrite_dyn.o lj_load_dyn.o lj_ir_dyn.o lj_opt_mem_dyn.o lj_opt_fold_dyn.o lj_opt_narrow_dyn.o lj_opt_dce_dyn.o lj_opt_loop_dyn.o lj_opt_split_dyn.o lj_opt_sink_dyn.o lj_mcode_dyn.o lj_snap_dyn.o lj_record_dyn.o lj_crecord_dyn.o lj_ffrecord_dyn.o lj_asm_dyn.o lj_trace_dyn.o lj_gdbjit_dyn.o lj_ctype_dyn.o lj_cdata_dyn.o lj_cconv_dyn.o lj_ccall_dyn.o lj_ccallback_dyn.o lj_carith_dyn.o lj_clib_dyn.o lj_cparse_dyn.o lj_lib_dyn.o lj_alloc_dyn.o lib_aux_dyn.o lib_base_dyn.o lib_math_dyn.o lib_bit_dyn.o lib_string_dyn.o lib_table_dyn.o lib_io_dyn.o lib_os_dyn.o lib_package_dyn.o lib_debug_dyn.o lib_jit_dyn.o lib_ffi_dyn.o lib_buffer_dyn.o lib_init_dyn.o -lm -ldl  
+AR        libluajit.a
+ar rcus 2>/dev/null libluajit.a lj_vm.o lj_assert.o lj_gc.o lj_err.o lj_char.o lj_bc.o lj_obj.o lj_buf.o lj_str.o lj_tab.o lj_func.o lj_udata.o lj_meta.o lj_debug.o lj_prng.o lj_state.o lj_dispatch.o lj_vmevent.o lj_vmmath.o lj_strscan.o lj_strfmt.o lj_strfmt_num.o lj_serialize.o lj_api.o lj_profile.o lj_lex.o lj_parse.o lj_bcread.o lj_bcwrite.o lj_load.o lj_ir.o lj_opt_mem.o lj_opt_fold.o lj_opt_narrow.o lj_opt_dce.o lj_opt_loop.o lj_opt_split.o lj_opt_sink.o lj_mcode.o lj_snap.o lj_record.o lj_crecord.o lj_ffrecord.o lj_asm.o lj_trace.o lj_gdbjit.o lj_ctype.o lj_cdata.o lj_cconv.o lj_ccall.o lj_ccallback.o lj_carith.o lj_clib.o lj_cparse.o lj_lib.o lj_alloc.o lib_aux.o lib_base.o lib_math.o lib_bit.o lib_string.o lib_table.o lib_io.o lib_os.o lib_package.o lib_debug.o lib_jit.o lib_ffi.o lib_buffer.o lib_init.o
+LINK      luajit
+/usr/bin/cc -g  -Wl,-E   -o luajit luajit.o libluajit.a -lm -ldl  
+OK        Successfully built LuaJIT
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/luajit/src'
+==== Successfully built LuaJIT 2.1 ====
+==== Installing LuaJIT 2.1.1774638290 to /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr ====
+mkdir -p /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/bin /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luajit-2.1 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/man/man1 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/pkgconfig /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1/jit /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/lua/5.1 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/lua/5.1
+cd src && install -m 0755 luajit /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/bin/luajit-2.1.1774638290
+cd src && test -f libluajit.a && install -m 0644 libluajit.a /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.a || :
+rm -f /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.so.2.1.1774638290 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.so /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.so.2
+cd src && test -f libluajit.so && \
+  install -m 0755 libluajit.so /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.so.2.1.1774638290 && \
+  ( ldconfig -n 2>/dev/null /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib || : ) && \
+  ln -sf libluajit-5.1.so.2.1.1774638290 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.so && \
+  ln -sf libluajit-5.1.so.2.1.1774638290 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.so.2 || :
+cd etc && install -m 0644 luajit.1 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/man/man1
+cd etc && sed -e "s|^prefix=.*|prefix=/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr|" -e "s|^multilib=.*|multilib=lib|" -e "s|^relver=.*|relver=1774638290|" luajit.pc > luajit.pc.tmp && \
+  install -m 0644 luajit.pc.tmp /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/pkgconfig/luajit.pc && \
+  rm -f luajit.pc.tmp
+cd src && install -m 0644 lua.h lualib.h lauxlib.h luaconf.h lua.hpp luajit.h /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luajit-2.1
+cd src/jit && install -m 0644 bc.lua bcsave.lua dump.lua p.lua v.lua zone.lua dis_x86.lua dis_x64.lua dis_arm.lua dis_arm64.lua dis_arm64be.lua dis_ppc.lua dis_mips.lua dis_mipsel.lua dis_mips64.lua dis_mips64el.lua dis_mips64r6.lua dis_mips64r6el.lua vmdef.lua /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/share/luajit-2.1/jit
+ln -sf luajit-2.1.1774638290 /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/bin/luajit
+==== Successfully installed LuaJIT 2.1.1774638290 to /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr ====
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/luajit'
+[96/112] Completed 'luajit'
+[97/112] Creating directories for 'luv'
+[98/112] Creating directories for 'lpeg'
+[99/112] Performing download step (download, verify and extract) for 'lpeg'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/lpeg/lpeg-1.1.0.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/neovim/deps/raw/d495ee6f79e7962a53ad79670cb92488abe0b9b4/opt/lpeg-1.1.0.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/lpeg/lpeg-1.1.0.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/lpeg/lpeg-1.1.0.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/lpeg'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[100/112] No update step for 'lpeg'
+[101/112] Performing patch step for 'lpeg'
+[102/112] Performing configure step for 'lpeg'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/lpeg-build
+[103/112] Performing download step (download, verify and extract) for 'luv'
+-- Downloading...
+   dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/luv/1.52.1-0.tar.gz'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/luvit/luv/archive/1.52.1-0.tar.gz'
+-- verifying file...
+       file='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/luv/1.52.1-0.tar.gz'
+-- Downloading... done
+-- extracting...
+     src='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/downloads/luv/1.52.1-0.tar.gz'
+     dst='/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/luv'
+-- extracting... [tar xf]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[104/112] No update step for 'luv'
+[105/112] No patch step for 'luv'
+[106/112] Performing configure step for 'luv'
+-- The C compiler identification is GNU 16.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found Libuv: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libuv.a
+-- Found LuaJIT: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.so
+-- Configuring done (1.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/build/src/luv-build
+[107/112] Performing build step for 'lpeg'
+[1/7] Building C object CMakeFiles/lpeg.dir/lpprint.c.o
+[2/7] Building C object CMakeFiles/lpeg.dir/lpcset.c.o
+[3/7] Building C object CMakeFiles/lpeg.dir/lpcap.c.o
+[4/7] Building C object CMakeFiles/lpeg.dir/lpvm.c.o
+[5/7] Building C object CMakeFiles/lpeg.dir/lpcode.c.o
+[6/7] Building C object CMakeFiles/lpeg.dir/lptree.c.o
+[7/7] Linking C static library liblpeg.a
+[108/112] Performing install step for 'lpeg'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/liblpeg.a
+[109/112] Completed 'lpeg'
+[110/112] Performing build step for 'luv'
+[1/2] Building C object CMakeFiles/libluv_a.dir/src/luv.c.o
+[2/2] Linking C static library libluv.a
+[111/112] Performing install step for 'luv'
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluv.a
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luv/luv.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luv/util.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luv/lhandle.h
+-- Installing: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luv/lreq.h
+[112/112] Completed 'luv'
+/usr/bin/cmake -B build -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found GNU Make at /usr/bin/make
+-- CMAKE_INSTALL_PREFIX=/usr
+-- CMAKE_BUILD_TYPE=Release
+-- Using Lua interpreter: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/bin/luajit
+-- Using Lua interpreter for code generation: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/bin/luajit
+-- Found Luv: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluv.a (Required is at least version "1.43.0")
+-- Found Iconv: /usr/include
+-- Looking for dlopen in dl
+-- Looking for dlopen in dl - found
+-- Looking for kstat_lookup in kstat
+-- Looking for kstat_lookup in kstat - not found
+-- Looking for kvm_open in kvm
+-- Looking for kvm_open in kvm - not found
+-- Looking for gethostbyname in nsl
+-- Looking for gethostbyname in nsl - not found
+-- Looking for perfstat_cpu in perfstat
+-- Looking for perfstat_cpu in perfstat - not found
+-- Looking for clock_gettime in rt
+-- Looking for clock_gettime in rt - found
+-- Looking for sendfile in sendfile
+-- Looking for sendfile in sendfile - not found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found Libuv: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libuv.a (Required is at least version "1.28.0")
+-- Found Lpeg: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/liblpeg.a
+-- Found Treesitter: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libtree-sitter.a (Required is at least version "0.25.0")
+-- Found UTF8proc: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libutf8proc.a
+-- Performing Test HAVE_WORKING_LIBINTL
+-- Performing Test HAVE_WORKING_LIBINTL - Success
+-- Looking for _nl_msg_cat_cntr
+-- Looking for _nl_msg_cat_cntr - found
+-- Found Libintl:
+-- Found Unibilium: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include (Required is at least version "2.0")
+-- Found Luajit: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/lib/libluajit-5.1.a
+-- Performing Test HAS_FSTACK_PROTECTOR_STRONG_FLAG
+-- Performing Test HAS_FSTACK_PROTECTOR_STRONG_FLAG - Success
+-- Performing Test HAVE_WIMPLICIT_FALLTHROUGH_FLAG
+-- Performing Test HAVE_WIMPLICIT_FALLTHROUGH_FLAG - Success
+-- Performing Test HAS_DIAG_COLOR_FLAG
+-- Performing Test HAS_DIAG_COLOR_FLAG - Success
+-- main_lib props '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luajit-2.1;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/src/nvim/auto;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/include;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/cmake.config;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/src'
+-- nlua0 props '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include/luajit-2.1;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/src;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/cmake.config;/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/include'
+-- iconv props '/usr/include'
+-- libuv props '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include'
+-- treesitter props '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include'
+-- utf8proc props '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include'
+-- libintl props '/usr/include'
+-- unibilium props '/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps/usr/include'
+-- Performing Test HAVE_EXECINFO_BACKTRACE
+-- Performing Test HAVE_EXECINFO_BACKTRACE - Success
+-- Performing Test HAVE_BUILTIN_ADD_OVERFLOW
+-- Performing Test HAVE_BUILTIN_ADD_OVERFLOW - Success
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of int
+-- Check size of int - done
+-- Check size of long
+-- Check size of long - done
+-- Check size of intmax_t
+-- Check size of intmax_t - done
+-- Check size of size_t
+-- Check size of size_t - done
+-- Check size of void *
+-- Check size of void * - done
+-- Looking for _NSGetEnviron
+-- Looking for _NSGetEnviron - not found
+-- Looking for include file langinfo.h
+-- Looking for include file langinfo.h - found
+-- Looking for include file strings.h
+-- Looking for include file strings.h - found
+-- Looking for include file sys/utsname.h
+-- Looking for include file sys/utsname.h - found
+-- Looking for include file termios.h
+-- Looking for include file termios.h - found
+-- Looking for include file sys/uio.h
+-- Looking for include file sys/uio.h - found
+-- Looking for include file sys/sdt.h
+-- Looking for include file sys/sdt.h - not found
+-- Looking for include file sys/xattr.h
+-- Looking for include file sys/xattr.h - found
+-- Looking for fseeko
+-- Looking for fseeko - found
+-- Looking for readv
+-- Looking for readv - found
+-- Looking for readlink
+-- Looking for readlink - found
+-- Looking for strnlen
+-- Looking for strnlen - found
+-- Looking for strcasecmp
+-- Looking for strcasecmp - found
+-- Looking for strncasecmp
+-- Looking for strncasecmp - found
+-- Looking for strptime
+-- Looking for strptime - found
+-- Performing Test HAVE_DIRFD_AND_FLOCK
+-- Performing Test HAVE_DIRFD_AND_FLOCK - Success
+-- Performing Test HAVE_PWD_FUNCS
+-- Performing Test HAVE_PWD_FUNCS - Success
+-- Performing Test HAVE_BITSCANFORWARD64
+-- Performing Test HAVE_BITSCANFORWARD64 - Failed
+-- Looking for FD_CLOEXEC
+-- Looking for FD_CLOEXEC - found
+-- Looking for CODESET
+-- Looking for CODESET - found
+-- Looking for include file endian.h
+-- Looking for include file endian.h - found
+-- Performing Test HAVE_BE64TOH_MACROS
+-- Performing Test HAVE_BE64TOH_MACROS - Success
+-- Configuring done (9.5s)
+-- Generating done (0.6s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build
+touch build/.ran-cmake
+/usr/bin/cmake --build build
+[0/2] Re-checking globbed directories...
+[1/682] Building C object src/nvim/CMakeFiles/nlua0.dir/__/mpack/object.c.o
+[2/682] Building C object src/nvim/CMakeFiles/nlua0.dir/__/nlua0.c.o
+[3/682] cd /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/src/nvim && /usr/bin/cmake -D NVIM_VERSION_MAJOR=0 -D NVIM_VERSION_MINOR=12 -D NVIM_VERSION_PATCH=7 -D NVIM_VERSION_PRERELEASE= -D OUTPUT=/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/cmake.config/auto/versiondef_git.h -D NVIM_SOURCE_DIR=/home/fusion809/lfs_packaging/neovim/neovim-0.12.7 -P /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/cmake/GenerateVersion.cmake
+-- Using NVIM_VERSION: v0.12.7
+[4/682] Running utility command for nvim_runtime_deps
+[5/682] Building C object src/nvim/CMakeFiles/nlua0.dir/__/mpack/conv.c.o
+[6/682] Building C object src/nvim/CMakeFiles/nlua0.dir/__/mpack/rpc.c.o
+[7/682] Building C object src/tee/CMakeFiles/tee.dir/tee.c.o
+[8/682] Linking C executable bin/tee
+[9/682] Building C object src/nvim/CMakeFiles/nlua0.dir/__/mpack/mpack_core.c.o
+[10/682] Building C object src/nvim/CMakeFiles/nlua0.dir/__/mpack/lmpack.c.o
+[11/682] Linking C shared module lib/libnlua0.so
+[12/682] Generating auto/api/autocmd.c.generated.h, ../../include/api/autocmd.h.generated.h
+[13/682] Generating auto/api/deprecated.c.generated.h, ../../include/api/deprecated.h.generated.h
+[14/682] Generating auto/api/buffer.c.generated.h, ../../include/api/buffer.h.generated.h
+[15/682] Generating auto/api/command.c.generated.h, ../../include/api/command.h.generated.h
+[16/682] Generating auto/api/options.c.generated.h, ../../include/api/options.h.generated.h
+[17/682] Generating auto/api/extmark.c.generated.h, ../../include/api/extmark.h.generated.h
+[18/682] Generating auto/api/events.c.generated.h, ../../include/api/events.h.generated.h
+[19/682] Generating auto/api/tabpage.c.generated.h, ../../include/api/tabpage.h.generated.h
+[20/682] Generating auto/api/vimscript.c.generated.h, ../../include/api/vimscript.h.generated.h
+[21/682] Generating auto/api/vim.c.generated.h, ../../include/api/vim.h.generated.h
+[22/682] Generating auto/api/ui.c.generated.h, ../../include/api/ui.h.generated.h
+[23/682] Generating auto/api/win_config.c.generated.h, ../../include/api/win_config.h.generated.h
+[24/682] Generating ../../cmake.config/auto/versiondef.h
+[25/682] Generating auto/api/private/converter.c.generated.h, ../../include/api/private/converter.h.generated.h
+[26/682] Generating auto/api/private/dispatch.c.generated.h, ../../include/api/private/dispatch.h.generated.h
+[27/682] Generating auto/api/window.c.generated.h, ../../include/api/window.h.generated.h
+[28/682] Generating auto/ui_events_call.generated.h, auto/ui_events_remote.generated.h, ../../ui_metadata.mpack, auto/ui_events_client.generated.h
+[29/682] Generating auto/api/private/validate.c.generated.h, ../../include/api/private/validate.h.generated.h
+[30/682] Generating auto/arabic.c.generated.h, ../../include/arabic.h.generated.h
+[31/682] Generating auto/api/private/helpers.c.generated.h, ../../include/api/private/helpers.h.generated.h
+[32/682] Generating auto/arglist.c.generated.h, ../../include/arglist.h.generated.h
+[33/682] Generating auto/autocmd.c.generated.h, ../../include/autocmd.h.generated.h
+[34/682] Generating auto/base64.c.generated.h, ../../include/base64.h.generated.h
+[35/682] Generating auto/buffer.c.generated.h, ../../include/buffer.h.generated.h
+[36/682] Generating auto/buffer_updates.c.generated.h, ../../include/buffer_updates.h.generated.h
+[37/682] Generating auto/api/private/dispatch_wrappers.generated.h, ../../exported_funcs_metadata.mpack, ../../eval_funcs_metadata.mpack, auto/lua_api_c_bindings.generated.h, auto/keysets_defs.generated.h
+[38/682] Generating auto/bufwrite.c.generated.h, ../../include/bufwrite.h.generated.h
+[39/682] Generating auto/change.c.generated.h, ../../include/change.h.generated.h
+[40/682] Generating auto/charset.c.generated.h, ../../include/charset.h.generated.h
+[41/682] Generating auto/channel.c.generated.h, ../../include/channel.h.generated.h
+[42/682] Generating auto/clipboard.c.generated.h, ../../include/clipboard.h.generated.h
+[43/682] Generating auto/cmdhist.c.generated.h, ../../include/cmdhist.h.generated.h
+[44/682] Generating auto/cmdexpand.c.generated.h, ../../include/cmdexpand.h.generated.h
+[45/682] Generating auto/context.c.generated.h, ../../include/context.h.generated.h
+[46/682] Generating auto/cursor.c.generated.h, ../../include/cursor.h.generated.h
+[47/682] Generating auto/cursor_shape.c.generated.h, ../../include/cursor_shape.h.generated.h
+[48/682] Generating auto/debugger.c.generated.h, ../../include/debugger.h.generated.h
+[49/682] Generating auto/decoration.c.generated.h, ../../include/decoration.h.generated.h
+[50/682] Generating auto/decoration_provider.c.generated.h, ../../include/decoration_provider.h.generated.h
+[51/682] Generating auto/digraph.c.generated.h, ../../include/digraph.h.generated.h
+[52/682] Generating auto/drawline.c.generated.h, ../../include/drawline.h.generated.h
+[53/682] Generating auto/diff.c.generated.h, ../../include/diff.h.generated.h
+[54/682] Generating auto/drawscreen.c.generated.h, ../../include/drawscreen.h.generated.h
+[55/682] Generating auto/edit.c.generated.h, ../../include/edit.h.generated.h
+[56/682] Generating auto/eval/buffer.c.generated.h, ../../include/eval/buffer.h.generated.h
+[57/682] Generating auto/eval.c.generated.h, ../../include/eval.h.generated.h
+[58/682] Generating auto/eval/decode.c.generated.h, ../../include/eval/decode.h.generated.h
+[59/682] Generating auto/eval/deprecated.c.generated.h, ../../include/eval/deprecated.h.generated.h
+[60/682] Generating auto/eval/executor.c.generated.h, ../../include/eval/executor.h.generated.h
+[61/682] Generating auto/eval/encode.c.generated.h, ../../include/eval/encode.h.generated.h
+[62/682] Generating auto/eval/fs.c.generated.h, ../../include/eval/fs.h.generated.h
+[63/682] Generating auto/eval/gc.c.generated.h, ../../include/eval/gc.h.generated.h
+[64/682] Generating auto/eval/list.c.generated.h, ../../include/eval/list.h.generated.h
+[65/682] Generating auto/eval/funcs.c.generated.h, ../../include/eval/funcs.h.generated.h
+[66/682] Generating auto/eval/typval.c.generated.h, ../../include/eval/typval.h.generated.h
+[67/682] Generating auto/eval/userfunc.c.generated.h, ../../include/eval/userfunc.h.generated.h
+[68/682] Generating auto/eval/window.c.generated.h, ../../include/eval/window.h.generated.h
+[69/682] Generating auto/event/libuv_proc.c.generated.h, ../../include/event/libuv_proc.h.generated.h
+[70/682] Generating auto/eval/vars.c.generated.h, ../../include/eval/vars.h.generated.h
+[71/682] Building C object src/xxd/CMakeFiles/xxd.dir/xxd.c.o
+[72/682] Generating auto/event/loop.c.generated.h, ../../include/event/loop.h.generated.h
+[73/682] Generating auto/event/proc.c.generated.h, ../../include/event/proc.h.generated.h
+[74/682] Generating auto/event/multiqueue.c.generated.h, ../../include/event/multiqueue.h.generated.h
+[75/682] Generating auto/event/rstream.c.generated.h, ../../include/event/rstream.h.generated.h
+[76/682] Generating auto/event/signal.c.generated.h, ../../include/event/signal.h.generated.h
+[77/682] Generating auto/event/stream.c.generated.h, ../../include/event/stream.h.generated.h
+[78/682] Generating auto/event/time.c.generated.h, ../../include/event/time.h.generated.h
+[79/682] Generating auto/event/socket.c.generated.h, ../../include/event/socket.h.generated.h
+[80/682] Generating auto/event/wstream.c.generated.h, ../../include/event/wstream.h.generated.h
+[81/682] Generating auto/ex_cmds.c.generated.h, ../../include/ex_cmds.h.generated.h
+[82/682] Generating auto/ex_cmds2.c.generated.h, ../../include/ex_cmds2.h.generated.h
+[83/682] Generating auto/ex_eval.c.generated.h, ../../include/ex_eval.h.generated.h
+[84/682] Generating auto/ex_docmd.c.generated.h, ../../include/ex_docmd.h.generated.h
+[85/682] Generating auto/ex_session.c.generated.h, ../../include/ex_session.h.generated.h
+[86/682] Generating auto/ex_getln.c.generated.h, ../../include/ex_getln.h.generated.h
+[87/682] Generating auto/extmark.c.generated.h, ../../include/extmark.h.generated.h
+[88/682] Generating auto/fileio.c.generated.h, ../../include/fileio.h.generated.h
+[89/682] Generating auto/fold.c.generated.h, ../../include/fold.h.generated.h
+[90/682] Generating auto/file_search.c.generated.h, ../../include/file_search.h.generated.h
+[91/682] Generating auto/fuzzy.c.generated.h, ../../include/fuzzy.h.generated.h
+[92/682] Generating auto/getchar.c.generated.h, ../../include/getchar.h.generated.h
+[93/682] Generating auto/grid.c.generated.h, ../../include/grid.h.generated.h
+[94/682] Generating auto/garray.c.generated.h, ../../include/garray.h.generated.h
+[95/682] Generating auto/hashtab.c.generated.h, ../../include/hashtab.h.generated.h
+[96/682] Generating auto/help.c.generated.h, ../../include/help.h.generated.h
+[97/682] Generating auto/highlight.c.generated.h, ../../include/highlight.h.generated.h
+[98/682] Generating auto/highlight_group.c.generated.h, ../../include/highlight_group.h.generated.h
+[99/682] Generating auto/indent.c.generated.h, ../../include/indent.h.generated.h
+[100/682] Generating auto/indent_c.c.generated.h, ../../include/indent_c.h.generated.h
+[101/682] Generating auto/input.c.generated.h, ../../include/input.h.generated.h
+[102/682] Generating auto/keycodes.c.generated.h, ../../include/keycodes.h.generated.h
+[103/682] Generating auto/insexpand.c.generated.h, ../../include/insexpand.h.generated.h
+[104/682] Generating auto/linematch.c.generated.h, ../../include/linematch.h.generated.h
+[105/682] Generating auto/log.c.generated.h, ../../include/log.h.generated.h
+[106/682] Generating auto/lua/api_wrappers.c.generated.h, ../../include/lua/api_wrappers.h.generated.h
+[107/682] Generating auto/lua/base64.c.generated.h, ../../include/lua/base64.h.generated.h
+[108/682] Generating auto/lua/converter.c.generated.h, ../../include/lua/converter.h.generated.h
+[109/682] Generating auto/lua/executor.c.generated.h, ../../include/lua/executor.h.generated.h
+[110/682] Generating auto/lua/secure.c.generated.h, ../../include/lua/secure.h.generated.h
+[111/682] Generating auto/lua/spell.c.generated.h, ../../include/lua/spell.h.generated.h
+[112/682] Generating auto/lua/stdlib.c.generated.h, ../../include/lua/stdlib.h.generated.h
+[113/682] Generating auto/lua/treesitter.c.generated.h, ../../include/lua/treesitter.h.generated.h
+[114/682] Generating auto/lua/xdiff.c.generated.h, ../../include/lua/xdiff.h.generated.h
+[115/682] Generating auto/main.c.generated.h, ../../include/main.h.generated.h
+[116/682] Generating auto/map_glyph_cache.c.generated.h, ../../include/map_glyph_cache.h.generated.h
+[117/682] Generating auto/map.c.generated.h, ../../include/map.h.generated.h
+[118/682] Generating auto/mapping.c.generated.h, ../../include/mapping.h.generated.h
+[119/682] Generating auto/marktree.c.generated.h, ../../include/marktree.h.generated.h
+[120/682] Generating auto/mark.c.generated.h, ../../include/mark.h.generated.h
+[121/682] Generating auto/match.c.generated.h, ../../include/match.h.generated.h
+[122/682] Generating auto/math.c.generated.h, ../../include/math.h.generated.h
+[123/682] Generating auto/mbyte.c.generated.h, ../../include/mbyte.h.generated.h
+[124/682] Generating auto/memline.c.generated.h, ../../include/memline.h.generated.h
+[125/682] Generating auto/memfile.c.generated.h, ../../include/memfile.h.generated.h
+[126/682] Generating auto/memory.c.generated.h, ../../include/memory.h.generated.h
+[127/682] Generating auto/message.c.generated.h, ../../include/message.h.generated.h
+[128/682] Generating auto/menu.c.generated.h, ../../include/menu.h.generated.h
+[129/682] Generating auto/mouse.c.generated.h, ../../include/mouse.h.generated.h
+[130/682] Generating auto/msgpack_rpc/channel.c.generated.h, ../../include/msgpack_rpc/channel.h.generated.h
+[131/682] Generating auto/move.c.generated.h, ../../include/move.h.generated.h
+[132/682] Generating auto/msgpack_rpc/packer.c.generated.h, ../../include/msgpack_rpc/packer.h.generated.h
+[133/682] Generating auto/msgpack_rpc/server.c.generated.h, ../../include/msgpack_rpc/server.h.generated.h
+[134/682] Generating auto/msgpack_rpc/unpacker.c.generated.h, ../../include/msgpack_rpc/unpacker.h.generated.h
+[135/682] Generating auto/ops.c.generated.h, ../../include/ops.h.generated.h
+[136/682] Generating auto/optionstr.c.generated.h, ../../include/optionstr.h.generated.h
+[137/682] Generating auto/normal.c.generated.h, ../../include/normal.h.generated.h
+[138/682] Generating auto/os/env.c.generated.h, ../../include/os/env.h.generated.h
+[139/682] Generating auto/option.c.generated.h, ../../include/option.h.generated.h
+[140/682] Generating auto/os/dl.c.generated.h, ../../include/os/dl.h.generated.h
+[141/682] Generating auto/os/fs.c.generated.h, ../../include/os/fs.h.generated.h
+[142/682] Generating auto/os/fileio.c.generated.h, ../../include/os/fileio.h.generated.h
+[143/682] Generating auto/os/input.c.generated.h, ../../include/os/input.h.generated.h
+[144/682] Generating auto/os/lang.c.generated.h, ../../include/os/lang.h.generated.h
+[145/682] Generating auto/os/mem.c.generated.h, ../../include/os/mem.h.generated.h
+[146/682] Generating auto/os/proc.c.generated.h, ../../include/os/proc.h.generated.h
+[147/682] Generating auto/os/pty_proc_unix.c.generated.h, ../../include/os/pty_proc_unix.h.generated.h
+[148/682] Generating auto/os/signal.c.generated.h, ../../include/os/signal.h.generated.h
+[149/682] Generating auto/os/shell.c.generated.h, ../../include/os/shell.h.generated.h
+[150/682] Generating auto/os/stdpaths.c.generated.h, ../../include/os/stdpaths.h.generated.h
+[151/682] Generating auto/os/time.c.generated.h, ../../include/os/time.h.generated.h
+[152/682] Generating auto/os/users.c.generated.h, ../../include/os/users.h.generated.h
+[153/682] Generating auto/path.c.generated.h, ../../include/path.h.generated.h
+[154/682] Generating auto/profile.c.generated.h, ../../include/profile.h.generated.h
+[155/682] Generating auto/plines.c.generated.h, ../../include/plines.h.generated.h
+[156/682] Generating auto/popupmenu.c.generated.h, ../../include/popupmenu.h.generated.h
+[157/682] Generating auto/quickfix.c.generated.h, ../../include/quickfix.h.generated.h
+[158/682] Generating auto/runtime.c.generated.h, ../../include/runtime.h.generated.h
+[159/682] Generating auto/search.c.generated.h, ../../include/search.h.generated.h
+[160/682] Generating auto/register.c.generated.h, ../../include/register.h.generated.h
+[161/682] Generating auto/regexp.c.generated.h, ../../include/regexp.h.generated.h
+[162/682] Generating auto/sha256.c.generated.h, ../../include/sha256.h.generated.h
+[163/682] Generating auto/shada.c.generated.h, ../../include/shada.h.generated.h
+[164/682] Generating auto/sign.c.generated.h, ../../include/sign.h.generated.h
+[165/682] Generating auto/spellsuggest.c.generated.h, ../../include/spellsuggest.h.generated.h
+[166/682] Generating auto/spell.c.generated.h, ../../include/spell.h.generated.h
+[167/682] Generating auto/state.c.generated.h, ../../include/state.h.generated.h
+[168/682] Generating auto/spellfile.c.generated.h, ../../include/spellfile.h.generated.h
+[169/682] Generating auto/syntax.c.generated.h, ../../include/syntax.h.generated.h
+[170/682] Generating auto/strings.c.generated.h, ../../include/strings.h.generated.h
+[171/682] Generating auto/statusline.c.generated.h, ../../include/statusline.h.generated.h
+[172/682] Generating auto/tag.c.generated.h, ../../include/tag.h.generated.h
+[173/682] Generating auto/testing.c.generated.h, ../../include/testing.h.generated.h
+[174/682] Generating auto/textformat.c.generated.h, ../../include/textformat.h.generated.h
+[175/682] Generating auto/tui/terminfo.c.generated.h, ../../include/tui/terminfo.h.generated.h
+[176/682] Generating auto/terminal.c.generated.h, ../../include/terminal.h.generated.h
+[177/682] Generating auto/tui/input.c.generated.h, ../../include/tui/input.h.generated.h
+[178/682] Generating auto/tui/termkey/driver-csi.c.generated.h, ../../include/tui/termkey/driver-csi.h.generated.h
+[179/682] Generating auto/textobject.c.generated.h, ../../include/textobject.h.generated.h
+[180/682] Generating auto/tui/termkey/driver-ti.c.generated.h, ../../include/tui/termkey/driver-ti.h.generated.h
+[181/682] Generating auto/ui.c.generated.h, ../../include/ui.h.generated.h
+[182/682] Generating auto/tui/ugrid.c.generated.h, ../../include/tui/ugrid.h.generated.h
+[183/682] Generating auto/tui/termkey/termkey.c.generated.h, ../../include/tui/termkey/termkey.h.generated.h
+[184/682] Generating auto/tui/tui.c.generated.h, ../../include/tui/tui.h.generated.h
+[185/682] Generating auto/ui_client.c.generated.h, ../../include/ui_client.h.generated.h
+[186/682] Generating auto/ui_compositor.c.generated.h, ../../include/ui_compositor.h.generated.h
+[187/682] Generating auto/undo.c.generated.h, ../../include/undo.h.generated.h
+[188/682] Generating auto/version.c.generated.h, ../../include/version.h.generated.h
+[189/682] Generating auto/viml/parser/expressions.c.generated.h, ../../include/viml/parser/expressions.h.generated.h
+[190/682] Generating auto/usercmd.c.generated.h, ../../include/usercmd.h.generated.h
+[191/682] Generating auto/viml/parser/parser.c.generated.h, ../../include/viml/parser/parser.h.generated.h
+[192/682] Generating auto/vterm/keyboard.c.generated.h, ../../include/vterm/keyboard.h.generated.h
+[193/682] Generating auto/vterm/encoding.c.generated.h, ../../include/vterm/encoding.h.generated.h
+[194/682] Generating auto/vterm/mouse.c.generated.h, ../../include/vterm/mouse.h.generated.h
+[195/682] Generating auto/vterm/parser.c.generated.h, ../../include/vterm/parser.h.generated.h
+[196/682] Generating auto/vterm/pen.c.generated.h, ../../include/vterm/pen.h.generated.h
+[197/682] Generating auto/vterm/screen.c.generated.h, ../../include/vterm/screen.h.generated.h
+[198/682] Generating auto/vterm/state.c.generated.h, ../../include/vterm/state.h.generated.h
+[199/682] Generating auto/vterm/vterm.c.generated.h, ../../include/vterm/vterm.h.generated.h
+[200/682] Generating ../../include/api/autocmd.h.inline.generated.h
+[201/682] Generating auto/winfloat.c.generated.h, ../../include/winfloat.h.generated.h
+[202/682] Generating auto/window.c.generated.h, ../../include/window.h.generated.h
+[203/682] Generating ../../include/api/buffer.h.inline.generated.h
+[204/682] Generating ../../include/api/command.h.inline.generated.h
+[205/682] Generating ../../include/api/deprecated.h.inline.generated.h
+[206/682] Generating ../../include/api/events.h.inline.generated.h
+[207/682] Generating ../../include/api/extmark.h.inline.generated.h
+[208/682] Generating ../../include/api/options.h.inline.generated.h
+[209/682] Generating ../../include/api/keysets_defs.h.inline.generated.h
+[210/682] Generating ../../include/api/private/defs.h.inline.generated.h
+[211/682] Generating ../../include/api/private/converter.h.inline.generated.h
+[212/682] Generating ../../include/api/private/dispatch.h.inline.generated.h
+[213/682] Generating ../../include/api/private/validate.h.inline.generated.h
+[214/682] Generating ../../include/api/private/helpers.h.inline.generated.h
+[215/682] Generating ../../include/api/tabpage.h.inline.generated.h
+[216/682] Generating ../../include/api/ui.h.inline.generated.h
+[217/682] Generating ../../include/api/ui_events.h.inline.generated.h
+[218/682] Generating ../../include/api/vim.h.inline.generated.h
+[219/682] Generating ../../include/api/vimscript.h.inline.generated.h
+[220/682] Generating ../../include/api/win_config.h.inline.generated.h
+[221/682] Generating ../../include/arglist.h.inline.generated.h
+[222/682] Generating ../../include/api/window.h.inline.generated.h
+[223/682] Generating ../../include/arabic.h.inline.generated.h
+[224/682] Generating ../../include/arglist_defs.h.inline.generated.h
+[225/682] Generating ../../include/ascii_defs.h.inline.generated.h
+[226/682] Generating ../../include/assert_defs.h.inline.generated.h
+[227/682] Generating ../../include/autocmd.h.inline.generated.h
+[228/682] Generating ../../include/autocmd_defs.h.inline.generated.h
+[229/682] Generating ../../include/base64.h.inline.generated.h
+[230/682] Generating ../../include/buffer.h.inline.generated.h
+[231/682] Generating ../../include/buffer_defs.h.inline.generated.h
+[232/682] Generating ../../include/buffer_updates.h.inline.generated.h
+[233/682] Generating ../../include/change.h.inline.generated.h
+[234/682] Generating ../../include/bufwrite.h.inline.generated.h
+[235/682] Generating ../../include/channel.h.inline.generated.h
+[236/682] Generating ../../include/channel_defs.h.inline.generated.h
+[237/682] Generating ../../include/charset.h.inline.generated.h
+[238/682] Generating ../../include/clipboard.h.inline.generated.h
+[239/682] Generating ../../include/cmdexpand.h.inline.generated.h
+[240/682] Generating ../../include/cmdexpand_defs.h.inline.generated.h
+[241/682] Generating ../../include/cmdhist.h.inline.generated.h
+[242/682] Generating ../../include/context.h.inline.generated.h
+[243/682] Generating ../../include/cursor.h.inline.generated.h
+[244/682] Generating ../../include/cursor_shape.h.inline.generated.h
+[245/682] Generating ../../include/debugger.h.inline.generated.h
+[246/682] Generating ../../include/decoration.h.inline.generated.h
+[247/682] Generating ../../include/decoration_defs.h.inline.generated.h
+[248/682] Generating ../../include/diff.h.inline.generated.h
+[249/682] Generating ../../include/decoration_provider.h.inline.generated.h
+[250/682] Generating ../../include/errors.h.inline.generated.h
+[251/682] Generating ../../include/digraph.h.inline.generated.h
+[252/682] Generating ../../include/drawline.h.inline.generated.h
+[253/682] Generating ../../include/drawscreen.h.inline.generated.h
+[254/682] Generating ../../include/edit.h.inline.generated.h
+[255/682] Generating ../../include/eval.h.inline.generated.h
+[256/682] Generating ../../include/eval/decode.h.inline.generated.h
+[257/682] Generating ../../include/eval/buffer.h.inline.generated.h
+[258/682] Generating ../../include/eval/deprecated.h.inline.generated.h
+[259/682] Generating ../../include/eval/encode.h.inline.generated.h
+[260/682] Generating ../../include/eval/fs.h.inline.generated.h
+[261/682] Generating ../../include/eval/funcs.h.inline.generated.h
+[262/682] Generating ../../include/eval/executor.h.inline.generated.h
+[263/682] Generating ../../include/eval/gc.h.inline.generated.h
+[264/682] Generating ../../include/eval/list.h.inline.generated.h
+[265/682] Generating ../../include/eval/typval.h.inline.generated.h
+[266/682] Generating ../../include/eval/typval_defs.h.inline.generated.h
+[267/682] Generating ../../include/eval/userfunc.h.inline.generated.h
+[268/682] Generating ../../include/eval/typval_encode.h.inline.generated.h
+[269/682] Generating ../../include/eval/vars.h.inline.generated.h
+[270/682] Generating ../../include/eval/window.h.inline.generated.h
+[271/682] Generating ../../include/event/defs.h.inline.generated.h
+[272/682] Generating ../../include/eval_defs.h.inline.generated.h
+[273/682] Generating ../../include/event/loop.h.inline.generated.h
+[274/682] Generating ../../include/event/libuv_proc.h.inline.generated.h
+[275/682] Generating ../../include/event/multiqueue.h.inline.generated.h
+[276/682] Generating ../../include/event/rstream.h.inline.generated.h
+[277/682] Generating ../../include/event/proc.h.inline.generated.h
+[278/682] Generating ../../include/event/socket.h.inline.generated.h
+[279/682] Generating ../../include/event/signal.h.inline.generated.h
+[280/682] Generating ../../include/event/stream.h.inline.generated.h
+[281/682] Generating ../../include/event/time.h.inline.generated.h
+[282/682] Generating ../../include/ex_cmds2.h.inline.generated.h
+[283/682] Generating ../../include/event/wstream.h.inline.generated.h
+[284/682] Generating ../../include/ex_cmds.h.inline.generated.h
+[285/682] Generating ../../include/ex_cmds_defs.h.inline.generated.h
+[286/682] Generating ../../include/ex_eval.h.inline.generated.h
+[287/682] Generating ../../include/ex_docmd.h.inline.generated.h
+[288/682] Generating ../../include/ex_eval_defs.h.inline.generated.h
+[289/682] Generating ../../include/ex_getln.h.inline.generated.h
+[290/682] Generating ../../include/ex_session.h.inline.generated.h
+[291/682] Generating ../../include/extmark.h.inline.generated.h
+[292/682] Generating ../../include/ex_getln_defs.h.inline.generated.h
+[293/682] Generating ../../include/file_search.h.inline.generated.h
+[294/682] Generating ../../include/extmark_defs.h.inline.generated.h
+[295/682] Generating ../../include/fuzzy.h.inline.generated.h
+[296/682] Generating ../../include/fold_defs.h.inline.generated.h
+[297/682] Generating ../../include/func_attr.h.inline.generated.h
+[298/682] Generating ../../include/fileio.h.inline.generated.h
+[299/682] Generating ../../include/fold.h.inline.generated.h
+[300/682] Generating ../../include/garray.h.inline.generated.h
+[301/682] Generating ../../include/getchar.h.inline.generated.h
+[302/682] Generating ../../include/garray_defs.h.inline.generated.h
+[303/682] Generating ../../include/getchar_defs.h.inline.generated.h
+[304/682] Generating ../../include/gettext_defs.h.inline.generated.h
+[305/682] Generating ../../include/globals.h.inline.generated.h
+[306/682] Generating ../../include/grid_defs.h.inline.generated.h
+[307/682] Generating ../../include/hashtab.h.inline.generated.h
+[308/682] Generating ../../include/grid.h.inline.generated.h
+[309/682] Generating ../../include/hashtab_defs.h.inline.generated.h
+[310/682] Generating ../../include/help.h.inline.generated.h
+[311/682] Generating ../../include/highlight.h.inline.generated.h
+[312/682] Generating ../../include/highlight_defs.h.inline.generated.h
+[313/682] Generating ../../include/indent.h.inline.generated.h
+[314/682] Generating ../../include/iconv_defs.h.inline.generated.h
+[315/682] Generating ../../include/highlight_group.h.inline.generated.h
+[316/682] Generating ../../include/indent_c.h.inline.generated.h
+[317/682] Generating ../../include/input.h.inline.generated.h
+[318/682] Generating ../../include/lib/queue_defs.h.inline.generated.h
+[319/682] Generating ../../include/insexpand.h.inline.generated.h
+[320/682] Generating ../../include/keycodes.h.inline.generated.h
+[321/682] Generating ../../include/linematch.h.inline.generated.h
+[322/682] Generating ../../include/log.h.inline.generated.h
+[323/682] Generating ../../include/lua/base64.h.inline.generated.h
+[324/682] Generating ../../include/lua/converter.h.inline.generated.h
+[325/682] Generating ../../include/lua/spell.h.inline.generated.h
+[326/682] Generating ../../include/lua/executor.h.inline.generated.h
+[327/682] Generating ../../include/lua/secure.h.inline.generated.h
+[328/682] Generating ../../include/lua/stdlib.h.inline.generated.h
+[329/682] Generating ../../include/lua/treesitter.h.inline.generated.h
+[330/682] Generating ../../include/map_defs.h.inline.generated.h
+[331/682] Generating ../../include/lua/xdiff.h.inline.generated.h
+[332/682] Generating ../../include/macros_defs.h.inline.generated.h
+[333/682] Generating ../../include/main.h.inline.generated.h
+[334/682] Generating ../../include/mapping_defs.h.inline.generated.h
+[335/682] Generating ../../include/mapping.h.inline.generated.h
+[336/682] Generating ../../include/mark_defs.h.inline.generated.h
+[337/682] Generating ../../include/mark.h.inline.generated.h
+[338/682] Generating ../../include/marktree.h.inline.generated.h
+[339/682] Generating ../../include/marktree_defs.h.inline.generated.h
+[340/682] Generating ../../include/match.h.inline.generated.h
+[341/682] Generating ../../include/math.h.inline.generated.h
+[342/682] Generating ../../include/mbyte.h.inline.generated.h
+[343/682] Generating ../../include/mbyte_defs.h.inline.generated.h
+[344/682] Generating ../../include/memline.h.inline.generated.h
+[345/682] Generating ../../include/memfile.h.inline.generated.h
+[346/682] Generating ../../include/memfile_defs.h.inline.generated.h
+[347/682] Generating ../../include/memline_defs.h.inline.generated.h
+[348/682] Generating ../../include/memory.h.inline.generated.h
+[349/682] Generating ../../include/memory_defs.h.inline.generated.h
+[350/682] Generating ../../include/menu_defs.h.inline.generated.h
+[351/682] Generating ../../include/menu.h.inline.generated.h
+[352/682] Generating ../../include/message_defs.h.inline.generated.h
+[353/682] Generating ../../include/message.h.inline.generated.h
+[354/682] Generating ../../include/mouse.h.inline.generated.h
+[355/682] Generating ../../include/move.h.inline.generated.h
+[356/682] Generating ../../include/msgpack_rpc/channel_defs.h.inline.generated.h
+[357/682] Generating ../../include/msgpack_rpc/channel.h.inline.generated.h
+[358/682] Generating ../../include/msgpack_rpc/packer.h.inline.generated.h
+[359/682] Generating ../../include/msgpack_rpc/packer_defs.h.inline.generated.h
+[360/682] Generating ../../include/msgpack_rpc/server.h.inline.generated.h
+[361/682] Generating ../../include/msgpack_rpc/unpacker.h.inline.generated.h
+[362/682] Generating ../../include/normal.h.inline.generated.h
+[363/682] Generating ../../include/normal_defs.h.inline.generated.h
+[364/682] Generating ../../include/ops.h.inline.generated.h
+[365/682] Generating ../../include/os/dl.h.inline.generated.h
+[366/682] Generating ../../include/option.h.inline.generated.h
+[367/682] Generating ../../include/option_defs.h.inline.generated.h
+[368/682] Generating ../../include/option_vars.h.inline.generated.h
+[369/682] Generating ../../include/optionstr.h.inline.generated.h
+[370/682] Generating ../../include/os/fileio.h.inline.generated.h
+[371/682] Generating ../../include/os/fileio_defs.h.inline.generated.h
+[372/682] Generating ../../include/os/fs.h.inline.generated.h
+[373/682] Generating ../../include/os/fs_defs.h.inline.generated.h
+[374/682] Generating ../../include/os/lang.h.inline.generated.h
+[375/682] Generating ../../include/os/os.h.inline.generated.h
+[376/682] Generating ../../include/os/input.h.inline.generated.h
+[377/682] Generating ../../include/os/proc.h.inline.generated.h
+[378/682] Generating ../../include/os/os_win_console.h.inline.generated.h
+[379/682] Generating ../../include/os/os_defs.h.inline.generated.h
+[380/682] Generating ../../include/os/pty_conpty_win.h.inline.generated.h
+[381/682] Generating ../../include/os/pty_proc.h.inline.generated.h
+[382/682] Generating ../../include/os/pty_proc_unix.h.inline.generated.h
+[383/682] Generating ../../include/os/shell.h.inline.generated.h
+[384/682] Generating ../../include/os/pty_proc_win.h.inline.generated.h
+[385/682] Generating ../../include/os/signal.h.inline.generated.h
+[386/682] Generating ../../include/os/stdpaths_defs.h.inline.generated.h
+[387/682] Generating ../../include/os/time.h.inline.generated.h
+[388/682] Generating ../../include/os/time_defs.h.inline.generated.h
+[389/682] Generating ../../include/os/unix_defs.h.inline.generated.h
+[390/682] Generating ../../include/path.h.inline.generated.h
+[391/682] Generating ../../include/plines.h.inline.generated.h
+[392/682] Generating ../../include/popupmenu.h.inline.generated.h
+[393/682] Generating ../../include/pos_defs.h.inline.generated.h
+[394/682] Generating ../../include/profile.h.inline.generated.h
+[395/682] Generating ../../include/quickfix.h.inline.generated.h
+[396/682] Generating ../../include/regexp.h.inline.generated.h
+[397/682] Generating ../../include/regexp_defs.h.inline.generated.h
+[398/682] Generating ../../include/register.h.inline.generated.h
+[399/682] Generating ../../include/register_defs.h.inline.generated.h
+[400/682] Generating ../../include/search.h.inline.generated.h
+[401/682] Generating ../../include/runtime_defs.h.inline.generated.h
+[402/682] Generating ../../include/runtime.h.inline.generated.h
+[403/682] Generating ../../include/sha256.h.inline.generated.h
+[404/682] Generating ../../include/shada.h.inline.generated.h
+[405/682] Generating ../../include/sign.h.inline.generated.h
+[406/682] Generating ../../include/spell.h.inline.generated.h
+[407/682] Generating ../../include/sign_defs.h.inline.generated.h
+[408/682] Generating ../../include/spell_defs.h.inline.generated.h
+[409/682] Generating ../../include/spellfile.h.inline.generated.h
+[410/682] Generating ../../include/spellsuggest.h.inline.generated.h
+[411/682] Generating ../../include/state_defs.h.inline.generated.h
+[412/682] Generating ../../include/state.h.inline.generated.h
+[413/682] Generating ../../include/statusline_defs.h.inline.generated.h
+[414/682] Generating ../../include/statusline.h.inline.generated.h
+[415/682] Generating ../../include/strings.h.inline.generated.h
+[416/682] Generating ../../include/syntax.h.inline.generated.h
+[417/682] Generating ../../include/tag.h.inline.generated.h
+[418/682] Generating ../../include/syntax_defs.h.inline.generated.h
+[419/682] Generating ../../include/terminal.h.inline.generated.h
+[420/682] Generating ../../include/textformat.h.inline.generated.h
+[421/682] Generating ../../include/testing.h.inline.generated.h
+[422/682] Generating ../../include/textobject.h.inline.generated.h
+[423/682] Generating ../../include/tui/input_defs.h.inline.generated.h
+[424/682] Generating ../../include/tui/input.h.inline.generated.h
+[425/682] Generating ../../include/tui/terminfo.h.inline.generated.h
+[426/682] Generating ../../include/tui/terminfo_builtin.h.inline.generated.h
+[427/682] Generating ../../include/tui/terminfo_defs.h.inline.generated.h
+[428/682] Generating ../../include/tui/terminfo_enum_defs.h.inline.generated.h
+[429/682] Generating ../../include/tui/termkey/driver-csi.h.inline.generated.h
+[430/682] Generating ../../include/tui/termkey/driver-ti.h.inline.generated.h
+[431/682] Generating ../../include/tui/termkey/termkey-internal.h.inline.generated.h
+[432/682] Generating ../../include/tui/termkey/termkey.h.inline.generated.h
+[433/682] Generating ../../include/tui/tui.h.inline.generated.h
+[434/682] Generating ../../include/tui/termkey/termkey_defs.h.inline.generated.h
+[435/682] Generating ../../include/tui/tui_defs.h.inline.generated.h
+[436/682] Generating ../../include/tui/ugrid.h.inline.generated.h
+[437/682] Generating ../../include/types_defs.h.inline.generated.h
+[438/682] Generating ../../include/ui.h.inline.generated.h
+[439/682] Generating ../../include/ui_client.h.inline.generated.h
+[440/682] Generating ../../include/ui_compositor.h.inline.generated.h
+[441/682] Generating ../../include/undo.h.inline.generated.h
+[442/682] Generating ../../include/version.h.inline.generated.h
+[443/682] Generating ../../include/undo_defs.h.inline.generated.h
+[444/682] Generating ../../include/ui_defs.h.inline.generated.h
+[445/682] Generating ../../include/vim_defs.h.inline.generated.h
+[446/682] Generating ../../include/usercmd.h.inline.generated.h
+[447/682] Generating ../../include/viml/parser/expressions.h.inline.generated.h
+[448/682] Generating ../../include/viml/parser/parser_defs.h.inline.generated.h
+[449/682] Generating ../../include/viml/parser/parser.h.inline.generated.h
+[450/682] Generating ../../include/vterm/keyboard.h.inline.generated.h
+[451/682] Generating ../../include/vterm/parser.h.inline.generated.h
+[452/682] Generating ../../include/vterm/pen.h.inline.generated.h
+[453/682] Generating ../../include/vterm/encoding.h.inline.generated.h
+[454/682] Generating ../../include/vterm/screen.h.inline.generated.h
+[455/682] Generating ../../include/vterm/mouse.h.inline.generated.h
+[456/682] Generating ../../include/vterm/state.h.inline.generated.h
+[457/682] Generating ../../include/vterm/vterm.h.inline.generated.h
+[458/682] Generating ../../include/vterm/vterm_defs.h.inline.generated.h
+[459/682] Generating ../../include/vterm/vterm_keycodes_defs.h.inline.generated.h
+[460/682] Generating ../../include/vterm/vterm_internal_defs.h.inline.generated.h
+[461/682] Generating ../../include/winfloat.h.inline.generated.h
+[462/682] Generating ../../include/window.h.inline.generated.h
+[463/682] Generating auto/api/private/dispatch_wrappers.c.generated.h, ../../include/api/private/dispatch_wrappers.h.generated.h
+[464/682] Generating auto/ui_events_client.c.generated.h, ../../include/ui_events_client.h.generated.h
+[465/682] Generating auto/ui_events_call.c.generated.h, ../../include/ui_events_call.h.generated.h
+[466/682] Generating ../../include/ex_cmds_enum.generated.h, auto/ex_cmds_defs.generated.h
+[467/682] Generating auto/ui_events_remote.c.generated.h, ../../include/ui_events_remote.h.generated.h
+[468/682] Generating auto/keycode_names.generated.h
+[469/682] Generating ../../include/auevents_enum.generated.h, auto/auevents_name_map.generated.h
+[470/682] Generating auto/funcs.generated.h, ../../funcs_data.mpack
+[471/682] Generating auto/api/private/api_metadata.generated.h
+[472/682] Generating auto/lua/vim_module.generated.h
+[473/682] Linking C executable bin/xxd
+[474/682] Generating auto/options.generated.h, auto/options_enum.generated.h, auto/options_map.generated.h, auto/option_vars.generated.h
+[475/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/__/test/unit/fixtures/multiqueue.c.o
+[476/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/__/test/unit/fixtures/vterm_test.c.o
+[477/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/autocmd.c.o
+[478/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/deprecated.c.o
+[479/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/buffer.c.o
+[480/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/events.c.o
+[481/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/command.c.o
+[482/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/extmark.c.o
+[483/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/options.c.o
+[484/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/private/converter.c.o
+[485/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/private/helpers.c.o
+[486/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/private/validate.c.o
+[487/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/tabpage.c.o
+[488/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/ui.c.o
+[489/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/vimscript.c.o
+[490/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/win_config.c.o
+[491/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/private/dispatch.c.o
+[492/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/window.c.o
+[493/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/arabic.c.o
+[494/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/vim.c.o
+[495/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/base64.c.o
+[496/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/arglist.c.o
+[497/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/buffer_updates.c.o
+[498/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/autocmd.c.o
+[499/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/bufwrite.c.o
+[500/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/change.c.o
+[501/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/clipboard.c.o
+[502/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/channel.c.o
+[503/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/buffer.c.o
+[504/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/charset.c.o
+[505/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/context.c.o
+[506/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/cursor_shape.c.o
+[507/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/cmdhist.c.o
+[508/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/cursor.c.o
+[509/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/debugger.c.o
+[510/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/cmdexpand.c.o
+[511/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/decoration.c.o
+[512/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/decoration_provider.c.o
+[513/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/digraph.c.o
+[514/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/diff.c.o
+[515/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/drawline.c.o
+[516/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/drawscreen.c.o
+[517/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/edit.c.o
+[518/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/buffer.c.o
+[519/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/deprecated.c.o
+[520/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/decode.c.o
+[521/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/executor.c.o
+[522/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval.c.o
+[523/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/gc.c.o
+[524/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/encode.c.o
+[525/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/fs.c.o
+[526/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/list.c.o
+[527/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/vars.c.o
+[528/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/window.c.o
+[529/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/typval.c.o
+[530/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/libuv_proc.c.o
+[531/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/funcs.c.o
+[532/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/eval/userfunc.c.o
+[533/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/multiqueue.c.o
+[534/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/loop.c.o
+[535/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/proc.c.o
+[536/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/rstream.c.o
+[537/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/signal.c.o
+[538/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/stream.c.o
+[539/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/socket.c.o
+[540/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/time.c.o
+[541/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/event/wstream.c.o
+[542/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ex_cmds2.c.o
+[543/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ex_eval.c.o
+[544/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ex_cmds.c.o
+[545/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/extmark.c.o
+[546/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ex_session.c.o
+[547/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ex_getln.c.o
+[548/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/file_search.c.o
+[549/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/fuzzy.c.o
+[550/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/garray.c.o
+[551/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ex_docmd.c.o
+[552/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/fold.c.o
+[553/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/hashtab.c.o
+[554/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/fileio.c.o
+[555/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/grid.c.o
+[556/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/highlight.c.o
+[557/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/getchar.c.o
+[558/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/help.c.o
+[559/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/input.c.o
+[560/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/indent.c.o
+[561/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/highlight_group.c.o
+[562/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/linematch.c.o
+[563/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/keycodes.c.o
+[564/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/base64.c.o
+[565/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/indent_c.c.o
+[566/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/log.c.o
+[567/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/secure.c.o
+[568/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/insexpand.c.o
+[569/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/converter.c.o
+[570/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/executor.c.o
+[571/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/spell.c.o
+[572/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/api_wrappers.c.o
+[573/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/stdlib.c.o
+[574/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/xdiff.c.o
+[575/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/lua/treesitter.c.o
+[576/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/map_glyph_cache.c.o
+[577/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/map.c.o
+[578/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/main.c.o
+[579/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/math.c.o
+[580/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/mapping.c.o
+[581/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/mark.c.o
+[582/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/match.c.o
+[583/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/memfile.c.o
+[584/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/marktree.c.o
+[585/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/mbyte.c.o
+[586/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/memory.c.o
+[587/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/menu.c.o
+[588/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/memline.c.o
+[589/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/mouse.c.o
+[590/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/msgpack_rpc/channel.c.o
+[591/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/msgpack_rpc/packer.c.o
+[592/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/move.c.o
+[593/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/message.c.o
+[594/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/msgpack_rpc/server.c.o
+[595/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/msgpack_rpc/unpacker.c.o
+[596/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/dl.c.o
+[597/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/normal.c.o
+[598/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/optionstr.c.o
+[599/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ops.c.o
+[600/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/env.c.o
+[601/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/fileio.c.o
+[602/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/fs.c.o
+[603/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/input.c.o
+[604/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/mem.c.o
+[605/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/lang.c.o
+[606/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/option.c.o
+[607/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/proc.c.o
+[608/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/pty_proc_unix.c.o
+[609/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/shell.c.o
+[610/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/signal.c.o
+[611/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/stdpaths.c.o
+[612/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/time.c.o
+[613/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/os/users.c.o
+[614/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/popupmenu.c.o
+[615/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/profile.c.o
+[616/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/plines.c.o
+[617/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/path.c.o
+[618/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/register.c.o
+[619/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/quickfix.c.o
+[620/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/sha256.c.o
+[621/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/search.c.o
+[622/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/runtime.c.o
+[623/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/sign.c.o
+[624/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/shada.c.o
+[625/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/spell.c.o
+[626/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/state.c.o
+[627/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/regexp.c.o
+[628/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/spellfile.c.o
+[629/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/statusline.c.o
+[630/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/spellsuggest.c.o
+[631/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/strings.c.o
+[632/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/terminal.c.o
+[633/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/testing.c.o
+[634/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/syntax.c.o
+[635/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tag.c.o
+[636/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/textformat.c.o
+[637/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tui/terminfo.c.o
+[638/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tui/input.c.o
+[639/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tui/termkey/driver-ti.c.o
+[640/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tui/termkey/driver-csi.c.o
+[641/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/textobject.c.o
+[642/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tui/termkey/termkey.c.o
+[643/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tui/tui.c.o
+[644/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/tui/ugrid.c.o
+[645/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ui_client.c.o
+[646/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ui_compositor.c.o
+[647/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ui.c.o
+[648/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/undo.c.o
+[649/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/viml/parser/parser.c.o
+[650/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/version.c.o
+[651/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/encoding.c.o
+[652/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/usercmd.c.o
+[653/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/keyboard.c.o
+[654/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/parser.c.o
+[655/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/pen.c.o
+[656/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/mouse.c.o
+[657/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/vterm.c.o
+[658/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/screen.c.o
+[659/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/cjson/fpconv.c.o
+[660/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/winfloat.c.o
+[661/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/vterm/state.c.o
+[662/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/cjson/strbuf.c.o
+[663/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/viml/parser/expressions.c.o
+[664/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/mpack/conv.c.o
+[665/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/mpack/lmpack.c.o
+[666/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/mpack/mpack_core.c.o
+[667/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/mpack/object.c.o
+[668/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/mpack/rpc.c.o
+[669/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/xdiff/xdiffi.c.o
+[670/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/xdiff/xemit.c.o
+[671/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/xdiff/xpatience.c.o
+[672/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/cjson/lua_cjson.c.o
+[673/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/xdiff/xhistogram.c.o
+[674/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/xdiff/xprepare.c.o
+[675/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/__/xdiff/xutils.c.o
+[676/682] Building C object src/nvim/CMakeFiles/nvim_bin.dir/window.c.o
+[677/682] Linking C executable bin/nvim
+[678/682] Generating pack/dist/opt/netrw/doc/tags
+[679/682] Generating syntax/vim/generated.vim
+[680/682] Generating pack/dist/opt/matchit/doc/tags
+[681/682] Generating doc/tags
+mkdir -p ".deps"
+/usr/bin/cmake -S /home/fusion809/lfs_packaging/neovim/neovim-0.12.7//cmake.deps -B ".deps" -G "Ninja" 
+-- Found GNU Make at /usr/bin/make
+-- CMAKE_BUILD_TYPE=Release
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/.deps
+mkdir -p build
+touch "build/.ran-deps-cmake"
+/usr/bin/cmake --build ".deps"
+ninja: no work to do.
+/usr/bin/cmake --build build
+[0/2] Re-checking globbed directories...
+[1/134] Running utility command for nvim_runtime_deps
+[2/134] cd /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/src/nvim && /usr/bin/cmake -D NVIM_VERSION_MAJOR=0 -D NVIM_VERSION_MINOR=12 -D NVIM_VERSION_PATCH=7 -D NVIM_VERSION_PRERELEASE= -D OUTPUT=/home/fusion809/lfs_packaging/neovim/neovim-0.12.7/build/cmake.config/auto/versiondef_git.h -D NVIM_SOURCE_DIR=/home/fusion809/lfs_packaging/neovim/neovim-0.12.7 -P /home/fusion809/lfs_packaging/neovim/neovim-0.12.7/cmake/GenerateVersion.cmake
+-- Using NVIM_VERSION: v0.12.7
+[3/134] Generating auto/api/private/converter.c.generated.h, ../../include/api/private/converter.h.generated.h
+[4/133] Generating auto/api/window.c.generated.h, ../../include/api/window.h.generated.h
+[5/133] Generating auto/api/win_config.c.generated.h, ../../include/api/win_config.h.generated.h
+[6/128] Generating auto/version.c.generated.h, ../../include/version.h.generated.h
+[7/127] Generating auto/api/private/dispatch.c.generated.h, ../../include/api/private/dispatch.h.generated.h
+[8/85] Generating auto/ui_events_call.generated.h, auto/ui_events_remote.generated.h, ../../ui_metadata.mpack, auto/ui_events_client.generated.h
+[9/85] Generating auto/api/private/api_metadata.generated.h
+[10/85] Generating auto/ui_events_remote.c.generated.h, ../../include/ui_events_remote.h.generated.h
+[11/84] Generating auto/ui_events_client.c.generated.h, ../../include/ui_events_client.h.generated.h
+[12/76] Generating auto/ui_events_call.c.generated.h, ../../include/ui_events_call.h.generated.h
+[13/22] Building C object src/nvim/CMakeFiles/nvim_bin.dir/version.c.o
+[14/22] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/ui.c.o
+[15/22] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ui_client.c.o
+[16/22] Building C object src/nvim/CMakeFiles/nvim_bin.dir/api/private/helpers.c.o
+[17/22] Building C object src/nvim/CMakeFiles/nvim_bin.dir/ui.c.o
+[18/22] Linking C executable bin/nvim
+[19/22] Generating pack/dist/opt/matchit/doc/tags
+[20/22] Generating pack/dist/opt/netrw/doc/tags
+[21/22] Generating doc/tags
+/usr/bin/cmake --install build
+-- Install configuration: "Release"
+0.12.7
+Updated registry for neovim to version 0.12.7
+[VERSION] neovim: 0.12.7
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package neovim in /var/lib/custom-packages/
