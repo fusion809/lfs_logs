@@ -1,0 +1,223 @@
+[23:08:06] Found custom package for glslang, bypassing BLFS aliases.
+[23:08:06] Custom package detected at /home/fusion809/lfs_packaging/glslang (package: glslang)
+[23:08:06] Extracting dependencies for custom package 'glslang'...
+[23:08:06] Required deps: gcc glibc spirv-tools 
+[23:08:06] Dependency 'gcc' already installed.
+[23:08:06] Dependency 'glibc' already installed.
+[23:08:06] Dependency 'spirv-tools' already installed.
+[VERSION] glslang: 16.7.0
+[23:08:08] Installing glslang version: 16.7.0
+[23:08:08] Starting remote custom build for glslang...
+--2026-12-02 23:08:13--  https://github.com/KhronosGroup/glslang/archive/16.7.0.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/KhronosGroup/glslang/tar.gz/refs/tags/16.7.0 [following]
+--2026-12-02 23:08:14--  https://codeload.github.com/KhronosGroup/glslang/tar.gz/refs/tags/16.7.0
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘glslang-16.7.0.tar.gz’
+
+glslang-16.7.0.tar.     [<=>                 ]       0  --.-KB/s               glslang-16.7.0.tar.     [ <=>                ]   1.01M  4.33MB/s               glslang-16.7.0.tar.     [  <=>               ]   2.25M  4.96MB/s               glslang-16.7.0.tar.     [   <=>              ]   3.50M  5.21MB/s               glslang-16.7.0.tar.     [    <=>             ]   4.59M  5.38MB/s    in 0.9s    
+
+2026-12-02 23:08:15 (5.38 MB/s) - ‘glslang-16.7.0.tar.gz’ saved [4810136]
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (deprecated) at CMakeLists.txt:111 (message):
+  ENABLE_HLSL is deprecated.  The HLSL front-end will be removed in a future
+  major release of glslang.  See
+  https://github.com/KhronosGroup/glslang/issues/4210 for details.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Google Mock was not found - tests based on that will not build
+-- Trying to find local SPIR-V tools
+-- optimizer enabled
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.2") found components: Interpreter
+-- Configuring done (2.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/build
+[1/67] Building CXX object glslang/CMakeFiles/glslang-default-resource-limits.dir/ResourceLimits/resource_limits_c.cpp.o
+[2/67] Building CXX object SPIRV/CMakeFiles/SPIRV.dir/__/glslang/stub.cpp.o
+[3/67] Linking CXX shared library SPIRV/libSPIRV.so.16.7.0
+[4/67] Building CXX object glslang/CMakeFiles/GenericCodeGen.dir/stub.cpp.o
+[5/67] Building CXX object glslang/CMakeFiles/MachineIndependent.dir/stub.cpp.o
+[6/67] Building CXX object glslang/OSDependent/Unix/CMakeFiles/OSDependent.dir/__/__/stub.cpp.o
+[7/67] Creating library symlink SPIRV/libSPIRV.so.16 SPIRV/libSPIRV.so
+[8/67] Linking CXX static library glslang/libGenericCodeGen.a
+[9/67] Linking CXX static library glslang/libMachineIndependent.a
+[10/67] Linking CXX static library glslang/OSDependent/Unix/libOSDependent.a
+[11/67] Building CXX object glslang/CMakeFiles/glslang-default-resource-limits.dir/ResourceLimits/ResourceLimits.cpp.o
+[12/67] Linking CXX shared library glslang/libglslang-default-resource-limits.so.16.7.0
+[13/67] Creating library symlink glslang/libglslang-default-resource-limits.so.16 glslang/libglslang-default-resource-limits.so
+[14/67] Building CXX object glslang/CMakeFiles/glslang.dir/cmake_pch.hxx.gch
+[15/67] Building CXX object glslang/CMakeFiles/glslang.dir/GenericCodeGen/Link.cpp.o
+[16/67] Building CXX object glslang/CMakeFiles/glslang.dir/GenericCodeGen/CodeGen.cpp.o
+[17/67] Building CXX object glslang/CMakeFiles/glslang.dir/OSDependent/Unix/ossource.cpp.o
+[18/67] Building CXX object glslang/CMakeFiles/glslang.dir/CInterface/glslang_c_interface.cpp.o
+[19/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/attribute.cpp.o
+[20/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/Constant.cpp.o
+[21/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/InfoSink.cpp.o
+[22/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/iomapper.cpp.o
+[23/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/IntermTraverse.cpp.o
+[24/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/Initialize.cpp.o
+[25/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/Intermediate.cpp.o
+[26/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/ParseContextBase.cpp.o
+[27/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/PoolAlloc.cpp.o
+[28/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/RemoveTree.cpp.o
+[29/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/Scan.cpp.o
+[30/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/ShaderLang.cpp.o
+[31/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/SpirvIntrinsics.cpp.o
+[32/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/SymbolTable.cpp.o
+[33/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/Versions.cpp.o
+[34/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/intermOut.cpp.o
+[35/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/limits.cpp.o
+[36/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/ParseHelper.cpp.o
+[37/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/parseConst.cpp.o
+[38/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/reflection.cpp.o
+[39/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/linkValidate.cpp.o
+[40/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/preprocessor/PpAtom.cpp.o
+[41/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/preprocessor/Pp.cpp.o
+In file included from /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/Pp.cpp:89:
+In member function ‘virtual void glslang::TPpContext::TokenizableIncludeFile::notifyActivated()’,
+    inlined from ‘void glslang::TPpContext::pushInput(tInput*)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:234:28,
+    inlined from ‘glslang::TPpContext::TokenStream* glslang::TPpContext::PrescanMacroArg(TokenStream&, glslang::TPpToken*, bool)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/Pp.cpp:1112:14:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:667:25: warning: array subscript ‘glslang::TPpContext::TokenizableIncludeFile[0]’ is partly outside array bounds of ‘unsigned char [24]’ [-Warray-bounds=]
+  667 |             prevScanner = pp->parseContext.getScanner();
+      |             ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/Pp.cpp: In member function ‘glslang::TPpContext::TokenStream* glslang::TPpContext::PrescanMacroArg(TokenStream&, glslang::TPpToken*, bool)’:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/Pp.cpp:1112:36: note: object of size 24 allocated by ‘operator new’
+ 1112 |     pushInput(new tMarkerInput(this));
+      |                                    ^
+In member function ‘virtual void glslang::TPpContext::TokenizableIncludeFile::notifyActivated()’,
+    inlined from ‘void glslang::TPpContext::pushInput(tInput*)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:234:28,
+    inlined from ‘glslang::TPpContext::TokenStream* glslang::TPpContext::PrescanMacroArg(TokenStream&, glslang::TPpToken*, bool)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/Pp.cpp:1112:14:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:669:29: warning: array subscript ‘glslang::TPpContext::TokenizableIncludeFile[0]’ is partly outside array bounds of ‘unsigned char [24]’ [-Warray-bounds=]
+  669 |             pp->push_include(includedFile_);
+      |             ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/Pp.cpp: In member function ‘glslang::TPpContext::TokenStream* glslang::TPpContext::PrescanMacroArg(TokenStream&, glslang::TPpToken*, bool)’:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/Pp.cpp:1112:36: note: object of size 24 allocated by ‘operator new’
+ 1112 |     pushInput(new tMarkerInput(this));
+      |                                    ^
+[42/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/preprocessor/PpContext.cpp.o
+In file included from /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.cpp:83:
+In member function ‘virtual void glslang::TPpContext::TokenizableIncludeFile::notifyActivated()’,
+    inlined from ‘void glslang::TPpContext::pushInput(tInput*)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:234:28,
+    inlined from ‘void glslang::TPpContext::setInput(glslang::TInputScanner&, bool)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.cpp:115:14:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:667:25: warning: array subscript ‘glslang::TPpContext::TokenizableIncludeFile[0]’ is partly outside array bounds of ‘unsigned char [32]’ [-Warray-bounds=]
+  667 |             prevScanner = pp->parseContext.getScanner();
+      |             ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.cpp: In member function ‘void glslang::TPpContext::setInput(glslang::TInputScanner&, bool)’:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.cpp:115:43: note: object of size 32 allocated by ‘operator new’
+  115 |     pushInput(new tStringInput(this, input));
+      |                                           ^
+In member function ‘virtual void glslang::TPpContext::TokenizableIncludeFile::notifyActivated()’,
+    inlined from ‘void glslang::TPpContext::pushInput(tInput*)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:234:28,
+    inlined from ‘void glslang::TPpContext::setInput(glslang::TInputScanner&, bool)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.cpp:115:14:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:669:29: warning: array subscript ‘glslang::TPpContext::TokenizableIncludeFile[0]’ is partly outside array bounds of ‘unsigned char [32]’ [-Warray-bounds=]
+  669 |             pp->push_include(includedFile_);
+      |             ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.cpp: In member function ‘void glslang::TPpContext::setInput(glslang::TInputScanner&, bool)’:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.cpp:115:43: note: object of size 32 allocated by ‘operator new’
+  115 |     pushInput(new tStringInput(this, input));
+      |                                           ^
+[43/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/preprocessor/PpTokens.cpp.o
+In file included from /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpTokens.cpp:94:
+In member function ‘virtual void glslang::TPpContext::TokenizableIncludeFile::notifyActivated()’,
+    inlined from ‘void glslang::TPpContext::pushInput(tInput*)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:234:28,
+    inlined from ‘void glslang::TPpContext::pushTokenStreamInput(TokenStream&, bool, bool)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpTokens.cpp:164:14:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:667:25: warning: array subscript ‘glslang::TPpContext::TokenizableIncludeFile[0]’ is partly outside array bounds of ‘unsigned char [40]’ [-Warray-bounds=]
+  667 |             prevScanner = pp->parseContext.getScanner();
+      |             ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpTokens.cpp: In member function ‘void glslang::TPpContext::pushTokenStreamInput(TokenStream&, bool, bool)’:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpTokens.cpp:164:62: note: object of size 40 allocated by ‘operator new’
+  164 |     pushInput(new tTokenInput(this, &ts, prepasting, expanded));
+      |                                                              ^
+In member function ‘virtual void glslang::TPpContext::TokenizableIncludeFile::notifyActivated()’,
+    inlined from ‘void glslang::TPpContext::pushInput(tInput*)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:234:28,
+    inlined from ‘void glslang::TPpContext::pushTokenStreamInput(TokenStream&, bool, bool)’ at /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpTokens.cpp:164:14:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpContext.h:669:29: warning: array subscript ‘glslang::TPpContext::TokenizableIncludeFile[0]’ is partly outside array bounds of ‘unsigned char [40]’ [-Warray-bounds=]
+  669 |             pp->push_include(includedFile_);
+      |             ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpTokens.cpp: In member function ‘void glslang::TPpContext::pushTokenStreamInput(TokenStream&, bool, bool)’:
+/home/fusion809/lfs_packaging/glslang/glslang-16.7.0/glslang/MachineIndependent/preprocessor/PpTokens.cpp:164:62: note: object of size 40 allocated by ‘operator new’
+  164 |     pushInput(new tTokenInput(this, &ts, prepasting, expanded));
+      |                                                              ^
+[44/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/preprocessor/PpScanner.cpp.o
+[45/67] Building CXX object glslang/CMakeFiles/glslang.dir/HLSL/hlslAttributes.cpp.o
+[46/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/propagateNoContraction.cpp.o
+[47/67] Building CXX object glslang/CMakeFiles/glslang.dir/HLSL/hlslScanContext.cpp.o
+[48/67] Building CXX object glslang/CMakeFiles/glslang.dir/HLSL/hlslOpMap.cpp.o
+[49/67] Building CXX object glslang/CMakeFiles/glslang.dir/HLSL/hlslTokenStream.cpp.o
+[50/67] Building CXX object glslang/CMakeFiles/glslang.dir/MachineIndependent/glslang_tab.cpp.o
+[51/67] Building CXX object glslang/CMakeFiles/glslang.dir/HLSL/hlslGrammar.cpp.o
+[52/67] Building CXX object glslang/CMakeFiles/glslang.dir/HLSL/hlslParseables.cpp.o
+[53/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/InReadableOrder.cpp.o
+[54/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/Logger.cpp.o
+[55/67] Building CXX object glslang/CMakeFiles/glslang.dir/HLSL/hlslParseHelper.cpp.o
+[56/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/SpvBuilder.cpp.o
+[57/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/SpvPostProcess.cpp.o
+[58/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/SpvTools.cpp.o
+[59/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/doc.cpp.o
+[60/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/CInterface/spirv_c_interface.cpp.o
+[61/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/disassemble.cpp.o
+[62/67] Building CXX object glslang/CMakeFiles/glslang.dir/__/SPIRV/GlslangToSpv.cpp.o
+[63/67] Linking CXX shared library glslang/libglslang.so.16.7.0
+[64/67] Creating library symlink glslang/libglslang.so.16 glslang/libglslang.so
+[65/67] Generating /home/fusion809/lfs_packaging/glslang/glslang-16.7.0/build/include/glslang/glsl_intrinsic_header.h
+[66/67] Building CXX object StandAlone/CMakeFiles/glslang-standalone.dir/StandAlone.cpp.o
+[67/67] Linking CXX executable StandAlone/glslang
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/libSPIRV.so.16.7.0
+-- Installing: /usr/lib/libSPIRV.so.16
+-- Up-to-date: /usr/lib/libSPIRV.so
+-- Installing: /usr/include/glslang/SPIRV/GlslangToSpv.h
+-- Installing: /usr/include/glslang/SPIRV/disassemble.h
+-- Installing: /usr/include/glslang/SPIRV/Logger.h
+-- Installing: /usr/include/glslang/SPIRV/spirv.hpp11
+-- Installing: /usr/include/glslang/SPIRV/SpvTools.h
+-- Installing: /usr/lib/libglslang.so.16.7.0
+-- Installing: /usr/lib/libglslang.so.16
+-- Up-to-date: /usr/lib/libglslang.so
+-- Installing: /usr/include/glslang/Public/ResourceLimits.h
+-- Installing: /usr/include/glslang/Public/ShaderLang.h
+-- Installing: /usr/include/glslang/Public/resource_limits_c.h
+-- Installing: /usr/include/glslang/Include/glslang_c_interface.h
+-- Installing: /usr/include/glslang/Include/glslang_c_shader_types.h
+-- Installing: /usr/include/glslang/Include/ResourceLimits.h
+-- Installing: /usr/include/glslang/Include/visibility.h
+-- Installing: /usr/include/glslang/MachineIndependent/Versions.h
+-- Installing: /usr/include/glslang/build_info.h
+-- Installing: /usr/lib/libglslang-default-resource-limits.so.16.7.0
+-- Installing: /usr/lib/libglslang-default-resource-limits.so.16
+-- Up-to-date: /usr/lib/libglslang-default-resource-limits.so
+-- Installing: /usr/bin/glslang
+-- Set non-toolchain portion of runtime path of "/usr/bin/glslang" to ""
+-- Installing (create_symlink): glslang -> /usr/bin
+-- Old export file "/usr/lib/cmake/glslang/glslang-targets.cmake" will be replaced.  Removing files [/usr/lib/cmake/glslang/glslang-targets-release.cmake].
+-- Installing: /usr/lib/cmake/glslang/glslang-targets.cmake
+-- Installing: /usr/lib/cmake/glslang/glslang-targets-release.cmake
+-- Installing: /usr/lib/cmake/glslang/glslang-config.cmake
+-- Installing: /usr/lib/cmake/glslang/glslang-config-version.cmake
+16.7.0
+Updated registry for glslang to version 16.7.0
+[VERSION] glslang: 16.7.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package glslang in /var/lib/custom-packages/
