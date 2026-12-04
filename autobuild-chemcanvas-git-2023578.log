@@ -1,0 +1,102 @@
+[21:55:39] Found custom package for chemcanvas-git, bypassing BLFS aliases.
+[21:55:39] Custom package detected at /home/fusion809/lfs_packaging/chemcanvas-git (package: chemcanvas-git)
+[21:55:39] Extracting dependencies for custom package 'chemcanvas-git'...
+[21:55:39] Required deps: pyqt6 python 
+[21:55:39] Dependency 'pyqt6' already installed.
+[21:55:39] Dependency 'python' already installed.
+[VERSION] chemcanvas-git: 2c99bd01b18c3916c7bae80601134b89a12898fc
+[21:55:40] Installing chemcanvas-git version: 2c99bd01b18c3916c7bae80601134b89a12898fc
+[21:55:40] Starting remote custom build for chemcanvas-git...
+--2026-12-04 21:56:23--  https://github.com/ksharindam/chemcanvas/archive/2c99bd01b18c3916c7bae80601134b89a12898fc.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/ksharindam/chemcanvas/tar.gz/2c99bd01b18c3916c7bae80601134b89a12898fc [following]
+--2026-12-04 21:56:24--  https://codeload.github.com/ksharindam/chemcanvas/tar.gz/2c99bd01b18c3916c7bae80601134b89a12898fc
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘chemcanvas-2c99bd01b18c3916c7bae80601134b89a12898fc.tar.gz’
+
+          chemcanva     [<=>                 ]       0  --.-KB/s                        chemcanvas     [ <=>                ]  35.99K   146KB/s                       chemcanvas-     [  <=>               ] 112.05K   215KB/s                      chemcanvas-2     [   <=>              ] 385.53K   534KB/s               chemcanvas-2c99bd01     [    <=>             ] 409.25K   555KB/s    in 0.7s    
+
+2026-12-04 21:56:25 (555 KB/s) - ‘chemcanvas-2c99bd01b18c3916c7bae80601134b89a12898fc.tar.gz’ saved [419077]
+
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: chemcanvas
+  Building wheel for chemcanvas (pyproject.toml): started
+  Building wheel for chemcanvas (pyproject.toml): finished with status 'done'
+  /usr/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'chemcanvas.templates' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'chemcanvas.templates' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'chemcanvas.templates' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'chemcanvas.templates' to be distributed and are
+          already explicitly excluding 'chemcanvas.templates' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  Created wheel for chemcanvas: filename=chemcanvas-0.15.2-py3-none-any.whl size=344580 sha256=93095ab0852cd3709568510d60ded71691552b1e483841afd8331da148a711f6
+  Stored in directory: /tmp/pip-ephem-wheel-cache-bixt7rtq/wheels/6b/b5/fc/02a2dad7b4fc110b914e760b277429d1f7c8a3cea37ee25428
+Successfully built chemcanvas
+WARNING: Error parsing dependencies of certifi: No package metadata was found.
+WARNING: Error parsing dependencies of wcwidth: No package metadata was found.
+Installing collected packages: chemcanvas
+Successfully installed chemcanvas-0.15.2
+#!/bin/bash
+export PATH=$PATH:/opt/chemcanvas-qt6/bin
+export LD_LIBRARY_PATH=$PATH:/opt/chemcanvas-qt6/lib
+export PYTHONPATH=/opt/chemcanvas-qt6/lib/python3.15/site-packages/chemcanvas:/opt/chemcanvas-qt6/lib/python3.15/site-packages
+export QT_QPA_PLATFORM_PLUGIN_PATH=/opt/qt6/plugins/platforms
+/opt/chemcanvas-qt6/bin/chemcanvas "$@"
+[Desktop Entry]
+Type=Application
+Name=ChemCanvas Qt6
+Comment=A 2D Chemical Drawing Tool
+Exec=/usr/bin/chemcanvas-qt6 %f
+TryExec=/usr/bin/chemcanvas-qt6
+Icon=chemcanvas
+Categories=Science;Education;Chemistry;
+StartupWMClass=chemcanvas
+MimeType=application/vnd.ksharindam.ccdx+xml;image/svg+xml;application/vnd.chemdraw+xml;chemical/x-chemaxon-marvinfile;chemical/x-mdl-molfile;chemical/x-mdl-sdfile;chemical/x-daylight-smiles;
+Terminal=false
+StartupNotify=false
+2c99bd01b18c3916c7bae80601134b89a12898fc
+Updated registry for chemcanvas-git to version 2c99bd01b18c3916c7bae80601134b89a12898fc
+[VERSION] chemcanvas-git: 2c99bd01b18c3916c7bae80601134b89a12898fc
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package chemcanvas-git in /var/lib/custom-packages/
