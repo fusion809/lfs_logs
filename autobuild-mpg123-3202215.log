@@ -1,0 +1,821 @@
+[15:20:01] Found custom package for mpg123, bypassing BLFS aliases.
+[15:20:01] Custom package detected at /home/fusion809/lfs_packaging/mpg123 (package: mpg123)
+[15:20:01] Extracting dependencies for custom package 'mpg123'...
+[15:20:01] Required deps: alsa-lib dbus flac gcc glibc jack-git lame libogg libsndfile libvorbis libxau libxcb libxdmcp opus portaudio pulseaudio sdl2-compat systemd 
+[15:20:01] Dependency 'alsa-lib' already installed.
+[15:20:01] Dependency 'dbus' already installed.
+[15:20:01] Dependency 'flac' already installed.
+[15:20:01] Dependency 'gcc' already installed.
+[15:20:01] Dependency 'glibc' already installed.
+[15:20:01] Dependency 'jack-git' already installed.
+[15:20:01] Dependency 'lame' already installed.
+[15:20:01] Dependency 'libogg' already installed.
+[15:20:01] Dependency 'libsndfile' already installed.
+[15:20:01] Dependency 'libvorbis' already installed.
+[15:20:01] Dependency 'libxau' already installed.
+[15:20:01] Dependency 'libxcb' already installed.
+[15:20:01] Dependency 'libxdmcp' already installed.
+[15:20:01] Dependency 'opus' already installed.
+[15:20:01] Dependency 'portaudio' already installed.
+[15:20:01] Dependency 'pulseaudio' already installed.
+[15:20:01] Dependency 'sdl2-compat' already installed.
+[15:20:01] Dependency 'systemd' already installed.
+[VERSION] mpg123: 1.34.0
+[15:20:08] Installing mpg123 version: 1.34.0
+[15:20:08] Starting remote custom build for mpg123...
+--2026-12-04 15:20:30--  https://sourceforge.net/projects/mpg123/files/mpg123/1.34.0/mpg123-1.34.0.tar.bz2
+Resolving sourceforge.net (sourceforge.net)... 104.18.13.149, 104.18.12.149, 2606:4700::6812:d95, ...
+Connecting to sourceforge.net (sourceforge.net)|104.18.13.149|:443... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://sourceforge.net/projects/mpg123/files/mpg123/1.34.0/mpg123-1.34.0.tar.bz2/ [following]
+--2026-12-04 15:20:30--  https://sourceforge.net/projects/mpg123/files/mpg123/1.34.0/mpg123-1.34.0.tar.bz2/
+Reusing existing connection to sourceforge.net:443.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://sourceforge.net/projects/mpg123/files/mpg123/1.34.0/mpg123-1.34.0.tar.bz2/download [following]
+--2026-12-04 15:20:31--  https://sourceforge.net/projects/mpg123/files/mpg123/1.34.0/mpg123-1.34.0.tar.bz2/download
+Reusing existing connection to sourceforge.net:443.
+HTTP request sent, awaiting response... 302 Found
+Location: https://downloads.sourceforge.net/project/mpg123/mpg123/1.34.0/mpg123-1.34.0.tar.bz2?ts=gAAAAABrEk2f3TmrbUN72Pd2yUDo3gQgG6AYNFr0jsk32mgc5V1mRoMxo8cJr5LIdgWwXUERnp59dQFruqus93DEuJPvgTZvCw%3D%3D&use_mirror=ixpeering&r= [following]
+--2026-12-04 15:20:31--  https://downloads.sourceforge.net/project/mpg123/mpg123/1.34.0/mpg123-1.34.0.tar.bz2?ts=gAAAAABrEk2f3TmrbUN72Pd2yUDo3gQgG6AYNFr0jsk32mgc5V1mRoMxo8cJr5LIdgWwXUERnp59dQFruqus93DEuJPvgTZvCw%3D%3D&use_mirror=ixpeering&r=
+Resolving downloads.sourceforge.net (downloads.sourceforge.net)... 104.18.12.149, 104.18.13.149, 2606:4700::6812:c95, ...
+Connecting to downloads.sourceforge.net (downloads.sourceforge.net)|104.18.12.149|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://ixpeering.dl.sourceforge.net/project/mpg123/mpg123/1.34.0/mpg123-1.34.0.tar.bz2?viasf=1&fid=fd4b780c126934cd&e=1796448032&st=ttnMs1xr736RpjzHS2qcNg [following]
+--2026-12-04 15:20:31--  https://ixpeering.dl.sourceforge.net/project/mpg123/mpg123/1.34.0/mpg123-1.34.0.tar.bz2?viasf=1&fid=fd4b780c126934cd&e=1796448032&st=ttnMs1xr736RpjzHS2qcNg
+Resolving ixpeering.dl.sourceforge.net (ixpeering.dl.sourceforge.net)... 103.2.117.3
+Connecting to ixpeering.dl.sourceforge.net (ixpeering.dl.sourceforge.net)|103.2.117.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1141233 (1.1M) [application/octet-stream]
+Saving to: ‘mpg123-1.34.0.tar.bz2’
+
+mpg123-1.34.0.tar.b   0%[                    ]       0  --.-KB/s               mpg123-1.34.0.tar.b   8%[>                   ]  95.74K   308KB/s               mpg123-1.34.0.tar.b  25%[====>               ] 287.74K   559KB/s               mpg123-1.34.0.tar.b  55%[==========>         ] 623.74K   871KB/s               mpg123-1.34.0.tar.b 100%[===================>]   1.09M  1.26MB/s    in 0.9s    
+
+2026-12-04 15:20:33 (1.26 MB/s) - ‘mpg123-1.34.0.tar.bz2’ saved [1141233/1141233]
+
+configure found
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for -Werror in CFLAGS (It breaks tests)... no
+checking if you are up to something totally static with LDFLAGS/CFLAGS... no
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking dependency style of gcc... gcc3
+checking dependency style of gcc... gcc3
+checking for gcc... (cached) gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to enable C11 features... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking dependency style of gcc... (cached) gcc3
+checking how to run the C preprocessor... gcc -E
+checking for cos in -lm... yes
+checking for library containing clock_gettime... none required
+checking for clock_gettime... yes
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking whether byte ordering is bigendian... no
+checking for windows.h... no
+checking for processthreadsapi.h... no
+checking for library containing dlopen... none required
+checking for library containing dlsym... none required
+checking for library containing dlclose... none required
+checking for dlfcn.h... yes
+checking for dlopen... yes
+checking for dlsym... yes
+checking for dlclose... yes
+We found a runtime loader: Modules enabled.
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... mt
+checking if mt is a manifest tool... no
+checking for dlfcn.h... (cached) yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking what extension is used for runtime loadable modules... .so
+We assume IEEE754 floating point format.
+checking if .balign is present... yes
+checking __attribute__((aligned(16)))... yes
+checking if assembler supports AVX instructions... yes
+checking for basic C99 features... yes
+checking for unistd.h... (cached) yes
+checking for sched.h... yes
+checking for sys/ioctl.h... yes
+checking for sys/types.h... (cached) yes
+checking for sys/time.h... yes
+checking for sys/wait.h... yes
+checking for sys/resource.h... yes
+checking for sys/signal.h... yes
+checking for signal.h... yes
+checking for sys/select.h... yes
+checking for dirent.h... yes
+checking for sys/stat.h... (cached) yes
+checking for sys/auxv.h... yes
+checking switched off_t size... 8
+checking unswitched off_t size... 8
+checking size of off_t... 8
+checking if native off_t is already 64 bits... yes
+checking for mmap... yes
+checking POSIX termios... yes
+checking if we have wincon.h... no
+checking for random... yes
+checking for setenv... yes
+checking for unsetenv... yes
+checking for sched_setscheduler... yes
+checking for setuid... yes
+checking for getuid... yes
+checking for setpriority... yes
+checking for strerror... yes
+checking for strerror_l... yes
+checking for uselocale... yes
+checking for strtok_r... yes
+checking for strtok_s... no
+checking for setlocale... yes
+checking for nl_langinfo... yes
+checking for mbstowcs... yes
+checking for wcstombs... yes
+checking for wcswidth... yes
+checking for iswprint... yes
+checking for atoll... yes
+checking for mkfifo... yes
+checking for fork... yes
+checking for execvp... yes
+checking for ctermid... yes
+checking for locale.h... yes
+checking for langinfo.h... yes
+checking for wchar.h... yes
+checking for wctype.h... yes
+checking for netdb.h... yes
+checking for sys/param.h... yes
+checking for sys/socket.h... yes
+checking for netinet/in.h... yes
+checking for arpa/inet.h... yes
+checking for library containing gethostbyname... none required
+checking for library containing socket... none required
+checking for getaddrinfo... yes
+checking for sqrt in -lm... yes
+checking for powf in -lmx... no
+checking for byteswap.h... yes
+checking for os2.h... no
+checking if we want feature report function... yes
+checking for libpulse-simple... yes
+checking for snd_pcm_open in -lasound... yes
+checking for alsa/asoundlib.h... yes
+checking for pcm_open in -ltinyalsa... no
+checking for sys/soundcard.h... yes
+checking for linux/soundcard.h... yes
+checking for machine/soundcard.h... no
+checking for AudioUnit/AudioUnit.h... no
+checking for AudioToolbox/AudioToolbox.h... no
+checking for sndio... no
+checking for sun/audioio.h... no
+checking for sys/audioio.h... no
+checking for asm/audioio.h... no
+checking for sys/audio.h... no
+checking if we have wasapi headers... no
+checking for os2.h... (cached) no
+checking for esound... no
+checking for sem_post in -lpthread... yes
+checking for jack... yes
+checking for Pa_Initialize in -lportaudio... yes
+checking for portaudio.h... yes
+checking for Pa_GetVersion in -lportaudio... yes
+checking for sdl2... yes
+checking for AuOpenServer in -laudio... no
+checking for artsc... no
+checking for OpenAL/al.h... no
+checking for OpenAL/alc.h... no
+checking for AL/al.h... no
+checking for AL/alc.h... no
+checking for al.h... no
+checking for alc.h... no
+checking if you are too dumbing dumb for the dummy... no
+checking if we have EOVERFLOW macro... yes
+checking for preferred network support... auto
+checking for automatic network support... exec
+checking IPv6 use... enabled
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating libmpg123.pc
+config.status: creating libout123.pc
+config.status: creating libsyn123.pc
+config.status: creating mpg123.spec
+config.status: creating src/config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+
+  mpg123 1.34.0
+
+  Install path ............ /usr
+  Components .............. programs libmpg123 libout123 libout123-modules libsyn123
+  Main mpg123 program(s)... yes
+  CPU Optimization ........ x86-64
+  Compiler Optimization ... 2
+  Use yasm (for AVX only) . disabled
+  Gapless Support ......... enabled
+  Debugging ............... disabled
+  Terminal control ........ posix
+  Extreme debugging ....... disabled
+  Seek table size ......... 1000
+  FIFO support ............ enabled
+  Buffer .................. enabled
+  External network ........ exec
+  Internal network type ... posix
+  IPv6 (getaddrinfo) ...... enabled
+  largefile sensitive ..... no
+  default offsets ......... 64
+  explicit 64 bit offsets . no
+  forced 64 bit offsets ... no
+  only portable API ....... no
+
+  Core libmpg123 features:
+  Layer I ................. enabled
+  Layer II ................ enabled
+  Layer III ............... enabled
+  NtoM resampling ......... enabled
+  downsampled decoding .... enabled
+  Feeder/buffered input ... enabled
+  ID3v2 parsing ........... enabled
+  String API .............. enabled
+  ICY parsing/conversion .. enabled
+  Error/warning messages .. enabled
+  Win32 Unicode File Open.. unneeded
+  Feature Report Function.. enabled
+  Output formats (nofpu will disable all but 16 or 8 bit!):
+  8 bit integer ........... enabled
+  16 bit integer .......... enabled
+  32/24 bit integer ....... enabled
+  real (32 bit float) ..... enabled
+  Equalizer ............... enabled
+  Optimization detail:
+  Integer conversion ...... quality
+  IEEE 754 hackery ........ enabled
+  New/old WRITE_SAMPLE .... disabled
+  new Huffman scheme ...... enabled
+  runtime tables .......... disabled
+
+Note: Disabling core features is not commonly done and some combinations might
+      not build/work. If you encounter such a case, help yourself (and provide
+      a patch) or just poke the maintainers.
+
+  libsyn123 special cases . enabled
+
+  Modules ................. enabled
+  Checked audio modules ... pulse alsa tinyalsa oss coreaudio sndio sun win32 win32_wasapi os2 esd jack portaudio sdl nas arts openal dummy
+  Detected audio support .. pulse alsa oss jack portaudio sdl dummy
+  Runtime order ........... pulse alsa oss jack portaudio sdl
+
+  CPPFLAGS=' -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX '
+  CFLAGS='-O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2'
+  PROG_LIBS='-lm '
+       (derived from LIBS, only used for end-user binaries and modules)
+  LIBDL=''
+  LIBMPG123_LIBS='-lm '
+  LIBSYN123_LIBS='-lm'
+  LIBOUT123_LIBS=' -lm '
+
+Next type 'make' and then 'make install'.
+depbase=`echo src/compat/compat_dl.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/compat/compat_dl.lo -MD -MP -MF $depbase.Tpo -c -o src/compat/compat_dl.lo src/compat/compat_dl.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/audio.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/audio.o -MD -MP -MF $depbase.Tpo -c -o src/audio.o src/audio.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/common.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/common.o -MD -MP -MF $depbase.Tpo -c -o src/common.o src/common.c &&\
+mv -f $depbase.Tpo $depbase.Po
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/compat/compat_dl.lo -MD -MP -MF src/compat/.deps/compat_dl.Tpo -c src/compat/compat_dl.c  -fPIC -DPIC -o src/compat/.libs/compat_dl.o
+depbase=`echo src/control_generic.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/control_generic.o -MD -MP -MF $depbase.Tpo -c -o src/control_generic.o src/control_generic.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/equalizer.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/equalizer.o -MD -MP -MF $depbase.Tpo -c -o src/equalizer.o src/equalizer.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/httpget.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/httpget.o -MD -MP -MF $depbase.Tpo -c -o src/httpget.o src/httpget.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/resolver.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/resolver.o -MD -MP -MF $depbase.Tpo -c -o src/resolver.o src/resolver.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/genre.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/genre.o -MD -MP -MF $depbase.Tpo -c -o src/genre.o src/genre.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/mpg123.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/mpg123.o -MD -MP -MF $depbase.Tpo -c -o src/mpg123.o src/mpg123.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/metaprint.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/metaprint.o -MD -MP -MF $depbase.Tpo -c -o src/metaprint.o src/metaprint.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/playlist.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/playlist.o -MD -MP -MF $depbase.Tpo -c -o src/playlist.o src/playlist.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/streamdump.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/streamdump.o -MD -MP -MF $depbase.Tpo -c -o src/streamdump.o src/streamdump.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/term.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/term.o -MD -MP -MF $depbase.Tpo -c -o src/term.o src/term.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/term_posix.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/term_posix.o -MD -MP -MF $depbase.Tpo -c -o src/term_posix.o src/term_posix.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/net123_exec.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/net123_exec.o -MD -MP -MF $depbase.Tpo -c -o src/net123_exec.o src/net123_exec.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/mpg123-id3dump.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/mpg123-id3dump.o -MD -MP -MF $depbase.Tpo -c -o src/mpg123-id3dump.o src/mpg123-id3dump.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/mpg123-strip.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/mpg123-strip.o -MD -MP -MF $depbase.Tpo -c -o src/mpg123-strip.o src/mpg123-strip.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/sysutil.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/sysutil.o -MD -MP -MF $depbase.Tpo -c -o src/sysutil.o src/sysutil.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/getlopt.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/getlopt.o -MD -MP -MF $depbase.Tpo -c -o src/getlopt.o src/getlopt.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/local.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/local.o -MD -MP -MF $depbase.Tpo -c -o src/local.o src/local.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/filters.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/filters.o -MD -MP -MF $depbase.Tpo -c -o src/filters.o src/filters.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/out123.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/out123.o -MD -MP -MF $depbase.Tpo -c -o src/out123.o src/out123.c &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo src/compat/compat_str.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/compat/compat_str.lo -MD -MP -MF $depbase.Tpo -c -o src/compat/compat_str.lo src/compat/compat_str.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/compat/compat_str.lo -MD -MP -MF src/compat/.deps/compat_str.Tpo -c src/compat/compat_str.c  -fPIC -DPIC -o src/compat/.libs/compat_str.o
+depbase=`echo src/compat/compat.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/compat/compat.lo -MD -MP -MF $depbase.Tpo -c -o src/compat/compat.lo src/compat/compat.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/compat/compat.lo -MD -MP -MF src/compat/.deps/compat.Tpo -c src/compat/compat.c  -fPIC -DPIC -o src/compat/.libs/compat.o
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libsyn123/libsyn123_la-pinknoise.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-pinknoise.Tpo -c -o src/libsyn123/libsyn123_la-pinknoise.lo `test -f 'src/libsyn123/pinknoise.c' || echo './'`src/libsyn123/pinknoise.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libsyn123/libsyn123_la-pinknoise.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-pinknoise.Tpo -c src/libsyn123/pinknoise.c  -fPIC -DPIC -o src/libsyn123/.libs/libsyn123_la-pinknoise.o
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libsyn123/libsyn123_la-geiger.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-geiger.Tpo -c -o src/libsyn123/libsyn123_la-geiger.lo `test -f 'src/libsyn123/geiger.c' || echo './'`src/libsyn123/geiger.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libsyn123/libsyn123_la-geiger.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-geiger.Tpo -c src/libsyn123/geiger.c  -fPIC -DPIC -o src/libsyn123/.libs/libsyn123_la-geiger.o
+mv -f src/libsyn123/.deps/libsyn123_la-pinknoise.Tpo src/libsyn123/.deps/libsyn123_la-pinknoise.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libsyn123/libsyn123_la-libsyn123.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-libsyn123.Tpo -c -o src/libsyn123/libsyn123_la-libsyn123.lo `test -f 'src/libsyn123/libsyn123.c' || echo './'`src/libsyn123/libsyn123.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libsyn123/libsyn123_la-libsyn123.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-libsyn123.Tpo -c src/libsyn123/libsyn123.c  -fPIC -DPIC -o src/libsyn123/.libs/libsyn123_la-libsyn123.o
+mv -f src/libsyn123/.deps/libsyn123_la-geiger.Tpo src/libsyn123/.deps/libsyn123_la-geiger.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libsyn123/libsyn123_la-volume.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-volume.Tpo -c -o src/libsyn123/libsyn123_la-volume.lo `test -f 'src/libsyn123/volume.c' || echo './'`src/libsyn123/volume.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libsyn123/libsyn123_la-volume.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-volume.Tpo -c src/libsyn123/volume.c  -fPIC -DPIC -o src/libsyn123/.libs/libsyn123_la-volume.o
+mv -f src/libsyn123/.deps/libsyn123_la-volume.Tpo src/libsyn123/.deps/libsyn123_la-volume.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libsyn123/libsyn123_la-resample.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-resample.Tpo -c -o src/libsyn123/libsyn123_la-resample.lo `test -f 'src/libsyn123/resample.c' || echo './'`src/libsyn123/resample.c
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libsyn123/libsyn123_la-filter.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-filter.Tpo -c -o src/libsyn123/libsyn123_la-filter.lo `test -f 'src/libsyn123/filter.c' || echo './'`src/libsyn123/filter.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libsyn123/libsyn123_la-resample.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-resample.Tpo -c src/libsyn123/resample.c  -fPIC -DPIC -o src/libsyn123/.libs/libsyn123_la-resample.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libsyn123/libsyn123_la-filter.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-filter.Tpo -c src/libsyn123/filter.c  -fPIC -DPIC -o src/libsyn123/.libs/libsyn123_la-filter.o
+mv -f src/libsyn123/.deps/libsyn123_la-libsyn123.Tpo src/libsyn123/.deps/libsyn123_la-libsyn123.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libsyn123/libsyn123_la-sampleconv.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-sampleconv.Tpo -c -o src/libsyn123/libsyn123_la-sampleconv.lo `test -f 'src/libsyn123/sampleconv.c' || echo './'`src/libsyn123/sampleconv.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libsyn123/libsyn123_la-sampleconv.lo -MD -MP -MF src/libsyn123/.deps/libsyn123_la-sampleconv.Tpo -c src/libsyn123/sampleconv.c  -fPIC -DPIC -o src/libsyn123/.libs/libsyn123_la-sampleconv.o
+mv -f src/libsyn123/.deps/libsyn123_la-filter.Tpo src/libsyn123/.deps/libsyn123_la-filter.Plo
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/compat/libcompat_str.la  src/compat/compat_str.lo  
+libtool: link: ar cr src/compat/.libs/libcompat_str.a src/compat/.libs/compat_str.o 
+libtool: link: ranlib src/compat/.libs/libcompat_str.a
+libtool: link: ( cd "src/compat/.libs" && rm -f "libcompat_str.la" && ln -s "../libcompat_str.la" "libcompat_str.la" )
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/libout123_la-libout123.lo -MD -MP -MF src/libout123/.deps/libout123_la-libout123.Tpo -c -o src/libout123/libout123_la-libout123.lo `test -f 'src/libout123/libout123.c' || echo './'`src/libout123/libout123.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/libout123_la-libout123.lo -MD -MP -MF src/libout123/.deps/libout123_la-libout123.Tpo -c src/libout123/libout123.c  -fPIC -DPIC -o src/libout123/.libs/libout123_la-libout123.o
+mv -f src/libout123/.deps/libout123_la-libout123.Tpo src/libout123/.deps/libout123_la-libout123.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/libout123_la-stringlists.lo -MD -MP -MF src/libout123/.deps/libout123_la-stringlists.Tpo -c -o src/libout123/libout123_la-stringlists.lo `test -f 'src/libout123/stringlists.c' || echo './'`src/libout123/stringlists.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/libout123_la-stringlists.lo -MD -MP -MF src/libout123/.deps/libout123_la-stringlists.Tpo -c src/libout123/stringlists.c  -fPIC -DPIC -o src/libout123/.libs/libout123_la-stringlists.o
+mv -f src/libout123/.deps/libout123_la-stringlists.Tpo src/libout123/.deps/libout123_la-stringlists.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/libout123_la-wav.lo -MD -MP -MF src/libout123/.deps/libout123_la-wav.Tpo -c -o src/libout123/libout123_la-wav.lo `test -f 'src/libout123/wav.c' || echo './'`src/libout123/wav.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/libout123_la-wav.lo -MD -MP -MF src/libout123/.deps/libout123_la-wav.Tpo -c src/libout123/wav.c  -fPIC -DPIC -o src/libout123/.libs/libout123_la-wav.o
+mv -f src/libout123/.deps/libout123_la-wav.Tpo src/libout123/.deps/libout123_la-wav.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/libout123_la-hextxt.lo -MD -MP -MF src/libout123/.deps/libout123_la-hextxt.Tpo -c -o src/libout123/libout123_la-hextxt.lo `test -f 'src/libout123/hextxt.c' || echo './'`src/libout123/hextxt.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/libout123_la-hextxt.lo -MD -MP -MF src/libout123/.deps/libout123_la-hextxt.Tpo -c src/libout123/hextxt.c  -fPIC -DPIC -o src/libout123/.libs/libout123_la-hextxt.o
+mv -f src/libout123/.deps/libout123_la-hextxt.Tpo src/libout123/.deps/libout123_la-hextxt.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/libout123_la-buffer.lo -MD -MP -MF src/libout123/.deps/libout123_la-buffer.Tpo -c -o src/libout123/libout123_la-buffer.lo `test -f 'src/libout123/buffer.c' || echo './'`src/libout123/buffer.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/libout123_la-buffer.lo -MD -MP -MF src/libout123/.deps/libout123_la-buffer.Tpo -c src/libout123/buffer.c  -fPIC -DPIC -o src/libout123/.libs/libout123_la-buffer.o
+mv -f src/libout123/.deps/libout123_la-buffer.Tpo src/libout123/.deps/libout123_la-buffer.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/libout123_la-xfermem.lo -MD -MP -MF src/libout123/.deps/libout123_la-xfermem.Tpo -c -o src/libout123/libout123_la-xfermem.lo `test -f 'src/libout123/xfermem.c' || echo './'`src/libout123/xfermem.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/libout123_la-xfermem.lo -MD -MP -MF src/libout123/.deps/libout123_la-xfermem.Tpo -c src/libout123/xfermem.c  -fPIC -DPIC -o src/libout123/.libs/libout123_la-xfermem.o
+mv -f src/libsyn123/.deps/libsyn123_la-resample.Tpo src/libsyn123/.deps/libsyn123_la-resample.Plo
+depbase=`echo src/libout123/module.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/module.lo -MD -MP -MF $depbase.Tpo -c -o src/libout123/module.lo src/libout123/module.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/module.lo -MD -MP -MF src/libout123/.deps/module.Tpo -c src/libout123/module.c  -fPIC -DPIC -o src/libout123/.libs/module.o
+mv -f src/libout123/.deps/libout123_la-xfermem.Tpo src/libout123/.deps/libout123_la-xfermem.Plo
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/compat/libcompat_dl.la  src/compat/compat_dl.lo  
+libtool: link: ar cr src/compat/.libs/libcompat_dl.a src/compat/.libs/compat_dl.o 
+libtool: link: ranlib src/compat/.libs/libcompat_dl.a
+libtool: link: ( cd "src/compat/.libs" && rm -f "libcompat_dl.la" && ln -s "../libcompat_dl.la" "libcompat_dl.la" )
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-parse.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-parse.Tpo -c -o src/libmpg123/libmpg123_la-parse.lo `test -f 'src/libmpg123/parse.c' || echo './'`src/libmpg123/parse.c
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-frame.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-frame.Tpo -c -o src/libmpg123/libmpg123_la-frame.lo `test -f 'src/libmpg123/frame.c' || echo './'`src/libmpg123/frame.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-parse.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-parse.Tpo -c src/libmpg123/parse.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-parse.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-frame.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-frame.Tpo -c src/libmpg123/frame.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-frame.o
+mv -f src/libmpg123/.deps/libmpg123_la-frame.Tpo src/libmpg123/.deps/libmpg123_la-frame.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-format.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-format.Tpo -c -o src/libmpg123/libmpg123_la-format.lo `test -f 'src/libmpg123/format.c' || echo './'`src/libmpg123/format.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-format.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-format.Tpo -c src/libmpg123/format.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-format.o
+mv -f src/libmpg123/.deps/libmpg123_la-parse.Tpo src/libmpg123/.deps/libmpg123_la-parse.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-dct64.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-dct64.Tpo -c -o src/libmpg123/libmpg123_la-dct64.lo `test -f 'src/libmpg123/dct64.c' || echo './'`src/libmpg123/dct64.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-dct64.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-dct64.Tpo -c src/libmpg123/dct64.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-dct64.o
+mv -f src/libmpg123/.deps/libmpg123_la-dct64.Tpo src/libmpg123/.deps/libmpg123_la-dct64.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-id3.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-id3.Tpo -c -o src/libmpg123/libmpg123_la-id3.lo `test -f 'src/libmpg123/id3.c' || echo './'`src/libmpg123/id3.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-id3.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-id3.Tpo -c src/libmpg123/id3.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-id3.o
+mv -f src/libmpg123/.deps/libmpg123_la-format.Tpo src/libmpg123/.deps/libmpg123_la-format.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-optimize.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-optimize.Tpo -c -o src/libmpg123/libmpg123_la-optimize.lo `test -f 'src/libmpg123/optimize.c' || echo './'`src/libmpg123/optimize.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-optimize.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-optimize.Tpo -c src/libmpg123/optimize.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-optimize.o
+mv -f src/libmpg123/.deps/libmpg123_la-optimize.Tpo src/libmpg123/.deps/libmpg123_la-optimize.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-readers.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-readers.Tpo -c -o src/libmpg123/libmpg123_la-readers.lo `test -f 'src/libmpg123/readers.c' || echo './'`src/libmpg123/readers.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-readers.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-readers.Tpo -c src/libmpg123/readers.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-readers.o
+mv -f src/libsyn123/.deps/libsyn123_la-sampleconv.Tpo src/libsyn123/.deps/libsyn123_la-sampleconv.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-tabinit.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-tabinit.Tpo -c -o src/libmpg123/libmpg123_la-tabinit.lo `test -f 'src/libmpg123/tabinit.c' || echo './'`src/libmpg123/tabinit.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-tabinit.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-tabinit.Tpo -c src/libmpg123/tabinit.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-tabinit.o
+mv -f src/libmpg123/.deps/libmpg123_la-tabinit.Tpo src/libmpg123/.deps/libmpg123_la-tabinit.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-libmpg123.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-libmpg123.Tpo -c -o src/libmpg123/libmpg123_la-libmpg123.lo `test -f 'src/libmpg123/libmpg123.c' || echo './'`src/libmpg123/libmpg123.c
+mv -f src/libmpg123/.deps/libmpg123_la-readers.Tpo src/libmpg123/.deps/libmpg123_la-readers.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-index.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-index.Tpo -c -o src/libmpg123/libmpg123_la-index.lo `test -f 'src/libmpg123/index.c' || echo './'`src/libmpg123/index.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-libmpg123.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-libmpg123.Tpo -c src/libmpg123/libmpg123.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-libmpg123.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-index.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-index.Tpo -c src/libmpg123/index.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-index.o
+mv -f src/libmpg123/.deps/libmpg123_la-id3.Tpo src/libmpg123/.deps/libmpg123_la-id3.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-layer1.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-layer1.Tpo -c -o src/libmpg123/libmpg123_la-layer1.lo `test -f 'src/libmpg123/layer1.c' || echo './'`src/libmpg123/layer1.c
+mv -f src/libmpg123/.deps/libmpg123_la-index.Tpo src/libmpg123/.deps/libmpg123_la-index.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-layer2.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-layer2.Tpo -c -o src/libmpg123/libmpg123_la-layer2.lo `test -f 'src/libmpg123/layer2.c' || echo './'`src/libmpg123/layer2.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-layer1.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-layer1.Tpo -c src/libmpg123/layer1.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-layer1.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-layer2.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-layer2.Tpo -c src/libmpg123/layer2.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-layer2.o
+mv -f src/libmpg123/.deps/libmpg123_la-layer1.Tpo src/libmpg123/.deps/libmpg123_la-layer1.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-layer3.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-layer3.Tpo -c -o src/libmpg123/libmpg123_la-layer3.lo `test -f 'src/libmpg123/layer3.c' || echo './'`src/libmpg123/layer3.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-layer3.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-layer3.Tpo -c src/libmpg123/layer3.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-layer3.o
+mv -f src/libmpg123/.deps/libmpg123_la-layer2.Tpo src/libmpg123/.deps/libmpg123_la-layer2.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-equalizer.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-equalizer.Tpo -c -o src/libmpg123/libmpg123_la-equalizer.lo `test -f 'src/libmpg123/equalizer.c' || echo './'`src/libmpg123/equalizer.c
+mv -f src/libmpg123/.deps/libmpg123_la-libmpg123.Tpo src/libmpg123/.deps/libmpg123_la-libmpg123.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-dither.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-dither.Tpo -c -o src/libmpg123/libmpg123_la-dither.lo `test -f 'src/libmpg123/dither.c' || echo './'`src/libmpg123/dither.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-equalizer.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-equalizer.Tpo -c src/libmpg123/equalizer.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-equalizer.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-dither.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-dither.Tpo -c src/libmpg123/dither.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-dither.o
+mv -f src/libmpg123/.deps/libmpg123_la-equalizer.Tpo src/libmpg123/.deps/libmpg123_la-equalizer.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-synth_8bit.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth_8bit.Tpo -c -o src/libmpg123/libmpg123_la-synth_8bit.lo `test -f 'src/libmpg123/synth_8bit.c' || echo './'`src/libmpg123/synth_8bit.c
+mv -f src/libmpg123/.deps/libmpg123_la-dither.Tpo src/libmpg123/.deps/libmpg123_la-dither.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-synth.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth.Tpo -c -o src/libmpg123/libmpg123_la-synth.lo `test -f 'src/libmpg123/synth.c' || echo './'`src/libmpg123/synth.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-synth_8bit.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth_8bit.Tpo -c src/libmpg123/synth_8bit.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-synth_8bit.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-synth.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth.Tpo -c src/libmpg123/synth.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-synth.o
+mv -f src/libmpg123/.deps/libmpg123_la-synth_8bit.Tpo src/libmpg123/.deps/libmpg123_la-synth_8bit.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-synth_s32.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth_s32.Tpo -c -o src/libmpg123/libmpg123_la-synth_s32.lo `test -f 'src/libmpg123/synth_s32.c' || echo './'`src/libmpg123/synth_s32.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-synth_s32.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth_s32.Tpo -c src/libmpg123/synth_s32.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-synth_s32.o
+mv -f src/libmpg123/.deps/libmpg123_la-synth.Tpo src/libmpg123/.deps/libmpg123_la-synth.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-synth_real.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth_real.Tpo -c -o src/libmpg123/libmpg123_la-synth_real.lo `test -f 'src/libmpg123/synth_real.c' || echo './'`src/libmpg123/synth_real.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-synth_real.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-synth_real.Tpo -c src/libmpg123/synth_real.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-synth_real.o
+mv -f src/libmpg123/.deps/libmpg123_la-synth_s32.Tpo src/libmpg123/.deps/libmpg123_la-synth_s32.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-lfs_wrap.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-lfs_wrap.Tpo -c -o src/libmpg123/libmpg123_la-lfs_wrap.lo `test -f 'src/libmpg123/lfs_wrap.c' || echo './'`src/libmpg123/lfs_wrap.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-lfs_wrap.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-lfs_wrap.Tpo -c src/libmpg123/lfs_wrap.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-lfs_wrap.o
+mv -f src/libmpg123/.deps/libmpg123_la-synth_real.Tpo src/libmpg123/.deps/libmpg123_la-synth_real.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-icy.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-icy.Tpo -c -o src/libmpg123/libmpg123_la-icy.lo `test -f 'src/libmpg123/icy.c' || echo './'`src/libmpg123/icy.c
+mv -f src/libmpg123/.deps/libmpg123_la-lfs_wrap.Tpo src/libmpg123/.deps/libmpg123_la-lfs_wrap.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-icy2utf8.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-icy2utf8.Tpo -c -o src/libmpg123/libmpg123_la-icy2utf8.lo `test -f 'src/libmpg123/icy2utf8.c' || echo './'`src/libmpg123/icy2utf8.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-icy.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-icy.Tpo -c src/libmpg123/icy.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-icy.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-icy2utf8.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-icy2utf8.Tpo -c src/libmpg123/icy2utf8.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-icy2utf8.o
+mv -f src/libmpg123/.deps/libmpg123_la-icy.Tpo src/libmpg123/.deps/libmpg123_la-icy.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-feature.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-feature.Tpo -c -o src/libmpg123/libmpg123_la-feature.lo `test -f 'src/libmpg123/feature.c' || echo './'`src/libmpg123/feature.c
+mv -f src/libmpg123/.deps/libmpg123_la-layer3.Tpo src/libmpg123/.deps/libmpg123_la-layer3.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-ntom.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-ntom.Tpo -c -o src/libmpg123/libmpg123_la-ntom.lo `test -f 'src/libmpg123/ntom.c' || echo './'`src/libmpg123/ntom.c
+mv -f src/libmpg123/.deps/libmpg123_la-icy2utf8.Tpo src/libmpg123/.deps/libmpg123_la-icy2utf8.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libmpg123/libmpg123_la-stringbuf.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-stringbuf.Tpo -c -o src/libmpg123/libmpg123_la-stringbuf.lo `test -f 'src/libmpg123/stringbuf.c' || echo './'`src/libmpg123/stringbuf.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-feature.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-feature.Tpo -c src/libmpg123/feature.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-feature.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-ntom.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-ntom.Tpo -c src/libmpg123/ntom.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-ntom.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libmpg123/libmpg123_la-stringbuf.lo -MD -MP -MF src/libmpg123/.deps/libmpg123_la-stringbuf.Tpo -c src/libmpg123/stringbuf.c  -fPIC -DPIC -o src/libmpg123/.libs/libmpg123_la-stringbuf.o
+mv -f src/libmpg123/.deps/libmpg123_la-feature.Tpo src/libmpg123/.deps/libmpg123_la-feature.Plo
+depbase=`echo src/libmpg123/getcpuflags_x86_64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/getcpuflags_x86_64.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/getcpuflags_x86_64.lo src/libmpg123/getcpuflags_x86_64.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/getcpuflags_x86_64.lo -MD -MP -MF src/libmpg123/.deps/getcpuflags_x86_64.Tpo -c src/libmpg123/getcpuflags_x86_64.S  -fPIC -DPIC -o src/libmpg123/.libs/getcpuflags_x86_64.o
+depbase=`echo src/libmpg123/dct36_x86_64.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/dct36_x86_64.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/dct36_x86_64.lo src/libmpg123/dct36_x86_64.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+mv -f src/libmpg123/.deps/libmpg123_la-ntom.Tpo src/libmpg123/.deps/libmpg123_la-ntom.Plo
+depbase=`echo src/libmpg123/synth_stereo_x86_64_float.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_stereo_x86_64_float.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_stereo_x86_64_float.lo src/libmpg123/synth_stereo_x86_64_float.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/dct36_x86_64.lo -MD -MP -MF src/libmpg123/.deps/dct36_x86_64.Tpo -c src/libmpg123/dct36_x86_64.S  -fPIC -DPIC -o src/libmpg123/.libs/dct36_x86_64.o
+mv -f src/libmpg123/.deps/libmpg123_la-stringbuf.Tpo src/libmpg123/.deps/libmpg123_la-stringbuf.Plo
+depbase=`echo src/libmpg123/synth_stereo_x86_64_s32.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_stereo_x86_64_s32.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_stereo_x86_64_s32.lo src/libmpg123/synth_stereo_x86_64_s32.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_stereo_x86_64_float.lo -MD -MP -MF src/libmpg123/.deps/synth_stereo_x86_64_float.Tpo -c src/libmpg123/synth_stereo_x86_64_float.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_stereo_x86_64_float.o
+depbase=`echo src/libmpg123/synth_stereo_x86_64_accurate.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_stereo_x86_64_accurate.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_stereo_x86_64_accurate.lo src/libmpg123/synth_stereo_x86_64_accurate.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/libmpg123/dct64_x86_64_float.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/dct64_x86_64_float.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/dct64_x86_64_float.lo src/libmpg123/dct64_x86_64_float.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_stereo_x86_64_s32.lo -MD -MP -MF src/libmpg123/.deps/synth_stereo_x86_64_s32.Tpo -c src/libmpg123/synth_stereo_x86_64_s32.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_stereo_x86_64_s32.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_stereo_x86_64_accurate.lo -MD -MP -MF src/libmpg123/.deps/synth_stereo_x86_64_accurate.Tpo -c src/libmpg123/synth_stereo_x86_64_accurate.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_stereo_x86_64_accurate.o
+depbase=`echo src/libmpg123/synth_x86_64_float.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_x86_64_float.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_x86_64_float.lo src/libmpg123/synth_x86_64_float.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/dct64_x86_64_float.lo -MD -MP -MF src/libmpg123/.deps/dct64_x86_64_float.Tpo -c src/libmpg123/dct64_x86_64_float.S  -fPIC -DPIC -o src/libmpg123/.libs/dct64_x86_64_float.o
+depbase=`echo src/libmpg123/synth_x86_64_s32.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_x86_64_s32.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_x86_64_s32.lo src/libmpg123/synth_x86_64_s32.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/libmpg123/synth_x86_64_accurate.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_x86_64_accurate.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_x86_64_accurate.lo src/libmpg123/synth_x86_64_accurate.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_x86_64_s32.lo -MD -MP -MF src/libmpg123/.deps/synth_x86_64_s32.Tpo -c src/libmpg123/synth_x86_64_s32.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_x86_64_s32.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_x86_64_float.lo -MD -MP -MF src/libmpg123/.deps/synth_x86_64_float.Tpo -c src/libmpg123/synth_x86_64_float.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_x86_64_float.o
+depbase=`echo src/libmpg123/dct36_avx.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/dct36_avx.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/dct36_avx.lo src/libmpg123/dct36_avx.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/libmpg123/dct64_avx_float.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/dct64_avx_float.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/dct64_avx_float.lo src/libmpg123/dct64_avx_float.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_x86_64_accurate.lo -MD -MP -MF src/libmpg123/.deps/synth_x86_64_accurate.Tpo -c src/libmpg123/synth_x86_64_accurate.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_x86_64_accurate.o
+depbase=`echo src/libmpg123/synth_stereo_avx_float.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_stereo_avx_float.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_stereo_avx_float.lo src/libmpg123/synth_stereo_avx_float.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/dct36_avx.lo -MD -MP -MF src/libmpg123/.deps/dct36_avx.Tpo -c src/libmpg123/dct36_avx.S  -fPIC -DPIC -o src/libmpg123/.libs/dct36_avx.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/dct64_avx_float.lo -MD -MP -MF src/libmpg123/.deps/dct64_avx_float.Tpo -c src/libmpg123/dct64_avx_float.S  -fPIC -DPIC -o src/libmpg123/.libs/dct64_avx_float.o
+depbase=`echo src/libmpg123/synth_stereo_avx_s32.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_stereo_avx_s32.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_stereo_avx_s32.lo src/libmpg123/synth_stereo_avx_s32.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo src/libmpg123/synth_stereo_avx_accurate.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX   -g -O2 -MT src/libmpg123/synth_stereo_avx_accurate.lo -MD -MP -MF $depbase.Tpo -c -o src/libmpg123/synth_stereo_avx_accurate.lo src/libmpg123/synth_stereo_avx_accurate.S &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_stereo_avx_float.lo -MD -MP -MF src/libmpg123/.deps/synth_stereo_avx_float.Tpo -c src/libmpg123/synth_stereo_avx_float.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_stereo_avx_float.o
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/modules/output_dummy_la-dummy.lo -MD -MP -MF src/libout123/modules/.deps/output_dummy_la-dummy.Tpo -c -o src/libout123/modules/output_dummy_la-dummy.lo `test -f 'src/libout123/modules/dummy.c' || echo './'`src/libout123/modules/dummy.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_stereo_avx_s32.lo -MD -MP -MF src/libmpg123/.deps/synth_stereo_avx_s32.Tpo -c src/libmpg123/synth_stereo_avx_s32.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_stereo_avx_s32.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -g -O2 -MT src/libmpg123/synth_stereo_avx_accurate.lo -MD -MP -MF src/libmpg123/.deps/synth_stereo_avx_accurate.Tpo -c src/libmpg123/synth_stereo_avx_accurate.S  -fPIC -DPIC -o src/libmpg123/.libs/synth_stereo_avx_accurate.o
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/modules/output_alsa_la-alsa.lo -MD -MP -MF src/libout123/modules/.deps/output_alsa_la-alsa.Tpo -c -o src/libout123/modules/output_alsa_la-alsa.lo `test -f 'src/libout123/modules/alsa.c' || echo './'`src/libout123/modules/alsa.c
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/modules/output_jack_la-jack.lo -MD -MP -MF src/libout123/modules/.deps/output_jack_la-jack.Tpo -c -o src/libout123/modules/output_jack_la-jack.lo `test -f 'src/libout123/modules/jack.c' || echo './'`src/libout123/modules/jack.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/modules/output_dummy_la-dummy.lo -MD -MP -MF src/libout123/modules/.deps/output_dummy_la-dummy.Tpo -c src/libout123/modules/dummy.c  -fPIC -DPIC -o src/libout123/modules/.libs/output_dummy_la-dummy.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/modules/output_alsa_la-alsa.lo -MD -MP -MF src/libout123/modules/.deps/output_alsa_la-alsa.Tpo -c src/libout123/modules/alsa.c  -fPIC -DPIC -o src/libout123/modules/.libs/output_alsa_la-alsa.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/modules/output_jack_la-jack.lo -MD -MP -MF src/libout123/modules/.deps/output_jack_la-jack.Tpo -c src/libout123/modules/jack.c  -fPIC -DPIC -o src/libout123/modules/.libs/output_jack_la-jack.o
+mv -f src/libout123/modules/.deps/output_dummy_la-dummy.Tpo src/libout123/modules/.deps/output_dummy_la-dummy.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/modules/output_oss_la-oss.lo -MD -MP -MF src/libout123/modules/.deps/output_oss_la-oss.Tpo -c -o src/libout123/modules/output_oss_la-oss.lo `test -f 'src/libout123/modules/oss.c' || echo './'`src/libout123/modules/oss.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/modules/output_oss_la-oss.lo -MD -MP -MF src/libout123/modules/.deps/output_oss_la-oss.Tpo -c src/libout123/modules/oss.c  -fPIC -DPIC -o src/libout123/modules/.libs/output_oss_la-oss.o
+mv -f src/libout123/modules/.deps/output_alsa_la-alsa.Tpo src/libout123/modules/.deps/output_alsa_la-alsa.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/modules/output_portaudio_la-portaudio.lo -MD -MP -MF src/libout123/modules/.deps/output_portaudio_la-portaudio.Tpo -c -o src/libout123/modules/output_portaudio_la-portaudio.lo `test -f 'src/libout123/modules/portaudio.c' || echo './'`src/libout123/modules/portaudio.c
+mv -f src/libout123/modules/.deps/output_oss_la-oss.Tpo src/libout123/modules/.deps/output_oss_la-oss.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -D_REENTRANT -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/modules/output_pulse_la-pulse.lo -MD -MP -MF src/libout123/modules/.deps/output_pulse_la-pulse.Tpo -c -o src/libout123/modules/output_pulse_la-pulse.lo `test -f 'src/libout123/modules/pulse.c' || echo './'`src/libout123/modules/pulse.c
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/modules/output_portaudio_la-portaudio.lo -MD -MP -MF src/libout123/modules/.deps/output_portaudio_la-portaudio.Tpo -c src/libout123/modules/portaudio.c  -fPIC -DPIC -o src/libout123/modules/.libs/output_portaudio_la-portaudio.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -D_REENTRANT -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/modules/output_pulse_la-pulse.lo -MD -MP -MF src/libout123/modules/.deps/output_pulse_la-pulse.Tpo -c src/libout123/modules/pulse.c  -fPIC -DPIC -o src/libout123/modules/.libs/output_pulse_la-pulse.o
+mv -f src/libout123/modules/.deps/output_jack_la-jack.Tpo src/libout123/modules/.deps/output_jack_la-jack.Plo
+/bin/sh ./libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I./src  -DPKGLIBDIR="\"/usr/lib/mpg123\""  -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX  -shared -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -MT src/libout123/modules/output_sdl_la-sdl.lo -MD -MP -MF src/libout123/modules/.deps/output_sdl_la-sdl.Tpo -c -o src/libout123/modules/output_sdl_la-sdl.lo `test -f 'src/libout123/modules/sdl.c' || echo './'`src/libout123/modules/sdl.c
+mv -f src/libout123/modules/.deps/output_portaudio_la-portaudio.Tpo src/libout123/modules/.deps/output_portaudio_la-portaudio.Plo
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/compat/libcompat.la  src/compat/compat_str.lo src/compat/compat.lo  
+libtool: link: ar cr src/compat/.libs/libcompat.a src/compat/.libs/compat_str.o src/compat/.libs/compat.o 
+libtool: link: ranlib src/compat/.libs/libcompat.a
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I./src -DPKGLIBDIR=\"/usr/lib/mpg123\" -I./src/include -DOPT_MULTI -DOPT_X86_64 -DOPT_GENERIC -DOPT_GENERIC_DITHER -DREAL_IS_FLOAT -DOPT_AVX -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -MT src/libout123/modules/output_sdl_la-sdl.lo -MD -MP -MF src/libout123/modules/.deps/output_sdl_la-sdl.Tpo -c src/libout123/modules/sdl.c  -fPIC -DPIC -o src/libout123/modules/.libs/output_sdl_la-sdl.o
+mv -f src/libout123/modules/.deps/output_pulse_la-pulse.Tpo src/libout123/modules/.deps/output_pulse_la-pulse.Plo
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -no-undefined -version-info 2:3:2 -export-symbols-regex '^syn123_'  -o src/libsyn123/libsyn123.la -rpath /usr/lib src/libsyn123/libsyn123_la-pinknoise.lo src/libsyn123/libsyn123_la-geiger.lo src/libsyn123/libsyn123_la-libsyn123.lo src/libsyn123/libsyn123_la-volume.lo src/libsyn123/libsyn123_la-resample.lo src/libsyn123/libsyn123_la-filter.lo src/libsyn123/libsyn123_la-sampleconv.lo src/compat/libcompat_str.la -lm 
+libtool: link: ( cd "src/compat/.libs" && rm -f "libcompat.la" && ln -s "../libcompat.la" "libcompat.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/libout123/libmodule.la  src/libout123/module.lo   
+libtool: link: ar cr src/libout123/.libs/libmodule.a src/libout123/.libs/module.o 
+libtool: link: ranlib src/libout123/.libs/libmodule.a
+libtool: link: /usr/bin/nm -B  src/libsyn123/.libs/libsyn123_la-pinknoise.o src/libsyn123/.libs/libsyn123_la-geiger.o src/libsyn123/.libs/libsyn123_la-libsyn123.o src/libsyn123/.libs/libsyn123_la-volume.o src/libsyn123/.libs/libsyn123_la-resample.o src/libsyn123/.libs/libsyn123_la-filter.o src/libsyn123/.libs/libsyn123_la-sampleconv.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libsyn123/.libs/libsyn123.exp
+libtool: link: ( cd "src/libout123/.libs" && rm -f "libmodule.la" && ln -s "../libmodule.la" "libmodule.la" )
+libtool: link: /usr/bin/grep -E -e "^syn123_" "src/libsyn123/.libs/libsyn123.exp" > "src/libsyn123/.libs/libsyn123.expT"
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -no-undefined -version-info 50:4:50 -export-symbols-regex '^mpg123_'  -o src/libmpg123/libmpg123.la -rpath /usr/lib src/libmpg123/libmpg123_la-parse.lo src/libmpg123/libmpg123_la-frame.lo src/libmpg123/libmpg123_la-format.lo src/libmpg123/libmpg123_la-dct64.lo src/libmpg123/libmpg123_la-id3.lo src/libmpg123/libmpg123_la-optimize.lo src/libmpg123/libmpg123_la-readers.lo src/libmpg123/libmpg123_la-tabinit.lo src/libmpg123/libmpg123_la-libmpg123.lo src/libmpg123/libmpg123_la-index.lo src/libmpg123/libmpg123_la-layer1.lo src/libmpg123/libmpg123_la-layer2.lo src/libmpg123/libmpg123_la-layer3.lo src/libmpg123/libmpg123_la-equalizer.lo src/libmpg123/libmpg123_la-dither.lo src/libmpg123/libmpg123_la-synth_8bit.lo src/libmpg123/libmpg123_la-synth.lo src/libmpg123/libmpg123_la-synth_s32.lo src/libmpg123/libmpg123_la-synth_real.lo src/libmpg123/libmpg123_la-lfs_wrap.lo src/libmpg123/libmpg123_la-icy.lo src/libmpg123/libmpg123_la-icy2utf8.lo src/libmpg123/libmpg123_la-feature.lo src/libmpg123/libmpg123_la-ntom.lo src/libmpg123/libmpg123_la-stringbuf.lo  src/libmpg123/getcpuflags_x86_64.lo                    src/libmpg123/dct36_x86_64.lo src/libmpg123/synth_stereo_x86_64_float.lo src/libmpg123/synth_stereo_x86_64_s32.lo src/libmpg123/synth_stereo_x86_64_accurate.lo  src/libmpg123/dct64_x86_64_float.lo src/libmpg123/synth_x86_64_float.lo src/libmpg123/synth_x86_64_s32.lo src/libmpg123/synth_x86_64_accurate.lo  src/libmpg123/dct36_avx.lo src/libmpg123/dct64_avx_float.lo src/libmpg123/synth_stereo_avx_float.lo src/libmpg123/synth_stereo_avx_s32.lo src/libmpg123/synth_stereo_avx_accurate.lo                src/compat/libcompat.la -lm  
+libtool: link: mv -f "src/libsyn123/.libs/libsyn123.expT" "src/libsyn123/.libs/libsyn123.exp"
+libtool: link: echo "{ global:" > src/libsyn123/.libs/libsyn123.ver
+libtool: link:  cat src/libsyn123/.libs/libsyn123.exp | sed -e "s/\(.*\)/\1;/" >> src/libsyn123/.libs/libsyn123.ver
+libtool: link:  echo "local: *; };" >> src/libsyn123/.libs/libsyn123.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libsyn123/.libs/libsyn123_la-pinknoise.o src/libsyn123/.libs/libsyn123_la-geiger.o src/libsyn123/.libs/libsyn123_la-libsyn123.o src/libsyn123/.libs/libsyn123_la-volume.o src/libsyn123/.libs/libsyn123_la-resample.o src/libsyn123/.libs/libsyn123_la-filter.o src/libsyn123/.libs/libsyn123_la-sampleconv.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm  -O2 -g -O2   -Wl,-soname -Wl,libsyn123.so.0 -Wl,-version-script -Wl,src/libsyn123/.libs/libsyn123.ver -o src/libsyn123/.libs/libsyn123.so.0.2.3
+libtool: link: (cd "src/libsyn123/.libs" && rm -f "libsyn123.so.0" && ln -s "libsyn123.so.0.2.3" "libsyn123.so.0")
+libtool: link: (cd "src/libsyn123/.libs" && rm -f "libsyn123.so" && ln -s "libsyn123.so.0.2.3" "libsyn123.so")
+libtool: link: ( cd "src/libsyn123/.libs" && rm -f "libsyn123.la" && ln -s "../libsyn123.la" "libsyn123.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -module -no-undefined -avoid-version -export-dynamic  -export-symbols-regex '^mpg123_'   -o src/libout123/modules/output_dummy.la -rpath /usr/lib/mpg123 src/libout123/modules/output_dummy_la-dummy.lo -lm src/compat/libcompat_str.la  
+libtool: link: /usr/bin/nm -B  src/libmpg123/.libs/libmpg123_la-parse.o src/libmpg123/.libs/libmpg123_la-frame.o src/libmpg123/.libs/libmpg123_la-format.o src/libmpg123/.libs/libmpg123_la-dct64.o src/libmpg123/.libs/libmpg123_la-id3.o src/libmpg123/.libs/libmpg123_la-optimize.o src/libmpg123/.libs/libmpg123_la-readers.o src/libmpg123/.libs/libmpg123_la-tabinit.o src/libmpg123/.libs/libmpg123_la-libmpg123.o src/libmpg123/.libs/libmpg123_la-index.o src/libmpg123/.libs/libmpg123_la-layer1.o src/libmpg123/.libs/libmpg123_la-layer2.o src/libmpg123/.libs/libmpg123_la-layer3.o src/libmpg123/.libs/libmpg123_la-equalizer.o src/libmpg123/.libs/libmpg123_la-dither.o src/libmpg123/.libs/libmpg123_la-synth_8bit.o src/libmpg123/.libs/libmpg123_la-synth.o src/libmpg123/.libs/libmpg123_la-synth_s32.o src/libmpg123/.libs/libmpg123_la-synth_real.o src/libmpg123/.libs/libmpg123_la-lfs_wrap.o src/libmpg123/.libs/libmpg123_la-icy.o src/libmpg123/.libs/libmpg123_la-icy2utf8.o src/libmpg123/.libs/libmpg123_la-feature.o src/libmpg123/.libs/libmpg123_la-ntom.o src/libmpg123/.libs/libmpg123_la-stringbuf.o src/libmpg123/.libs/getcpuflags_x86_64.o src/libmpg123/.libs/dct36_x86_64.o src/libmpg123/.libs/synth_stereo_x86_64_float.o src/libmpg123/.libs/synth_stereo_x86_64_s32.o src/libmpg123/.libs/synth_stereo_x86_64_accurate.o src/libmpg123/.libs/dct64_x86_64_float.o src/libmpg123/.libs/synth_x86_64_float.o src/libmpg123/.libs/synth_x86_64_s32.o src/libmpg123/.libs/synth_x86_64_accurate.o src/libmpg123/.libs/dct36_avx.o src/libmpg123/.libs/dct64_avx_float.o src/libmpg123/.libs/synth_stereo_avx_float.o src/libmpg123/.libs/synth_stereo_avx_s32.o src/libmpg123/.libs/synth_stereo_avx_accurate.o   src/compat/.libs/libcompat.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libmpg123/.libs/libmpg123.exp
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libmpg123/.libs/libmpg123.exp" > "src/libmpg123/.libs/libmpg123.expT"
+libtool: link: mv -f "src/libmpg123/.libs/libmpg123.expT" "src/libmpg123/.libs/libmpg123.exp"
+libtool: link: echo "{ global:" > src/libmpg123/.libs/libmpg123.ver
+libtool: link:  cat src/libmpg123/.libs/libmpg123.exp | sed -e "s/\(.*\)/\1;/" >> src/libmpg123/.libs/libmpg123.ver
+libtool: link:  echo "local: *; };" >> src/libmpg123/.libs/libmpg123.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libmpg123/.libs/libmpg123_la-parse.o src/libmpg123/.libs/libmpg123_la-frame.o src/libmpg123/.libs/libmpg123_la-format.o src/libmpg123/.libs/libmpg123_la-dct64.o src/libmpg123/.libs/libmpg123_la-id3.o src/libmpg123/.libs/libmpg123_la-optimize.o src/libmpg123/.libs/libmpg123_la-readers.o src/libmpg123/.libs/libmpg123_la-tabinit.o src/libmpg123/.libs/libmpg123_la-libmpg123.o src/libmpg123/.libs/libmpg123_la-index.o src/libmpg123/.libs/libmpg123_la-layer1.o src/libmpg123/.libs/libmpg123_la-layer2.o src/libmpg123/.libs/libmpg123_la-layer3.o src/libmpg123/.libs/libmpg123_la-equalizer.o src/libmpg123/.libs/libmpg123_la-dither.o src/libmpg123/.libs/libmpg123_la-synth_8bit.o src/libmpg123/.libs/libmpg123_la-synth.o src/libmpg123/.libs/libmpg123_la-synth_s32.o src/libmpg123/.libs/libmpg123_la-synth_real.o src/libmpg123/.libs/libmpg123_la-lfs_wrap.o src/libmpg123/.libs/libmpg123_la-icy.o src/libmpg123/.libs/libmpg123_la-icy2utf8.o src/libmpg123/.libs/libmpg123_la-feature.o src/libmpg123/.libs/libmpg123_la-ntom.o src/libmpg123/.libs/libmpg123_la-stringbuf.o src/libmpg123/.libs/getcpuflags_x86_64.o src/libmpg123/.libs/dct36_x86_64.o src/libmpg123/.libs/synth_stereo_x86_64_float.o src/libmpg123/.libs/synth_stereo_x86_64_s32.o src/libmpg123/.libs/synth_stereo_x86_64_accurate.o src/libmpg123/.libs/dct64_x86_64_float.o src/libmpg123/.libs/synth_x86_64_float.o src/libmpg123/.libs/synth_x86_64_s32.o src/libmpg123/.libs/synth_x86_64_accurate.o src/libmpg123/.libs/dct36_avx.o src/libmpg123/.libs/dct64_avx_float.o src/libmpg123/.libs/synth_stereo_avx_float.o src/libmpg123/.libs/synth_stereo_avx_s32.o src/libmpg123/.libs/synth_stereo_avx_accurate.o  -Wl,--whole-archive src/compat/.libs/libcompat.a -Wl,--no-whole-archive  -lm  -O2 -g -O2   -Wl,-soname -Wl,libmpg123.so.0 -Wl,-version-script -Wl,src/libmpg123/.libs/libmpg123.ver -o src/libmpg123/.libs/libmpg123.so.0.50.4
+libtool: link: /usr/bin/nm -B  src/libout123/modules/.libs/output_dummy_la-dummy.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/modules/.libs/output_dummy.exp
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libout123/modules/.libs/output_dummy.exp" > "src/libout123/modules/.libs/output_dummy.expT"
+libtool: link: mv -f "src/libout123/modules/.libs/output_dummy.expT" "src/libout123/modules/.libs/output_dummy.exp"
+libtool: link: (cd "src/libmpg123/.libs" && rm -f "libmpg123.so.0" && ln -s "libmpg123.so.0.50.4" "libmpg123.so.0")
+libtool: link: echo "{ global:" > src/libout123/modules/.libs/output_dummy.ver
+libtool: link: (cd "src/libmpg123/.libs" && rm -f "libmpg123.so" && ln -s "libmpg123.so.0.50.4" "libmpg123.so")
+libtool: link:  cat src/libout123/modules/.libs/output_dummy.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/modules/.libs/output_dummy.ver
+libtool: link:  echo "local: *; };" >> src/libout123/modules/.libs/output_dummy.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/modules/.libs/output_dummy_la-dummy.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm  -O2 -g -O2   -Wl,-soname -Wl,output_dummy.so -Wl,-version-script -Wl,src/libout123/modules/.libs/output_dummy.ver -o src/libout123/modules/.libs/output_dummy.so
+libtool: link: ( cd "src/libmpg123/.libs" && rm -f "libmpg123.la" && ln -s "../libmpg123.la" "libmpg123.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -module -no-undefined -avoid-version -export-dynamic  -export-symbols-regex '^mpg123_'   -o src/libout123/modules/output_alsa.la -rpath /usr/lib/mpg123 src/libout123/modules/output_alsa_la-alsa.lo -lm src/compat/libcompat_str.la -lasound 
+libtool: link: ( cd "src/libout123/modules/.libs" && rm -f "output_dummy.la" && ln -s "../output_dummy.la" "output_dummy.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -module -no-undefined -avoid-version -export-dynamic  -export-symbols-regex '^mpg123_'   -o src/libout123/modules/output_jack.la -rpath /usr/lib/mpg123 src/libout123/modules/output_jack_la-jack.lo -lm src/compat/libcompat_str.la -ljack -lpthread 
+libtool: link: /usr/bin/nm -B  src/libout123/modules/.libs/output_alsa_la-alsa.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/modules/.libs/output_alsa.exp
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libout123/modules/.libs/output_alsa.exp" > "src/libout123/modules/.libs/output_alsa.expT"
+libtool: link: mv -f "src/libout123/modules/.libs/output_alsa.expT" "src/libout123/modules/.libs/output_alsa.exp"
+libtool: link: echo "{ global:" > src/libout123/modules/.libs/output_alsa.ver
+libtool: link:  cat src/libout123/modules/.libs/output_alsa.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/modules/.libs/output_alsa.ver
+libtool: link:  echo "local: *; };" >> src/libout123/modules/.libs/output_alsa.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/modules/.libs/output_alsa_la-alsa.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm -lasound  -O2 -g -O2   -Wl,-soname -Wl,output_alsa.so -Wl,-version-script -Wl,src/libout123/modules/.libs/output_alsa.ver -o src/libout123/modules/.libs/output_alsa.so
+libtool: link: /usr/bin/nm -B  src/libout123/modules/.libs/output_jack_la-jack.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/modules/.libs/output_jack.exp
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libout123/modules/.libs/output_jack.exp" > "src/libout123/modules/.libs/output_jack.expT"
+libtool: link: mv -f "src/libout123/modules/.libs/output_jack.expT" "src/libout123/modules/.libs/output_jack.exp"
+libtool: link: echo "{ global:" > src/libout123/modules/.libs/output_jack.ver
+libtool: link:  cat src/libout123/modules/.libs/output_jack.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/modules/.libs/output_jack.ver
+libtool: link:  echo "local: *; };" >> src/libout123/modules/.libs/output_jack.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/modules/.libs/output_jack_la-jack.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm -ljack -lpthread  -O2 -g -O2   -Wl,-soname -Wl,output_jack.so -Wl,-version-script -Wl,src/libout123/modules/.libs/output_jack.ver -o src/libout123/modules/.libs/output_jack.so
+libtool: link: ( cd "src/libout123/modules/.libs" && rm -f "output_alsa.la" && ln -s "../output_alsa.la" "output_alsa.la" )
+libtool: link: ( cd "src/libout123/modules/.libs" && rm -f "output_jack.la" && ln -s "../output_jack.la" "output_jack.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -module -no-undefined -avoid-version -export-dynamic  -export-symbols-regex '^mpg123_'   -o src/libout123/modules/output_oss.la -rpath /usr/lib/mpg123 src/libout123/modules/output_oss_la-oss.lo -lm src/compat/libcompat_str.la  
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -module -no-undefined -avoid-version -export-dynamic  -export-symbols-regex '^mpg123_'   -o src/libout123/modules/output_portaudio.la -rpath /usr/lib/mpg123 src/libout123/modules/output_portaudio_la-portaudio.lo -lm src/compat/libcompat_str.la -lportaudio 
+libtool: link: /usr/bin/nm -B  src/libout123/modules/.libs/output_oss_la-oss.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/modules/.libs/output_oss.exp
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libout123/modules/.libs/output_oss.exp" > "src/libout123/modules/.libs/output_oss.expT"
+libtool: link: mv -f "src/libout123/modules/.libs/output_oss.expT" "src/libout123/modules/.libs/output_oss.exp"
+libtool: link: /usr/bin/nm -B  src/libout123/modules/.libs/output_portaudio_la-portaudio.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/modules/.libs/output_portaudio.exp
+libtool: link: echo "{ global:" > src/libout123/modules/.libs/output_oss.ver
+libtool: link:  cat src/libout123/modules/.libs/output_oss.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/modules/.libs/output_oss.ver
+libtool: link:  echo "local: *; };" >> src/libout123/modules/.libs/output_oss.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/modules/.libs/output_oss_la-oss.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm  -O2 -g -O2   -Wl,-soname -Wl,output_oss.so -Wl,-version-script -Wl,src/libout123/modules/.libs/output_oss.ver -o src/libout123/modules/.libs/output_oss.so
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libout123/modules/.libs/output_portaudio.exp" > "src/libout123/modules/.libs/output_portaudio.expT"
+libtool: link: mv -f "src/libout123/modules/.libs/output_portaudio.expT" "src/libout123/modules/.libs/output_portaudio.exp"
+libtool: link: echo "{ global:" > src/libout123/modules/.libs/output_portaudio.ver
+libtool: link:  cat src/libout123/modules/.libs/output_portaudio.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/modules/.libs/output_portaudio.ver
+libtool: link:  echo "local: *; };" >> src/libout123/modules/.libs/output_portaudio.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/modules/.libs/output_portaudio_la-portaudio.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm -lportaudio  -O2 -g -O2   -Wl,-soname -Wl,output_portaudio.so -Wl,-version-script -Wl,src/libout123/modules/.libs/output_portaudio.ver -o src/libout123/modules/.libs/output_portaudio.so
+libtool: link: ( cd "src/libout123/modules/.libs" && rm -f "output_oss.la" && ln -s "../output_oss.la" "output_oss.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared -D_REENTRANT -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -module -no-undefined -avoid-version -export-dynamic  -export-symbols-regex '^mpg123_'   -o src/libout123/modules/output_pulse.la -rpath /usr/lib/mpg123 src/libout123/modules/output_pulse_la-pulse.lo -lm src/compat/libcompat_str.la -lpulse-simple -lpulse -pthread 
+libtool: link: ( cd "src/libout123/modules/.libs" && rm -f "output_portaudio.la" && ln -s "../output_portaudio.la" "output_portaudio.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -no-undefined -version-info 5:2:5 -export-symbols-regex '^out123_'  -o src/libout123/libout123.la -rpath /usr/lib src/libout123/libout123_la-libout123.lo src/libout123/libout123_la-stringlists.lo src/libout123/libout123_la-wav.lo src/libout123/libout123_la-hextxt.lo src/libout123/libout123_la-buffer.lo src/libout123/libout123_la-xfermem.lo src/libout123/libmodule.la src/compat/libcompat.la  -lm src/compat/libcompat_dl.la  
+libtool: link: /usr/bin/nm -B  src/libout123/modules/.libs/output_pulse_la-pulse.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/modules/.libs/output_pulse.exp
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libout123/modules/.libs/output_pulse.exp" > "src/libout123/modules/.libs/output_pulse.expT"
+mv -f src/libout123/modules/.deps/output_sdl_la-sdl.Tpo src/libout123/modules/.deps/output_sdl_la-sdl.Plo
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/mpg123-id3dump src/mpg123-id3dump.o src/getlopt.o  src/compat/libcompat.la src/libmpg123/libmpg123.la -lm  
+libtool: link: mv -f "src/libout123/modules/.libs/output_pulse.expT" "src/libout123/modules/.libs/output_pulse.exp"
+libtool: link: echo "{ global:" > src/libout123/modules/.libs/output_pulse.ver
+libtool: link:  cat src/libout123/modules/.libs/output_pulse.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/modules/.libs/output_pulse.ver
+libtool: link:  echo "local: *; };" >> src/libout123/modules/.libs/output_pulse.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/modules/.libs/output_pulse_la-pulse.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm -lpulse-simple -lpulse  -O2 -g -O2 -pthread   -pthread -Wl,-soname -Wl,output_pulse.so -Wl,-version-script -Wl,src/libout123/modules/.libs/output_pulse.ver -o src/libout123/modules/.libs/output_pulse.so
+libtool: link: /usr/bin/nm -B  src/libout123/.libs/libout123_la-libout123.o src/libout123/.libs/libout123_la-stringlists.o src/libout123/.libs/libout123_la-wav.o src/libout123/.libs/libout123_la-hextxt.o src/libout123/.libs/libout123_la-buffer.o src/libout123/.libs/libout123_la-xfermem.o   src/libout123/.libs/libmodule.a src/compat/.libs/libcompat.a src/compat/.libs/libcompat_dl.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/.libs/libout123.exp
+libtool: link: /usr/bin/grep -E -e "^out123_" "src/libout123/.libs/libout123.exp" > "src/libout123/.libs/libout123.expT"
+libtool: link: mv -f "src/libout123/.libs/libout123.expT" "src/libout123/.libs/libout123.exp"
+libtool: link: echo "{ global:" > src/libout123/.libs/libout123.ver
+libtool: link:  cat src/libout123/.libs/libout123.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/.libs/libout123.ver
+libtool: link:  echo "local: *; };" >> src/libout123/.libs/libout123.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/.libs/libout123_la-libout123.o src/libout123/.libs/libout123_la-stringlists.o src/libout123/.libs/libout123_la-wav.o src/libout123/.libs/libout123_la-hextxt.o src/libout123/.libs/libout123_la-buffer.o src/libout123/.libs/libout123_la-xfermem.o  -Wl,--whole-archive src/libout123/.libs/libmodule.a src/compat/.libs/libcompat.a src/compat/.libs/libcompat_dl.a -Wl,--no-whole-archive  -lm  -O2 -g -O2   -Wl,-soname -Wl,libout123.so.0 -Wl,-version-script -Wl,src/libout123/.libs/libout123.ver -o src/libout123/.libs/libout123.so.0.5.2
+libtool: link: gcc -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -o src/.libs/mpg123-id3dump src/mpg123-id3dump.o src/getlopt.o  src/compat/.libs/libcompat.a src/libmpg123/.libs/libmpg123.so -lm
+libtool: link: ( cd "src/libout123/modules/.libs" && rm -f "output_pulse.la" && ln -s "../output_pulse.la" "output_pulse.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/mpg123-strip src/mpg123-strip.o src/getlopt.o src/compat/libcompat.la src/libmpg123/libmpg123.la -lm  
+libtool: link: (cd "src/libout123/.libs" && rm -f "libout123.so.0" && ln -s "libout123.so.0.5.2" "libout123.so.0")
+/bin/sh ./libtool  --tag=CC   --mode=link gcc -shared -I/usr/include/SDL2 -D_GNU_SOURCE=1 -D_REENTRANT -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2 -module -no-undefined -avoid-version -export-dynamic  -export-symbols-regex '^mpg123_'   -o src/libout123/modules/output_sdl.la -rpath /usr/lib/mpg123 src/libout123/modules/output_sdl_la-sdl.lo -lm src/compat/libcompat_str.la -lSDL2 
+libtool: link: (cd "src/libout123/.libs" && rm -f "libout123.so" && ln -s "libout123.so.0.5.2" "libout123.so")
+libtool: link: ( cd "src/libout123/.libs" && rm -f "libout123.la" && ln -s "../libout123.la" "libout123.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/out123 src/sysutil.o src/getlopt.o src/local.o src/filters.o src/out123.o  src/compat/libcompat.la src/libsyn123/libsyn123.la src/libout123/libout123.la -lm  
+libtool: link: gcc -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -o src/.libs/mpg123-strip src/mpg123-strip.o src/getlopt.o  src/compat/.libs/libcompat.a src/libmpg123/.libs/libmpg123.so -lm
+libtool: link: /usr/bin/nm -B  src/libout123/modules/.libs/output_sdl_la-sdl.o   src/compat/.libs/libcompat_str.a | sed -n -e 's/^.*[	 ]\([ABCDGIRSTW][ABCDGIRSTW]*\)[	 ][	 ]*\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2 \2/p' | sed '/ __gnu_lto/d' | /usr/bin/sed 's/.* //' | sort | uniq > src/libout123/modules/.libs/output_sdl.exp
+libtool: link: /usr/bin/grep -E -e "^mpg123_" "src/libout123/modules/.libs/output_sdl.exp" > "src/libout123/modules/.libs/output_sdl.expT"
+libtool: link: mv -f "src/libout123/modules/.libs/output_sdl.expT" "src/libout123/modules/.libs/output_sdl.exp"
+libtool: link: echo "{ global:" > src/libout123/modules/.libs/output_sdl.ver
+libtool: link:  cat src/libout123/modules/.libs/output_sdl.exp | sed -e "s/\(.*\)/\1;/" >> src/libout123/modules/.libs/output_sdl.ver
+/bin/sh ./libtool  --tag=CC   --mode=link gcc  -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math  -g -O2   -o src/mpg123 src/audio.o src/common.o src/sysutil.o src/control_generic.o src/equalizer.o src/getlopt.o src/httpget.o src/resolver.o src/genre.o src/mpg123.o src/metaprint.o src/local.o src/playlist.o src/streamdump.o src/term.o src/term_posix.o    src/net123_exec.o     src/compat/libcompat.la src/libmpg123/libmpg123.la src/libout123/libout123.la src/libsyn123/libsyn123.la -lm     
+libtool: link:  echo "local: *; };" >> src/libout123/modules/.libs/output_sdl.ver
+libtool: link:  gcc -shared  -fPIC -DPIC  src/libout123/modules/.libs/output_sdl_la-sdl.o  -Wl,--whole-archive src/compat/.libs/libcompat_str.a -Wl,--no-whole-archive  -lm -lSDL2  -O2 -g -O2   -Wl,-soname -Wl,output_sdl.so -Wl,-version-script -Wl,src/libout123/modules/.libs/output_sdl.ver -o src/libout123/modules/.libs/output_sdl.so
+libtool: link: gcc -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -o src/.libs/out123 src/sysutil.o src/getlopt.o src/local.o src/filters.o src/out123.o  src/compat/.libs/libcompat.a src/libsyn123/.libs/libsyn123.so src/libout123/.libs/libout123.so -lm
+libtool: link: ( cd "src/libout123/modules/.libs" && rm -f "output_sdl.la" && ln -s "../output_sdl.la" "output_sdl.la" )
+libtool: link: gcc -O2 -fomit-frame-pointer -funroll-all-loops -finline-functions -ffast-math -g -O2 -o src/.libs/mpg123 src/audio.o src/common.o src/sysutil.o src/control_generic.o src/equalizer.o src/getlopt.o src/httpget.o src/resolver.o src/genre.o src/mpg123.o src/metaprint.o src/local.o src/playlist.o src/streamdump.o src/term.o src/term_posix.o src/net123_exec.o  src/compat/.libs/libcompat.a src/libmpg123/.libs/libmpg123.so src/libout123/.libs/libout123.so src/libsyn123/.libs/libsyn123.so -lm
+make[1]: Entering directory '/home/fusion809/lfs_packaging/mpg123/mpg123-1.34.0'
+ /usr/bin/mkdir -p '/usr/lib'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   src/libout123/libout123.la src/libmpg123/libmpg123.la src/libsyn123/libsyn123.la '/usr/lib'
+libtool: install: /usr/bin/install -c src/libout123/.libs/libout123.so.0.5.2 /usr/lib/libout123.so.0.5.2
+libtool: install: (cd /usr/lib && { ln -s -f libout123.so.0.5.2 libout123.so.0 || { rm -f libout123.so.0 && ln -s libout123.so.0.5.2 libout123.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libout123.so.0.5.2 libout123.so || { rm -f libout123.so && ln -s libout123.so.0.5.2 libout123.so; }; })
+libtool: install: /usr/bin/install -c src/libout123/.libs/libout123.lai /usr/lib/libout123.la
+libtool: install: /usr/bin/install -c src/libmpg123/.libs/libmpg123.so.0.50.4 /usr/lib/libmpg123.so.0.50.4
+libtool: install: (cd /usr/lib && { ln -s -f libmpg123.so.0.50.4 libmpg123.so.0 || { rm -f libmpg123.so.0 && ln -s libmpg123.so.0.50.4 libmpg123.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libmpg123.so.0.50.4 libmpg123.so || { rm -f libmpg123.so && ln -s libmpg123.so.0.50.4 libmpg123.so; }; })
+libtool: install: /usr/bin/install -c src/libmpg123/.libs/libmpg123.lai /usr/lib/libmpg123.la
+libtool: install: /usr/bin/install -c src/libsyn123/.libs/libsyn123.so.0.2.3 /usr/lib/libsyn123.so.0.2.3
+libtool: install: (cd /usr/lib && { ln -s -f libsyn123.so.0.2.3 libsyn123.so.0 || { rm -f libsyn123.so.0 && ln -s libsyn123.so.0.2.3 libsyn123.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libsyn123.so.0.2.3 libsyn123.so || { rm -f libsyn123.so && ln -s libsyn123.so.0.2.3 libsyn123.so; }; })
+libtool: install: /usr/bin/install -c src/libsyn123/.libs/libsyn123.lai /usr/lib/libsyn123.la
+libtool: finish: PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+ /usr/bin/mkdir -p '/usr/bin'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c src/out123 src/mpg123 src/mpg123-id3dump src/mpg123-strip '/usr/bin'
+libtool: install: /usr/bin/install -c src/.libs/out123 /usr/bin/out123
+libtool: install: /usr/bin/install -c src/.libs/mpg123 /usr/bin/mpg123
+libtool: install: /usr/bin/install -c src/.libs/mpg123-id3dump /usr/bin/mpg123-id3dump
+libtool: install: /usr/bin/install -c src/.libs/mpg123-strip /usr/bin/mpg123-strip
+ /usr/bin/mkdir -p '/usr/lib/mpg123'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   src/libout123/modules/output_dummy.la src/libout123/modules/output_alsa.la src/libout123/modules/output_jack.la src/libout123/modules/output_oss.la src/libout123/modules/output_portaudio.la src/libout123/modules/output_pulse.la src/libout123/modules/output_sdl.la '/usr/lib/mpg123'
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_dummy.so /usr/lib/mpg123/output_dummy.so
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_dummy.lai /usr/lib/mpg123/output_dummy.la
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_alsa.so /usr/lib/mpg123/output_alsa.so
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_alsa.lai /usr/lib/mpg123/output_alsa.la
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_jack.so /usr/lib/mpg123/output_jack.so
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_jack.lai /usr/lib/mpg123/output_jack.la
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_oss.so /usr/lib/mpg123/output_oss.so
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_oss.lai /usr/lib/mpg123/output_oss.la
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_portaudio.so /usr/lib/mpg123/output_portaudio.so
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_portaudio.lai /usr/lib/mpg123/output_portaudio.la
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_pulse.so /usr/lib/mpg123/output_pulse.so
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_pulse.lai /usr/lib/mpg123/output_pulse.la
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_sdl.so /usr/lib/mpg123/output_sdl.so
+libtool: install: /usr/bin/install -c src/libout123/modules/.libs/output_sdl.lai /usr/lib/mpg123/output_sdl.la
+libtool: finish: PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/lib/mpg123
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib/mpg123
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make  install-exec-hook
+make[2]: Entering directory '/home/fusion809/lfs_packaging/mpg123/mpg123-1.34.0'
+cd /usr/lib/mpg123 && rm -f  output_pulse.la output_alsa.la output_oss.la output_jack.la output_portaudio.la output_sdl.la output_dummy.la
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/mpg123/mpg123-1.34.0'
+ /usr/bin/mkdir -p '/usr/include'
+ /usr/bin/install -c -m 644 src/include/out123.h src/include/mpg123.h src/include/syn123.h src/include/fmt123.h '/usr/include'
+ /usr/bin/mkdir -p '/usr/share/man/man1'
+ /usr/bin/install -c -m 644 man1/mpg123.1 man1/out123.1 '/usr/share/man/man1'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libmpg123.pc libout123.pc libsyn123.pc '/usr/lib/pkgconfig'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/mpg123/mpg123-1.34.0'
+1.34.0
+Updated registry for mpg123 to version 1.34.0
+[VERSION] mpg123: 1.34.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package mpg123 in /var/lib/custom-packages/
