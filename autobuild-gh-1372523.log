@@ -1,0 +1,96 @@
+[10:20:29] Found custom package for gh, bypassing BLFS aliases.
+[10:20:29] Custom package detected at /home/fusion809/lfs_packaging/gh (package: gh)
+[10:20:29] Checking conflicting package(s) for 'gh': gh-bin 
+[10:20:29] Extracting dependencies for custom package 'gh'...
+[10:20:29] Required deps: glibc 
+[10:20:29] Dependency 'glibc' already installed.
+[VERSION] gh: 2.106.1
+[10:20:30] Installing gh version: 2.106.1
+[10:20:30] Starting remote custom build for gh...
+--2026-12-04 10:20:50--  https://github.com/cli/cli/archive/v2.106.1.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/cli/cli/tar.gz/refs/tags/v2.106.1 [following]
+--2026-12-04 10:20:51--  https://codeload.github.com/cli/cli/tar.gz/refs/tags/v2.106.1
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘cli-2.106.1.tar.gz’
+
+cli-2.106.1.tar.gz      [<=>                 ]       0  --.-KB/s               cli-2.106.1.tar.gz      [ <=>                ] 992.00K  4.83MB/s               cli-2.106.1.tar.gz      [  <=>               ]   3.17M  7.92MB/s               cli-2.106.1.tar.gz      [   <=>              ]   5.27M  8.77MB/s               cli-2.106.1.tar.gz      [    <=>             ]   7.36M  9.20MB/s               cli-2.106.1.tar.gz      [     <=>            ]   9.48M  9.47MB/s               cli-2.106.1.tar.gz      [      <=>           ]  11.65M  9.70MB/s               cli-2.106.1.tar.gz      [       <=>          ]  13.84M  9.88MB/s               cli-2.106.1.tar.gz      [        <=>         ]  15.12M  9.81MB/s    in 1.5s    
+
+2026-12-04 10:20:53 (9.81 MB/s) - ‘cli-2.106.1.tar.gz’ saved [15857731]
+
+GOOS= GOARCH= GOARM= GOFLAGS= CGO_ENABLED= go build -o script/build script/build.go
+go build -trimpath -ldflags "-X github.com/cli/cli/v2/internal/build.Date=2026-12-04 -X github.com/cli/cli/v2/internal/build.Version=50b9a473 " -o bin/gh ./cmd/gh
+go: downloading github.com/cli/go-gh/v2 v2.17.1
+go: downloading charm.land/bubbletea/v2 v2.2.0
+go: downloading github.com/itchyny/gojq v0.12.20
+go: downloading github.com/charmbracelet/x/ansi v0.12.0
+go: downloading github.com/sigstore/sigstore-go v1.4.1
+go: downloading github.com/sigstore/protobuf-specs v0.5.3-0.20261112181914-a84bc5ff572a
+go: downloading github.com/theupdateframework/go-tuf/v2 v2.6.0
+go: downloading golang.org/x/mod v0.43.0
+go: downloading github.com/sigstore/rekor-tiles/v2 v2.4.2
+go: downloading github.com/sigstore/sigstore v1.11.4
+go: downloading github.com/itchyny/timefmt-go v0.1.9
+go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261026165753-2ffab32bce7e
+go: downloading github.com/go-openapi/runtime v0.33.4
+go: downloading github.com/sigstore/rekor v1.6.1
+go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0
+go: downloading filippo.io/edwards25519 v1.2.0
+go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b
+go: downloading github.com/go-openapi/validate v1.0.1
+go: downloading github.com/go-openapi/runtime/server-middleware v0.33.4
+go: downloading github.com/go-openapi/analysis v1.0.1
+go: downloading github.com/go-openapi/jsonpointer v1.0.2
+go: downloading github.com/go-openapi/jsonreference v1.0.3
+build.go: `bin/gh` is up to date.
+go run ./cmd/gen-docs --man-page --doc-path ./share/man/man1/
+go: downloading github.com/cli/go-gh/v2 v2.17.1
+go: downloading charm.land/bubbletea/v2 v2.2.0
+go: downloading github.com/itchyny/gojq v0.12.20
+go: downloading github.com/charmbracelet/x/ansi v0.12.0
+go: downloading github.com/sigstore/sigstore-go v1.4.1
+go: downloading github.com/itchyny/timefmt-go v0.1.9
+go: downloading github.com/sigstore/protobuf-specs v0.5.3-0.20261112181914-a84bc5ff572a
+go: downloading github.com/theupdateframework/go-tuf/v2 v2.6.0
+go: downloading github.com/sigstore/sigstore v1.11.4
+go: downloading golang.org/x/mod v0.43.0
+go: downloading github.com/sigstore/rekor-tiles/v2 v2.4.2
+go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261026165753-2ffab32bce7e
+go: downloading github.com/go-openapi/runtime v0.33.4
+go: downloading github.com/sigstore/rekor v1.6.1
+go: downloading filippo.io/edwards25519 v1.2.0
+go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b
+go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0
+go: downloading github.com/go-openapi/validate v1.0.1
+go: downloading github.com/go-openapi/runtime/server-middleware v0.33.4
+go: downloading github.com/go-openapi/analysis v1.0.1
+go: downloading github.com/go-openapi/jsonpointer v1.0.2
+go: downloading github.com/go-openapi/jsonreference v1.0.3
+mkdir -p ./share/bash-completion/completions ./share/fish/vendor_completions.d ./share/zsh/site-functions ./share/zsh/vendor-completions
+bin/gh completion -s bash > ./share/bash-completion/completions/gh
+bin/gh completion -s fish > ./share/fish/vendor_completions.d/gh.fish
+bin/gh completion -s zsh > ./share/zsh/site-functions/_gh
+# On Debian/Ubuntu the default zsh fpath does not include /usr/share/zsh/site-functions
+# but does include /usr/share/zsh/vendor-completions, so we ship both paths in our
+# .deb and .rpm packages. See https://github.com/cli/cli/issues/13166
+cp ./share/zsh/site-functions/_gh ./share/zsh/vendor-completions/_gh
+install -d /usr/bin
+install -m755 bin/gh /usr/bin/
+install -d /usr/share/man/man1
+install -m644 ./share/man/man1/* /usr/share/man/man1/
+install -d /usr/share/bash-completion/completions
+install -m644 ./share/bash-completion/completions/gh /usr/share/bash-completion/completions/gh
+install -d /usr/share/fish/vendor_completions.d
+install -m644 ./share/fish/vendor_completions.d/gh.fish /usr/share/fish/vendor_completions.d/gh.fish
+install -d /usr/share/zsh/site-functions
+install -m644 ./share/zsh/site-functions/_gh /usr/share/zsh/site-functions/_gh
+2.106.1
+Updated registry for gh to version 2.106.1
+[VERSION] gh: 2.106.1
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package gh in /var/lib/custom-packages/
