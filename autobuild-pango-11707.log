@@ -1,0 +1,470 @@
+[00:53:17] Found custom package for pango, bypassing BLFS aliases.
+[00:53:17] Custom package detected at /home/fusion809/lfs_packaging/pango (package: pango)
+[00:53:17] Extracting dependencies for custom package 'pango'...
+[00:53:17] Required deps: brotli bzip2 cairo expat fontconfig freetype fribidi glib2 glibc graphite2 harfbuzz libffi libpng libx11 libxau libxcb libxdmcp libxext libxft libxrender pcre2 pixman systemd util-linux zlib 
+[00:53:17] Dependency 'brotli' already installed.
+[00:53:17] Dependency 'bzip2' already installed.
+[00:53:17] Dependency 'cairo' already installed.
+[00:53:17] Dependency 'expat' already installed.
+[00:53:17] Dependency 'fontconfig' already installed.
+[00:53:17] Dependency 'freetype' already installed.
+[00:53:17] Dependency 'fribidi' already installed.
+[00:53:17] Dependency 'glib2' already installed.
+[00:53:17] Dependency 'glibc' already installed.
+[00:53:17] Dependency 'graphite2' already installed.
+[00:53:17] Dependency 'harfbuzz' already installed.
+[00:53:17] Dependency 'libffi' already installed.
+[00:53:17] Dependency 'libpng' already installed.
+[00:53:17] Dependency 'libx11' already installed.
+[00:53:17] Dependency 'libxau' already installed.
+[00:53:17] Dependency 'libxcb' already installed.
+[00:53:17] Dependency 'libxdmcp' already installed.
+[00:53:17] Dependency 'libxext' already installed.
+[00:53:17] Dependency 'libxft' already installed.
+[00:53:17] Dependency 'libxrender' already installed.
+[00:53:17] Dependency 'pcre2' already installed.
+[00:53:17] Dependency 'pixman' already installed.
+[00:53:17] Dependency 'systemd' already installed.
+[00:53:17] Dependency 'util-linux' already installed.
+[00:53:17] Dependency 'zlib' already installed.
+[VERSION] pango: 1.59.0
+[00:53:19] Installing pango version: 1.59.0
+[00:53:19] Starting remote custom build for pango...
+--2026-12-06 00:53:50--  https://gitlab.gnome.org/GNOME/pango/-/archive/1.59.0/pango-1.59.0.tar.bz2
+Resolving gitlab.gnome.org (gitlab.gnome.org)... 151.101.1.91, 151.101.65.91, 151.101.129.91, ...
+Connecting to gitlab.gnome.org (gitlab.gnome.org)|151.101.1.91|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2300466 (2.2M) [application/octet-stream]
+Saving to: ‘pango-1.59.0.tar.bz2’
+
+pango-1.59.0.tar.bz   0%[                    ]       0  --.-KB/s               pango-1.59.0.tar.bz  46%[========>           ]   1.02M  3.81MB/s               pango-1.59.0.tar.bz  91%[=================>  ]   2.00M  4.21MB/s               pango-1.59.0.tar.bz 100%[===================>]   2.19M  4.46MB/s    in 0.5s    
+
+2026-12-06 00:53:51 (4.46 MB/s) - ‘pango-1.59.0.tar.bz2’ saved [2300466/2300466]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <--wrap-mode=nofallback>
+meson_args: <-D>
+meson_args: <introspection=enabled>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <--wrap-mode=nofallback> <-D> <introspection=enabled> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/pango/pango-1.59.0
+Build dir: /home/fusion809/lfs_packaging/pango/pango-1.59.0/build
+Build type: native build
+Project name: pango
+Project version: 1.59.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wno-c++11-extensions: NO 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-typedef-redefinition: NO 
+Compiler for C supports arguments -Wduplicated-branches: YES 
+Compiler for C supports arguments -Wduplicated-cond: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wformat-nonliteral: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-function-declaration: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wmisleading-indentation: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-include-dirs: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wswitch-default: YES 
+Compiler for C supports arguments -Wswitch-enum: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Werror=address: YES 
+Compiler for C supports arguments -Werror=empty-body: YES 
+Compiler for C supports arguments -Werror=implicit: YES 
+Compiler for C supports arguments -Werror=implicit-fallthrough: YES 
+Compiler for C supports arguments -Werror=init-self: YES 
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES 
+Compiler for C supports arguments -Werror=main: YES 
+Compiler for C supports arguments -Werror=missing-braces: YES 
+Compiler for C supports arguments -Werror=missing-declarations: YES 
+Compiler for C supports arguments -Werror=missing-prototypes: YES 
+Compiler for C supports arguments -Werror=nonnull: YES 
+Compiler for C supports arguments -Werror=pointer-to-int-cast: YES 
+Compiler for C supports arguments -Werror=redundant-decls: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=sequence-point: YES 
+Compiler for C supports arguments -Werror=trigraphs: YES 
+Compiler for C supports arguments -Werror=vla: YES 
+Compiler for C supports arguments -Werror=write-strings: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -Wpointer-arith: YES (cached)
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wformat=2: YES (cached)
+Compiler for C supports arguments -Wformat-nonliteral: YES (cached)
+Compiler for C supports arguments -Wformat-security: YES (cached)
+Compiler for C supports arguments -Wunused: YES (cached)
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES (cached)
+Compiler for C supports arguments -Wmissing-format-attribute: YES (cached)
+Compiler for C supports arguments -Wmissing-include-dirs: YES (cached)
+Compiler for C supports arguments -Wlogical-op: YES (cached)
+Compiler for C supports arguments -Wno-uninitialized: YES 
+Compiler for C supports arguments -Wno-shadow: YES 
+Compiler for C supports arguments -Werror=implicit-fallthrough: YES (cached)
+Compiler for C supports arguments -Werror=nonnull: YES (cached)
+Compiler for C supports arguments -Werror=init-self: YES (cached)
+Compiler for C supports arguments -Werror=main: YES (cached)
+Compiler for C supports arguments -Werror=missing-braces: YES (cached)
+Compiler for C supports arguments -Werror=sequence-point: YES (cached)
+Compiler for C supports arguments -Werror=return-type: YES (cached)
+Compiler for C supports arguments -Werror=trigraphs: YES (cached)
+Compiler for C supports arguments -Werror=write-strings: YES (cached)
+Compiler for C supports arguments -Werror=address: YES (cached)
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES (cached)
+Compiler for C supports arguments -Werror=empty-body: YES (cached)
+Compiler for C supports arguments -Werror=write-strings: YES (cached)
+Compiler for C supports arguments -Werror=unused-but-set-variable: YES 
+Compiler for C supports arguments -Wno-error=unused-but-set-global: NO 
+Compiler for C supports arguments -Wundef: YES (cached)
+Compiler for C supports arguments -Werror=redundant-decls: YES (cached)
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports link arguments -Wl,-Bsymbolic: YES 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Message: Disabling cast checks
+Library m found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.91.0
+Run-time dependency gobject-2.0 found: YES 2.91.0
+Run-time dependency gio-2.0 found: YES 2.91.0
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Run-time dependency fribidi found: YES 1.0.18
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency libthai found: NO  (tried pkg-config and cmake)
+Run-time dependency harfbuzz found: YES 15.2.0
+Run-time dependency fontconfig found: YES 2.18.4
+Run-time dependency freetype2 found: YES 26.7.20
+Run-time dependency xft found: YES 2.3.9
+Run-time dependency xrender found: YES 0.9.13
+Run-time dependency cairo found: YES 1.18.6
+Run-time dependency cairo-ft found: YES 1.18.6
+Checking if "Cairo is built with FreeType and FontConfig support" with dependency cairo-ft links: YES 
+Run-time dependency cairo-win32 found: NO  (tried pkg-config and cmake)
+Run-time dependency cairo-quartz found: NO  (tried pkg-config and cmake)
+Run-time dependency cairo-png found: YES 1.18.6
+Run-time dependency cairo-ps found: YES 1.18.6
+Run-time dependency cairo-pdf found: YES 1.18.6
+Run-time dependency cairo-xlib found: YES 1.18.6
+Program g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency sysprof-capture-4 for host machine skipped: feature sysprof disabled
+Configuring config.h using configuration
+Configuring pango-features.h using configuration
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Run-time dependency harfbuzz-gobject found: YES 15.2.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program gi-docgen found: YES (/usr/bin/gi-docgen)
+Program rst2man found: YES (/usr/bin/rst2man)
+Program rst2html5 found: YES (/usr/bin/rst2html5)
+Build targets in project: 56
+
+pango 1.59.0
+
+  Font backends
+    Fontconfig   : true
+    DirectWrite  : false
+    CoreText     : false
+
+  Features
+    Cairo        : true
+    Thai         : false
+    Sysprof      : false
+
+  Toolchain
+    C Compiler   : gcc
+    C++ Compiler : gcc
+    Linker       : ld.bfd
+
+  Build
+    Debugging    : false
+    Optimization : 3
+    Introspection: true
+    Documentation: false
+    Man pages    : false
+    Tests        : true
+    Examples     : true
+
+  Directories
+    prefix       : /usr
+    includedir   : /usr/include
+    libdir       : /usr/lib
+    datadir      : /usr/share
+
+  User defined options
+    buildtype    : release
+    introspection: enabled
+    prefix       : /usr
+    wrap_mode    : nofallback
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/167] Generating GObject enum file pango/pango-enum-types.h (wrapped by meson to capture output)
+[2/167] Generating GObject enum file pango/pango-enum-types.c (wrapped by meson to capture output)
+[3/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/ellipsize.c.o
+[4/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/meson-generated_.._pango-enum-types.c.o
+[5/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/glyphstring.c.o
+[6/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/itemize.c.o
+[7/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/fonts.c.o
+[8/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/modules.c.o
+[9/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-bidi-type.c.o
+[10/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-color.c.o
+[11/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-context.c.o
+[12/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-attributes.c.o
+[13/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-coverage.c.o
+[14/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-emoji.c.o
+[15/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-engine.c.o
+[16/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-fontset.c.o
+[17/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-fontmap.c.o
+[18/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-fontset-simple.c.o
+[19/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/break.c.o
+[20/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-gravity.c.o
+[21/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-glyph-item.c.o
+[22/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-item.c.o
+[23/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-ink.c.o
+[24/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-language.c.o
+[25/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-matrix.c.o
+[26/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-markup.c.o
+[27/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-script.c.o
+[28/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-renderer.c.o
+[29/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-tabs.c.o
+[30/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-utils.c.o
+[31/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/reorder-items.c.o
+[32/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/shape.c.o
+[33/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/serializer.c.o
+[34/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-layout.c.o
+[35/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/json_gtkjsonprinter.c.o
+[36/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/json_gtkjsonparser.c.o
+[37/167] Linking target pango/libpango-1.0.so.0.5900.0
+[38/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangofc-font.c.o
+[39/167] Generating symbol file pango/libpango-1.0.so.0.5900.0.p/libpango-1.0.so.0.5900.0.symbols
+[40/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangofc-decoder.c.o
+[41/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-trace.c.o
+[42/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-buffer.c.o
+[43/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-info.c.o
+[44/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-ruleset.c.o
+[45/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-tag.c.o
+[46/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangoft2-fontmap.c.o
+[47/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangofc-fontmap.c.o
+[48/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangoft2.c.o
+[49/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangoft2-render.c.o
+[50/167] Linking target pango/libpangoft2-1.0.so.0.5900.0
+[51/167] Compiling C object pango/libpangoxft-1.0.so.0.5900.0.p/pangoxft-font.c.o
+[52/167] Generating symbol file pango/libpangoft2-1.0.so.0.5900.0.p/libpangoft2-1.0.so.0.5900.0.symbols
+[53/167] Compiling C object pango/libpangoxft-1.0.so.0.5900.0.p/pangoxft-fontmap.c.o
+[54/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-context.c.o
+[55/167] Compiling C object pango/libpangoxft-1.0.so.0.5900.0.p/pangoxft-render.c.o
+[56/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-fontmap.c.o
+[57/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-font.c.o
+[58/167] Generating pango/Pango-1.0.gir with a custom command (wrapped by meson to set env)
+[59/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-fcfont.c.o
+[60/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-render.c.o
+[61/167] Linking target pango/libpangoxft-1.0.so.0.5900.0
+[62/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-fcfontmap.c.o
+[63/167] Linking target pango/libpangocairo-1.0.so.0.5900.0
+[64/167] Generating symbol file pango/libpangoxft-1.0.so.0.5900.0.p/libpangoxft-1.0.so.0.5900.0.symbols
+[65/167] Generating symbol file pango/libpangocairo-1.0.so.0.5900.0.p/libpangocairo-1.0.so.0.5900.0.symbols
+[66/167] Compiling C object utils/pango-view.p/pango-view.c.o
+[67/167] Compiling C object utils/pango-view.p/viewer-main.c.o
+[68/167] Compiling C object utils/pango-view.p/viewer-render.c.o
+[69/167] Compiling C object utils/pango-view.p/viewer-pangoft2.c.o
+[70/167] Generating pango/PangoFc-1.0.gir with a custom command (wrapped by meson to set env)
+[71/167] Compiling C object utils/pango-view.p/viewer-pangoxft.c.o
+[72/167] Compiling C object utils/pango-view.p/viewer-x.c.o
+[73/167] Compiling C object utils/pango-view.p/viewer-cairo.c.o
+[74/167] Compiling C object utils/pango-list.p/pango-list.c.o
+[75/167] Compiling C object utils/pango-view.p/viewer-pangocairo.c.o
+[76/167] Compiling C object utils/pango-segmentation.p/pango-segmentation.c.o
+[77/167] Generating pango/PangoOT-1.0.gir with a custom command (wrapped by meson to set env)
+[78/167] Compiling C object tools/gen-script-for-lang.p/gen-script-for-lang.c.o
+[79/167] Compiling C object tests/test-coverage.p/test-coverage.c.o
+[80/167] Compiling C object tests/testboundaries.p/testboundaries.c.o
+[81/167] Compiling C object tests/test-skip-ink.p/test-skip-ink.c.o
+[82/167] Compiling C object tests/testboundaries_ucd.p/testboundaries_ucd.c.o
+[83/167] Compiling C object tests/testcolor.p/testcolor.c.o
+[84/167] Compiling C object tests/testscript.p/testscript.c.o
+[85/167] Compiling C object tests/testlanguage.p/testlanguage.c.o
+[86/167] Generating pango/PangoFT2-1.0.gir with a custom command (wrapped by meson to set env)
+[87/167] Compiling C object tests/testtabs.p/testtabs.c.o
+[88/167] Compiling C object tests/testmatrix.p/testmatrix.c.o
+[89/167] Compiling C object tests/test-ot-tags.p/test-ot-tags.c.o
+[90/167] Compiling C object tests/test-font-data.p/test-font-data.c.o
+[91/167] Compiling C object tests/test-font-data.p/test-common.c.o
+[92/167] Generating pango/PangoXft-1.0.gir with a custom command (wrapped by meson to set env)
+[93/167] Generating pango/PangoCairo-1.0.gir with a custom command (wrapped by meson to set env)
+[94/167] Compiling C object tests/test-bidi.p/test-bidi.c.o
+[95/167] Compiling C object tests/testcontext.p/testcontext.c.o
+[96/167] Compiling C object tests/testiter.p/testiter.c.o
+[97/167] Compiling C object tests/test-ellipsize.p/test-ellipsize.c.o
+[98/167] Compiling C object tests/markup-parse.p/test-common.c.o
+[99/167] Compiling C object tests/test-itemize.p/test-itemize.c.o
+[100/167] Compiling C object tests/markup-parse.p/markup-parse.c.o
+[101/167] Compiling C object tests/test-shape.p/test-common.c.o
+[102/167] Compiling C object tests/test-itemize.p/test-common.c.o
+[103/167] Compiling C object tests/test-shape.p/test-shape.c.o
+[104/167] Compiling C object tests/test-font.p/test-common.c.o
+[105/167] Compiling C object tests/testattributes.p/test-common.c.o
+[106/167] Compiling C object tests/test-font.p/test-font.c.o
+[107/167] Compiling C object tests/testattributes.p/testattributes.c.o
+[108/167] Compiling C++ object tests/cxx-test.p/cxx-test.cpp.o
+[109/167] Compiling C object tests/test-harfbuzz.p/test-harfbuzz.c.o
+[110/167] Compiling C object tests/test-break.p/test-common.c.o
+[111/167] Compiling C object tests/test-break.p/validate-log-attrs.c.o
+[112/167] Compiling C object tests/test-break.p/test-break.c.o
+[113/167] Compiling C object tests/testserialize.p/testserialize.c.o
+[114/167] Compiling C object tests/testmisc.p/testmisc.c.o
+[115/167] Compiling C object tests/test-layout.p/test-layout.c.o
+[116/167] Compiling C object tests/test-layout.p/test-common.c.o
+[117/167] Compiling C object tests/test-fonts.p/test-fonts.c.o
+[118/167] Compiling C object tests/test-layout2.p/test-layout2.c.o
+[119/167] Compiling C object tests/test-fonts.p/test-common.c.o
+[120/167] Compiling C object tests/test-pangocairo-threads.p/test-pangocairo-threads.c.o
+[121/167] Compiling C object tests/test-no-fonts.p/test-no-fonts.c.o
+[122/167] Compiling C object examples/cairoshape.p/cairoshape.c.o
+[123/167] Compiling C object examples/cairosimple.p/cairosimple.c.o
+[124/167] Compiling C object examples/cairotwisted.p/cairotwisted.c.o
+[125/167] Generating pango/PangoFc-1.0.typelib with a custom command
+[126/167] Generating pango/Pango-1.0.typelib with a custom command
+[127/167] Generating pango/PangoOT-1.0.typelib with a custom command
+[128/167] Generating pango/PangoFT2-1.0.typelib with a custom command
+[129/167] Linking target utils/pango-view
+[130/167] Generating pango/PangoXft-1.0.typelib with a custom command
+[131/167] Generating pango/PangoCairo-1.0.typelib with a custom command
+[132/167] Linking target utils/pango-segmentation
+[133/167] Linking target utils/pango-list
+[134/167] Linking target tools/gen-script-for-lang
+[135/167] Linking target tests/test-coverage
+[136/167] Linking target tests/testboundaries
+[137/167] Linking target tests/test-skip-ink
+[138/167] Linking target tests/testboundaries_ucd
+[139/167] Linking target tests/testcolor
+[140/167] Linking target tests/testscript
+[141/167] Linking target tests/testmatrix
+[142/167] Linking target tests/testtabs
+[143/167] Linking target tests/testlanguage
+[144/167] Linking target tests/test-font-data
+[145/167] Linking target tests/test-bidi
+[146/167] Linking target tests/test-ot-tags
+[147/167] Linking target tests/testiter
+[148/167] Linking target tests/testcontext
+[149/167] Linking target tests/test-ellipsize
+[150/167] Linking target tests/markup-parse
+[151/167] Linking target tests/test-shape
+[152/167] Linking target tests/test-itemize
+[153/167] Linking target tests/cxx-test
+[154/167] Linking target tests/testattributes
+[155/167] Linking target tests/test-font
+[156/167] Linking target tests/test-break
+[157/167] Linking target tests/testmisc
+[158/167] Linking target tests/test-harfbuzz
+[159/167] Linking target tests/test-layout2
+[160/167] Linking target tests/test-layout
+[161/167] Linking target tests/testserialize
+[162/167] Linking target tests/test-fonts
+[163/167] Linking target tests/test-pangocairo-threads
+[164/167] Linking target tests/test-no-fonts
+[165/167] Linking target examples/cairoshape
+[166/167] Linking target examples/cairosimple
+[167/167] Linking target examples/cairotwisted
+[0/1] Installing files
+Installing pango/pango-enum-types.h to /usr/include/pango-1.0/pango
+Installing pango/libpango-1.0.so.0.5900.0 to /usr/lib
+Installing pango/Pango-1.0.gir to /usr/share/gir-1.0
+Installing pango/Pango-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/libpangoft2-1.0.so.0.5900.0 to /usr/lib
+Installing pango/PangoFc-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoFc-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/PangoOT-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoOT-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/PangoFT2-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoFT2-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/libpangoxft-1.0.so.0.5900.0 to /usr/lib
+Installing pango/PangoXft-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoXft-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/libpangocairo-1.0.so.0.5900.0 to /usr/lib
+Installing pango/PangoCairo-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoCairo-1.0.typelib to /usr/lib/girepository-1.0
+Installing utils/pango-view to /usr/bin
+Installing utils/pango-list to /usr/bin
+Installing utils/pango-segmentation to /usr/bin
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-attributes.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-bidi-type.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-break.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-color.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-context.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-coverage.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-direction.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-engine.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-font.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-fontmap.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-fontset.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-fontset-simple.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-glyph.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-glyph-item.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-gravity.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-item.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-language.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-layout.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-matrix.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-markup.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-modules.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-renderer.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-script.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-tabs.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-types.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-utils.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-version-macros.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangoft2.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangofc-font.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangofc-fontmap.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangofc-decoder.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-ot.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangoxft.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangoxft-render.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangocairo.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/pango/pango-features.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pango.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangoft2.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangoot.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangofc.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangoxft.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangocairo.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libpango-1.0.so.0.5900.0 to /usr/lib/libpango-1.0.so.0
+Installing symlink pointing to libpango-1.0.so.0 to /usr/lib/libpango-1.0.so
+Installing symlink pointing to libpangoft2-1.0.so.0.5900.0 to /usr/lib/libpangoft2-1.0.so.0
+Installing symlink pointing to libpangoft2-1.0.so.0 to /usr/lib/libpangoft2-1.0.so
+Installing symlink pointing to libpangoxft-1.0.so.0.5900.0 to /usr/lib/libpangoxft-1.0.so.0
+Installing symlink pointing to libpangoxft-1.0.so.0 to /usr/lib/libpangoxft-1.0.so
+Installing symlink pointing to libpangocairo-1.0.so.0.5900.0 to /usr/lib/libpangocairo-1.0.so.0
+Installing symlink pointing to libpangocairo-1.0.so.0 to /usr/lib/libpangocairo-1.0.so
+1.59.0
+Updated registry for pango to version 1.59.0
+[VERSION] pango: 1.59.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package pango in /var/lib/custom-packages/

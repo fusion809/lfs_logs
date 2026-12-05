@@ -1,0 +1,1270 @@
+===== Update check started: 2026-12-06 00:53:13 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261206_005313
+Packages needing attention: pango primesieve reshiki-git
+===== Starting updatec: 2026-12-06 00:53:15 AEST =====
+Checking for packages with missing file inventories...
+name=pango
+local_ver=1.58.3
+remote_ver=1.59.0
+name=primesieve
+local_ver=12.18
+remote_ver=13.0
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - pango
+  - primesieve
+  - reshiki-git
+
+Building custom package pango...
+[00:53:17] Found custom package for pango, bypassing BLFS aliases.
+[00:53:17] Custom package detected at /home/fusion809/lfs_packaging/pango (package: pango)
+[00:53:17] Extracting dependencies for custom package 'pango'...
+[00:53:17] Required deps: brotli bzip2 cairo expat fontconfig freetype fribidi glib2 glibc graphite2 harfbuzz libffi libpng libx11 libxau libxcb libxdmcp libxext libxft libxrender pcre2 pixman systemd util-linux zlib 
+[00:53:17] Dependency 'brotli' already installed.
+[00:53:17] Dependency 'bzip2' already installed.
+[00:53:17] Dependency 'cairo' already installed.
+[00:53:17] Dependency 'expat' already installed.
+[00:53:17] Dependency 'fontconfig' already installed.
+[00:53:17] Dependency 'freetype' already installed.
+[00:53:17] Dependency 'fribidi' already installed.
+[00:53:17] Dependency 'glib2' already installed.
+[00:53:17] Dependency 'glibc' already installed.
+[00:53:17] Dependency 'graphite2' already installed.
+[00:53:17] Dependency 'harfbuzz' already installed.
+[00:53:17] Dependency 'libffi' already installed.
+[00:53:17] Dependency 'libpng' already installed.
+[00:53:17] Dependency 'libx11' already installed.
+[00:53:17] Dependency 'libxau' already installed.
+[00:53:17] Dependency 'libxcb' already installed.
+[00:53:17] Dependency 'libxdmcp' already installed.
+[00:53:17] Dependency 'libxext' already installed.
+[00:53:17] Dependency 'libxft' already installed.
+[00:53:17] Dependency 'libxrender' already installed.
+[00:53:17] Dependency 'pcre2' already installed.
+[00:53:17] Dependency 'pixman' already installed.
+[00:53:17] Dependency 'systemd' already installed.
+[00:53:17] Dependency 'util-linux' already installed.
+[00:53:17] Dependency 'zlib' already installed.
+[VERSION] pango: 1.59.0
+[00:53:19] Installing pango version: 1.59.0
+[00:53:19] Starting remote custom build for pango...
+--2026-12-06 00:53:50--  https://gitlab.gnome.org/GNOME/pango/-/archive/1.59.0/pango-1.59.0.tar.bz2
+Resolving gitlab.gnome.org (gitlab.gnome.org)... 151.101.1.91, 151.101.65.91, 151.101.129.91, ...
+Connecting to gitlab.gnome.org (gitlab.gnome.org)|151.101.1.91|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2300466 (2.2M) [application/octet-stream]
+Saving to: ‘pango-1.59.0.tar.bz2’
+
+pango-1.59.0.tar.bz   0%[                    ]       0  --.-KB/s               pango-1.59.0.tar.bz  46%[========>           ]   1.02M  3.81MB/s               pango-1.59.0.tar.bz  91%[=================>  ]   2.00M  4.21MB/s               pango-1.59.0.tar.bz 100%[===================>]   2.19M  4.46MB/s    in 0.5s    
+
+2026-12-06 00:53:51 (4.46 MB/s) - ‘pango-1.59.0.tar.bz2’ saved [2300466/2300466]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <--wrap-mode=nofallback>
+meson_args: <-D>
+meson_args: <introspection=enabled>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <--wrap-mode=nofallback> <-D> <introspection=enabled> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/pango/pango-1.59.0
+Build dir: /home/fusion809/lfs_packaging/pango/pango-1.59.0/build
+Build type: native build
+Project name: pango
+Project version: 1.59.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wno-c++11-extensions: NO 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-typedef-redefinition: NO 
+Compiler for C supports arguments -Wduplicated-branches: YES 
+Compiler for C supports arguments -Wduplicated-cond: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wformat-nonliteral: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-function-declaration: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wmisleading-indentation: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-include-dirs: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wswitch-default: YES 
+Compiler for C supports arguments -Wswitch-enum: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Werror=address: YES 
+Compiler for C supports arguments -Werror=empty-body: YES 
+Compiler for C supports arguments -Werror=implicit: YES 
+Compiler for C supports arguments -Werror=implicit-fallthrough: YES 
+Compiler for C supports arguments -Werror=init-self: YES 
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES 
+Compiler for C supports arguments -Werror=main: YES 
+Compiler for C supports arguments -Werror=missing-braces: YES 
+Compiler for C supports arguments -Werror=missing-declarations: YES 
+Compiler for C supports arguments -Werror=missing-prototypes: YES 
+Compiler for C supports arguments -Werror=nonnull: YES 
+Compiler for C supports arguments -Werror=pointer-to-int-cast: YES 
+Compiler for C supports arguments -Werror=redundant-decls: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=sequence-point: YES 
+Compiler for C supports arguments -Werror=trigraphs: YES 
+Compiler for C supports arguments -Werror=vla: YES 
+Compiler for C supports arguments -Werror=write-strings: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -Wpointer-arith: YES (cached)
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wformat=2: YES (cached)
+Compiler for C supports arguments -Wformat-nonliteral: YES (cached)
+Compiler for C supports arguments -Wformat-security: YES (cached)
+Compiler for C supports arguments -Wunused: YES (cached)
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES (cached)
+Compiler for C supports arguments -Wmissing-format-attribute: YES (cached)
+Compiler for C supports arguments -Wmissing-include-dirs: YES (cached)
+Compiler for C supports arguments -Wlogical-op: YES (cached)
+Compiler for C supports arguments -Wno-uninitialized: YES 
+Compiler for C supports arguments -Wno-shadow: YES 
+Compiler for C supports arguments -Werror=implicit-fallthrough: YES (cached)
+Compiler for C supports arguments -Werror=nonnull: YES (cached)
+Compiler for C supports arguments -Werror=init-self: YES (cached)
+Compiler for C supports arguments -Werror=main: YES (cached)
+Compiler for C supports arguments -Werror=missing-braces: YES (cached)
+Compiler for C supports arguments -Werror=sequence-point: YES (cached)
+Compiler for C supports arguments -Werror=return-type: YES (cached)
+Compiler for C supports arguments -Werror=trigraphs: YES (cached)
+Compiler for C supports arguments -Werror=write-strings: YES (cached)
+Compiler for C supports arguments -Werror=address: YES (cached)
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES (cached)
+Compiler for C supports arguments -Werror=empty-body: YES (cached)
+Compiler for C supports arguments -Werror=write-strings: YES (cached)
+Compiler for C supports arguments -Werror=unused-but-set-variable: YES 
+Compiler for C supports arguments -Wno-error=unused-but-set-global: NO 
+Compiler for C supports arguments -Wundef: YES (cached)
+Compiler for C supports arguments -Werror=redundant-decls: YES (cached)
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports link arguments -Wl,-Bsymbolic: YES 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Message: Disabling cast checks
+Library m found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.91.0
+Run-time dependency gobject-2.0 found: YES 2.91.0
+Run-time dependency gio-2.0 found: YES 2.91.0
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Run-time dependency fribidi found: YES 1.0.18
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency libthai found: NO  (tried pkg-config and cmake)
+Run-time dependency harfbuzz found: YES 15.2.0
+Run-time dependency fontconfig found: YES 2.18.4
+Run-time dependency freetype2 found: YES 26.7.20
+Run-time dependency xft found: YES 2.3.9
+Run-time dependency xrender found: YES 0.9.13
+Run-time dependency cairo found: YES 1.18.6
+Run-time dependency cairo-ft found: YES 1.18.6
+Checking if "Cairo is built with FreeType and FontConfig support" with dependency cairo-ft links: YES 
+Run-time dependency cairo-win32 found: NO  (tried pkg-config and cmake)
+Run-time dependency cairo-quartz found: NO  (tried pkg-config and cmake)
+Run-time dependency cairo-png found: YES 1.18.6
+Run-time dependency cairo-ps found: YES 1.18.6
+Run-time dependency cairo-pdf found: YES 1.18.6
+Run-time dependency cairo-xlib found: YES 1.18.6
+Program g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency sysprof-capture-4 for host machine skipped: feature sysprof disabled
+Configuring config.h using configuration
+Configuring pango-features.h using configuration
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Run-time dependency harfbuzz-gobject found: YES 15.2.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program gi-docgen found: YES (/usr/bin/gi-docgen)
+Program rst2man found: YES (/usr/bin/rst2man)
+Program rst2html5 found: YES (/usr/bin/rst2html5)
+Build targets in project: 56
+
+pango 1.59.0
+
+  Font backends
+    Fontconfig   : true
+    DirectWrite  : false
+    CoreText     : false
+
+  Features
+    Cairo        : true
+    Thai         : false
+    Sysprof      : false
+
+  Toolchain
+    C Compiler   : gcc
+    C++ Compiler : gcc
+    Linker       : ld.bfd
+
+  Build
+    Debugging    : false
+    Optimization : 3
+    Introspection: true
+    Documentation: false
+    Man pages    : false
+    Tests        : true
+    Examples     : true
+
+  Directories
+    prefix       : /usr
+    includedir   : /usr/include
+    libdir       : /usr/lib
+    datadir      : /usr/share
+
+  User defined options
+    buildtype    : release
+    introspection: enabled
+    prefix       : /usr
+    wrap_mode    : nofallback
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/167] Generating GObject enum file pango/pango-enum-types.h (wrapped by meson to capture output)
+[2/167] Generating GObject enum file pango/pango-enum-types.c (wrapped by meson to capture output)
+[3/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/ellipsize.c.o
+[4/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/meson-generated_.._pango-enum-types.c.o
+[5/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/glyphstring.c.o
+[6/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/itemize.c.o
+[7/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/fonts.c.o
+[8/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/modules.c.o
+[9/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-bidi-type.c.o
+[10/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-color.c.o
+[11/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-context.c.o
+[12/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-attributes.c.o
+[13/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-coverage.c.o
+[14/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-emoji.c.o
+[15/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-engine.c.o
+[16/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-fontset.c.o
+[17/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-fontmap.c.o
+[18/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-fontset-simple.c.o
+[19/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/break.c.o
+[20/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-gravity.c.o
+[21/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-glyph-item.c.o
+[22/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-item.c.o
+[23/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-ink.c.o
+[24/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-language.c.o
+[25/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-matrix.c.o
+[26/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-markup.c.o
+[27/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-script.c.o
+[28/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-renderer.c.o
+[29/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-tabs.c.o
+[30/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-utils.c.o
+[31/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/reorder-items.c.o
+[32/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/shape.c.o
+[33/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/serializer.c.o
+[34/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/pango-layout.c.o
+[35/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/json_gtkjsonprinter.c.o
+[36/167] Compiling C object pango/libpango-1.0.so.0.5900.0.p/json_gtkjsonparser.c.o
+[37/167] Linking target pango/libpango-1.0.so.0.5900.0
+[38/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangofc-font.c.o
+[39/167] Generating symbol file pango/libpango-1.0.so.0.5900.0.p/libpango-1.0.so.0.5900.0.symbols
+[40/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangofc-decoder.c.o
+[41/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-trace.c.o
+[42/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-buffer.c.o
+[43/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-info.c.o
+[44/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-ruleset.c.o
+[45/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pango-ot-tag.c.o
+[46/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangoft2-fontmap.c.o
+[47/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangofc-fontmap.c.o
+[48/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangoft2.c.o
+[49/167] Compiling C object pango/libpangoft2-1.0.so.0.5900.0.p/pangoft2-render.c.o
+[50/167] Linking target pango/libpangoft2-1.0.so.0.5900.0
+[51/167] Compiling C object pango/libpangoxft-1.0.so.0.5900.0.p/pangoxft-font.c.o
+[52/167] Generating symbol file pango/libpangoft2-1.0.so.0.5900.0.p/libpangoft2-1.0.so.0.5900.0.symbols
+[53/167] Compiling C object pango/libpangoxft-1.0.so.0.5900.0.p/pangoxft-fontmap.c.o
+[54/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-context.c.o
+[55/167] Compiling C object pango/libpangoxft-1.0.so.0.5900.0.p/pangoxft-render.c.o
+[56/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-fontmap.c.o
+[57/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-font.c.o
+[58/167] Generating pango/Pango-1.0.gir with a custom command (wrapped by meson to set env)
+[59/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-fcfont.c.o
+[60/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-render.c.o
+[61/167] Linking target pango/libpangoxft-1.0.so.0.5900.0
+[62/167] Compiling C object pango/libpangocairo-1.0.so.0.5900.0.p/pangocairo-fcfontmap.c.o
+[63/167] Linking target pango/libpangocairo-1.0.so.0.5900.0
+[64/167] Generating symbol file pango/libpangoxft-1.0.so.0.5900.0.p/libpangoxft-1.0.so.0.5900.0.symbols
+[65/167] Generating symbol file pango/libpangocairo-1.0.so.0.5900.0.p/libpangocairo-1.0.so.0.5900.0.symbols
+[66/167] Compiling C object utils/pango-view.p/pango-view.c.o
+[67/167] Compiling C object utils/pango-view.p/viewer-main.c.o
+[68/167] Compiling C object utils/pango-view.p/viewer-render.c.o
+[69/167] Compiling C object utils/pango-view.p/viewer-pangoft2.c.o
+[70/167] Generating pango/PangoFc-1.0.gir with a custom command (wrapped by meson to set env)
+[71/167] Compiling C object utils/pango-view.p/viewer-pangoxft.c.o
+[72/167] Compiling C object utils/pango-view.p/viewer-x.c.o
+[73/167] Compiling C object utils/pango-view.p/viewer-cairo.c.o
+[74/167] Compiling C object utils/pango-list.p/pango-list.c.o
+[75/167] Compiling C object utils/pango-view.p/viewer-pangocairo.c.o
+[76/167] Compiling C object utils/pango-segmentation.p/pango-segmentation.c.o
+[77/167] Generating pango/PangoOT-1.0.gir with a custom command (wrapped by meson to set env)
+[78/167] Compiling C object tools/gen-script-for-lang.p/gen-script-for-lang.c.o
+[79/167] Compiling C object tests/test-coverage.p/test-coverage.c.o
+[80/167] Compiling C object tests/testboundaries.p/testboundaries.c.o
+[81/167] Compiling C object tests/test-skip-ink.p/test-skip-ink.c.o
+[82/167] Compiling C object tests/testboundaries_ucd.p/testboundaries_ucd.c.o
+[83/167] Compiling C object tests/testcolor.p/testcolor.c.o
+[84/167] Compiling C object tests/testscript.p/testscript.c.o
+[85/167] Compiling C object tests/testlanguage.p/testlanguage.c.o
+[86/167] Generating pango/PangoFT2-1.0.gir with a custom command (wrapped by meson to set env)
+[87/167] Compiling C object tests/testtabs.p/testtabs.c.o
+[88/167] Compiling C object tests/testmatrix.p/testmatrix.c.o
+[89/167] Compiling C object tests/test-ot-tags.p/test-ot-tags.c.o
+[90/167] Compiling C object tests/test-font-data.p/test-font-data.c.o
+[91/167] Compiling C object tests/test-font-data.p/test-common.c.o
+[92/167] Generating pango/PangoXft-1.0.gir with a custom command (wrapped by meson to set env)
+[93/167] Generating pango/PangoCairo-1.0.gir with a custom command (wrapped by meson to set env)
+[94/167] Compiling C object tests/test-bidi.p/test-bidi.c.o
+[95/167] Compiling C object tests/testcontext.p/testcontext.c.o
+[96/167] Compiling C object tests/testiter.p/testiter.c.o
+[97/167] Compiling C object tests/test-ellipsize.p/test-ellipsize.c.o
+[98/167] Compiling C object tests/markup-parse.p/test-common.c.o
+[99/167] Compiling C object tests/test-itemize.p/test-itemize.c.o
+[100/167] Compiling C object tests/markup-parse.p/markup-parse.c.o
+[101/167] Compiling C object tests/test-shape.p/test-common.c.o
+[102/167] Compiling C object tests/test-itemize.p/test-common.c.o
+[103/167] Compiling C object tests/test-shape.p/test-shape.c.o
+[104/167] Compiling C object tests/test-font.p/test-common.c.o
+[105/167] Compiling C object tests/testattributes.p/test-common.c.o
+[106/167] Compiling C object tests/test-font.p/test-font.c.o
+[107/167] Compiling C object tests/testattributes.p/testattributes.c.o
+[108/167] Compiling C++ object tests/cxx-test.p/cxx-test.cpp.o
+[109/167] Compiling C object tests/test-harfbuzz.p/test-harfbuzz.c.o
+[110/167] Compiling C object tests/test-break.p/test-common.c.o
+[111/167] Compiling C object tests/test-break.p/validate-log-attrs.c.o
+[112/167] Compiling C object tests/test-break.p/test-break.c.o
+[113/167] Compiling C object tests/testserialize.p/testserialize.c.o
+[114/167] Compiling C object tests/testmisc.p/testmisc.c.o
+[115/167] Compiling C object tests/test-layout.p/test-layout.c.o
+[116/167] Compiling C object tests/test-layout.p/test-common.c.o
+[117/167] Compiling C object tests/test-fonts.p/test-fonts.c.o
+[118/167] Compiling C object tests/test-layout2.p/test-layout2.c.o
+[119/167] Compiling C object tests/test-fonts.p/test-common.c.o
+[120/167] Compiling C object tests/test-pangocairo-threads.p/test-pangocairo-threads.c.o
+[121/167] Compiling C object tests/test-no-fonts.p/test-no-fonts.c.o
+[122/167] Compiling C object examples/cairoshape.p/cairoshape.c.o
+[123/167] Compiling C object examples/cairosimple.p/cairosimple.c.o
+[124/167] Compiling C object examples/cairotwisted.p/cairotwisted.c.o
+[125/167] Generating pango/PangoFc-1.0.typelib with a custom command
+[126/167] Generating pango/Pango-1.0.typelib with a custom command
+[127/167] Generating pango/PangoOT-1.0.typelib with a custom command
+[128/167] Generating pango/PangoFT2-1.0.typelib with a custom command
+[129/167] Linking target utils/pango-view
+[130/167] Generating pango/PangoXft-1.0.typelib with a custom command
+[131/167] Generating pango/PangoCairo-1.0.typelib with a custom command
+[132/167] Linking target utils/pango-segmentation
+[133/167] Linking target utils/pango-list
+[134/167] Linking target tools/gen-script-for-lang
+[135/167] Linking target tests/test-coverage
+[136/167] Linking target tests/testboundaries
+[137/167] Linking target tests/test-skip-ink
+[138/167] Linking target tests/testboundaries_ucd
+[139/167] Linking target tests/testcolor
+[140/167] Linking target tests/testscript
+[141/167] Linking target tests/testmatrix
+[142/167] Linking target tests/testtabs
+[143/167] Linking target tests/testlanguage
+[144/167] Linking target tests/test-font-data
+[145/167] Linking target tests/test-bidi
+[146/167] Linking target tests/test-ot-tags
+[147/167] Linking target tests/testiter
+[148/167] Linking target tests/testcontext
+[149/167] Linking target tests/test-ellipsize
+[150/167] Linking target tests/markup-parse
+[151/167] Linking target tests/test-shape
+[152/167] Linking target tests/test-itemize
+[153/167] Linking target tests/cxx-test
+[154/167] Linking target tests/testattributes
+[155/167] Linking target tests/test-font
+[156/167] Linking target tests/test-break
+[157/167] Linking target tests/testmisc
+[158/167] Linking target tests/test-harfbuzz
+[159/167] Linking target tests/test-layout2
+[160/167] Linking target tests/test-layout
+[161/167] Linking target tests/testserialize
+[162/167] Linking target tests/test-fonts
+[163/167] Linking target tests/test-pangocairo-threads
+[164/167] Linking target tests/test-no-fonts
+[165/167] Linking target examples/cairoshape
+[166/167] Linking target examples/cairosimple
+[167/167] Linking target examples/cairotwisted
+[0/1] Installing files
+Installing pango/pango-enum-types.h to /usr/include/pango-1.0/pango
+Installing pango/libpango-1.0.so.0.5900.0 to /usr/lib
+Installing pango/Pango-1.0.gir to /usr/share/gir-1.0
+Installing pango/Pango-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/libpangoft2-1.0.so.0.5900.0 to /usr/lib
+Installing pango/PangoFc-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoFc-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/PangoOT-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoOT-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/PangoFT2-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoFT2-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/libpangoxft-1.0.so.0.5900.0 to /usr/lib
+Installing pango/PangoXft-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoXft-1.0.typelib to /usr/lib/girepository-1.0
+Installing pango/libpangocairo-1.0.so.0.5900.0 to /usr/lib
+Installing pango/PangoCairo-1.0.gir to /usr/share/gir-1.0
+Installing pango/PangoCairo-1.0.typelib to /usr/lib/girepository-1.0
+Installing utils/pango-view to /usr/bin
+Installing utils/pango-list to /usr/bin
+Installing utils/pango-segmentation to /usr/bin
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-attributes.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-bidi-type.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-break.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-color.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-context.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-coverage.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-direction.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-engine.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-font.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-fontmap.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-fontset.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-fontset-simple.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-glyph.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-glyph-item.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-gravity.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-item.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-language.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-layout.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-matrix.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-markup.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-modules.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-renderer.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-script.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-tabs.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-types.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-utils.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-version-macros.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangoft2.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangofc-font.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangofc-fontmap.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangofc-decoder.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pango-ot.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangoxft.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangoxft-render.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/pango/pangocairo.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/pango/pango-features.h to /usr/include/pango-1.0/pango
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pango.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangoft2.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangoot.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangofc.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangoxft.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/pango/pango-1.59.0/build/meson-private/pangocairo.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libpango-1.0.so.0.5900.0 to /usr/lib/libpango-1.0.so.0
+Installing symlink pointing to libpango-1.0.so.0 to /usr/lib/libpango-1.0.so
+Installing symlink pointing to libpangoft2-1.0.so.0.5900.0 to /usr/lib/libpangoft2-1.0.so.0
+Installing symlink pointing to libpangoft2-1.0.so.0 to /usr/lib/libpangoft2-1.0.so
+Installing symlink pointing to libpangoxft-1.0.so.0.5900.0 to /usr/lib/libpangoxft-1.0.so.0
+Installing symlink pointing to libpangoxft-1.0.so.0 to /usr/lib/libpangoxft-1.0.so
+Installing symlink pointing to libpangocairo-1.0.so.0.5900.0 to /usr/lib/libpangocairo-1.0.so.0
+Installing symlink pointing to libpangocairo-1.0.so.0 to /usr/lib/libpangocairo-1.0.so
+1.59.0
+Updated registry for pango to version 1.59.0
+[VERSION] pango: 1.59.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package pango in /var/lib/custom-packages/
+Building custom package primesieve...
+[00:54:49] Found custom package for primesieve, bypassing BLFS aliases.
+[00:54:49] Custom package detected at /home/fusion809/lfs_packaging/primesieve (package: primesieve)
+[00:54:49] Extracting dependencies for custom package 'primesieve'...
+[00:54:49] Required deps: gcc gmp libx11 libxau libxcb libxdmcp ncurses readline sagemath ssw 
+[00:54:49] Dependency 'gcc' already installed.
+[00:54:49] Dependency 'gmp' already installed.
+[00:54:49] Dependency 'libx11' already installed.
+[00:54:49] Dependency 'libxau' already installed.
+[00:54:49] Dependency 'libxcb' already installed.
+[00:54:49] Dependency 'libxdmcp' already installed.
+[00:54:49] Dependency 'ncurses' already installed.
+[00:54:49] Dependency 'readline' already installed.
+[00:54:49] Dependency 'sagemath' already installed.
+[00:54:49] Dependency 'ssw' already installed.
+[VERSION] primesieve: 13.0
+[00:54:51] Installing primesieve version: 13.0
+[00:54:51] Starting remote custom build for primesieve...
+--2026-12-06 00:54:54--  https://github.com/kimwalisch/primesieve/archive/v13.0.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/kimwalisch/primesieve/tar.gz/refs/tags/v13.0 [following]
+--2026-12-06 00:54:55--  https://codeload.github.com/kimwalisch/primesieve/tar.gz/refs/tags/v13.0
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘primesieve-13.0.tar.gz’
+
+primesieve-13.0.tar     [<=>                 ]       0  --.-KB/s               primesieve-13.0.tar     [ <=>                ] 229.76K  --.-KB/s    in 0.1s    
+
+2026-12-06 00:54:56 (1.93 MB/s) - ‘primesieve-13.0.tar.gz’ saved [235275]
+
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Setting CMAKE_BUILD_TYPE = Release
+-- Setting CMAKE_VISIBILITY_INLINES_HIDDEN = ON
+-- Performing Test PRIMESIEVE_MULTIARCH_X86_POPCNT
+-- Performing Test PRIMESIEVE_MULTIARCH_X86_POPCNT - Success
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX2
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX2 - Success
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_BW
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_BW - Success
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_VBMI2
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_VBMI2 - Success
+-- Performing Test PRIMESIEVE_ATOMIC64
+-- Performing Test PRIMESIEVE_ATOMIC64 - Success
+-- Configuring done (6.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/primesieve/primesieve-13.0/build
+[  3%] Building CXX object CMakeFiles/libprimesieve.dir/src/CountPrintPrimes.cpp.o
+[  6%] Building CXX object CMakeFiles/libprimesieve.dir/src/api-c.cpp.o
+[ 10%] Building CXX object CMakeFiles/libprimesieve.dir/src/api.cpp.o
+[ 13%] Building CXX object CMakeFiles/libprimesieve.dir/src/CpuInfo.cpp.o
+[ 16%] Building CXX object CMakeFiles/libprimesieve.dir/src/Erat.cpp.o
+[ 20%] Building CXX object CMakeFiles/libprimesieve.dir/src/EratSmall.cpp.o
+[ 23%] Building CXX object CMakeFiles/libprimesieve.dir/src/EratMedium.cpp.o
+[ 26%] Building CXX object CMakeFiles/libprimesieve.dir/src/EratBig.cpp.o
+[ 30%] Building CXX object CMakeFiles/libprimesieve.dir/src/iterator-c.cpp.o
+[ 33%] Building CXX object CMakeFiles/libprimesieve.dir/src/iterator.cpp.o
+[ 36%] Building CXX object CMakeFiles/libprimesieve.dir/src/IteratorHelper.cpp.o
+[ 40%] Building CXX object CMakeFiles/libprimesieve.dir/src/LookupTables.cpp.o
+[ 43%] Building CXX object CMakeFiles/libprimesieve.dir/src/MemoryPool.cpp.o
+[ 46%] Building CXX object CMakeFiles/libprimesieve.dir/src/PrimeGenerator.cpp.o
+[ 50%] Building CXX object CMakeFiles/libprimesieve.dir/src/nthPrime.cpp.o
+[ 53%] Building CXX object CMakeFiles/libprimesieve.dir/src/ParallelSieve.cpp.o
+[ 56%] Building CXX object CMakeFiles/libprimesieve.dir/src/popcount.cpp.o
+[ 60%] Building CXX object CMakeFiles/libprimesieve.dir/src/PreSieve.cpp.o
+[ 63%] Building CXX object CMakeFiles/libprimesieve.dir/src/PrimeSieveClass.cpp.o
+[ 66%] Building CXX object CMakeFiles/libprimesieve.dir/src/RiemannR.cpp.o
+[ 70%] Building CXX object CMakeFiles/libprimesieve.dir/src/SievingPrimes.cpp.o
+[ 73%] Building CXX object CMakeFiles/libprimesieve.dir/src/util.cpp.o
+[ 76%] Building CXX object CMakeFiles/libprimesieve.dir/src/arch/x86/cpuid.cpp.o
+[ 80%] Linking CXX shared library libprimesieve.so
+[ 80%] Built target libprimesieve
+[ 83%] Building CXX object CMakeFiles/primesieve.dir/src/app/CmdOptions.cpp.o
+[ 86%] Building CXX object CMakeFiles/primesieve.dir/src/app/help.cpp.o
+[ 90%] Building CXX object CMakeFiles/primesieve.dir/src/app/main.cpp.o
+[ 93%] Building CXX object CMakeFiles/primesieve.dir/src/app/stressTest.cpp.o
+[ 96%] Building CXX object CMakeFiles/primesieve.dir/src/app/test.cpp.o
+[100%] Linking CXX executable primesieve
+[100%] Built target primesieve
+[ 80%] Built target libprimesieve
+[100%] Built target primesieve
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/libprimesieve.so.13.0
+-- Installing: /usr/lib/libprimesieve.so.13
+-- Installing: /usr/lib/libprimesieve.so
+-- Installing: /usr/bin/primesieve
+-- Set non-toolchain portion of runtime path of "/usr/bin/primesieve" to ""
+-- Installing: /usr/include/primesieve.h
+-- Installing: /usr/include/primesieve.hpp
+-- Installing: /usr/include/primesieve/iterator.h
+-- Installing: /usr/include/primesieve/iterator.hpp
+-- Installing: /usr/include/primesieve/StorePrimes.hpp
+-- Installing: /usr/include/primesieve/primesieve_error.hpp
+-- Installing: /usr/lib/cmake/primesieve/primesieveConfig.cmake
+-- Installing: /usr/lib/cmake/primesieve/primesieveConfigVersion.cmake
+-- Installing: /usr/lib/cmake/primesieve/primesieveShared.cmake
+-- Installing: /usr/lib/cmake/primesieve/primesieveShared-release.cmake
+-- Installing: /usr/share/man/man1/primesieve.1
+-- Installing: /usr/lib/pkgconfig/primesieve.pc
+13.0
+Updated registry for primesieve to version 13.0
+[VERSION] primesieve: 13.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package primesieve in /var/lib/custom-packages/
+Building custom package reshiki-git...
+[00:55:41] Found custom package for reshiki-git, bypassing BLFS aliases.
+[00:55:42] Custom package detected at /home/fusion809/lfs_packaging/reshiki-git (package: reshiki-git)
+[00:55:42] Extracting dependencies for custom package 'reshiki-git'...
+[00:55:42] Required deps: acl at-spi2-core brotli bzip2 cairo dbus expat fontconfig freetype fribidi gcc gdk-pixbuf glib2 glibc glycin graphite2 gtk3 harfbuzz libcanberra libepoxy libffi libice libogg libpng libseccomp libselinux libsm libtool libvorbis libx11 libxau libxcb libxcomposite libxcursor libxdamage libxdmcp libxext libxfixes libxi libxinerama libxkbcommon libxrandr libxrender libxres libxt ncurses pango pcre2 pixman systemd util-linux wayland zlib 
+[00:55:42] Dependency 'acl' already installed.
+[00:55:42] Dependency 'at-spi2-core' already installed.
+[00:55:42] Dependency 'brotli' already installed.
+[00:55:42] Dependency 'bzip2' already installed.
+[00:55:42] Dependency 'cairo' already installed.
+[00:55:42] Dependency 'dbus' already installed.
+[00:55:42] Dependency 'expat' already installed.
+[00:55:42] Dependency 'fontconfig' already installed.
+[00:55:42] Dependency 'freetype' already installed.
+[00:55:42] Dependency 'fribidi' already installed.
+[00:55:42] Dependency 'gcc' already installed.
+[00:55:42] Dependency 'gdk-pixbuf' already installed.
+[00:55:42] Dependency 'glib2' already installed.
+[00:55:42] Dependency 'glibc' already installed.
+[00:55:42] Dependency 'glycin' already installed.
+[00:55:42] Dependency 'graphite2' already installed.
+[00:55:42] Dependency 'gtk3' already installed.
+[00:55:42] Dependency 'harfbuzz' already installed.
+[00:55:42] Dependency 'libcanberra' already installed.
+[00:55:42] Dependency 'libepoxy' already installed.
+[00:55:42] Dependency 'libffi' already installed.
+[00:55:42] Dependency 'libice' already installed.
+[00:55:42] Dependency 'libogg' already installed.
+[00:55:42] Dependency 'libpng' already installed.
+[00:55:42] Dependency 'libseccomp' already installed.
+[00:55:42] Dependency 'libselinux' already installed.
+[00:55:42] Dependency 'libsm' already installed.
+[00:55:42] Dependency 'libtool' already installed.
+[00:55:42] Dependency 'libvorbis' already installed.
+[00:55:42] Dependency 'libx11' already installed.
+[00:55:42] Dependency 'libxau' already installed.
+[00:55:42] Dependency 'libxcb' already installed.
+[00:55:42] Dependency 'libxcomposite' already installed.
+[00:55:42] Dependency 'libxcursor' already installed.
+[00:55:42] Dependency 'libxdamage' already installed.
+[00:55:42] Dependency 'libxdmcp' already installed.
+[00:55:42] Dependency 'libxext' already installed.
+[00:55:42] Dependency 'libxfixes' already installed.
+[00:55:42] Dependency 'libxi' already installed.
+[00:55:42] Dependency 'libxinerama' already installed.
+[00:55:42] Dependency 'libxkbcommon' already installed.
+[00:55:42] Dependency 'libxrandr' already installed.
+[00:55:42] Dependency 'libxrender' already installed.
+[00:55:42] Dependency 'libxres' already installed.
+[00:55:42] Dependency 'libxt' already installed.
+[00:55:42] Dependency 'ncurses' already installed.
+[00:55:42] Dependency 'pango' already installed.
+[00:55:42] Dependency 'pcre2' already installed.
+[00:55:42] Dependency 'pixman' already installed.
+[00:55:42] Dependency 'systemd' already installed.
+[00:55:42] Dependency 'util-linux' already installed.
+[00:55:42] Dependency 'wayland' already installed.
+[00:55:42] Dependency 'zlib' already installed.
+[VERSION] reshiki-git: 0a69f3edf9b3879ca31b77fd45919777ffbbfd12
+[00:55:42] Installing reshiki-git version: 0a69f3edf9b3879ca31b77fd45919777ffbbfd12
+[00:55:42] Starting remote custom build for reshiki-git...
+From https://github.com/Ameyanagi/ReShiki
+ * [new branch]          feat/headless-orbital-scene -> origin/feat/headless-orbital-scene
+ * [new branch]          feat/orbital-cube-export -> origin/feat/orbital-cube-export
+ * [new branch]          feat/path-orbitals-cli  -> origin/feat/path-orbitals-cli
+   40681c00c..a269e3dcf  feat/ts-solvent-cli     -> origin/feat/ts-solvent-cli
+   ce7efa79e..ee7087e16  feat/vib-dock-box       -> origin/feat/vib-dock-box
+ * [new branch]          fix/apply-bond-style-order -> origin/fix/apply-bond-style-order
+ * [new branch]          fix/charge-clear-of-lone-pairs -> origin/fix/charge-clear-of-lone-pairs
+ * [new branch]          fix/docs-reaction-ts-export -> origin/fix/docs-reaction-ts-export
+ * [new branch]          fix/education-reaction-profiles -> origin/fix/education-reaction-profiles
+ * [new branch]          fix/endpoint-only-energy-profile -> origin/fix/endpoint-only-energy-profile
+   749c887b4..8e7e7f370  fix/mo-axis-level-positions -> origin/fix/mo-axis-level-positions
+ * [new branch]          fix/recovery-receipt-dismiss -> origin/fix/recovery-receipt-dismiss
+ * [new branch]          fix/sketch-partial-bond-style -> origin/fix/sketch-partial-bond-style
+ * [new branch]          fix/ts-atom-match-copy  -> origin/fix/ts-atom-match-copy
+ * [new branch]          fix/ts-drawing-reaction-inputs -> origin/fix/ts-drawing-reaction-inputs
+   f6085d0f8..62195a3b5  fix/ux-assistant-name-words -> origin/fix/ux-assistant-name-words
+   b80025df0..84865f846  fix/ux-export-words     -> origin/fix/ux-export-words
+   4f0e69e83..ef5ff9a24  fix/ux-recovery-github  -> origin/fix/ux-recovery-github
+   32220747e..2198d2ded  fix/ux-save-dialogs     -> origin/fix/ux-save-dialogs
+ * [new branch]          fix/ux-wave0-layout-followups -> origin/fix/ux-wave0-layout-followups
+   dc03ccccb..0a69f3edf  main                    -> origin/main
+ * [new branch]          perf/linked-drag-first-frame -> origin/perf/linked-drag-first-frame
+ * [new branch]          t3/retry-neb-scf-failures -> origin/t3/retry-neb-scf-failures
+   48bb4cbbe..8228a5911  ux/p3-button-roles      -> origin/ux/p3-button-roles
+   5f88d8f15..bb6cee4f1  ux/w2-properties-layout -> origin/ux/w2-properties-layout
+ + bca4c9523...73ca3c53e ux/w2-responsive-workspace -> origin/ux/w2-responsive-workspace  (forced update)
+Previous HEAD position was dc03ccccb Merge pull request #1577 from Ameyanagi/fix/ux-action-feedback
+HEAD is now at 0a69f3edf Merge pull request #1571 from Ameyanagi/fix/ux-results-words
+   Compiling reshiki-chemistry v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/chemistry)
+warning: use of deprecated constant `std::f32::INFINITY`: replaced by the `INFINITY` associated constant on `f32`
+   --> vendor/iced_widget/src/pick_list.rs:375:22
+    |
+375 |                 f32::INFINITY,
+    |                      ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: `iced_widget` (lib) generated 1 warning
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:612:55
+    |
+612 |         let event = if let Ok(event) = event_receiver.try_next() {
+    |                                                       ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:312:64
+    |
+312 |                     task::Poll::Pending => match self.receiver.try_next() {
+    |                                                                ^^^^^^^^
+
+warning: `iced_winit` (lib) generated 2 warnings
+   Compiling reshiki-model v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/model)
+   Compiling reshiki-io v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/io)
+   Compiling reshiki-agent v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/agent)
+   Compiling reshiki-mcp v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/mcp)
+   Compiling reshiki-xtb-jobs v0.17.1 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/xtb-jobs)
+   Compiling reshiki v0.17.1 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki)
+    Finished `release` profile [optimized + debuginfo] target(s) in 35m 40s
+[Desktop Entry]
+Name=ReShiki (git)
+Type=Application
+Exec=/usr/bin/reshiki-git %U
+TryExec=/usr/bin/reshiki-git
+Icon=reshiki-git
+MimeType=chemical/x-mdl-molfile;chemical/x-mdl-rxnfile;chemical/x-smiles;chemical/x-cml;chemical/x-inchi;
+StartupNotify=true
+Categories=Education;Science;Chemistry;
+StartupWMClass=reshiki-git
+Saved working directory and index state WIP on (no branch): 0a69f3edf Merge pull request #1571 from Ameyanagi/fix/ux-results-words
+0a69f3edf9b3879ca31b77fd45919777ffbbfd12
+Updated registry for reshiki-git to version d3147c6010be8cc02a5ac53d6b17b19447010cfa
+[VERSION] reshiki-git: d3147c6010be8cc02a5ac53d6b17b19447010cfa
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package reshiki-git in /var/lib/custom-packages/
+Updating Python packages via pip...
+Requirement already satisfied: affine in /usr/lib/python3.15/site-packages (3.0.1)
+Requirement already satisfied: alabaster in /usr/lib/python3.15/site-packages (1.0.0)
+Requirement already satisfied: anyio in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: appdirs in /usr/lib/python3.15/site-packages (1.4.4)
+Requirement already satisfied: argcomplete in /usr/lib/python3.15/site-packages (3.7.2)
+Collecting argcomplete
+  Using cached argcomplete-3.8.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: arrow in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: asgiref in /usr/lib/python3.15/site-packages (3.13.0)
+Requirement already satisfied: astroid in /usr/lib/python3.15/site-packages (4.3.4)
+Collecting astroid
+  Using cached astroid-4.4.1-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: asttokens in /usr/lib/python3.15/site-packages (3.0.2)
+Requirement already satisfied: attrs in /usr/lib/python3.15/site-packages (26.1.0)
+Requirement already satisfied: babel in /usr/lib/python3.15/site-packages (2.18.0)
+Collecting babel
+  Using cached babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: beautifulsoup4 in /usr/lib/python3.15/site-packages (4.15.0)
+Requirement already satisfied: black in /usr/lib/python3.15/site-packages (26.10.1)
+Requirement already satisfied: bleach in /usr/lib/python3.15/site-packages (6.4.0)
+Requirement already satisfied: brotli in /usr/lib/python3.15/site-packages (1.2.1)
+Requirement already satisfied: build in /usr/lib/python3.15/site-packages (1.6.1)
+Requirement already satisfied: cclib in /usr/lib/python3.15/site-packages (1.8.1)
+Requirement already satisfied: certifi in /usr/lib/python3.15/site-packages (2026.10.23)
+Collecting certifi
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: cffi in /usr/lib/python3.15/site-packages (2.1.1)
+Requirement already satisfied: chardet in /usr/lib/python3.15/site-packages (5.2.0)
+Collecting chardet
+  Using cached chardet-7.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Requirement already satisfied: click in /usr/lib/python3.15/site-packages (8.5.1)
+Requirement already satisfied: colorama in /usr/lib/python3.15/site-packages (0.4.6)
+Requirement already satisfied: columnize in /usr/lib/python3.15/site-packages (0.3.11)
+Requirement already satisfied: comm in /usr/lib/python3.15/site-packages (0.2.3)
+Requirement already satisfied: contourpy in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: cryptography in /usr/lib/python3.15/site-packages (50.0.2)
+Collecting cryptography
+  Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+Requirement already satisfied: cssselect in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: cycler in /usr/lib/python3.15/site-packages (0.12.1)
+Requirement already satisfied: dateutils in /usr/lib/python3.15/site-packages (0.6.12)
+Requirement already satisfied: debugpy in /usr/lib/python3.15/site-packages (1.8.22)
+Requirement already satisfied: decorator in /usr/lib/python3.15/site-packages (5.3.2)
+Requirement already satisfied: defusedxml in /usr/lib/python3.15/site-packages (0.7.1)
+Requirement already satisfied: dill in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: docutils in /usr/lib/python3.15/site-packages (0.22.4)
+Collecting docutils
+  Using cached docutils-0.23.1-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: doxypypy in /usr/lib/python3.15/site-packages (0.8.8.7)
+Requirement already satisfied: doxyqml in /usr/lib/python3.15/site-packages (0.6.0)
+Requirement already satisfied: editables in /usr/lib/python3.15/site-packages (0.6)
+Requirement already satisfied: executing in /usr/lib/python3.15/site-packages (2.3.0)
+Requirement already satisfied: fastjsonschema in /usr/lib/python3.15/site-packages (2.22.3)
+Requirement already satisfied: flake8 in /usr/lib/python3.15/site-packages (7.5.0)
+Requirement already satisfied: flexcache in /usr/lib/python3.15/site-packages (0.3)
+Requirement already satisfied: flexparser in /usr/lib/python3.15/site-packages (0.4)
+Requirement already satisfied: flit_core in /usr/lib/python3.15/site-packages (4.2.0)
+Requirement already satisfied: fonttools in /usr/lib/python3.15/site-packages (4.68.0)
+Collecting fonttools
+  Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Requirement already satisfied: fqdn in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: gobject in /usr/lib/python3.15/site-packages (0.1.0)
+Requirement already satisfied: h11 in /usr/lib/python3.15/site-packages (0.16.0)
+Requirement already satisfied: hatchling in /usr/lib/python3.15/site-packages (1.33.0)
+Requirement already satisfied: html5lib in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: httpcore in /usr/lib/python3.15/site-packages (1.0.9)
+Requirement already satisfied: httpx in /usr/lib/python3.15/site-packages (0.28.1)
+Collecting httpx
+  Using cached httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: idna in /usr/lib/python3.15/site-packages (3.20)
+Collecting idna
+  Using cached idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Requirement already satisfied: imagesize in /usr/lib/python3.15/site-packages (2.0.1)
+Requirement already satisfied: installer in /usr/lib/python3.15/site-packages (1.1.0)
+Requirement already satisfied: ipykernel in /usr/lib/python3.15/site-packages (7.4.0)
+Requirement already satisfied: ipython in /usr/lib/python3.15/site-packages (9.18.1)
+Collecting ipython
+  Using cached ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: ipython_pygments_lexers in /usr/lib/python3.15/site-packages (1.1.1)
+Collecting ipython_pygments_lexers
+  Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+Requirement already satisfied: isoduration in /usr/lib/python3.15/site-packages (20.11.0)
+Requirement already satisfied: isort in /usr/lib/python3.15/site-packages (9.0.2)
+Requirement already satisfied: jedi in /usr/lib/python3.15/site-packages (0.20.1)
+Requirement already satisfied: json5 in /usr/lib/python3.15/site-packages (0.17.3)
+Requirement already satisfied: jsonpointer in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: jsonschema in /usr/lib/python3.15/site-packages (4.26.0)
+Requirement already satisfied: jupyter_builder in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting jupyter_builder
+  Using cached jupyter_builder-1.3.1-py3-none-any.whl.metadata (8.5 kB)
+Requirement already satisfied: jupyter_client in /usr/lib/python3.15/site-packages (8.10.0)
+Requirement already satisfied: jupyter_core in /usr/lib/python3.15/site-packages (5.9.1)
+Requirement already satisfied: jupyter_server in /usr/lib/python3.15/site-packages (2.21.1)
+Requirement already satisfied: jupyter_server_terminals in /usr/lib/python3.15/site-packages (0.5.4)
+Requirement already satisfied: jupyterlab in /usr/lib/python3.15/site-packages (4.6.6)
+Collecting jupyterlab
+  Using cached jupyterlab-4.6.7-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: jupyterlab_pygments in /usr/lib/python3.15/site-packages (0.3.0)
+Requirement already satisfied: jupyterlab_server in /usr/lib/python3.15/site-packages (2.28.1)
+Requirement already satisfied: kiwisolver in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: lark in /usr/lib/python3.15/site-packages (1.3.1)
+Requirement already satisfied: lxml in /usr/lib/python3.15/site-packages (6.1.3)
+Collecting lxml
+  Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+Requirement already satisfied: mathics3_notebook_frontends in /usr/lib/python3.15/site-packages (1.0.1)
+Requirement already satisfied: mathicsscript in /usr/lib/python3.15/site-packages (10.0.0)
+Requirement already satisfied: matplotlib in /usr/lib/python3.15/site-packages (3.11.2)
+Requirement already satisfied: mccabe in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: meson in /usr/lib/python3.15/site-packages (1.12.1)
+Requirement already satisfied: metakernel in /usr/lib/python3.15/site-packages (1.0.7)
+Requirement already satisfied: mistune in /usr/lib/python3.15/site-packages (3.4.0)
+Requirement already satisfied: mpmath in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting mpmath
+  Using cached mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Requirement already satisfied: msgpack in /usr/lib/python3.15/site-packages (1.2.4)
+Requirement already satisfied: mypy_extensions in /usr/lib/python3.15/site-packages (1.2.0)
+Requirement already satisfied: narwhals in /usr/lib/python3.15/site-packages (2.29.0)
+Collecting narwhals
+  Using cached narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: nbclient in /usr/lib/python3.15/site-packages (0.11.0)
+Requirement already satisfied: nbconvert in /usr/lib/python3.15/site-packages (7.17.2)
+Requirement already satisfied: nbformat in /usr/lib/python3.15/site-packages (5.11.1)
+Requirement already satisfied: networkx in /usr/lib/python3.15/site-packages (3.7)
+Requirement already satisfied: notebook_shim in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: numpy in /usr/lib/python3.15/site-packages (2.5.5)
+Requirement already satisfied: octave_kernel in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: packaging in /usr/lib/python3.15/site-packages (26.3)
+Collecting packaging
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: palettable in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pandocfilters in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: parameterized in /usr/lib/python3.15/site-packages (0.9.0)
+Requirement already satisfied: parso in /usr/lib/python3.15/site-packages (0.8.7)
+Requirement already satisfied: pathspec in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: periodictable in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: pexpect in /usr/lib/python3.15/site-packages (4.9.0)
+Requirement already satisfied: pillow in /usr/lib/python3.15/site-packages (13.0.0)
+Requirement already satisfied: pip in /usr/lib/python3.15/site-packages (26.3)
+Requirement already satisfied: platformdirs in /usr/lib/python3.15/site-packages (4.14.8)
+Collecting platformdirs
+  Using cached platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+Requirement already satisfied: pluggy in /usr/lib/python3.15/site-packages (1.7.0)
+Requirement already satisfied: prometheus_client in /usr/lib/python3.15/site-packages (0.26.0)
+Requirement already satisfied: prompt_toolkit in /usr/lib/python3.15/site-packages (3.0.53)
+Requirement already satisfied: psutil in /usr/lib/python3.15/site-packages (7.2.2)
+Requirement already satisfied: ptyprocess in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: pure_eval in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: pyasn1 in /usr/lib/python3.15/site-packages (0.6.5)
+Requirement already satisfied: pybind11 in /usr/lib/python3.15/site-packages (3.1.0)
+Requirement already satisfied: pycairo in /usr/lib/python3.15/site-packages (1.29.2)
+Requirement already satisfied: pycodestyle in /usr/lib/python3.15/site-packages (2.15.0)
+Requirement already satisfied: pycparser in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: pydeck in /usr/lib/python3.15/site-packages (0.9.3)
+Requirement already satisfied: pyelftools in /usr/lib/python3.15/site-packages (0.33)
+Requirement already satisfied: pyflakes in /usr/lib/python3.15/site-packages (4.1.0)
+Requirement already satisfied: pygdbmi in /usr/lib/python3.15/site-packages (0.11.0.0)
+Requirement already satisfied: pylint in /usr/lib/python3.15/site-packages (4.1.4)
+Collecting pylint
+  Using cached pylint-4.1.5-py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: Pympler in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: pyparsing in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pyproject_hooks in /usr/lib/python3.15/site-packages (1.3.3)
+Requirement already satisfied: pyserial in /usr/lib/python3.15/site-packages (3.5)
+Requirement already satisfied: pyte in /usr/lib/python3.15/site-packages (0.8.2)
+Requirement already satisfied: pytokens in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: pytz in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: pyzmq in /usr/lib/python3.15/site-packages (27.3.0)
+Requirement already satisfied: rasterio in /usr/lib/python3.15/site-packages (1.5.2)
+Requirement already satisfied: rdflib in /usr/lib/python3.15/site-packages (7.6.0)
+Requirement already satisfied: referencing in /usr/lib/python3.15/site-packages (0.37.0)
+Requirement already satisfied: requests in /usr/lib/python3.15/site-packages (2.34.2)
+Requirement already satisfied: rnc2rng in /usr/lib/python3.15/site-packages (2.8.0)
+Collecting rnc2rng
+  Using cached rnc2rng-2.9.0-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: rply in /usr/lib/python3.15/site-packages (0.7.8)
+Requirement already satisfied: scikit_build_core in /usr/lib/python3.15/site-packages (1.1.2)
+Requirement already satisfied: scipy in /usr/lib/python3.15/site-packages (1.18.1)
+Requirement already satisfied: scour in /usr/lib/python3.15/site-packages (0.38.2)
+Requirement already satisfied: setuptools in /usr/lib/python3.15/site-packages (84.2.1)
+Requirement already satisfied: sip in /usr/lib/python3.15/site-packages (6.17.3)
+Requirement already satisfied: six in /usr/lib/python3.15/site-packages (1.17.0)
+Requirement already satisfied: smartypants in /usr/lib/python3.15/site-packages (2.0.2)
+Requirement already satisfied: snowballstemmer in /usr/lib/python3.15/site-packages (3.1.1)
+Collecting snowballstemmer
+  Using cached snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+Requirement already satisfied: soupsieve in /usr/lib/python3.15/site-packages (4.1.3)
+Collecting soupsieve
+  Using cached soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+Requirement already satisfied: sphinx_lv2_theme in /usr/lib/python3.15/site-packages (1.4.6)
+Requirement already satisfied: sphinxygen in /usr/lib/python3.15/site-packages (1.0.12)
+Requirement already satisfied: sqlparse in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: sympy in /usr/lib/python3.15/site-packages (1.14.0)
+Requirement already satisfied: terminado in /usr/lib/python3.15/site-packages (0.18.1)
+Requirement already satisfied: tinycss2 in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: tomlkit in /usr/lib/python3.15/site-packages (0.15.2)
+Collecting tomlkit
+  Using cached tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Requirement already satisfied: tornado in /usr/lib/python3.15/site-packages (6.6.1)
+Collecting tornado
+  Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+Requirement already satisfied: traitlets in /usr/lib/python3.15/site-packages (5.16.1)
+Requirement already satisfied: typing_extensions in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: typogrify in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: tzdata in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: urllib3 in /usr/lib/python3.15/site-packages (2.8.0)
+Requirement already satisfied: wcwidth in /usr/lib/python3.15/site-packages (0.9.4)
+Collecting wcwidth
+  Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Requirement already satisfied: webcolors in /usr/lib/python3.15/site-packages (25.10.0)
+Requirement already satisfied: webencodings in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: wheel in /usr/lib/python3.15/site-packages (0.48.0)
+Requirement already satisfied: python-dateutil>=2.7.0 in /usr/lib/python3.15/site-packages (from arrow) (3.0.0)
+Requirement already satisfied: trove-classifiers in /usr/lib/python3.15/site-packages (from hatchling) (2026.6.1.19)
+Requirement already satisfied: matplotlib-inline>=0.1 in /usr/lib/python3.15/site-packages (from ipykernel) (0.2.2)
+Requirement already satisfied: nest-asyncio2>=1.7.0 in /usr/lib/python3.15/site-packages (from ipykernel) (1.7.4)
+Requirement already satisfied: pygments>=2.14.0 in /usr/lib/python3.15/site-packages (from ipython) (2.21.0)
+Requirement already satisfied: stack_data>=0.6.0 in /usr/lib/python3.15/site-packages (from ipython) (0.6.3)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /usr/lib/python3.15/site-packages (from jsonschema) (2025.9.1)
+Requirement already satisfied: rpds-py>=0.25.0 in /usr/lib/python3.15/site-packages (from jsonschema) (2026.9.1)
+Requirement already satisfied: argon2-cffi>=21.1 in /usr/lib/python3.15/site-packages (from jupyter_server) (25.1.0)
+Requirement already satisfied: jinja2>=3.0.3 in /usr/lib/python3.15/site-packages (from jupyter_server) (3.1.6)
+Requirement already satisfied: jupyter-events>=0.11.0 in /usr/lib/python3.15/site-packages (from jupyter_server) (0.12.1)
+Requirement already satisfied: send2trash>=1.8.2 in /usr/lib/python3.15/site-packages (from jupyter_server) (2.1.0)
+Requirement already satisfied: websocket-client>=1.7 in /usr/lib/python3.15/site-packages (from jupyter_server) (1.9.2)
+Requirement already satisfied: async-lru>=1.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.4.0)
+Requirement already satisfied: jupyter-lsp>=2.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.3.1)
+Requirement already satisfied: Mathics3>=10.0.1 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (10.0.1)
+Requirement already satisfied: charset-normalizer<4.0.0,>=2.0.0 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (3.5.2)
+Requirement already satisfied: Mathics3_Scanner>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.1)
+Requirement already satisfied: Mathics3_pygments>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.0)
+Requirement already satisfied: term-background>=1.0.5 in /usr/lib/python3.15/site-packages (from mathicsscript) (1.0.5)
+Requirement already satisfied: markupsafe>=2.0 in /usr/lib/python3.15/site-packages (from nbconvert) (3.0.4)
+Collecting astroid
+  Using cached astroid-4.4.0-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: sphinx in /usr/lib/python3.15/site-packages (from sphinx_lv2_theme) (9.1.0)
+Requirement already satisfied: argon2-cffi-bindings in /usr/lib/python3.15/site-packages (from argon2-cffi>=21.1->jupyter_server) (26.1.0)
+Requirement already satisfied: python-json-logger>=2.0.4 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (4.2.0)
+Requirement already satisfied: pyyaml>=5.3 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (6.0.3)
+Requirement already satisfied: rfc3339-validator in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.4)
+Requirement already satisfied: rfc3986-validator>=0.1.1 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.1)
+Requirement already satisfied: rfc3987-syntax>=1.1.0 in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.1.0)
+Requirement already satisfied: uri-template in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.3.0)
+Requirement already satisfied: pint>=0.24 in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (0.26.2)
+Requirement already satisfied: Timed-Threads in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (2.0.0)
+Requirement already satisfied: sphinxcontrib-applehelp>=1.0.7 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-devhelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-htmlhelp>=2.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.1.0)
+Requirement already satisfied: sphinxcontrib-jsmath>=1.0.1 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (1.0.1)
+Requirement already satisfied: sphinxcontrib-qthelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-serializinghtml>=1.1.9 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: roman-numerals>=1.0.0 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (4.1.0)
+Using cached argcomplete-3.8.0-py3-none-any.whl (45 kB)
+Using cached babel-2.19.0-py3-none-any.whl (11.0 MB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl (5.2 MB)
+Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+Using cached httpx-0.29.0-py3-none-any.whl (73 kB)
+Using cached idna-3.21-py3-none-any.whl (69 kB)
+Using cached ipython-9.19.1-py3-none-any.whl (649 kB)
+Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+Using cached jupyter_builder-1.3.1-py3-none-any.whl (950 kB)
+Using cached jupyterlab-4.6.7-py3-none-any.whl (17.3 MB)
+Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+Using cached narwhals-2.30.0-py3-none-any.whl (510 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached platformdirs-4.14.9-py3-none-any.whl (94 kB)
+Using cached pylint-4.1.5-py3-none-any.whl (591 kB)
+Using cached astroid-4.4.0-py3-none-any.whl (303 kB)
+Using cached rnc2rng-2.9.0-py3-none-any.whl (16 kB)
+Using cached snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+Using cached soupsieve-4.1.4-py3-none-any.whl (62 kB)
+Using cached tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+WARNING: Error parsing dependencies of certifi: No package metadata was found.
+WARNING: Error parsing dependencies of wcwidth: No package metadata was found.
+Installing collected packages: wcwidth, tornado, tomlkit, soupsieve, snowballstemmer, platformdirs, packaging, narwhals, lxml, ipython_pygments_lexers, idna, fonttools, certifi, babel, astroid, argcomplete, rnc2rng, pylint, cryptography, jupyter_builder, ipython, httpx, jupyterlab
+  Attempting uninstall: wcwidth
+ERROR: Could not install packages due to an OSError: No package metadata was found.
+
+
+Checking system health before committing updates...
+System healthy. Triggering automated registry commit...
+Committing updates in /var/lib/custom-packages: Updating packages
+[master 8592392] Updating packages
+ 3 files changed, 12 insertions(+), 11 deletions(-)
+Pushing changes in /var/lib/custom-packages...
+Committing changes in ~/build_duration: Updating packages
+[master 19e95d4] Updating packages
+ 3 files changed, 3 insertions(+)
+Pushing changes in ~/build_duration...
+r13.1-45
+r13.1-790
+[LFS-AUTOBUILD] Generating dependency and package caches. This ensures accurate and fast cleanup...
+Building dependency cache (searching )...
+Dependency cache built.
+[LFS-AUTOBUILD] Caches generated. Evaluating system libraries...
+cand_dir=/usr/lib
+cand_base=libffi.so.8.5.2
+cand_sobase=libffi.so
+search_base=libffi
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpango-1.0.so.0.5800.2
+cand_sobase=libpango.so
+search_base=libpango
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpango-1.0.so.0.5800.3
+cand_sobase=libpango.so
+search_base=libpango
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpangocairo-1.0.so.0.5800.2
+cand_sobase=libpangocairo.so
+search_base=libpangocairo
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpangocairo-1.0.so.0.5800.3
+cand_sobase=libpangocairo.so
+search_base=libpangocairo
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpangoft2-1.0.so.0.5800.3
+cand_sobase=libpangoft.so
+search_base=libpangoft
+replacement_found=true
+Skipping registered directory: /usr/lib/gnome-settings-daemon-3.0 (belongs to an installed package)
+Skipping registered directory: /usr/lib/gtk-3.0 (belongs to an installed package)
+------------------------------------------------
+Checking obsolete version (file): libffi.so.8.5.2
+Path: /usr/lib/libffi.so.8.5.2
+Skipping generic/unsafe name 'libffi.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 4 remaining dependents.
+Names tracked: libffi.so.8 libffi.so.8.5.2
+Example dependents: ./.codex/packages/app-server-daemon/releases/0.172.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0 ./.codex/packages/app-server-daemon/releases/0.173.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0 ./miniconda3/lib/python3.14/lib-dynload/_ctypes.cpython-314-x86_64-linux-gnu.so ...
+Warning: No parent package found for ANY of the 4 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libffi.so.8.5.2:
+  - ./.codex/packages/app-server-daemon/releases/0.172.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.173.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0
+  - ./miniconda3/lib/python3.14/lib-dynload/_ctypes.cpython-314-x86_64-linux-gnu.so
+  - ./miniconda3/lib/python3.14/site-packages/_cffi_backend.cpython-314-x86_64-linux-gnu.so
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libffi.so.8.5.2.
+------------------------------------------------
+Checking obsolete version (file): libpango-1.0.so.0.5800.2
+Path: /usr/lib/libpango-1.0.so.0.5800.2
+Skipping generic/unsafe name 'libpango-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 49 remaining dependents.
+Names tracked: libpango-1.0.so.0 libpango-1.0.so.0.5800.2
+Example dependents: ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so ...
+Warning: No parent package found for ANY of the 49 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpango-1.0.so.0.5800.2:
+  - ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-model
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-words
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-iter
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-languagemanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language-specs
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-mark
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-regex
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-region
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-search-context
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-space-drawer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-style
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-stylescheme
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschememanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschemeparser
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-undo-manager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-view
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tepl/libgedit-tepl-6.so.5
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-gutter-renderer-folds
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-dialog
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-widget
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-switcher-menu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-space-drawer-prefs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-status-menu-button
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-tab
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-code-comment
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-utils-gsettings
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-info-bar
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata-manager
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-item
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-simple
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-view
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpango-1.0.so.0.5800.2.
+------------------------------------------------
+Checking obsolete version (file): libpango-1.0.so.0.5800.3
+Path: /usr/lib/libpango-1.0.so.0.5800.3
+Skipping generic/unsafe name 'libpango-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 49 remaining dependents.
+Names tracked: libpango-1.0.so.0 libpango-1.0.so.0.5800.3
+Example dependents: ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so ...
+Warning: No parent package found for ANY of the 49 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpango-1.0.so.0.5800.3:
+  - ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-model
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-words
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-iter
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-languagemanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language-specs
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-mark
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-regex
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-region
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-search-context
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-space-drawer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-style
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-stylescheme
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschememanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschemeparser
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-undo-manager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-view
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tepl/libgedit-tepl-6.so.5
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-gutter-renderer-folds
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-dialog
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-widget
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-switcher-menu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-space-drawer-prefs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-status-menu-button
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-tab
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-code-comment
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-utils-gsettings
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-info-bar
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata-manager
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-item
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-simple
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-view
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpango-1.0.so.0.5800.3.
+------------------------------------------------
+Checking obsolete version (file): libpangocairo-1.0.so.0.5800.2
+Path: /usr/lib/libpangocairo-1.0.so.0.5800.2
+Skipping generic/unsafe name 'libpangocairo-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 3 remaining dependents.
+Names tracked: libpangocairo-1.0.so.0 libpangocairo-1.0.so.0.5800.2
+Example dependents: ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6 ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor ...
+Warning: No parent package found for ANY of the 3 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpangocairo-1.0.so.0.5800.2:
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpangocairo-1.0.so.0.5800.2.
+------------------------------------------------
+Checking obsolete version (file): libpangocairo-1.0.so.0.5800.3
+Path: /usr/lib/libpangocairo-1.0.so.0.5800.3
+Skipping generic/unsafe name 'libpangocairo-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 3 remaining dependents.
+Names tracked: libpangocairo-1.0.so.0 libpangocairo-1.0.so.0.5800.3
+Example dependents: ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6 ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor ...
+Warning: No parent package found for ANY of the 3 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpangocairo-1.0.so.0.5800.3:
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpangocairo-1.0.so.0.5800.3.
+------------------------------------------------
+Checking obsolete version (file): libpangoft2-1.0.so.0.5800.3
+Path: /usr/lib/libpangoft2-1.0.so.0.5800.3
+Skipping generic/unsafe name 'libpangoft2-1.0.so.' to prevent false positive matches.
+i_dir=/usr/lib
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libpangoft2-1.0.so.0.5800.3...
+------------------------------------------------
+Checking obsolete version (file): libpangoxft-1.0.so.0.5800.3
+Path: /usr/lib/libpangoxft-1.0.so.0.5800.3
+Skipping generic/unsafe name 'libpangoxft-1.0.so.' to prevent false positive matches.
+i_dir=/usr/lib
+i_base=libpangoft2-1.0.so.0.5800.3
+i_sobase=libpangoft.so
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libpangoxft-1.0.so.0.5800.3...
+Scanning /usr/share/doc for stale old-version directories...
+---
+Removed : 0
+Kept    : 0
+Deleting kernels older than 7.3.7...
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.3.7-lfs-r13.1-44
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Scanning /usr/share for orphaned directories...
+No orphaned versioned directories were found to delete.
+Cleanup of /usr/share complete.
+~
+~/logs ~ ~/lfs_packaging

@@ -1,0 +1,112 @@
+[00:54:49] Found custom package for primesieve, bypassing BLFS aliases.
+[00:54:49] Custom package detected at /home/fusion809/lfs_packaging/primesieve (package: primesieve)
+[00:54:49] Extracting dependencies for custom package 'primesieve'...
+[00:54:49] Required deps: gcc gmp libx11 libxau libxcb libxdmcp ncurses readline sagemath ssw 
+[00:54:49] Dependency 'gcc' already installed.
+[00:54:49] Dependency 'gmp' already installed.
+[00:54:49] Dependency 'libx11' already installed.
+[00:54:49] Dependency 'libxau' already installed.
+[00:54:49] Dependency 'libxcb' already installed.
+[00:54:49] Dependency 'libxdmcp' already installed.
+[00:54:49] Dependency 'ncurses' already installed.
+[00:54:49] Dependency 'readline' already installed.
+[00:54:49] Dependency 'sagemath' already installed.
+[00:54:49] Dependency 'ssw' already installed.
+[VERSION] primesieve: 13.0
+[00:54:51] Installing primesieve version: 13.0
+[00:54:51] Starting remote custom build for primesieve...
+--2026-12-06 00:54:54--  https://github.com/kimwalisch/primesieve/archive/v13.0.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/kimwalisch/primesieve/tar.gz/refs/tags/v13.0 [following]
+--2026-12-06 00:54:55--  https://codeload.github.com/kimwalisch/primesieve/tar.gz/refs/tags/v13.0
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘primesieve-13.0.tar.gz’
+
+primesieve-13.0.tar     [<=>                 ]       0  --.-KB/s               primesieve-13.0.tar     [ <=>                ] 229.76K  --.-KB/s    in 0.1s    
+
+2026-12-06 00:54:56 (1.93 MB/s) - ‘primesieve-13.0.tar.gz’ saved [235275]
+
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Setting CMAKE_BUILD_TYPE = Release
+-- Setting CMAKE_VISIBILITY_INLINES_HIDDEN = ON
+-- Performing Test PRIMESIEVE_MULTIARCH_X86_POPCNT
+-- Performing Test PRIMESIEVE_MULTIARCH_X86_POPCNT - Success
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX2
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX2 - Success
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_BW
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_BW - Success
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_VBMI2
+-- Performing Test PRIMESIEVE_MULTIARCH_AVX512_VBMI2 - Success
+-- Performing Test PRIMESIEVE_ATOMIC64
+-- Performing Test PRIMESIEVE_ATOMIC64 - Success
+-- Configuring done (6.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/primesieve/primesieve-13.0/build
+[  3%] Building CXX object CMakeFiles/libprimesieve.dir/src/CountPrintPrimes.cpp.o
+[  6%] Building CXX object CMakeFiles/libprimesieve.dir/src/api-c.cpp.o
+[ 10%] Building CXX object CMakeFiles/libprimesieve.dir/src/api.cpp.o
+[ 13%] Building CXX object CMakeFiles/libprimesieve.dir/src/CpuInfo.cpp.o
+[ 16%] Building CXX object CMakeFiles/libprimesieve.dir/src/Erat.cpp.o
+[ 20%] Building CXX object CMakeFiles/libprimesieve.dir/src/EratSmall.cpp.o
+[ 23%] Building CXX object CMakeFiles/libprimesieve.dir/src/EratMedium.cpp.o
+[ 26%] Building CXX object CMakeFiles/libprimesieve.dir/src/EratBig.cpp.o
+[ 30%] Building CXX object CMakeFiles/libprimesieve.dir/src/iterator-c.cpp.o
+[ 33%] Building CXX object CMakeFiles/libprimesieve.dir/src/iterator.cpp.o
+[ 36%] Building CXX object CMakeFiles/libprimesieve.dir/src/IteratorHelper.cpp.o
+[ 40%] Building CXX object CMakeFiles/libprimesieve.dir/src/LookupTables.cpp.o
+[ 43%] Building CXX object CMakeFiles/libprimesieve.dir/src/MemoryPool.cpp.o
+[ 46%] Building CXX object CMakeFiles/libprimesieve.dir/src/PrimeGenerator.cpp.o
+[ 50%] Building CXX object CMakeFiles/libprimesieve.dir/src/nthPrime.cpp.o
+[ 53%] Building CXX object CMakeFiles/libprimesieve.dir/src/ParallelSieve.cpp.o
+[ 56%] Building CXX object CMakeFiles/libprimesieve.dir/src/popcount.cpp.o
+[ 60%] Building CXX object CMakeFiles/libprimesieve.dir/src/PreSieve.cpp.o
+[ 63%] Building CXX object CMakeFiles/libprimesieve.dir/src/PrimeSieveClass.cpp.o
+[ 66%] Building CXX object CMakeFiles/libprimesieve.dir/src/RiemannR.cpp.o
+[ 70%] Building CXX object CMakeFiles/libprimesieve.dir/src/SievingPrimes.cpp.o
+[ 73%] Building CXX object CMakeFiles/libprimesieve.dir/src/util.cpp.o
+[ 76%] Building CXX object CMakeFiles/libprimesieve.dir/src/arch/x86/cpuid.cpp.o
+[ 80%] Linking CXX shared library libprimesieve.so
+[ 80%] Built target libprimesieve
+[ 83%] Building CXX object CMakeFiles/primesieve.dir/src/app/CmdOptions.cpp.o
+[ 86%] Building CXX object CMakeFiles/primesieve.dir/src/app/help.cpp.o
+[ 90%] Building CXX object CMakeFiles/primesieve.dir/src/app/main.cpp.o
+[ 93%] Building CXX object CMakeFiles/primesieve.dir/src/app/stressTest.cpp.o
+[ 96%] Building CXX object CMakeFiles/primesieve.dir/src/app/test.cpp.o
+[100%] Linking CXX executable primesieve
+[100%] Built target primesieve
+[ 80%] Built target libprimesieve
+[100%] Built target primesieve
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/libprimesieve.so.13.0
+-- Installing: /usr/lib/libprimesieve.so.13
+-- Installing: /usr/lib/libprimesieve.so
+-- Installing: /usr/bin/primesieve
+-- Set non-toolchain portion of runtime path of "/usr/bin/primesieve" to ""
+-- Installing: /usr/include/primesieve.h
+-- Installing: /usr/include/primesieve.hpp
+-- Installing: /usr/include/primesieve/iterator.h
+-- Installing: /usr/include/primesieve/iterator.hpp
+-- Installing: /usr/include/primesieve/StorePrimes.hpp
+-- Installing: /usr/include/primesieve/primesieve_error.hpp
+-- Installing: /usr/lib/cmake/primesieve/primesieveConfig.cmake
+-- Installing: /usr/lib/cmake/primesieve/primesieveConfigVersion.cmake
+-- Installing: /usr/lib/cmake/primesieve/primesieveShared.cmake
+-- Installing: /usr/lib/cmake/primesieve/primesieveShared-release.cmake
+-- Installing: /usr/share/man/man1/primesieve.1
+-- Installing: /usr/lib/pkgconfig/primesieve.pc
+13.0
+Updated registry for primesieve to version 13.0
+[VERSION] primesieve: 13.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package primesieve in /var/lib/custom-packages/
