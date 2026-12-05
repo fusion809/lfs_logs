@@ -1,0 +1,68 @@
+[11:36:04] Found custom package for lmdb, bypassing BLFS aliases.
+[11:36:04] Custom package detected at /home/fusion809/lfs_packaging/lmdb (package: lmdb)
+[11:36:04] Extracting dependencies for custom package 'lmdb'...
+[11:36:04] Required deps: glibc 
+[11:36:04] Dependency 'glibc' already installed.
+[VERSION] lmdb: 1.0.4
+[11:36:06] Installing lmdb version: 1.0.4
+[11:36:06] Starting remote custom build for lmdb...
+--2026-12-05 11:36:11--  https://git.openldap.org/openldap/openldap/-/archive/LMDB_1.0.4/openldap-LMDB_1.0.4.tar.bz2
+Resolving git.openldap.org (git.openldap.org)... 198.58.99.104, 2600:3c00:e000:2d7::1
+Connecting to git.openldap.org (git.openldap.org)|198.58.99.104|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/octet-stream]
+Saving to: ‘openldap-LMDB_1.0.4.tar.bz2’
+
+          openldap-     [<=>                 ]       0  --.-KB/s                        openldap-L     [ <=>                ]  15.00K  60.8KB/s                       openldap-LM     [  <=>               ]  42.99K  87.0KB/s                      openldap-LMD     [   <=>              ]  98.97K   134KB/s               openldap-LMDB_1.0.4     [    <=>             ] 141.30K   190KB/s    in 0.7s    
+
+2026-12-05 11:36:14 (190 KB/s) - ‘openldap-LMDB_1.0.4.tar.bz2’ saved [144696]
+
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mdb.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c midl.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c module.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -fPIC  -c mdb.c -o mdb.lo
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -fPIC  -c midl.c -o midl.lo
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -fPIC  -c module.c -o module.lo
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mdb_stat.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mdb_copy.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mdb_dump.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mdb_load.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mdb_drop.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mtest.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mtest2.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mtest3.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mtest4.c
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized   -c mtest5.c
+ar rs liblmdb.a mdb.o midl.o module.o
+ar: creating liblmdb.a
+gcc -pthread -o mdb_stat mdb_stat.o liblmdb.a -ldl
+gcc -pthread -o mdb_copy mdb_copy.o liblmdb.a -ldl
+gcc -pthread -o mdb_dump mdb_dump.o liblmdb.a -ldl
+gcc -pthread -o mdb_load mdb_load.o liblmdb.a -ldl
+gcc -pthread -o mdb_drop mdb_drop.o liblmdb.a -ldl
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -pthread mtest.o liblmdb.a  -o mtest
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -pthread mtest2.o liblmdb.a  -o mtest2
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -pthread mtest3.o liblmdb.a  -o mtest3
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -pthread mtest4.o liblmdb.a  -o mtest4
+gcc -pthread -O2 -g -W -Wall -Wno-unused-parameter -Wbad-function-cast -Wuninitialized  -pthread mtest5.o liblmdb.a  -o mtest5
+gcc -pthread -shared -Wl,-soname,liblmdb.so.1 -o liblmdb.so.1.0 mdb.lo midl.lo module.lo  -ldl
+rm -f liblmdb.so; ln -s liblmdb.so.1.0 liblmdb.so
+rm -f liblmdb.so.1; ln -s liblmdb.so.1.0 liblmdb.so.1
+mkdir -p /usr/bin
+mkdir -p /usr/lib
+mkdir -p /usr/include
+mkdir -p /usr/share/man/man1
+for f in mdb_stat mdb_copy mdb_dump mdb_load mdb_drop; do cp $f /usr/bin; done
+for f in ; do cp $f /usr/lib; done
+for f in liblmdb.so.1.0; do cp $f /usr/lib; \
+	i=`basename -s .0 $f`; rm -f /usr/lib/$i; \
+	ln -s $f /usr/lib/$i; \
+	i=`basename -s .1 $i`; rm -f /usr/lib/$i; \
+	ln -s $f /usr/lib/$i; done
+for f in lmdb.h; do cp $f /usr/include; done
+for f in mdb_stat.1 mdb_copy.1 mdb_dump.1 mdb_load.1 mdb_drop.1; do cp $f /usr/share/man/man1; done
+1.0.4
+Updated registry for lmdb to version 1.0.4
+[VERSION] lmdb: 1.0.4
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package lmdb in /var/lib/custom-packages/
