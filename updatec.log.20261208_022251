@@ -1,0 +1,53 @@
+===== Update check started: 2026-12-08 02:22:51 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261208_022251
+Packages needing attention: sqlite
+===== Starting updatec: 2026-12-08 02:22:55 AEST =====
+Checking for packages with missing file inventories...
+Applying updates in dependency order:
+  - sqlite
+
+Building custom package sqlite...
+[02:22:57] Found custom package for sqlite, bypassing BLFS aliases.
+[02:22:57] Custom package detected at /home/fusion809/lfs_packaging/sqlite (package: sqlite)
+[02:22:57] Extracting dependencies for custom package 'sqlite'...
+[02:22:57] Required deps: glibc ncurses readline zlib 
+[02:22:57] Dependency 'glibc' already installed.
+[02:22:57] Dependency 'ncurses' already installed.
+[02:22:57] Dependency 'readline' already installed.
+[02:22:57] Dependency 'zlib' already installed.
+[VERSION] sqlite: 3550000
+[02:22:59] Installing sqlite version: 3550000
+[02:22:59] Starting remote custom build for sqlite...
+--2026-12-08 02:23:17--  https://sqlite.org/2026/sqlite-autoconf-3550000.tar.gz
+Resolving sqlite.org (sqlite.org)... 194.195.208.62, 2600:3c02::f03c:95ff:fe07:695
+Connecting to sqlite.org (sqlite.org)|194.195.208.62|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 3418982 (3.3M) [application/x-gzip]
+Saving to: ‘sqlite-autoconf-3550000.tar.gz’
+
+          sqlite-au   0%[                    ]       0  --.-KB/s                        sqlite-aut   0%[                    ]  16.00K  60.3KB/s                       sqlite-auto   1%[                    ]  48.00K  90.0KB/s                      sqlite-autoc   3%[                    ] 112.00K   140KB/s                     sqlite-autoco   6%[>                   ] 208.00K   195KB/s                    sqlite-autocon  12%[=>                  ] 416.00K   312KB/s                   sqlite-autoconf  23%[===>                ] 800.00K   499KB/s                  sqlite-autoconf-  48%[========>           ]   1.58M   864KB/s                 sqlite-autoconf-3  93%[=================>  ]   3.06M  1.34MB/s               sqlite-autoconf-355 100%[===================>]   3.26M  1.43MB/s    in 2.3s    
+
+2026-12-08 02:23:21 (1.43 MB/s) - ‘sqlite-autoconf-3550000.tar.gz’ saved [3418982/3418982]
+
+--2026-12-08 02:23:21--  https://sqlite.org/2026/sqlite-doc-3550000.zip
+Resolving sqlite.org (sqlite.org)... 194.195.208.62, 2600:3c02::f03c:95ff:fe07:695
+Connecting to sqlite.org (sqlite.org)|194.195.208.62|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 12010735 (11M) [application/zip]
+Saving to: ‘sqlite-doc-3550000.zip’
+
+sqlite-doc-3550000.   0%[                    ]       0  --.-KB/s               sqlite-doc-3550000.   0%[                    ]  16.00K  60.5KB/s               sqlite-doc-3550000.   0%[                    ]  48.00K  90.4KB/s               sqlite-doc-3550000.   0%[                    ] 112.00K   140KB/s               sqlite-doc-3550000.   1%[                    ] 192.00K   181KB/s               sqlite-doc-3550000.   3%[                    ] 400.00K   301KB/s               sqlite-doc-3550000.   6%[>                   ] 816.00K   511KB/s               sqlite-doc-3550000.  14%[=>                  ]   1.61M   862KB/s               sqlite-doc-3550000.  16%[==>                 ]   1.91M   882KB/s               sqlite-doc-3550000.  27%[====>               ]   3.19M  1.31MB/s               sqlite-doc-3550000.  40%[=======>            ]   4.69M  1.72MB/s               sqlite-doc-3550000.  51%[=========>          ]   5.86M  1.96MB/s               sqlite-doc-3550000.  61%[===========>        ]   7.08M  2.14MB/s    eta 2s     sqlite-doc-3550000.  62%[===========>        ]   7.19M  1.99MB/s    eta 2s     sqlite-doc-3550000.  79%[==============>     ]   9.16M  2.38MB/s    eta 2s     sqlite-doc-3550000.  87%[================>   ]  10.05M  2.44MB/s    eta 2s     sqlite-doc-3550000.  95%[==================> ]  10.95M  2.50MB/s    eta 0s     sqlite-doc-3550000. 100%[===================>]  11.45M  2.57MB/s    in 4.5s    
+
+2026-12-08 02:23:26 (2.57 MB/s) - ‘sqlite-doc-3550000.zip’ saved [12010735/12010735]
+
+rm: cannot remove 'sqlite-autoconf-3550000': Directory not empty
+[ERROR] build.sh exited with code 1 for sqlite
+[ERROR] Custom build failed for sqlite
+[02:23:26] ========================================
+[02:23:26] Build completed with 1 failure(s):
+[02:23:26]   - sqlite
+[02:23:26] ========================================
+Error: Build failed for sqlite. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-08 02:23:26 AEST
+Exit status: 1

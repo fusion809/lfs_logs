@@ -1,0 +1,1710 @@
+===== Update check started: 2026-12-08 02:25:29 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261208_022529
+Packages needing attention: sqlite
+===== Starting updatec: 2026-12-08 02:25:33 AEST =====
+Checking for packages with missing file inventories...
+Applying updates in dependency order:
+  - sqlite
+
+Building custom package sqlite...
+[02:25:34] Found custom package for sqlite, bypassing BLFS aliases.
+[02:25:34] Custom package detected at /home/fusion809/lfs_packaging/sqlite (package: sqlite)
+[02:25:34] Extracting dependencies for custom package 'sqlite'...
+[02:25:34] Required deps: glibc ncurses readline zlib 
+[02:25:34] Dependency 'glibc' already installed.
+[02:25:34] Dependency 'ncurses' already installed.
+[02:25:34] Dependency 'readline' already installed.
+[02:25:34] Dependency 'zlib' already installed.
+[VERSION] sqlite: 3550000
+[02:25:36] Installing sqlite version: 3550000
+[02:25:36] Starting remote custom build for sqlite...
+sqlite-autoconf-3550000.tar.gz already present and appears valid.
+sqlite-doc-3550000.zip already present and appears valid.
+Configuring SQLite version 3.55.0
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+Source dir = /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000
+Build dir  = /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000
+C compiler... cc  -D SQLITE_ENABLE_COLUMN_METADATA=1                       -D SQLITE_ENABLE_UNLOCK_NOTIFY=1                         -D SQLITE_ENABLE_DBSTAT_VTAB=1     		      -D SQLITE_SECURE_DELETE=1
+C++ compiler... c++  -D SQLITE_ENABLE_COLUMN_METADATA=1                       -D SQLITE_ENABLE_UNLOCK_NOTIFY=1                         -D SQLITE_ENABLE_DBSTAT_VTAB=1     		      -D SQLITE_SECURE_DELETE=1
+Build C compiler...cc
+Checking for stdlib.h...ok
+Checking for sys/types.h...ok
+Checking if -D_FILE_OFFSET_BITS=64 is needed...no
+SQLITE_DEBUG build? no
+Looking for install ... /usr/bin/install
+Checking for int8_t...ok
+Checking for int16_t...ok
+Checking for int32_t...ok
+Checking for int64_t...ok
+Checking for intptr_t...ok
+Checking for uint8_t...ok
+Checking for uint16_t...ok
+Checking for uint32_t...ok
+Checking for uint64_t...ok
+Checking for uintptr_t...ok
+Checking for gmtime_r...ok
+Checking for isnan...ok
+Checking for localtime_r...ok
+Checking for localtime_s...not found
+Checking for usleep...ok
+Checking for utime...ok
+Checking for pread...ok
+Checking for pread64...ok
+Checking for pwrite...ok
+Checking for pwrite64...ok
+Checking libs for fdatasync...none needed
+Checking libs for nanosleep...none needed
+Checking for sys/types.h...(cached) ok
+Checking for sys/stat.h...ok
+Checking for dlfcn.h...ok
+Checking for unistd.h...ok
+Checking for stdlib.h...ok
+Checking for malloc.h...ok
+Checking for memory.h...ok
+Checking for string.h...ok
+Checking for strings.h...ok
+Checking for inttypes.h...ok
+Checking for zlib.h...ok
+Checking libs for deflate...-lz
+Link library statically into the CLI shell? yes
+Statically link CLI shell? no
+Checking whether the C compiler accepts -rpath /usr/lib...no
+Checking whether the C compiler accepts -Wl,-rpath,/usr/lib...yes
+Support threadsafe operation? Checking for libs...
+Checking libs for pthread_create...none needed
+Checking libs for pthread_mutexattr_init...none needed
+Checking libs for dlopen...none needed
+Loadable extension support enabled. 
+Checking libs for ceil...-lm
+Enabling math SQL functions
+ICU support is disabled.
+Checking for line-editing capability...
+Checking libs for tgetent...-lncurses
+Checking libs for readline...-lreadline
+Using readline flags: -I/usr/include -lreadline -lncurses
+Line-editing support for the sqlite3 shell: readline
+Build shared library? yes
+Build static library? no
+
+    NOTICE: static lib build may be implicitly re-activated by
+    other components, e.g. some test apps.
+
+Feature flags...
+  - fts3
+  + fts4
+  + fts5
+  - geopoly
+  - rtree
+  - rbu
+  - session
+  - update-limit
+  - memsys5
+  - memsys3
+  - scanstatus
+  - column-metadata
+  - dbpage
+  - dbstat
+  - carray
+  + json
+Library feature flags: -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_FTS5 -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_HAVE_ZLIB=1 -DSQLITE_THREADSAFE=1
+Shell options: -DHAVE_READLINE=1 -DSQLITE_DQS=0 -DSQLITE_ENABLE_BYTECODE_VTAB -DSQLITE_ENABLE_DBPAGE_VTAB -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_EXPLAIN_COMMENTS -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_OFFSET_SQL_FUNC -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STMTVTAB -DSQLITE_ENABLE_UNKNOWN_SQL_FUNCTION -DSQLITE_HAVE_ZLIB=1 -DSQLITE_STRICT_SUBTYPE=1
+Created Makefile from Makefile.in
+Created sqlite3.pc from sqlite3.pc.in
+Created sqlite_cfg.h
+cc -c /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000/sqlite3.c -o sqlite3.o -O2 -g -D SQLITE_ENABLE_COLUMN_METADATA=1 -D SQLITE_ENABLE_UNLOCK_NOTIFY=1 -D SQLITE_ENABLE_DBSTAT_VTAB=1 -D SQLITE_SECURE_DELETE=1 -I. -fPIC  -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_FTS5 -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_HAVE_ZLIB=1 -DSQLITE_THREADSAFE=1
+cc -o sqlite3 \
+	/home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000/shell.c /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000/sqlite3.c    -lm  -lz    \
+	 \
+	-I. -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_FTS5 -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_ENABLE_PERCENTILE -DSQLITE_HAVE_ZLIB=1 -DSQLITE_THREADSAFE=1 -DHAVE_READLINE=1 -DSQLITE_DQS=0 -DSQLITE_ENABLE_BYTECODE_VTAB -DSQLITE_ENABLE_DBPAGE_VTAB -DSQLITE_ENABLE_DBSTAT_VTAB -DSQLITE_ENABLE_EXPLAIN_COMMENTS -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_OFFSET_SQL_FUNC -DSQLITE_ENABLE_PERCENTILE -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STMTVTAB -DSQLITE_ENABLE_UNKNOWN_SQL_FUNCTION -DSQLITE_HAVE_ZLIB=1 -DSQLITE_STRICT_SUBTYPE=1 \
+	-O2 -g -D SQLITE_ENABLE_COLUMN_METADATA=1 -D SQLITE_ENABLE_UNLOCK_NOTIFY=1 -D SQLITE_ENABLE_DBSTAT_VTAB=1 -D SQLITE_SECURE_DELETE=1 -I/usr/include  \
+	-lreadline -lncurses
+cc -o libsqlite3.so  sqlite3.o -shared \
+	   -lm  -lz    \
+	 
+if [ x != "x" ] && [ -f "" ]; then \
+	/usr/bin/install  "/usr/lib"; \
+fi
+/usr/bin/install libsqlite3.so "/usr/lib"
+Setting up libsqlite3.so version symlinks...
+lrwxrwxrwx 1 root root      20 Dec  8 02:28 libsqlite3.so -> libsqlite3.so.3.55.0
+lrwxrwxrwx 1 root root      20 Dec  8 02:28 libsqlite3.so.0 -> libsqlite3.so.3.55.0
+-rwxr-xr-x 1 root root 7016520 Oct 17 10:41 libsqlite3.so.3.54.1
+-rwxr-xr-x 1 root root 7162560 Dec  8 02:28 libsqlite3.so.3.55.0
+/usr/bin/install sqlite3 "/usr/bin"
+/usr/bin/install -m 0644 /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000/sqlite3.h /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000/sqlite3ext.h "/usr/include"
+/usr/bin/install -m 0644 sqlite3.pc "/usr/lib/pkgconfig"
+/usr/bin/install -m 0644 /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000/sqlite3.1 "/usr/share/man/man1"
+'sqlite-doc-3550000' -> '/usr/share/doc/sqlite-3.55.0'
+'sqlite-doc-3550000/wal.html' -> '/usr/share/doc/sqlite-3.55.0/wal.html'
+'sqlite-doc-3550000/spellfix1.html' -> '/usr/share/doc/sqlite-3.55.0/spellfix1.html'
+'sqlite-doc-3550000/serverless.html' -> '/usr/share/doc/sqlite-3.55.0/serverless.html'
+'sqlite-doc-3550000/dbstat.html' -> '/usr/share/doc/sqlite-3.55.0/dbstat.html'
+'sqlite-doc-3550000/lang_createindex.html' -> '/usr/share/doc/sqlite-3.55.0/lang_createindex.html'
+'sqlite-doc-3550000/changes.html' -> '/usr/share/doc/sqlite-3.55.0/changes.html'
+'sqlite-doc-3550000/cpu.html' -> '/usr/share/doc/sqlite-3.55.0/cpu.html'
+'sqlite-doc-3550000/lang_createvtab.html' -> '/usr/share/doc/sqlite-3.55.0/lang_createvtab.html'
+'sqlite-doc-3550000/tclsqlite.html' -> '/usr/share/doc/sqlite-3.55.0/tclsqlite.html'
+'sqlite-doc-3550000/cintro.html' -> '/usr/share/doc/sqlite-3.55.0/cintro.html'
+'sqlite-doc-3550000/transactional.html' -> '/usr/share/doc/sqlite-3.55.0/transactional.html'
+'sqlite-doc-3550000/datatype3.html' -> '/usr/share/doc/sqlite-3.55.0/datatype3.html'
+'sqlite-doc-3550000/fts5.html' -> '/usr/share/doc/sqlite-3.55.0/fts5.html'
+'sqlite-doc-3550000/lang_droptrigger.html' -> '/usr/share/doc/sqlite-3.55.0/lang_droptrigger.html'
+'sqlite-doc-3550000/rbu.html' -> '/usr/share/doc/sqlite-3.55.0/rbu.html'
+'sqlite-doc-3550000/sharedcache.html' -> '/usr/share/doc/sqlite-3.55.0/sharedcache.html'
+'sqlite-doc-3550000/lang_naming.html' -> '/usr/share/doc/sqlite-3.55.0/lang_naming.html'
+'sqlite-doc-3550000/docs.html' -> '/usr/share/doc/sqlite-3.55.0/docs.html'
+'sqlite-doc-3550000/shortnames.html' -> '/usr/share/doc/sqlite-3.55.0/shortnames.html'
+'sqlite-doc-3550000/opcode.html' -> '/usr/share/doc/sqlite-3.55.0/opcode.html'
+'sqlite-doc-3550000/useovernet.html' -> '/usr/share/doc/sqlite-3.55.0/useovernet.html'
+'sqlite-doc-3550000/flextypegood.html' -> '/usr/share/doc/sqlite-3.55.0/flextypegood.html'
+'sqlite-doc-3550000/lang_analyze.html' -> '/usr/share/doc/sqlite-3.55.0/lang_analyze.html'
+'sqlite-doc-3550000/amalgamation.html' -> '/usr/share/doc/sqlite-3.55.0/amalgamation.html'
+'sqlite-doc-3550000/fts3.html' -> '/usr/share/doc/sqlite-3.55.0/fts3.html'
+'sqlite-doc-3550000/json1.html' -> '/usr/share/doc/sqlite-3.55.0/json1.html'
+'sqlite-doc-3550000/lang_indexedby.html' -> '/usr/share/doc/sqlite-3.55.0/lang_indexedby.html'
+'sqlite-doc-3550000/lang_comment.html' -> '/usr/share/doc/sqlite-3.55.0/lang_comment.html'
+'sqlite-doc-3550000/partialindex.html' -> '/usr/share/doc/sqlite-3.55.0/partialindex.html'
+'sqlite-doc-3550000/backup.html' -> '/usr/share/doc/sqlite-3.55.0/backup.html'
+'sqlite-doc-3550000/different.html' -> '/usr/share/doc/sqlite-3.55.0/different.html'
+'sqlite-doc-3550000/np1queryprob.html' -> '/usr/share/doc/sqlite-3.55.0/np1queryprob.html'
+'sqlite-doc-3550000/limits.html' -> '/usr/share/doc/sqlite-3.55.0/limits.html'
+'sqlite-doc-3550000/capi3ref.html' -> '/usr/share/doc/sqlite-3.55.0/capi3ref.html'
+'sqlite-doc-3550000/conflict.html' -> '/usr/share/doc/sqlite-3.55.0/conflict.html'
+'sqlite-doc-3550000/custombuild.html' -> '/usr/share/doc/sqlite-3.55.0/custombuild.html'
+'sqlite-doc-3550000/staleexpridx.html' -> '/usr/share/doc/sqlite-3.55.0/staleexpridx.html'
+'sqlite-doc-3550000/requirements.html' -> '/usr/share/doc/sqlite-3.55.0/requirements.html'
+'sqlite-doc-3550000/consortium_agreement-20071201.html' -> '/usr/share/doc/sqlite-3.55.0/consortium_agreement-20071201.html'
+'sqlite-doc-3550000/climode.html' -> '/usr/share/doc/sqlite-3.55.0/climode.html'
+'sqlite-doc-3550000/onefile.html' -> '/usr/share/doc/sqlite-3.55.0/onefile.html'
+'sqlite-doc-3550000/sqlanalyze.html' -> '/usr/share/doc/sqlite-3.55.0/sqlanalyze.html'
+'sqlite-doc-3550000/quirks.html' -> '/usr/share/doc/sqlite-3.55.0/quirks.html'
+'sqlite-doc-3550000/base85.html' -> '/usr/share/doc/sqlite-3.55.0/base85.html'
+'sqlite-doc-3550000/version3.html' -> '/usr/share/doc/sqlite-3.55.0/version3.html'
+'sqlite-doc-3550000/sqldiff.html' -> '/usr/share/doc/sqlite-3.55.0/sqldiff.html'
+'sqlite-doc-3550000/sqlite.css' -> '/usr/share/doc/sqlite-3.55.0/sqlite.css'
+'sqlite-doc-3550000/privatebranch.html' -> '/usr/share/doc/sqlite-3.55.0/privatebranch.html'
+'sqlite-doc-3550000/lang_keywords.html' -> '/usr/share/doc/sqlite-3.55.0/lang_keywords.html'
+'sqlite-doc-3550000/compile.html' -> '/usr/share/doc/sqlite-3.55.0/compile.html'
+'sqlite-doc-3550000/syntaxdiagrams.html' -> '/usr/share/doc/sqlite-3.55.0/syntaxdiagrams.html'
+'sqlite-doc-3550000/lang_update.html' -> '/usr/share/doc/sqlite-3.55.0/lang_update.html'
+'sqlite-doc-3550000/profile.html' -> '/usr/share/doc/sqlite-3.55.0/profile.html'
+'sqlite-doc-3550000/testing.html' -> '/usr/share/doc/sqlite-3.55.0/testing.html'
+'sqlite-doc-3550000/versionnumbers.html' -> '/usr/share/doc/sqlite-3.55.0/versionnumbers.html'
+'sqlite-doc-3550000/releaselog' -> '/usr/share/doc/sqlite-3.55.0/releaselog'
+'sqlite-doc-3550000/releaselog/3_39_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_39_2.html'
+'sqlite-doc-3550000/releaselog/3_1_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_1_4.html'
+'sqlite-doc-3550000/releaselog/3_17_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_17_0.html'
+'sqlite-doc-3550000/releaselog/3_2_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_6.html'
+'sqlite-doc-3550000/releaselog/3_41_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_41_2.html'
+'sqlite-doc-3550000/releaselog/3_7_12_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_12_1.html'
+'sqlite-doc-3550000/releaselog/3_40_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_40_1.html'
+'sqlite-doc-3550000/releaselog/3_44_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_44_1.html'
+'sqlite-doc-3550000/releaselog/3_6_21.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_21.html'
+'sqlite-doc-3550000/releaselog/3_3_11.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_11.html'
+'sqlite-doc-3550000/releaselog/3_2_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_5.html'
+'sqlite-doc-3550000/releaselog/3_43_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_43_2.html'
+'sqlite-doc-3550000/releaselog/3_3_12.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_12.html'
+'sqlite-doc-3550000/releaselog/3_35_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_35_4.html'
+'sqlite-doc-3550000/releaselog/3_47_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_47_0.html'
+'sqlite-doc-3550000/releaselog/3_3_10.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_10.html'
+'sqlite-doc-3550000/releaselog/3_8_8_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_8_3.html'
+'sqlite-doc-3550000/releaselog/3_32_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_32_3.html'
+'sqlite-doc-3550000/releaselog/3_7_10.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_10.html'
+'sqlite-doc-3550000/releaselog/3_14_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_14_1.html'
+'sqlite-doc-3550000/releaselog/3_6_13.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_13.html'
+'sqlite-doc-3550000/releaselog/3_37_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_37_1.html'
+'sqlite-doc-3550000/releaselog/3_3_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_1.html'
+'sqlite-doc-3550000/releaselog/3_23_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_23_1.html'
+'sqlite-doc-3550000/releaselog/3_3_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_0.html'
+'sqlite-doc-3550000/releaselog/3_50_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_50_1.html'
+'sqlite-doc-3550000/releaselog/3_7_17.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_17.html'
+'sqlite-doc-3550000/releaselog/3_13_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_13_0.html'
+'sqlite-doc-3550000/releaselog/3_46_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_46_0.html'
+'sqlite-doc-3550000/releaselog/3_6_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_2.html'
+'sqlite-doc-3550000/releaselog/3_15_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_15_2.html'
+'sqlite-doc-3550000/releaselog/3_46_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_46_1.html'
+'sqlite-doc-3550000/releaselog/3_51_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_51_1.html'
+'sqlite-doc-3550000/releaselog/3_35_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_35_2.html'
+'sqlite-doc-3550000/releaselog/3_8_8.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_8.html'
+'sqlite-doc-3550000/releaselog/3_7_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_0.html'
+'sqlite-doc-3550000/releaselog/3_0_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_0.html'
+'sqlite-doc-3550000/releaselog/3_15_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_15_1.html'
+'sqlite-doc-3550000/releaselog/3_8_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_6.html'
+'sqlite-doc-3550000/releaselog/3_1_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_1_1.html'
+'sqlite-doc-3550000/releaselog/3_8_7_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_7_3.html'
+'sqlite-doc-3550000/releaselog/3_19_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_19_3.html'
+'sqlite-doc-3550000/releaselog/3_21_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_21_0.html'
+'sqlite-doc-3550000/releaselog/3_1_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_1_6.html'
+'sqlite-doc-3550000/releaselog/3_12_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_12_1.html'
+'sqlite-doc-3550000/releaselog/3_3_15.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_15.html'
+'sqlite-doc-3550000/releaselog/3_51_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_51_2.html'
+'sqlite-doc-3550000/releaselog/3_25_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_25_2.html'
+'sqlite-doc-3550000/releaselog/3_54_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_54_1.html'
+'sqlite-doc-3550000/releaselog/3_25_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_25_0.html'
+'sqlite-doc-3550000/releaselog/3_3_14.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_14.html'
+'sqlite-doc-3550000/releaselog/3_3_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_2.html'
+'sqlite-doc-3550000/releaselog/3_55_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_55_0.html'
+'sqlite-doc-3550000/releaselog/3_1_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_1_2.html'
+'sqlite-doc-3550000/releaselog/3_22_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_22_0.html'
+'sqlite-doc-3550000/releaselog/3_53_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_53_0.html'
+'sqlite-doc-3550000/releaselog/3_5_7.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_7.html'
+'sqlite-doc-3550000/releaselog/3_14.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_14.html'
+'sqlite-doc-3550000/releaselog/3_9_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_9_1.html'
+'sqlite-doc-3550000/releaselog/3_7_16_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_16_2.html'
+'sqlite-doc-3550000/releaselog/3_6_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_6.html'
+'sqlite-doc-3550000/releaselog/3_50_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_50_4.html'
+'sqlite-doc-3550000/releaselog/3_0_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_5.html'
+'sqlite-doc-3550000/releaselog/3_7_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_5.html'
+'sqlite-doc-3550000/releaselog/3_12_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_12_0.html'
+'sqlite-doc-3550000/releaselog/current.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/current.html'
+'sqlite-doc-3550000/releaselog/3_27_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_27_2.html'
+'sqlite-doc-3550000/releaselog/3_7_6_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_6_3.html'
+'sqlite-doc-3550000/releaselog/3_45_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_45_1.html'
+'sqlite-doc-3550000/releaselog/3_35_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_35_3.html'
+'sqlite-doc-3550000/releaselog/3_27_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_27_0.html'
+'sqlite-doc-3550000/releaselog/3_7_13.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_13.html'
+'sqlite-doc-3550000/releaselog/3_2_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_3.html'
+'sqlite-doc-3550000/releaselog/3_5_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_1.html'
+'sqlite-doc-3550000/releaselog/3_32_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_32_2.html'
+'sqlite-doc-3550000/releaselog/3_18_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_18_2.html'
+'sqlite-doc-3550000/releaselog/3_6_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_5.html'
+'sqlite-doc-3550000/releaselog/3_33_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_33_0.html'
+'sqlite-doc-3550000/releaselog/3_11_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_11_1.html'
+'sqlite-doc-3550000/releaselog/3_48_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_48_0.html'
+'sqlite-doc-3550000/releaselog/3_2_7.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_7.html'
+'sqlite-doc-3550000/releaselog/3_7_12.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_12.html'
+'sqlite-doc-3550000/releaselog/3_40_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_40_0.html'
+'sqlite-doc-3550000/releaselog/3_6_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_3.html'
+'sqlite-doc-3550000/releaselog/3_39_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_39_3.html'
+'sqlite-doc-3550000/releaselog/3_53_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_53_1.html'
+'sqlite-doc-3550000/releaselog/3_37_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_37_0.html'
+'sqlite-doc-3550000/releaselog/3_7_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_4.html'
+'sqlite-doc-3550000/releaselog/3_5_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_5.html'
+'sqlite-doc-3550000/releaselog/3_6_9.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_9.html'
+'sqlite-doc-3550000/releaselog/3_29_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_29_0.html'
+'sqlite-doc-3550000/releaselog/3_6_16.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_16.html'
+'sqlite-doc-3550000/releaselog/3_8_11.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_11.html'
+'sqlite-doc-3550000/releaselog/3_35_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_35_5.html'
+'sqlite-doc-3550000/releaselog/3_8_7.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_7.html'
+'sqlite-doc-3550000/releaselog/3_2_8.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_8.html'
+'sqlite-doc-3550000/releaselog/3_41_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_41_0.html'
+'sqlite-doc-3550000/releaselog/3_6_18.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_18.html'
+'sqlite-doc-3550000/releaselog/3_16_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_16_0.html'
+'sqlite-doc-3550000/releaselog/3_6_14_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_14_2.html'
+'sqlite-doc-3550000/releaselog/3_7_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_3.html'
+'sqlite-doc-3550000/releaselog/3_3_8.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_8.html'
+'sqlite-doc-3550000/releaselog/3_0_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_6.html'
+'sqlite-doc-3550000/releaselog/3_8_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_1.html'
+'sqlite-doc-3550000/releaselog/3_50_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_50_2.html'
+'sqlite-doc-3550000/releaselog/3_7_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_6.html'
+'sqlite-doc-3550000/releaselog/3_19_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_19_0.html'
+'sqlite-doc-3550000/releaselog/3_3_17.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_17.html'
+'sqlite-doc-3550000/releaselog/3_4_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_4_2.html'
+'sqlite-doc-3550000/releaselog/3_34_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_34_0.html'
+'sqlite-doc-3550000/releaselog/3_44_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_44_2.html'
+'sqlite-doc-3550000/releaselog/3_53_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_53_2.html'
+'sqlite-doc-3550000/releaselog/3_2_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_1.html'
+'sqlite-doc-3550000/releaselog/3_47_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_47_2.html'
+'sqlite-doc-3550000/releaselog/3_7_14.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_14.html'
+'sqlite-doc-3550000/releaselog/3_8_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_4.html'
+'sqlite-doc-3550000/releaselog/3_51_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_51_3.html'
+'sqlite-doc-3550000/releaselog/3_35_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_35_0.html'
+'sqlite-doc-3550000/releaselog/3_44_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_44_0.html'
+'sqlite-doc-3550000/releaselog/3_7_15_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_15_1.html'
+'sqlite-doc-3550000/releaselog/3_9_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_9_2.html'
+'sqlite-doc-3550000/releaselog/3_6_8.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_8.html'
+'sqlite-doc-3550000/releaselog/3_6_15.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_15.html'
+'sqlite-doc-3550000/releaselog/3_8_10_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_10_2.html'
+'sqlite-doc-3550000/releaselog/3_7_7.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_7.html'
+'sqlite-doc-3550000/releaselog/3_43_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_43_0.html'
+'sqlite-doc-3550000/releaselog/3_6_22.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_22.html'
+'sqlite-doc-3550000/releaselog/3_8_10.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_10.html'
+'sqlite-doc-3550000/releaselog/3_0_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_1.html'
+'sqlite-doc-3550000/releaselog/3_53_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_53_4.html'
+'sqlite-doc-3550000/releaselog/3_3_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_4.html'
+'sqlite-doc-3550000/releaselog/3_39_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_39_0.html'
+'sqlite-doc-3550000/releaselog/3_16_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_16_1.html'
+'sqlite-doc-3550000/releaselog/3_6_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_4.html'
+'sqlite-doc-3550000/releaselog/3_4_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_4_0.html'
+'sqlite-doc-3550000/releaselog/3_3_7.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_7.html'
+'sqlite-doc-3550000/releaselog/3_2_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_0.html'
+'sqlite-doc-3550000/releaselog/3_47_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_47_1.html'
+'sqlite-doc-3550000/releaselog/3_36_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_36_0.html'
+'sqlite-doc-3550000/releaselog/3_6_19.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_19.html'
+'sqlite-doc-3550000/releaselog/3_8_9.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_9.html'
+'sqlite-doc-3550000/releaselog/3_45_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_45_3.html'
+'sqlite-doc-3550000/releaselog/3_49_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_49_2.html'
+'sqlite-doc-3550000/releaselog/3_32_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_32_1.html'
+'sqlite-doc-3550000/releaselog/3_8_7_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_7_2.html'
+'sqlite-doc-3550000/releaselog/3_2_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_4.html'
+'sqlite-doc-3550000/releaselog/3_54_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_54_0.html'
+'sqlite-doc-3550000/releaselog/3_3_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_6.html'
+'sqlite-doc-3550000/releaselog/3_35_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_35_1.html'
+'sqlite-doc-3550000/releaselog/3_8_4_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_4_1.html'
+'sqlite-doc-3550000/releaselog/3_15_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_15_0.html'
+'sqlite-doc-3550000/releaselog/3_38_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_38_0.html'
+'sqlite-doc-3550000/releaselog/3_8_8_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_8_1.html'
+'sqlite-doc-3550000/releaselog/3_7_0_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_0_1.html'
+'sqlite-doc-3550000/releaselog/3_10_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_10_2.html'
+'sqlite-doc-3550000/releaselog/3_34_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_34_1.html'
+'sqlite-doc-3550000/releaselog/3_41_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_41_1.html'
+'sqlite-doc-3550000/releaselog/3_38_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_38_5.html'
+'sqlite-doc-3550000/releaselog/3_1_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_1_3.html'
+'sqlite-doc-3550000/releaselog/3_6_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_1.html'
+'sqlite-doc-3550000/releaselog/3_10_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_10_0.html'
+'sqlite-doc-3550000/releaselog/3_7_6_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_6_1.html'
+'sqlite-doc-3550000/releaselog/3_3_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_3.html'
+'sqlite-doc-3550000/releaselog/3_25_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_25_1.html'
+'sqlite-doc-3550000/releaselog/3_12_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_12_2.html'
+'sqlite-doc-3550000/releaselog/3_23_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_23_0.html'
+'sqlite-doc-3550000/releaselog/3_8_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_2.html'
+'sqlite-doc-3550000/releaselog/3_6_11.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_11.html'
+'sqlite-doc-3550000/releaselog/3_6_23.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_23.html'
+'sqlite-doc-3550000/releaselog/3_8_10_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_10_1.html'
+'sqlite-doc-3550000/releaselog/3_9_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_9_3.html'
+'sqlite-doc-3550000/releaselog/3_1_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_1_0.html'
+'sqlite-doc-3550000/releaselog/3_16_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_16_2.html'
+'sqlite-doc-3550000/releaselog/3_32_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_32_0.html'
+'sqlite-doc-3550000/releaselog/3_6_14.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_14.html'
+'sqlite-doc-3550000/releaselog/3_5_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_2.html'
+'sqlite-doc-3550000/releaselog/3_26_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_26_0.html'
+'sqlite-doc-3550000/releaselog/3_4_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_4_1.html'
+'sqlite-doc-3550000/releaselog/3_7_15_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_15_2.html'
+'sqlite-doc-3550000/releaselog/3_53_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_53_3.html'
+'sqlite-doc-3550000/releaselog/3_5_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_0.html'
+'sqlite-doc-3550000/releaselog/3_30_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_30_0.html'
+'sqlite-doc-3550000/releaselog/3_7_6_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_6_2.html'
+'sqlite-doc-3550000/releaselog/3_10_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_10_1.html'
+'sqlite-doc-3550000/releaselog/3_6_17.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_17.html'
+'sqlite-doc-3550000/releaselog/3_5_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_3.html'
+'sqlite-doc-3550000/releaselog/3_11_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_11_0.html'
+'sqlite-doc-3550000/releaselog/3_8_11_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_11_1.html'
+'sqlite-doc-3550000/releaselog/3_30_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_30_1.html'
+'sqlite-doc-3550000/releaselog/3_0_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_2.html'
+'sqlite-doc-3550000/releaselog/3_5_6.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_6.html'
+'sqlite-doc-3550000/releaselog/3_39_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_39_4.html'
+'sqlite-doc-3550000/releaselog/3_9_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_9_0.html'
+'sqlite-doc-3550000/releaselog/3_38_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_38_2.html'
+'sqlite-doc-3550000/releaselog/3_19_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_19_2.html'
+'sqlite-doc-3550000/releaselog/3_31_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_31_0.html'
+'sqlite-doc-3550000/releaselog/3_3_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_5.html'
+'sqlite-doc-3550000/releaselog/3_7_11.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_11.html'
+'sqlite-doc-3550000/releaselog/3_37_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_37_2.html'
+'sqlite-doc-3550000/releaselog/3_18_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_18_1.html'
+'sqlite-doc-3550000/releaselog/3_49_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_49_1.html'
+'sqlite-doc-3550000/releaselog/3_14_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_14_2.html'
+'sqlite-doc-3550000/releaselog/3_7_9.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_9.html'
+'sqlite-doc-3550000/releaselog/3_5_9.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_9.html'
+'sqlite-doc-3550000/releaselog/3_20_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_20_0.html'
+'sqlite-doc-3550000/releaselog/3_3_16.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_16.html'
+'sqlite-doc-3550000/releaselog/3_50_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_50_3.html'
+'sqlite-doc-3550000/releaselog/3_28_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_28_0.html'
+'sqlite-doc-3550000/releaselog/3_6_12.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_12.html'
+'sqlite-doc-3550000/releaselog/3_24_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_24_0.html'
+'sqlite-doc-3550000/releaselog/3_6_6_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_6_1.html'
+'sqlite-doc-3550000/releaselog/3_3_9.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_9.html'
+'sqlite-doc-3550000/releaselog/3_39_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_39_1.html'
+'sqlite-doc-3550000/releaselog/3_7_15.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_15.html'
+'sqlite-doc-3550000/releaselog/3_6_14_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_14_1.html'
+'sqlite-doc-3550000/releaselog/3_45_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_45_2.html'
+'sqlite-doc-3550000/releaselog/3_6_16_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_16_1.html'
+'sqlite-doc-3550000/releaselog/3_31_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_31_1.html'
+'sqlite-doc-3550000/releaselog/3_8_3_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_3_1.html'
+'sqlite-doc-3550000/releaselog/3_7_14_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_14_1.html'
+'sqlite-doc-3550000/releaselog/3_19_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_19_1.html'
+'sqlite-doc-3550000/releaselog/3_2_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_2_2.html'
+'sqlite-doc-3550000/releaselog/3_0_8.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_8.html'
+'sqlite-doc-3550000/releaselog/3_50_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_50_0.html'
+'sqlite-doc-3550000/releaselog/3_38_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_38_4.html'
+'sqlite-doc-3550000/releaselog/3_6_10.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_10.html'
+'sqlite-doc-3550000/releaselog/3_6_7.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_7.html'
+'sqlite-doc-3550000/releaselog/3_8_0_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_0_2.html'
+'sqlite-doc-3550000/releaselog/3_6_6_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_6_2.html'
+'sqlite-doc-3550000/releaselog/3_6_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_0.html'
+'sqlite-doc-3550000/releaselog/3_0_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_4.html'
+'sqlite-doc-3550000/releaselog/3_8_7_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_7_4.html'
+'sqlite-doc-3550000/releaselog/3_8_4_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_4_3.html'
+'sqlite-doc-3550000/releaselog/3_0_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_3.html'
+'sqlite-doc-3550000/releaselog/3_7_7_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_7_1.html'
+'sqlite-doc-3550000/releaselog/3_42_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_42_0.html'
+'sqlite-doc-3550000/releaselog/3_5_8.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_8.html'
+'sqlite-doc-3550000/releaselog/3_8_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_5.html'
+'sqlite-doc-3550000/releaselog/3_6_20.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_20.html'
+'sqlite-doc-3550000/releaselog/3_3_13.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_3_13.html'
+'sqlite-doc-3550000/releaselog/3_38_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_38_1.html'
+'sqlite-doc-3550000/releaselog/3_25_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_25_3.html'
+'sqlite-doc-3550000/releaselog/3_38_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_38_3.html'
+'sqlite-doc-3550000/releaselog/3_8_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_0.html'
+'sqlite-doc-3550000/releaselog/3_27_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_27_1.html'
+'sqlite-doc-3550000/releaselog/3_8_4_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_4_2.html'
+'sqlite-doc-3550000/releaselog/3_6_23_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_6_23_1.html'
+'sqlite-doc-3550000/releaselog/3_1_5.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_1_5.html'
+'sqlite-doc-3550000/releaselog/3_20_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_20_1.html'
+'sqlite-doc-3550000/releaselog/3_18_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_18_0.html'
+'sqlite-doc-3550000/releaselog/3_7_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_2.html'
+'sqlite-doc-3550000/releaselog/3_8_7_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_7_1.html'
+'sqlite-doc-3550000/releaselog/3_8_0_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_0_1.html'
+'sqlite-doc-3550000/releaselog/3_0_7.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_0_7.html'
+'sqlite-doc-3550000/releaselog/3_45_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_45_0.html'
+'sqlite-doc-3550000/releaselog/3_7_16.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_16.html'
+'sqlite-doc-3550000/releaselog/3_51_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_51_0.html'
+'sqlite-doc-3550000/releaselog/3_8_3.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_3.html'
+'sqlite-doc-3550000/releaselog/3_52_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_52_0.html'
+'sqlite-doc-3550000/releaselog/3_8_8_2.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_8_8_2.html'
+'sqlite-doc-3550000/releaselog/3_43_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_43_1.html'
+'sqlite-doc-3550000/releaselog/3_7_16_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_16_1.html'
+'sqlite-doc-3550000/releaselog/3_49_0.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_49_0.html'
+'sqlite-doc-3550000/releaselog/3_7_1.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_1.html'
+'sqlite-doc-3550000/releaselog/3_5_4.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_5_4.html'
+'sqlite-doc-3550000/releaselog/3_7_8.html' -> '/usr/share/doc/sqlite-3.55.0/releaselog/3_7_8.html'
+'sqlite-doc-3550000/cves.html' -> '/usr/share/doc/sqlite-3.55.0/cves.html'
+'sqlite-doc-3550000/locrsf.html' -> '/usr/share/doc/sqlite-3.55.0/locrsf.html'
+'sqlite-doc-3550000/errlog.html' -> '/usr/share/doc/sqlite-3.55.0/errlog.html'
+'sqlite-doc-3550000/threadsafe.html' -> '/usr/share/doc/sqlite-3.55.0/threadsafe.html'
+'sqlite-doc-3550000/floatingpoint.html' -> '/usr/share/doc/sqlite-3.55.0/floatingpoint.html'
+'sqlite-doc-3550000/footprint.html' -> '/usr/share/doc/sqlite-3.55.0/footprint.html'
+'sqlite-doc-3550000/support.html' -> '/usr/share/doc/sqlite-3.55.0/support.html'
+'sqlite-doc-3550000/vec1doc.html' -> '/usr/share/doc/sqlite-3.55.0/vec1doc.html'
+'sqlite-doc-3550000/faq.html' -> '/usr/share/doc/sqlite-3.55.0/faq.html'
+'sqlite-doc-3550000/expridx.html' -> '/usr/share/doc/sqlite-3.55.0/expridx.html'
+'sqlite-doc-3550000/lang_createview.html' -> '/usr/share/doc/sqlite-3.55.0/lang_createview.html'
+'sqlite-doc-3550000/lang.html' -> '/usr/share/doc/sqlite-3.55.0/lang.html'
+'sqlite-doc-3550000/lang_replace.html' -> '/usr/share/doc/sqlite-3.55.0/lang_replace.html'
+'sqlite-doc-3550000/omitted.html' -> '/usr/share/doc/sqlite-3.55.0/omitted.html'
+'sqlite-doc-3550000/session.html' -> '/usr/share/doc/sqlite-3.55.0/session.html'
+'sqlite-doc-3550000/crew.html' -> '/usr/share/doc/sqlite-3.55.0/crew.html'
+'sqlite-doc-3550000/sqlar.html' -> '/usr/share/doc/sqlite-3.55.0/sqlar.html'
+'sqlite-doc-3550000/lemon.html' -> '/usr/share/doc/sqlite-3.55.0/lemon.html'
+'sqlite-doc-3550000/inmemorydb.html' -> '/usr/share/doc/sqlite-3.55.0/inmemorydb.html'
+'sqlite-doc-3550000/prosupport.html' -> '/usr/share/doc/sqlite-3.55.0/prosupport.html'
+'sqlite-doc-3550000/whentouse.html' -> '/usr/share/doc/sqlite-3.55.0/whentouse.html'
+'sqlite-doc-3550000/lang_droptable.html' -> '/usr/share/doc/sqlite-3.55.0/lang_droptable.html'
+'sqlite-doc-3550000/34to35.html' -> '/usr/share/doc/sqlite-3.55.0/34to35.html'
+'sqlite-doc-3550000/fileformat2.html' -> '/usr/share/doc/sqlite-3.55.0/fileformat2.html'
+'sqlite-doc-3550000/features.html' -> '/usr/share/doc/sqlite-3.55.0/features.html'
+'sqlite-doc-3550000/famous.html' -> '/usr/share/doc/sqlite-3.55.0/famous.html'
+'sqlite-doc-3550000/nulinstr.html' -> '/usr/share/doc/sqlite-3.55.0/nulinstr.html'
+'sqlite-doc-3550000/chronology.html' -> '/usr/share/doc/sqlite-3.55.0/chronology.html'
+'sqlite-doc-3550000/stmt.html' -> '/usr/share/doc/sqlite-3.55.0/stmt.html'
+'sqlite-doc-3550000/completion.html' -> '/usr/share/doc/sqlite-3.55.0/completion.html'
+'sqlite-doc-3550000/selfcontained.html' -> '/usr/share/doc/sqlite-3.55.0/selfcontained.html'
+'sqlite-doc-3550000/lang_createtrigger.html' -> '/usr/share/doc/sqlite-3.55.0/lang_createtrigger.html'
+'sqlite-doc-3550000/books.html' -> '/usr/share/doc/sqlite-3.55.0/books.html'
+'sqlite-doc-3550000/images' -> '/usr/share/doc/sqlite-3.55.0/images'
+'sqlite-doc-3550000/images/fts3_doclist2.svg' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_doclist2.svg'
+'sqlite-doc-3550000/images/qp' -> '/usr/share/doc/sqlite-3.55.0/images/qp'
+'sqlite-doc-3550000/images/qp/idx2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx2.gif'
+'sqlite-doc-3550000/images/qp/idx3lu2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx3lu2.gif'
+'sqlite-doc-3550000/images/qp/idx4lu1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx4lu1.gif'
+'sqlite-doc-3550000/images/qp/fruitobstate.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/fruitobstate.gif'
+'sqlite-doc-3550000/images/qp/partial-sort.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/partial-sort.gif'
+'sqlite-doc-3550000/images/qp/idx1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx1.gif'
+'sqlite-doc-3550000/images/qp/fruitobstate0.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/fruitobstate0.gif'
+'sqlite-doc-3550000/images/qp/obrowid.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/obrowid.gif'
+'sqlite-doc-3550000/images/qp/tpchq8.pikchr' -> '/usr/share/doc/sqlite-3.55.0/images/qp/tpchq8.pikchr'
+'sqlite-doc-3550000/images/qp/obfruitidx1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/obfruitidx1.gif'
+'sqlite-doc-3550000/images/qp/idx2lu1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx2lu1.gif'
+'sqlite-doc-3550000/images/qp/idx3lu1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx3lu1.gif'
+'sqlite-doc-3550000/images/qp/obfruitidx4.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/obfruitidx4.gif'
+'sqlite-doc-3550000/images/qp/obfruitnoidx.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/obfruitnoidx.gif'
+'sqlite-doc-3550000/images/qp/idx1lu3.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx1lu3.gif'
+'sqlite-doc-3550000/images/qp/fullscan.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/fullscan.gif'
+'sqlite-doc-3550000/images/qp/tpchq8.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/tpchq8.gif'
+'sqlite-doc-3550000/images/qp/fqp1.pikchr' -> '/usr/share/doc/sqlite-3.55.0/images/qp/fqp1.pikchr'
+'sqlite-doc-3550000/images/qp/idx3.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx3.gif'
+'sqlite-doc-3550000/images/qp/rowidlu.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/rowidlu.gif'
+'sqlite-doc-3550000/images/qp/fqp1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/fqp1.gif'
+'sqlite-doc-3550000/images/qp/orquery.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/orquery.gif'
+'sqlite-doc-3550000/images/qp/idx4.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx4.gif'
+'sqlite-doc-3550000/images/qp/idx1lu2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx1lu2.gif'
+'sqlite-doc-3550000/images/qp/idx1lu1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/idx1lu1.gif'
+'sqlite-doc-3550000/images/qp/tab.gif' -> '/usr/share/doc/sqlite-3.55.0/images/qp/tab.gif'
+'sqlite-doc-3550000/images/faster-read-blobapi.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/faster-read-blobapi.jpg'
+'sqlite-doc-3550000/images/ne.png' -> '/usr/share/doc/sqlite-3.55.0/images/ne.png'
+'sqlite-doc-3550000/images/sqlite370.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/sqlite370.jpg'
+'sqlite-doc-3550000/images/vfs1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/vfs1.gif'
+'sqlite-doc-3550000/images/loc.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/loc.jpg'
+'sqlite-doc-3550000/images/sw.gif' -> '/usr/share/doc/sqlite-3.55.0/images/sw.gif'
+'sqlite-doc-3550000/images/harmony.gif' -> '/usr/share/doc/sqlite-3.55.0/images/harmony.gif'
+'sqlite-doc-3550000/images/fts3_interior_node.svg' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_interior_node.svg'
+'sqlite-doc-3550000/images/indirect1b1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/indirect1b1.gif'
+'sqlite-doc-3550000/images/chart.wiki' -> '/usr/share/doc/sqlite-3.55.0/images/chart.wiki'
+'sqlite-doc-3550000/images/sschart20221116.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/sschart20221116.jpg'
+'sqlite-doc-3550000/images/nw.png' -> '/usr/share/doc/sqlite-3.55.0/images/nw.png'
+'sqlite-doc-3550000/images/fts5_formula3.png' -> '/usr/share/doc/sqlite-3.55.0/images/fts5_formula3.png'
+'sqlite-doc-3550000/images/fts3_doclist.png' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_doclist.png'
+'sqlite-doc-3550000/images/private_branch.gif' -> '/usr/share/doc/sqlite-3.55.0/images/private_branch.gif'
+'sqlite-doc-3550000/images/shane1.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/shane1.jpg'
+'sqlite-doc-3550000/images/sqlite370_banner.gif' -> '/usr/share/doc/sqlite-3.55.0/images/sqlite370_banner.gif'
+'sqlite-doc-3550000/images/direct1b.gif' -> '/usr/share/doc/sqlite-3.55.0/images/direct1b.gif'
+'sqlite-doc-3550000/images/cpuusage.png' -> '/usr/share/doc/sqlite-3.55.0/images/cpuusage.png'
+'sqlite-doc-3550000/images/ne.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ne.gif'
+'sqlite-doc-3550000/images/fts3_doclist.svg' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_doclist.svg'
+'sqlite-doc-3550000/images/faster-read-sql.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/faster-read-sql.jpg'
+'sqlite-doc-3550000/images/sqlitepie.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/sqlitepie.jpg'
+'sqlite-doc-3550000/images/fts5_formula.odf' -> '/usr/share/doc/sqlite-3.55.0/images/fts5_formula.odf'
+'sqlite-doc-3550000/images/btreemodule_balance_quick.svg' -> '/usr/share/doc/sqlite-3.55.0/images/btreemodule_balance_quick.svg'
+'sqlite-doc-3550000/images/nocopy.gif' -> '/usr/share/doc/sqlite-3.55.0/images/nocopy.gif'
+'sqlite-doc-3550000/images/faster-write-unsafe.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/faster-write-unsafe.jpg'
+'sqlite-doc-3550000/images/sw.png' -> '/usr/share/doc/sqlite-3.55.0/images/sw.png'
+'sqlite-doc-3550000/images/fileformat' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat'
+'sqlite-doc-3550000/images/fileformat/indexshortrecord.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/indexshortrecord.gif'
+'sqlite-doc-3550000/images/fileformat/journal_format.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/journal_format.gif'
+'sqlite-doc-3550000/images/fileformat/master_journal_ptr.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/master_journal_ptr.gif'
+'sqlite-doc-3550000/images/fileformat/tableshortrecord.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/tableshortrecord.gif'
+'sqlite-doc-3550000/images/fileformat/journal_header.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/journal_header.gif'
+'sqlite-doc-3550000/images/fileformat/indextree.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/indextree.gif'
+'sqlite-doc-3550000/images/fileformat/rtdocs.css' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/rtdocs.css'
+'sqlite-doc-3550000/images/fileformat/filesystem2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/filesystem2.gif'
+'sqlite-doc-3550000/images/fileformat/indexpage.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/indexpage.gif'
+'sqlite-doc-3550000/images/fileformat/journal_record.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/journal_record.gif'
+'sqlite-doc-3550000/images/fileformat/fileio_diagrams.odg' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/fileio_diagrams.odg'
+'sqlite-doc-3550000/images/fileformat/indexpage.odg' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/indexpage.odg'
+'sqlite-doc-3550000/images/fileformat/tabletree.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/tabletree.gif'
+'sqlite-doc-3550000/images/fileformat/filesystem1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/filesystem1.gif'
+'sqlite-doc-3550000/images/fileformat/db_connection.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/db_connection.gif'
+'sqlite-doc-3550000/images/fileformat/examplepop.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/examplepop.gif'
+'sqlite-doc-3550000/images/fileformat/recordformat.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/recordformat.gif'
+'sqlite-doc-3550000/images/fileformat/write_transaction.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/write_transaction.gif'
+'sqlite-doc-3550000/images/fileformat/tablelongrecord.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/tablelongrecord.gif'
+'sqlite-doc-3550000/images/fileformat/freelistpage.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/freelistpage.gif'
+'sqlite-doc-3550000/images/fileformat/pointermapentry.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/pointermapentry.gif'
+'sqlite-doc-3550000/images/fileformat/rtdocs.js' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/rtdocs.js'
+'sqlite-doc-3550000/images/fileformat/tablenodecell.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/tablenodecell.gif'
+'sqlite-doc-3550000/images/fileformat/vfs_role.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/vfs_role.gif'
+'sqlite-doc-3550000/images/fileformat/overflowpage.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/overflowpage.gif'
+'sqlite-doc-3550000/images/fileformat/indexlongrecord.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fileformat/indexlongrecord.gif'
+'sqlite-doc-3550000/images/sqlite370_banner.svg' -> '/usr/share/doc/sqlite-3.55.0/images/sqlite370_banner.svg'
+'sqlite-doc-3550000/images/fts5_formula1.png' -> '/usr/share/doc/sqlite-3.55.0/images/fts5_formula1.png'
+'sqlite-doc-3550000/images/SQLite.gif' -> '/usr/share/doc/sqlite-3.55.0/images/SQLite.gif'
+'sqlite-doc-3550000/images/btreemodule_overview.svg' -> '/usr/share/doc/sqlite-3.55.0/images/btreemodule_overview.svg'
+'sqlite-doc-3550000/images/fullscanb.gif' -> '/usr/share/doc/sqlite-3.55.0/images/fullscanb.gif'
+'sqlite-doc-3550000/images/fts3_leaf_node.png' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_leaf_node.png'
+'sqlite-doc-3550000/images/index-ex1-x-b.gif' -> '/usr/share/doc/sqlite-3.55.0/images/index-ex1-x-b.gif'
+'sqlite-doc-3550000/images/2005osaward.gif' -> '/usr/share/doc/sqlite-3.55.0/images/2005osaward.gif'
+'sqlite-doc-3550000/images/src_logo.gif' -> '/usr/share/doc/sqlite-3.55.0/images/src_logo.gif'
+'sqlite-doc-3550000/images/books' -> '/usr/share/doc/sqlite-3.55.0/images/books'
+'sqlite-doc-3550000/images/books/newman.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/newman.jpg'
+'sqlite-doc-3550000/images/books/darocha2016.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/darocha2016.jpg'
+'sqlite-doc-3550000/images/books/das.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/das.jpg'
+'sqlite-doc-3550000/images/books/vanderLans.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/vanderLans.jpg'
+'sqlite-doc-3550000/images/books/owens.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/owens.jpg'
+'sqlite-doc-3550000/images/books/haldar.gif' -> '/usr/share/doc/sqlite-3.55.0/images/books/haldar.gif'
+'sqlite-doc-3550000/images/books/sanderson2018.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/sanderson2018.jpg'
+'sqlite-doc-3550000/images/books/kreibich.gif' -> '/usr/share/doc/sqlite-3.55.0/images/books/kreibich.gif'
+'sqlite-doc-3550000/images/books/nishizawa2.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/nishizawa2.jpg'
+'sqlite-doc-3550000/images/books/droessler.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/droessler.jpg'
+'sqlite-doc-3550000/images/books/aditya.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/aditya.jpg'
+'sqlite-doc-3550000/images/books/haldar2.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/haldar2.jpg'
+'sqlite-doc-3550000/images/books/symbiansql.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/books/symbiansql.jpg'
+'sqlite-doc-3550000/images/faster-write-safe.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/faster-write-safe.jpg'
+'sqlite-doc-3550000/images/nw.gif' -> '/usr/share/doc/sqlite-3.55.0/images/nw.gif'
+'sqlite-doc-3550000/images/btreemodule_delete1.svg' -> '/usr/share/doc/sqlite-3.55.0/images/btreemodule_delete1.svg'
+'sqlite-doc-3550000/images/fts3_leaf_node.svg' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_leaf_node.svg'
+'sqlite-doc-3550000/images/shared.gif' -> '/usr/share/doc/sqlite-3.55.0/images/shared.gif'
+'sqlite-doc-3550000/images/fts5_formula2.png' -> '/usr/share/doc/sqlite-3.55.0/images/fts5_formula2.png'
+'sqlite-doc-3550000/images/fts3_doclist2.png' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_doclist2.png'
+'sqlite-doc-3550000/images/faster-read-mmap.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/faster-read-mmap.jpg'
+'sqlite-doc-3550000/images/fts3_interior_node.png' -> '/usr/share/doc/sqlite-3.55.0/images/fts3_interior_node.png'
+'sqlite-doc-3550000/images/foreignlogos' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos'
+'sqlite-doc-3550000/images/foreignlogos/dropbox.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/dropbox.gif'
+'sqlite-doc-3550000/images/foreignlogos/airbus1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/airbus1.gif'
+'sqlite-doc-3550000/images/foreignlogos/firefox.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/firefox.gif'
+'sqlite-doc-3550000/images/foreignlogos/sony.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/sony.gif'
+'sqlite-doc-3550000/images/foreignlogos/ge.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/ge.gif'
+'sqlite-doc-3550000/images/foreignlogos/intuit.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/intuit.gif'
+'sqlite-doc-3550000/images/foreignlogos/loc.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/loc.jpg'
+'sqlite-doc-3550000/images/foreignlogos/bentley.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/bentley.jpg'
+'sqlite-doc-3550000/images/foreignlogos/apple.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/apple.gif'
+'sqlite-doc-3550000/images/foreignlogos/adobe.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/adobe.gif'
+'sqlite-doc-3550000/images/foreignlogos/airbus2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/airbus2.gif'
+'sqlite-doc-3550000/images/foreignlogos/tcl.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/tcl.gif'
+'sqlite-doc-3550000/images/foreignlogos/mcaffee.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/mcaffee.gif'
+'sqlite-doc-3550000/images/foreignlogos/microsoft.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/microsoft.gif'
+'sqlite-doc-3550000/images/foreignlogos/expensify.png' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/expensify.png'
+'sqlite-doc-3550000/images/foreignlogos/nds.png' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/nds.png'
+'sqlite-doc-3550000/images/foreignlogos/bosch_logo1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/bosch_logo1.gif'
+'sqlite-doc-3550000/images/foreignlogos/oracle.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/oracle.gif'
+'sqlite-doc-3550000/images/foreignlogos/bloomberg.png' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/bloomberg.png'
+'sqlite-doc-3550000/images/foreignlogos/php.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/php.gif'
+'sqlite-doc-3550000/images/foreignlogos/fb.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/fb.gif'
+'sqlite-doc-3550000/images/foreignlogos/sunmicro.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/sunmicro.gif'
+'sqlite-doc-3550000/images/foreignlogos/python.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/python.gif'
+'sqlite-doc-3550000/images/foreignlogos/loc.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/loc.gif'
+'sqlite-doc-3550000/images/foreignlogos/bentley.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/bentley.gif'
+'sqlite-doc-3550000/images/foreignlogos/mozilla.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/mozilla.gif'
+'sqlite-doc-3550000/images/foreignlogos/skype.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/skype.gif'
+'sqlite-doc-3550000/images/foreignlogos/adobe-logo.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/adobe-logo.gif'
+'sqlite-doc-3550000/images/foreignlogos/xojo.png' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/xojo.png'
+'sqlite-doc-3550000/images/foreignlogos/symbian.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/symbian.gif'
+'sqlite-doc-3550000/images/foreignlogos/philips.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/philips.gif'
+'sqlite-doc-3550000/images/foreignlogos/nokia.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/nokia.gif'
+'sqlite-doc-3550000/images/foreignlogos/google.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/google.gif'
+'sqlite-doc-3550000/images/foreignlogos/rpm_logo.png' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/rpm_logo.png'
+'sqlite-doc-3550000/images/foreignlogos/monotone.gif' -> '/usr/share/doc/sqlite-3.55.0/images/foreignlogos/monotone.gif'
+'sqlite-doc-3550000/images/se.png' -> '/usr/share/doc/sqlite-3.55.0/images/se.png'
+'sqlite-doc-3550000/images/btreemodule_balance_shallower.svg' -> '/usr/share/doc/sqlite-3.55.0/images/btreemodule_balance_shallower.svg'
+'sqlite-doc-3550000/images/table-ex1b2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/table-ex1b2.gif'
+'sqlite-doc-3550000/images/chw.jpg' -> '/usr/share/doc/sqlite-3.55.0/images/chw.jpg'
+'sqlite-doc-3550000/images/powered_by_sqlite.gif' -> '/usr/share/doc/sqlite-3.55.0/images/powered_by_sqlite.gif'
+'sqlite-doc-3550000/images/ac' -> '/usr/share/doc/sqlite-3.55.0/images/ac'
+'sqlite-doc-3550000/images/ac/commit-7.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-7.gif'
+'sqlite-doc-3550000/images/ac/commit-8.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-8.gif'
+'sqlite-doc-3550000/images/ac/commit-B.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-B.gif'
+'sqlite-doc-3550000/images/ac/commit-3.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-3.gif'
+'sqlite-doc-3550000/images/ac/multi-3.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/multi-3.gif'
+'sqlite-doc-3550000/images/ac/commit-9.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-9.gif'
+'sqlite-doc-3550000/images/ac/rollback-1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/rollback-1.gif'
+'sqlite-doc-3550000/images/ac/commit-1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-1.gif'
+'sqlite-doc-3550000/images/ac/commit-4.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-4.gif'
+'sqlite-doc-3550000/images/ac/rollback-5.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/rollback-5.gif'
+'sqlite-doc-3550000/images/ac/commit-2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-2.gif'
+'sqlite-doc-3550000/images/ac/commit-A.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-A.gif'
+'sqlite-doc-3550000/images/ac/multi-1.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/multi-1.gif'
+'sqlite-doc-3550000/images/ac/rollback-3.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/rollback-3.gif'
+'sqlite-doc-3550000/images/ac/commit-0.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-0.gif'
+'sqlite-doc-3550000/images/ac/rollback-0.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/rollback-0.gif'
+'sqlite-doc-3550000/images/ac/commit-6.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-6.gif'
+'sqlite-doc-3550000/images/ac/commit-5.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/commit-5.gif'
+'sqlite-doc-3550000/images/ac/multi-4.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/multi-4.gif'
+'sqlite-doc-3550000/images/ac/multi-0.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/multi-0.gif'
+'sqlite-doc-3550000/images/ac/multi-5.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/multi-5.gif'
+'sqlite-doc-3550000/images/ac/rollback-4.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/rollback-4.gif'
+'sqlite-doc-3550000/images/ac/rollback-2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/rollback-2.gif'
+'sqlite-doc-3550000/images/ac/multi-2.gif' -> '/usr/share/doc/sqlite-3.55.0/images/ac/multi-2.gif'
+'sqlite-doc-3550000/images/se.gif' -> '/usr/share/doc/sqlite-3.55.0/images/se.gif'
+'sqlite-doc-3550000/images/apple-touch-icon.png' -> '/usr/share/doc/sqlite-3.55.0/images/apple-touch-icon.png'
+'sqlite-doc-3550000/images/SQLite_big.gif' -> '/usr/share/doc/sqlite-3.55.0/images/SQLite_big.gif'
+'sqlite-doc-3550000/images/btreemodule_balance_deeper.svg' -> '/usr/share/doc/sqlite-3.55.0/images/btreemodule_balance_deeper.svg'
+'sqlite-doc-3550000/imposter.html' -> '/usr/share/doc/sqlite-3.55.0/imposter.html'
+'sqlite-doc-3550000/csv.html' -> '/usr/share/doc/sqlite-3.55.0/csv.html'
+'sqlite-doc-3550000/recovery.html' -> '/usr/share/doc/sqlite-3.55.0/recovery.html'
+'sqlite-doc-3550000/doclist.html' -> '/usr/share/doc/sqlite-3.55.0/doclist.html'
+'sqlite-doc-3550000/toc.db' -> '/usr/share/doc/sqlite-3.55.0/toc.db'
+'sqlite-doc-3550000/index.html' -> '/usr/share/doc/sqlite-3.55.0/index.html'
+'sqlite-doc-3550000/withoutrowid.html' -> '/usr/share/doc/sqlite-3.55.0/withoutrowid.html'
+'sqlite-doc-3550000/favicon.ico' -> '/usr/share/doc/sqlite-3.55.0/favicon.ico'
+'sqlite-doc-3550000/copyright.html' -> '/usr/share/doc/sqlite-3.55.0/copyright.html'
+'sqlite-doc-3550000/aff_short.html' -> '/usr/share/doc/sqlite-3.55.0/aff_short.html'
+'sqlite-doc-3550000/lang_returning.html' -> '/usr/share/doc/sqlite-3.55.0/lang_returning.html'
+'sqlite-doc-3550000/whyc.html' -> '/usr/share/doc/sqlite-3.55.0/whyc.html'
+'sqlite-doc-3550000/mmap.html' -> '/usr/share/doc/sqlite-3.55.0/mmap.html'
+'sqlite-doc-3550000/appfunc.html' -> '/usr/share/doc/sqlite-3.55.0/appfunc.html'
+'sqlite-doc-3550000/pressrelease-20071212.html' -> '/usr/share/doc/sqlite-3.55.0/pressrelease-20071212.html'
+'sqlite-doc-3550000/news.html' -> '/usr/share/doc/sqlite-3.55.0/news.html'
+'sqlite-doc-3550000/unlock_notify.html' -> '/usr/share/doc/sqlite-3.55.0/unlock_notify.html'
+'sqlite-doc-3550000/security.html' -> '/usr/share/doc/sqlite-3.55.0/security.html'
+'sqlite-doc-3550000/lang_detach.html' -> '/usr/share/doc/sqlite-3.55.0/lang_detach.html'
+'sqlite-doc-3550000/queryplanner.html' -> '/usr/share/doc/sqlite-3.55.0/queryplanner.html'
+'sqlite-doc-3550000/atomiccommit.html' -> '/usr/share/doc/sqlite-3.55.0/atomiccommit.html'
+'sqlite-doc-3550000/doc_keyword_crossref.html' -> '/usr/share/doc/sqlite-3.55.0/doc_keyword_crossref.html'
+'sqlite-doc-3550000/search.d' -> '/usr/share/doc/sqlite-3.55.0/search.d'
+'sqlite-doc-3550000/search.d/search.db' -> '/usr/share/doc/sqlite-3.55.0/search.d/search.db'
+'sqlite-doc-3550000/search.d/admin' -> '/usr/share/doc/sqlite-3.55.0/search.d/admin'
+'sqlite-doc-3550000/lang_corefunc.html' -> '/usr/share/doc/sqlite-3.55.0/lang_corefunc.html'
+'sqlite-doc-3550000/quickstart.html' -> '/usr/share/doc/sqlite-3.55.0/quickstart.html'
+'sqlite-doc-3550000/diskusedfunc.html' -> '/usr/share/doc/sqlite-3.55.0/diskusedfunc.html'
+'sqlite-doc-3550000/amalg-v-canon.html' -> '/usr/share/doc/sqlite-3.55.0/amalg-v-canon.html'
+'sqlite-doc-3550000/mostdeployed.html' -> '/usr/share/doc/sqlite-3.55.0/mostdeployed.html'
+'sqlite-doc-3550000/capi3.html' -> '/usr/share/doc/sqlite-3.55.0/capi3.html'
+'sqlite-doc-3550000/series.html' -> '/usr/share/doc/sqlite-3.55.0/series.html'
+'sqlite-doc-3550000/doc_target_crossref.html' -> '/usr/share/doc/sqlite-3.55.0/doc_target_crossref.html'
+'sqlite-doc-3550000/swarmvtab.html' -> '/usr/share/doc/sqlite-3.55.0/swarmvtab.html'
+'sqlite-doc-3550000/cliprompt.html' -> '/usr/share/doc/sqlite-3.55.0/cliprompt.html'
+'sqlite-doc-3550000/appfileformat.html' -> '/usr/share/doc/sqlite-3.55.0/appfileformat.html'
+'sqlite-doc-3550000/vec1ref.html' -> '/usr/share/doc/sqlite-3.55.0/vec1ref.html'
+'sqlite-doc-3550000/lang_reindex.html' -> '/usr/share/doc/sqlite-3.55.0/lang_reindex.html'
+'sqlite-doc-3550000/lang_dropview.html' -> '/usr/share/doc/sqlite-3.55.0/lang_dropview.html'
+'sqlite-doc-3550000/whybytecode.html' -> '/usr/share/doc/sqlite-3.55.0/whybytecode.html'
+'sqlite-doc-3550000/deterministic.html' -> '/usr/share/doc/sqlite-3.55.0/deterministic.html'
+'sqlite-doc-3550000/geopoly.html' -> '/usr/share/doc/sqlite-3.55.0/geopoly.html'
+'sqlite-doc-3550000/getthecode.html' -> '/usr/share/doc/sqlite-3.55.0/getthecode.html'
+'sqlite-doc-3550000/memstat.html' -> '/usr/share/doc/sqlite-3.55.0/memstat.html'
+'sqlite-doc-3550000/fullsql.html' -> '/usr/share/doc/sqlite-3.55.0/fullsql.html'
+'sqlite-doc-3550000/pgszchng2016.html' -> '/usr/share/doc/sqlite-3.55.0/pgszchng2016.html'
+'sqlite-doc-3550000/zeroconf.html' -> '/usr/share/doc/sqlite-3.55.0/zeroconf.html'
+'sqlite-doc-3550000/codeofconduct.html' -> '/usr/share/doc/sqlite-3.55.0/codeofconduct.html'
+'sqlite-doc-3550000/tcljson.html' -> '/usr/share/doc/sqlite-3.55.0/tcljson.html'
+'sqlite-doc-3550000/rowidtable.html' -> '/usr/share/doc/sqlite-3.55.0/rowidtable.html'
+'sqlite-doc-3550000/nulls.html' -> '/usr/share/doc/sqlite-3.55.0/nulls.html'
+'sqlite-doc-3550000/lang_createtable.html' -> '/usr/share/doc/sqlite-3.55.0/lang_createtable.html'
+'sqlite-doc-3550000/mingw.html' -> '/usr/share/doc/sqlite-3.55.0/mingw.html'
+'sqlite-doc-3550000/rtree.html' -> '/usr/share/doc/sqlite-3.55.0/rtree.html'
+'sqlite-doc-3550000/sessionintro.html' -> '/usr/share/doc/sqlite-3.55.0/sessionintro.html'
+'sqlite-doc-3550000/windowfunctions.html' -> '/usr/share/doc/sqlite-3.55.0/windowfunctions.html'
+'sqlite-doc-3550000/c3ref' -> '/usr/share/doc/sqlite-3.55.0/c3ref'
+'sqlite-doc-3550000/c3ref/mutex_alloc.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/mutex_alloc.html'
+'sqlite-doc-3550000/c3ref/aggregate_context.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/aggregate_context.html'
+'sqlite-doc-3550000/c3ref/clear_bindings.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/clear_bindings.html'
+'sqlite-doc-3550000/c3ref/changes.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/changes.html'
+'sqlite-doc-3550000/c3ref/c_fail.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_fail.html'
+'sqlite-doc-3550000/c3ref/file.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/file.html'
+'sqlite-doc-3550000/c3ref/set_errmsg.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/set_errmsg.html'
+'sqlite-doc-3550000/c3ref/enable_load_extension.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/enable_load_extension.html'
+'sqlite-doc-3550000/c3ref/stmt_status.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt_status.html'
+'sqlite-doc-3550000/c3ref/c_alter_table.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_alter_table.html'
+'sqlite-doc-3550000/c3ref/c_checkpoint_full.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_checkpoint_full.html'
+'sqlite-doc-3550000/c3ref/db_readonly.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_readonly.html'
+'sqlite-doc-3550000/c3ref/constlist.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/constlist.html'
+'sqlite-doc-3550000/c3ref/c_blob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_blob.html'
+'sqlite-doc-3550000/c3ref/mprintf.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/mprintf.html'
+'sqlite-doc-3550000/c3ref/column_database_name.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/column_database_name.html'
+'sqlite-doc-3550000/c3ref/value_dup.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/value_dup.html'
+'sqlite-doc-3550000/c3ref/snapshot_free.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/snapshot_free.html'
+'sqlite-doc-3550000/c3ref/user_data.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/user_data.html'
+'sqlite-doc-3550000/c3ref/c_abort_rollback.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_abort_rollback.html'
+'sqlite-doc-3550000/c3ref/keyword_check.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/keyword_check.html'
+'sqlite-doc-3550000/c3ref/intro.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/intro.html'
+'sqlite-doc-3550000/c3ref/mutex_methods.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/mutex_methods.html'
+'sqlite-doc-3550000/c3ref/c_prepare_dont_log.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_prepare_dont_log.html'
+'sqlite-doc-3550000/c3ref/blob_open.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/blob_open.html'
+'sqlite-doc-3550000/c3ref/c_deny.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_deny.html'
+'sqlite-doc-3550000/c3ref/enable_shared_cache.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/enable_shared_cache.html'
+'sqlite-doc-3550000/c3ref/wal_autocheckpoint.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/wal_autocheckpoint.html'
+'sqlite-doc-3550000/c3ref/c_any.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_any.html'
+'sqlite-doc-3550000/c3ref/bind_parameter_name.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/bind_parameter_name.html'
+'sqlite-doc-3550000/c3ref/interrupt.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/interrupt.html'
+'sqlite-doc-3550000/c3ref/pcache.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/pcache.html'
+'sqlite-doc-3550000/c3ref/vtab_nochange.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_nochange.html'
+'sqlite-doc-3550000/c3ref/data_count.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/data_count.html'
+'sqlite-doc-3550000/c3ref/column_name.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/column_name.html'
+'sqlite-doc-3550000/c3ref/vtab_on_conflict.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_on_conflict.html'
+'sqlite-doc-3550000/c3ref/blob_read.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/blob_read.html'
+'sqlite-doc-3550000/c3ref/objlist.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/objlist.html'
+'sqlite-doc-3550000/c3ref/backup.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/backup.html'
+'sqlite-doc-3550000/c3ref/strglob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/strglob.html'
+'sqlite-doc-3550000/c3ref/c_lock_exclusive.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_lock_exclusive.html'
+'sqlite-doc-3550000/c3ref/db_config.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_config.html'
+'sqlite-doc-3550000/c3ref/database_file_object.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/database_file_object.html'
+'sqlite-doc-3550000/c3ref/c_open_autoproxy.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_open_autoproxy.html'
+'sqlite-doc-3550000/c3ref/c_access_exists.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_access_exists.html'
+'sqlite-doc-3550000/c3ref/close.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/close.html'
+'sqlite-doc-3550000/c3ref/c_iocap_atomic.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_iocap_atomic.html'
+'sqlite-doc-3550000/c3ref/status.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/status.html'
+'sqlite-doc-3550000/c3ref/cancel_auto_extension.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/cancel_auto_extension.html'
+'sqlite-doc-3550000/c3ref/sleep.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/sleep.html'
+'sqlite-doc-3550000/c3ref/db_filename.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_filename.html'
+'sqlite-doc-3550000/c3ref/create_module.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/create_module.html'
+'sqlite-doc-3550000/c3ref/filename_database.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/filename_database.html'
+'sqlite-doc-3550000/c3ref/snapshot.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/snapshot.html'
+'sqlite-doc-3550000/c3ref/blob_bytes.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/blob_bytes.html'
+'sqlite-doc-3550000/c3ref/get_autocommit.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/get_autocommit.html'
+'sqlite-doc-3550000/c3ref/result_subtype.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/result_subtype.html'
+'sqlite-doc-3550000/c3ref/load_extension.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/load_extension.html'
+'sqlite-doc-3550000/c3ref/context_db_handle.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/context_db_handle.html'
+'sqlite-doc-3550000/c3ref/c_deserialize_freeonclose.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_deserialize_freeonclose.html'
+'sqlite-doc-3550000/c3ref/overload_function.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/overload_function.html'
+'sqlite-doc-3550000/c3ref/autovacuum_pages.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/autovacuum_pages.html'
+'sqlite-doc-3550000/c3ref/filename.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/filename.html'
+'sqlite-doc-3550000/c3ref/profile.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/profile.html'
+'sqlite-doc-3550000/c3ref/column_blob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/column_blob.html'
+'sqlite-doc-3550000/c3ref/c_carray_blob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_carray_blob.html'
+'sqlite-doc-3550000/c3ref/db_cacheflush.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_cacheflush.html'
+'sqlite-doc-3550000/c3ref/threadsafe.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/threadsafe.html'
+'sqlite-doc-3550000/c3ref/stmt_isexplain.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt_isexplain.html'
+'sqlite-doc-3550000/c3ref/mem_methods.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/mem_methods.html'
+'sqlite-doc-3550000/c3ref/drop_modules.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/drop_modules.html'
+'sqlite-doc-3550000/c3ref/db_status.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_status.html'
+'sqlite-doc-3550000/c3ref/c_sync_dataonly.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_sync_dataonly.html'
+'sqlite-doc-3550000/c3ref/c_abort.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_abort.html'
+'sqlite-doc-3550000/c3ref/reset.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/reset.html'
+'sqlite-doc-3550000/c3ref/vfs_find.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vfs_find.html'
+'sqlite-doc-3550000/c3ref/declare_vtab.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/declare_vtab.html'
+'sqlite-doc-3550000/c3ref/c_txn_none.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_txn_none.html'
+'sqlite-doc-3550000/c3ref/vtab_cursor.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_cursor.html'
+'sqlite-doc-3550000/c3ref/blob_write.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/blob_write.html'
+'sqlite-doc-3550000/c3ref/log.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/log.html'
+'sqlite-doc-3550000/c3ref/experimental.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/experimental.html'
+'sqlite-doc-3550000/c3ref/next_stmt.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/next_stmt.html'
+'sqlite-doc-3550000/c3ref/c_serialize_nocopy.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_serialize_nocopy.html'
+'sqlite-doc-3550000/c3ref/vtab_distinct.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_distinct.html'
+'sqlite-doc-3550000/c3ref/complete.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/complete.html'
+'sqlite-doc-3550000/c3ref/c_stmtstatus_counter.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_stmtstatus_counter.html'
+'sqlite-doc-3550000/c3ref/snapshot_cmp.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/snapshot_cmp.html'
+'sqlite-doc-3550000/c3ref/blob_close.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/blob_close.html'
+'sqlite-doc-3550000/c3ref/limit.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/limit.html'
+'sqlite-doc-3550000/c3ref/stmt.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt.html'
+'sqlite-doc-3550000/c3ref/stricmp.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stricmp.html'
+'sqlite-doc-3550000/c3ref/get_auxdata.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/get_auxdata.html'
+'sqlite-doc-3550000/c3ref/create_filename.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/create_filename.html'
+'sqlite-doc-3550000/c3ref/serialize.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/serialize.html'
+'sqlite-doc-3550000/c3ref/randomness.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/randomness.html'
+'sqlite-doc-3550000/c3ref/errcode.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/errcode.html'
+'sqlite-doc-3550000/c3ref/bind_blob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/bind_blob.html'
+'sqlite-doc-3550000/c3ref/snapshot_open.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/snapshot_open.html'
+'sqlite-doc-3550000/c3ref/c_shm_nlock.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_shm_nlock.html'
+'sqlite-doc-3550000/c3ref/busy_handler.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/busy_handler.html'
+'sqlite-doc-3550000/c3ref/mutex.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/mutex.html'
+'sqlite-doc-3550000/c3ref/reset_auto_extension.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/reset_auto_extension.html'
+'sqlite-doc-3550000/c3ref/auto_extension.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/auto_extension.html'
+'sqlite-doc-3550000/c3ref/mutex_held.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/mutex_held.html'
+'sqlite-doc-3550000/c3ref/wal_checkpoint.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/wal_checkpoint.html'
+'sqlite-doc-3550000/c3ref/unlock_notify.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/unlock_notify.html'
+'sqlite-doc-3550000/c3ref/blob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/blob.html'
+'sqlite-doc-3550000/c3ref/c_mutex_fast.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_mutex_fast.html'
+'sqlite-doc-3550000/c3ref/collation_needed.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/collation_needed.html'
+'sqlite-doc-3550000/c3ref/int64.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/int64.html'
+'sqlite-doc-3550000/c3ref/c_setlk_block_on_connect.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_setlk_block_on_connect.html'
+'sqlite-doc-3550000/c3ref/c_limit_attached.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_limit_attached.html'
+'sqlite-doc-3550000/c3ref/wal_hook.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/wal_hook.html'
+'sqlite-doc-3550000/c3ref/stmt_explain.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt_explain.html'
+'sqlite-doc-3550000/c3ref/c_copy.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_copy.html'
+'sqlite-doc-3550000/c3ref/total_changes.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/total_changes.html'
+'sqlite-doc-3550000/c3ref/free.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/free.html'
+'sqlite-doc-3550000/c3ref/create_function.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/create_function.html'
+'sqlite-doc-3550000/c3ref/set_authorizer.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/set_authorizer.html'
+'sqlite-doc-3550000/c3ref/deserialize.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/deserialize.html'
+'sqlite-doc-3550000/c3ref/preupdate_blobwrite.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/preupdate_blobwrite.html'
+'sqlite-doc-3550000/c3ref/c_trace.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_trace.html'
+'sqlite-doc-3550000/c3ref/temp_directory.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/temp_directory.html'
+'sqlite-doc-3550000/c3ref/soft_heap_limit.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/soft_heap_limit.html'
+'sqlite-doc-3550000/c3ref/trace_v2.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/trace_v2.html'
+'sqlite-doc-3550000/c3ref/stmt_readonly.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt_readonly.html'
+'sqlite-doc-3550000/c3ref/release_memory.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/release_memory.html'
+'sqlite-doc-3550000/c3ref/stmt_scanstatus_reset.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt_scanstatus_reset.html'
+'sqlite-doc-3550000/c3ref/value.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/value.html'
+'sqlite-doc-3550000/c3ref/uri_boolean.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/uri_boolean.html'
+'sqlite-doc-3550000/c3ref/funclist.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/funclist.html'
+'sqlite-doc-3550000/c3ref/str_append.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/str_append.html'
+'sqlite-doc-3550000/c3ref/c_vtab_constraint_support.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_vtab_constraint_support.html'
+'sqlite-doc-3550000/c3ref/libversion.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/libversion.html'
+'sqlite-doc-3550000/c3ref/win32_set_directory.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/win32_set_directory.html'
+'sqlite-doc-3550000/c3ref/c_dbstatus_options.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_dbstatus_options.html'
+'sqlite-doc-3550000/c3ref/c_deterministic.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_deterministic.html'
+'sqlite-doc-3550000/c3ref/db_mutex.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_mutex.html'
+'sqlite-doc-3550000/c3ref/vtab_in_first.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_in_first.html'
+'sqlite-doc-3550000/c3ref/c_scm_branch.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_scm_branch.html'
+'sqlite-doc-3550000/c3ref/index_info.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/index_info.html'
+'sqlite-doc-3550000/c3ref/set_last_insert_rowid.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/set_last_insert_rowid.html'
+'sqlite-doc-3550000/c3ref/str_new.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/str_new.html'
+'sqlite-doc-3550000/c3ref/column_decltype.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/column_decltype.html'
+'sqlite-doc-3550000/c3ref/c_shm_exclusive.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_shm_exclusive.html'
+'sqlite-doc-3550000/c3ref/blob_reopen.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/blob_reopen.html'
+'sqlite-doc-3550000/c3ref/c_scanstat_complex.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_scanstat_complex.html'
+'sqlite-doc-3550000/c3ref/extended_result_codes.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/extended_result_codes.html'
+'sqlite-doc-3550000/c3ref/progress_handler.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/progress_handler.html'
+'sqlite-doc-3550000/c3ref/stmt_scanstatus.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt_scanstatus.html'
+'sqlite-doc-3550000/c3ref/txn_state.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/txn_state.html'
+'sqlite-doc-3550000/c3ref/compileoption_get.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/compileoption_get.html'
+'sqlite-doc-3550000/c3ref/wal_checkpoint_v2.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/wal_checkpoint_v2.html'
+'sqlite-doc-3550000/c3ref/c_scanstat_est.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_scanstat_est.html'
+'sqlite-doc-3550000/c3ref/value_blob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/value_blob.html'
+'sqlite-doc-3550000/c3ref/db_name.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_name.html'
+'sqlite-doc-3550000/c3ref/carray_bind.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/carray_bind.html'
+'sqlite-doc-3550000/c3ref/db_release_memory.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_release_memory.html'
+'sqlite-doc-3550000/c3ref/c_win32_data_directory_type.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_win32_data_directory_type.html'
+'sqlite-doc-3550000/c3ref/context.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/context.html'
+'sqlite-doc-3550000/c3ref/c_index_constraint_eq.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_index_constraint_eq.html'
+'sqlite-doc-3550000/c3ref/stmt_busy.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/stmt_busy.html'
+'sqlite-doc-3550000/c3ref/update_hook.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/update_hook.html'
+'sqlite-doc-3550000/c3ref/c_fcntl_begin_atomic_write.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_fcntl_begin_atomic_write.html'
+'sqlite-doc-3550000/c3ref/commit_hook.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/commit_hook.html'
+'sqlite-doc-3550000/c3ref/vfs.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vfs.html'
+'sqlite-doc-3550000/c3ref/value_subtype.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/value_subtype.html'
+'sqlite-doc-3550000/c3ref/last_insert_rowid.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/last_insert_rowid.html'
+'sqlite-doc-3550000/c3ref/data_directory.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/data_directory.html'
+'sqlite-doc-3550000/c3ref/test_control.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/test_control.html'
+'sqlite-doc-3550000/c3ref/initialize.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/initialize.html'
+'sqlite-doc-3550000/c3ref/memory_highwater.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/memory_highwater.html'
+'sqlite-doc-3550000/c3ref/setlk_timeout.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/setlk_timeout.html'
+'sqlite-doc-3550000/c3ref/vtab_collation.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_collation.html'
+'sqlite-doc-3550000/c3ref/aggregate_count.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/aggregate_count.html'
+'sqlite-doc-3550000/c3ref/result_blob.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/result_blob.html'
+'sqlite-doc-3550000/c3ref/result_str.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/result_str.html'
+'sqlite-doc-3550000/c3ref/str_finish.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/str_finish.html'
+'sqlite-doc-3550000/c3ref/file_control.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/file_control.html'
+'sqlite-doc-3550000/c3ref/api_routines.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/api_routines.html'
+'sqlite-doc-3550000/c3ref/vtab.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab.html'
+'sqlite-doc-3550000/c3ref/vtab_rhs_value.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_rhs_value.html'
+'sqlite-doc-3550000/c3ref/c_config_covering_index_scan.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_config_covering_index_scan.html'
+'sqlite-doc-3550000/c3ref/strlike.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/strlike.html'
+'sqlite-doc-3550000/c3ref/table_column_metadata.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/table_column_metadata.html'
+'sqlite-doc-3550000/c3ref/backup_finish.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/backup_finish.html'
+'sqlite-doc-3550000/c3ref/config.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/config.html'
+'sqlite-doc-3550000/c3ref/create_collation.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/create_collation.html'
+'sqlite-doc-3550000/c3ref/free_table.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/free_table.html'
+'sqlite-doc-3550000/c3ref/str_errcode.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/str_errcode.html'
+'sqlite-doc-3550000/c3ref/busy_timeout.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/busy_timeout.html'
+'sqlite-doc-3550000/c3ref/finalize.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/finalize.html'
+'sqlite-doc-3550000/c3ref/bind_parameter_index.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/bind_parameter_index.html'
+'sqlite-doc-3550000/c3ref/expanded_sql.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/expanded_sql.html'
+'sqlite-doc-3550000/c3ref/system_errno.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/system_errno.html'
+'sqlite-doc-3550000/c3ref/exec.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/exec.html'
+'sqlite-doc-3550000/c3ref/io_methods.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/io_methods.html'
+'sqlite-doc-3550000/c3ref/open.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/open.html'
+'sqlite-doc-3550000/c3ref/sqlite3.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/sqlite3.html'
+'sqlite-doc-3550000/c3ref/value_encoding.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/value_encoding.html'
+'sqlite-doc-3550000/c3ref/c_dbconfig_defensive.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_dbconfig_defensive.html'
+'sqlite-doc-3550000/c3ref/vtab_in.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_in.html'
+'sqlite-doc-3550000/c3ref/c_static.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_static.html'
+'sqlite-doc-3550000/c3ref/pcache_methods2.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/pcache_methods2.html'
+'sqlite-doc-3550000/c3ref/vtab_config.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/vtab_config.html'
+'sqlite-doc-3550000/c3ref/c_index_scan_hex.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_index_scan_hex.html'
+'sqlite-doc-3550000/c3ref/snapshot_recover.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/snapshot_recover.html'
+'sqlite-doc-3550000/c3ref/str.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/str.html'
+'sqlite-doc-3550000/c3ref/db_handle.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/db_handle.html'
+'sqlite-doc-3550000/c3ref/hard_heap_limit64.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/hard_heap_limit64.html'
+'sqlite-doc-3550000/c3ref/module.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/module.html'
+'sqlite-doc-3550000/c3ref/snapshot_get.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/snapshot_get.html'
+'sqlite-doc-3550000/c3ref/get_clientdata.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/get_clientdata.html'
+'sqlite-doc-3550000/c3ref/bind_parameter_count.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/bind_parameter_count.html'
+'sqlite-doc-3550000/c3ref/step.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/step.html'
+'sqlite-doc-3550000/c3ref/column_count.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/column_count.html'
+'sqlite-doc-3550000/c3ref/c_testctrl_always.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_testctrl_always.html'
+'sqlite-doc-3550000/c3ref/pcache_page.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/pcache_page.html'
+'sqlite-doc-3550000/c3ref/c_status_malloc_count.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/c_status_malloc_count.html'
+'sqlite-doc-3550000/c3ref/prepare.html' -> '/usr/share/doc/sqlite-3.55.0/c3ref/prepare.html'
+'sqlite-doc-3550000/oldnews.html' -> '/usr/share/doc/sqlite-3.55.0/oldnews.html'
+'sqlite-doc-3550000/qmplan.html' -> '/usr/share/doc/sqlite-3.55.0/qmplan.html'
+'sqlite-doc-3550000/rowvalue.html' -> '/usr/share/doc/sqlite-3.55.0/rowvalue.html'
+'sqlite-doc-3550000/isolation.html' -> '/usr/share/doc/sqlite-3.55.0/isolation.html'
+'sqlite-doc-3550000/keyword_index.html' -> '/usr/share/doc/sqlite-3.55.0/keyword_index.html'
+'sqlite-doc-3550000/syntax' -> '/usr/share/doc/sqlite-3.55.0/syntax'
+'sqlite-doc-3550000/syntax/column-constraint.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/column-constraint.html'
+'sqlite-doc-3550000/syntax/aggregate-function-invocation.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/aggregate-function-invocation.html'
+'sqlite-doc-3550000/syntax/drop-index-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/drop-index-stmt.html'
+'sqlite-doc-3550000/syntax/factored-select-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/factored-select-stmt.html'
+'sqlite-doc-3550000/syntax/column-name-list.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/column-name-list.html'
+'sqlite-doc-3550000/syntax/simple-select-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/simple-select-stmt.html'
+'sqlite-doc-3550000/syntax/pragma-value.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/pragma-value.html'
+'sqlite-doc-3550000/syntax/ordering-term.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/ordering-term.html'
+'sqlite-doc-3550000/syntax/drop-trigger-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/drop-trigger-stmt.html'
+'sqlite-doc-3550000/syntax/qualified-table-name.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/qualified-table-name.html'
+'sqlite-doc-3550000/syntax/select-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/select-stmt.html'
+'sqlite-doc-3550000/syntax/result-column.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/result-column.html'
+'sqlite-doc-3550000/syntax/create-view-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/create-view-stmt.html'
+'sqlite-doc-3550000/syntax/common-table-expression.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/common-table-expression.html'
+'sqlite-doc-3550000/syntax/detach-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/detach-stmt.html'
+'sqlite-doc-3550000/syntax/delete-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/delete-stmt.html'
+'sqlite-doc-3550000/syntax/frame-spec.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/frame-spec.html'
+'sqlite-doc-3550000/syntax/simple-function-invocation.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/simple-function-invocation.html'
+'sqlite-doc-3550000/syntax/with-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/with-clause.html'
+'sqlite-doc-3550000/syntax/sql-stmt-list.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/sql-stmt-list.html'
+'sqlite-doc-3550000/syntax/update-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/update-stmt.html'
+'sqlite-doc-3550000/syntax/expr.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/expr.html'
+'sqlite-doc-3550000/syntax/signed-number.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/signed-number.html'
+'sqlite-doc-3550000/syntax/create-trigger-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/create-trigger-stmt.html'
+'sqlite-doc-3550000/syntax/type-name.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/type-name.html'
+'sqlite-doc-3550000/syntax/join-constraint.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/join-constraint.html'
+'sqlite-doc-3550000/syntax/foreign-key-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/foreign-key-clause.html'
+'sqlite-doc-3550000/syntax/cte-table-name.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/cte-table-name.html'
+'sqlite-doc-3550000/syntax/reindex-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/reindex-stmt.html'
+'sqlite-doc-3550000/syntax/table-or-subquery.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/table-or-subquery.html'
+'sqlite-doc-3550000/syntax/drop-view-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/drop-view-stmt.html'
+'sqlite-doc-3550000/syntax/create-virtual-table-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/create-virtual-table-stmt.html'
+'sqlite-doc-3550000/syntax/recursive-cte.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/recursive-cte.html'
+'sqlite-doc-3550000/syntax/table-constraint.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/table-constraint.html'
+'sqlite-doc-3550000/syntax/vacuum-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/vacuum-stmt.html'
+'sqlite-doc-3550000/syntax/rollback-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/rollback-stmt.html'
+'sqlite-doc-3550000/syntax/sql-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/sql-stmt.html'
+'sqlite-doc-3550000/syntax/table-options.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/table-options.html'
+'sqlite-doc-3550000/syntax/comment-syntax.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/comment-syntax.html'
+'sqlite-doc-3550000/syntax/returning-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/returning-clause.html'
+'sqlite-doc-3550000/syntax/insert-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/insert-stmt.html'
+'sqlite-doc-3550000/syntax/alter-table-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/alter-table-stmt.html'
+'sqlite-doc-3550000/syntax/savepoint-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/savepoint-stmt.html'
+'sqlite-doc-3550000/syntax/pragma-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/pragma-stmt.html'
+'sqlite-doc-3550000/syntax/analyze-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/analyze-stmt.html'
+'sqlite-doc-3550000/syntax/numeric-literal.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/numeric-literal.html'
+'sqlite-doc-3550000/syntax/column-def.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/column-def.html'
+'sqlite-doc-3550000/syntax/update-stmt-limited.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/update-stmt-limited.html'
+'sqlite-doc-3550000/syntax/create-table-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/create-table-stmt.html'
+'sqlite-doc-3550000/syntax/filter-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/filter-clause.html'
+'sqlite-doc-3550000/syntax/raise-function.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/raise-function.html'
+'sqlite-doc-3550000/syntax/join-operator.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/join-operator.html'
+'sqlite-doc-3550000/syntax/upsert-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/upsert-clause.html'
+'sqlite-doc-3550000/syntax/release-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/release-stmt.html'
+'sqlite-doc-3550000/syntax/select-core.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/select-core.html'
+'sqlite-doc-3550000/syntax/indexed-column.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/indexed-column.html'
+'sqlite-doc-3550000/syntax/drop-table-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/drop-table-stmt.html'
+'sqlite-doc-3550000/syntax/attach-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/attach-stmt.html'
+'sqlite-doc-3550000/syntax/over-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/over-clause.html'
+'sqlite-doc-3550000/syntax/delete-stmt-limited.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/delete-stmt-limited.html'
+'sqlite-doc-3550000/syntax/create-index-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/create-index-stmt.html'
+'sqlite-doc-3550000/syntax/compound-operator.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/compound-operator.html'
+'sqlite-doc-3550000/syntax/join-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/join-clause.html'
+'sqlite-doc-3550000/syntax/conflict-clause.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/conflict-clause.html'
+'sqlite-doc-3550000/syntax/literal-value.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/literal-value.html'
+'sqlite-doc-3550000/syntax/commit-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/commit-stmt.html'
+'sqlite-doc-3550000/syntax/window-function-invocation.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/window-function-invocation.html'
+'sqlite-doc-3550000/syntax/compound-select-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/compound-select-stmt.html'
+'sqlite-doc-3550000/syntax/function-arguments.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/function-arguments.html'
+'sqlite-doc-3550000/syntax/begin-stmt.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/begin-stmt.html'
+'sqlite-doc-3550000/syntax/window-defn.html' -> '/usr/share/doc/sqlite-3.55.0/syntax/window-defn.html'
+'sqlite-doc-3550000/howtocompile.html' -> '/usr/share/doc/sqlite-3.55.0/howtocompile.html'
+'sqlite-doc-3550000/lang_select.html' -> '/usr/share/doc/sqlite-3.55.0/lang_select.html'
+'sqlite-doc-3550000/lockingv3.html' -> '/usr/share/doc/sqlite-3.55.0/lockingv3.html'
+'sqlite-doc-3550000/tempfiles.html' -> '/usr/share/doc/sqlite-3.55.0/tempfiles.html'
+'sqlite-doc-3550000/lang_conflict.html' -> '/usr/share/doc/sqlite-3.55.0/lang_conflict.html'
+'sqlite-doc-3550000/vfs.html' -> '/usr/share/doc/sqlite-3.55.0/vfs.html'
+'sqlite-doc-3550000/copyright-release.pdf' -> '/usr/share/doc/sqlite-3.55.0/copyright-release.pdf'
+'sqlite-doc-3550000/lang_vacuum.html' -> '/usr/share/doc/sqlite-3.55.0/lang_vacuum.html'
+'sqlite-doc-3550000/doc_pagelink_crossref.html' -> '/usr/share/doc/sqlite-3.55.0/doc_pagelink_crossref.html'
+'sqlite-doc-3550000/search' -> '/usr/share/doc/sqlite-3.55.0/search'
+'sqlite-doc-3550000/codeofethics.html' -> '/usr/share/doc/sqlite-3.55.0/codeofethics.html'
+'sqlite-doc-3550000/unionvtab.html' -> '/usr/share/doc/sqlite-3.55.0/unionvtab.html'
+'sqlite-doc-3550000/assert.html' -> '/usr/share/doc/sqlite-3.55.0/assert.html'
+'sqlite-doc-3550000/uri.html' -> '/usr/share/doc/sqlite-3.55.0/uri.html'
+'sqlite-doc-3550000/syntax.html' -> '/usr/share/doc/sqlite-3.55.0/syntax.html'
+'sqlite-doc-3550000/speed.html' -> '/usr/share/doc/sqlite-3.55.0/speed.html'
+'sqlite-doc-3550000/queryplanner-ng.html' -> '/usr/share/doc/sqlite-3.55.0/queryplanner-ng.html'
+'sqlite-doc-3550000/foreignkeys.html' -> '/usr/share/doc/sqlite-3.55.0/foreignkeys.html'
+'sqlite-doc-3550000/lang_aggfunc.html' -> '/usr/share/doc/sqlite-3.55.0/lang_aggfunc.html'
+'sqlite-doc-3550000/lang_upsert.html' -> '/usr/share/doc/sqlite-3.55.0/lang_upsert.html'
+'sqlite-doc-3550000/rsync.html' -> '/usr/share/doc/sqlite-3.55.0/rsync.html'
+'sqlite-doc-3550000/hirely.html' -> '/usr/share/doc/sqlite-3.55.0/hirely.html'
+'sqlite-doc-3550000/bindptr.html' -> '/usr/share/doc/sqlite-3.55.0/bindptr.html'
+'sqlite-doc-3550000/optoverview.html' -> '/usr/share/doc/sqlite-3.55.0/optoverview.html'
+'sqlite-doc-3550000/vtab.html' -> '/usr/share/doc/sqlite-3.55.0/vtab.html'
+'sqlite-doc-3550000/dbpage.html' -> '/usr/share/doc/sqlite-3.55.0/dbpage.html'
+'sqlite-doc-3550000/lang_dropindex.html' -> '/usr/share/doc/sqlite-3.55.0/lang_dropindex.html'
+'sqlite-doc-3550000/stricttables.html' -> '/usr/share/doc/sqlite-3.55.0/stricttables.html'
+'sqlite-doc-3550000/intern-v-extern-blob.html' -> '/usr/share/doc/sqlite-3.55.0/intern-v-extern-blob.html'
+'sqlite-doc-3550000/lang_explain.html' -> '/usr/share/doc/sqlite-3.55.0/lang_explain.html'
+'sqlite-doc-3550000/invalidutf.html' -> '/usr/share/doc/sqlite-3.55.0/invalidutf.html'
+'sqlite-doc-3550000/percentile.html' -> '/usr/share/doc/sqlite-3.55.0/percentile.html'
+'sqlite-doc-3550000/formatchng.html' -> '/usr/share/doc/sqlite-3.55.0/formatchng.html'
+'sqlite-doc-3550000/glossary.html' -> '/usr/share/doc/sqlite-3.55.0/glossary.html'
+'sqlite-doc-3550000/lang_datefunc.html' -> '/usr/share/doc/sqlite-3.55.0/lang_datefunc.html'
+'sqlite-doc-3550000/howitworks.html' -> '/usr/share/doc/sqlite-3.55.0/howitworks.html'
+'sqlite-doc-3550000/walformat.html' -> '/usr/share/doc/sqlite-3.55.0/walformat.html'
+'sqlite-doc-3550000/gencol.html' -> '/usr/share/doc/sqlite-3.55.0/gencol.html'
+'sqlite-doc-3550000/affcase1.html' -> '/usr/share/doc/sqlite-3.55.0/affcase1.html'
+'sqlite-doc-3550000/lang_insert.html' -> '/usr/share/doc/sqlite-3.55.0/lang_insert.html'
+'sqlite-doc-3550000/zipfile.html' -> '/usr/share/doc/sqlite-3.55.0/zipfile.html'
+'sqlite-doc-3550000/copyright-release.html' -> '/usr/share/doc/sqlite-3.55.0/copyright-release.html'
+'sqlite-doc-3550000/lang_savepoint.html' -> '/usr/share/doc/sqlite-3.55.0/lang_savepoint.html'
+'sqlite-doc-3550000/pragma.html' -> '/usr/share/doc/sqlite-3.55.0/pragma.html'
+'sqlite-doc-3550000/vec1.html' -> '/usr/share/doc/sqlite-3.55.0/vec1.html'
+'sqlite-doc-3550000/cvstrac.css' -> '/usr/share/doc/sqlite-3.55.0/cvstrac.css'
+'sqlite-doc-3550000/35to36.html' -> '/usr/share/doc/sqlite-3.55.0/35to36.html'
+'sqlite-doc-3550000/c_interface.html' -> '/usr/share/doc/sqlite-3.55.0/c_interface.html'
+'sqlite-doc-3550000/lang_with.html' -> '/usr/share/doc/sqlite-3.55.0/lang_with.html'
+'sqlite-doc-3550000/bytecodevtab.html' -> '/usr/share/doc/sqlite-3.55.0/bytecodevtab.html'
+'sqlite-doc-3550000/th3.html' -> '/usr/share/doc/sqlite-3.55.0/th3.html'
+'sqlite-doc-3550000/whynotgit.html' -> '/usr/share/doc/sqlite-3.55.0/whynotgit.html'
+'sqlite-doc-3550000/eqp.html' -> '/usr/share/doc/sqlite-3.55.0/eqp.html'
+'sqlite-doc-3550000/sqlite.html' -> '/usr/share/doc/sqlite-3.55.0/sqlite.html'
+'sqlite-doc-3550000/arch.html' -> '/usr/share/doc/sqlite-3.55.0/arch.html'
+'sqlite-doc-3550000/lang_delete.html' -> '/usr/share/doc/sqlite-3.55.0/lang_delete.html'
+'sqlite-doc-3550000/schematab.html' -> '/usr/share/doc/sqlite-3.55.0/schematab.html'
+'sqlite-doc-3550000/vdbe.html' -> '/usr/share/doc/sqlite-3.55.0/vdbe.html'
+'sqlite-doc-3550000/rescode.html' -> '/usr/share/doc/sqlite-3.55.0/rescode.html'
+'sqlite-doc-3550000/cksumvfs.html' -> '/usr/share/doc/sqlite-3.55.0/cksumvfs.html'
+'sqlite-doc-3550000/lang_attach.html' -> '/usr/share/doc/sqlite-3.55.0/lang_attach.html'
+'sqlite-doc-3550000/printf.html' -> '/usr/share/doc/sqlite-3.55.0/printf.html'
+'sqlite-doc-3550000/cli.html' -> '/usr/share/doc/sqlite-3.55.0/cli.html'
+'sqlite-doc-3550000/about.html' -> '/usr/share/doc/sqlite-3.55.0/about.html'
+'sqlite-doc-3550000/lang_transaction.html' -> '/usr/share/doc/sqlite-3.55.0/lang_transaction.html'
+'sqlite-doc-3550000/base64.html' -> '/usr/share/doc/sqlite-3.55.0/base64.html'
+'sqlite-doc-3550000/lang_altertable.html' -> '/usr/share/doc/sqlite-3.55.0/lang_altertable.html'
+'sqlite-doc-3550000/sitemap.html' -> '/usr/share/doc/sqlite-3.55.0/sitemap.html'
+'sqlite-doc-3550000/hp1.html' -> '/usr/share/doc/sqlite-3.55.0/hp1.html'
+'sqlite-doc-3550000/fasterthanfs.html' -> '/usr/share/doc/sqlite-3.55.0/fasterthanfs.html'
+'sqlite-doc-3550000/malloc.html' -> '/usr/share/doc/sqlite-3.55.0/malloc.html'
+'sqlite-doc-3550000/dbhash.html' -> '/usr/share/doc/sqlite-3.55.0/dbhash.html'
+'sqlite-doc-3550000/fileformat.html' -> '/usr/share/doc/sqlite-3.55.0/fileformat.html'
+'sqlite-doc-3550000/lang_expr.html' -> '/usr/share/doc/sqlite-3.55.0/lang_expr.html'
+'sqlite-doc-3550000/debugging.html' -> '/usr/share/doc/sqlite-3.55.0/debugging.html'
+'sqlite-doc-3550000/loadext.html' -> '/usr/share/doc/sqlite-3.55.0/loadext.html'
+'sqlite-doc-3550000/doc_backlink_crossref.html' -> '/usr/share/doc/sqlite-3.55.0/doc_backlink_crossref.html'
+'sqlite-doc-3550000/psow.html' -> '/usr/share/doc/sqlite-3.55.0/psow.html'
+'sqlite-doc-3550000/howtocorrupt.html' -> '/usr/share/doc/sqlite-3.55.0/howtocorrupt.html'
+'sqlite-doc-3550000/session' -> '/usr/share/doc/sqlite-3.55.0/session'
+'sqlite-doc-3550000/session/sqlite3session_indirect.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_indirect.html'
+'sqlite-doc-3550000/session/sqlite3session_diff.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_diff.html'
+'sqlite-doc-3550000/session/sqlite3changeset_apply.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_apply.html'
+'sqlite-doc-3550000/session/constlist.html' -> '/usr/share/doc/sqlite-3.55.0/session/constlist.html'
+'sqlite-doc-3550000/session/sqlite3rebaser_rebase.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3rebaser_rebase.html'
+'sqlite-doc-3550000/session/intro.html' -> '/usr/share/doc/sqlite-3.55.0/session/intro.html'
+'sqlite-doc-3550000/session/sqlite3session_patchset.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_patchset.html'
+'sqlite-doc-3550000/session/c_session_config_strmsize.html' -> '/usr/share/doc/sqlite-3.55.0/session/c_session_config_strmsize.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_change_null.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_change_null.html'
+'sqlite-doc-3550000/session/objlist.html' -> '/usr/share/doc/sqlite-3.55.0/session/objlist.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_change_blob.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_change_blob.html'
+'sqlite-doc-3550000/session/sqlite3session_isempty.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_isempty.html'
+'sqlite-doc-3550000/session/sqlite3session_config.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_config.html'
+'sqlite-doc-3550000/session/c_changegroup_config_patchset.html' -> '/usr/share/doc/sqlite-3.55.0/session/c_changegroup_config_patchset.html'
+'sqlite-doc-3550000/session/sqlite3session_table_filter.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_table_filter.html'
+'sqlite-doc-3550000/session/c_session_objconfig_rowid.html' -> '/usr/share/doc/sqlite-3.55.0/session/c_session_objconfig_rowid.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_add.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_add.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_config.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_config.html'
+'sqlite-doc-3550000/session/changeset_iter.html' -> '/usr/share/doc/sqlite-3.55.0/session/changeset_iter.html'
+'sqlite-doc-3550000/session/c_changeset_abort.html' -> '/usr/share/doc/sqlite-3.55.0/session/c_changeset_abort.html'
+'sqlite-doc-3550000/session/sqlite3changeset_conflict.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_conflict.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_change_double.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_change_double.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_new.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_new.html'
+'sqlite-doc-3550000/session/session.html' -> '/usr/share/doc/sqlite-3.55.0/session/session.html'
+'sqlite-doc-3550000/session/c_changeset_conflict.html' -> '/usr/share/doc/sqlite-3.55.0/session/c_changeset_conflict.html'
+'sqlite-doc-3550000/session/sqlite3changeset_concat.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_concat.html'
+'sqlite-doc-3550000/session/rebaser.html' -> '/usr/share/doc/sqlite-3.55.0/session/rebaser.html'
+'sqlite-doc-3550000/session/sqlite3changeset_pk.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_pk.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_add_strm.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_add_strm.html'
+'sqlite-doc-3550000/session/sqlite3changeset_start.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_start.html'
+'sqlite-doc-3550000/session/sqlite3changeset_finalize.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_finalize.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_change_text.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_change_text.html'
+'sqlite-doc-3550000/session/sqlite3session_memory_used.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_memory_used.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_change_finish.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_change_finish.html'
+'sqlite-doc-3550000/session/sqlite3session_changeset_size.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_changeset_size.html'
+'sqlite-doc-3550000/session/c_changesetstart_invert.html' -> '/usr/share/doc/sqlite-3.55.0/session/c_changesetstart_invert.html'
+'sqlite-doc-3550000/session/c_changesetapply_fknoaction.html' -> '/usr/share/doc/sqlite-3.55.0/session/c_changesetapply_fknoaction.html'
+'sqlite-doc-3550000/session/funclist.html' -> '/usr/share/doc/sqlite-3.55.0/session/funclist.html'
+'sqlite-doc-3550000/session/sqlite3session_delete.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_delete.html'
+'sqlite-doc-3550000/session/sqlite3changeset_invert.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_invert.html'
+'sqlite-doc-3550000/session/sqlite3changeset_fk_conflicts.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_fk_conflicts.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_output.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_output.html'
+'sqlite-doc-3550000/session/sqlite3session_create.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_create.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_change_int64.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_change_int64.html'
+'sqlite-doc-3550000/session/sqlite3changeset_new.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_new.html'
+'sqlite-doc-3550000/session/sqlite3session_object_config.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_object_config.html'
+'sqlite-doc-3550000/session/sqlite3changeset_op.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_op.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_add_change.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_add_change.html'
+'sqlite-doc-3550000/session/sqlite3changeset_next.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_next.html'
+'sqlite-doc-3550000/session/sqlite3rebaser_configure.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3rebaser_configure.html'
+'sqlite-doc-3550000/session/sqlite3rebaser_create.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3rebaser_create.html'
+'sqlite-doc-3550000/session/changegroup.html' -> '/usr/share/doc/sqlite-3.55.0/session/changegroup.html'
+'sqlite-doc-3550000/session/sqlite3rebaser_delete.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3rebaser_delete.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_schema.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_schema.html'
+'sqlite-doc-3550000/session/sqlite3session_enable.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_enable.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_delete.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_delete.html'
+'sqlite-doc-3550000/session/sqlite3session_attach.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_attach.html'
+'sqlite-doc-3550000/session/sqlite3session_changeset.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3session_changeset.html'
+'sqlite-doc-3550000/session/sqlite3changeset_old.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changeset_old.html'
+'sqlite-doc-3550000/session/sqlite3changegroup_change_begin.html' -> '/usr/share/doc/sqlite-3.55.0/session/sqlite3changegroup_change_begin.html'
+'sqlite-doc-3550000/carray.html' -> '/usr/share/doc/sqlite-3.55.0/carray.html'
+'sqlite-doc-3550000/lts.html' -> '/usr/share/doc/sqlite-3.55.0/lts.html'
+'sqlite-doc-3550000/autoinc.html' -> '/usr/share/doc/sqlite-3.55.0/autoinc.html'
+'sqlite-doc-3550000/download.html' -> '/usr/share/doc/sqlite-3.55.0/download.html'
+'sqlite-doc-3550000/vec1bench.html' -> '/usr/share/doc/sqlite-3.55.0/vec1bench.html'
+'sqlite-doc-3550000/vtablist.html' -> '/usr/share/doc/sqlite-3.55.0/vtablist.html'
+'sqlite-doc-3550000/consortium.html' -> '/usr/share/doc/sqlite-3.55.0/consortium.html'
+'sqlite-doc-3550000/undoredo.html' -> '/usr/share/doc/sqlite-3.55.0/undoredo.html'
+'sqlite-doc-3550000/lang_mathfunc.html' -> '/usr/share/doc/sqlite-3.55.0/lang_mathfunc.html'
+'sqlite-doc-3550000/uintcseq.html' -> '/usr/share/doc/sqlite-3.55.0/uintcseq.html'
+'sqlite-doc-3550000/datatypes.html' -> '/usr/share/doc/sqlite-3.55.0/datatypes.html'
+3550000
+Updated registry for sqlite to version 3550000
+[VERSION] sqlite: 3550000
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package sqlite in /var/lib/custom-packages/
+Updating Python packages via pip...
+Requirement already satisfied: affine in /usr/lib/python3.15/site-packages (3.0.1)
+Requirement already satisfied: alabaster in /usr/lib/python3.15/site-packages (1.0.0)
+Requirement already satisfied: anyio in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: appdirs in /usr/lib/python3.15/site-packages (1.4.4)
+Requirement already satisfied: argcomplete in /usr/lib/python3.15/site-packages (3.7.2)
+Collecting argcomplete
+  Using cached argcomplete-3.8.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: arrow in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: asgiref in /usr/lib/python3.15/site-packages (3.13.0)
+Requirement already satisfied: astroid in /usr/lib/python3.15/site-packages (4.3.4)
+Collecting astroid
+  Using cached astroid-4.4.1-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: asttokens in /usr/lib/python3.15/site-packages (3.0.2)
+Requirement already satisfied: attrs in /usr/lib/python3.15/site-packages (26.1.0)
+Requirement already satisfied: babel in /usr/lib/python3.15/site-packages (2.18.0)
+Collecting babel
+  Using cached babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: beautifulsoup4 in /usr/lib/python3.15/site-packages (4.15.0)
+Requirement already satisfied: black in /usr/lib/python3.15/site-packages (26.10.1)
+Collecting black
+  Using cached black-26.12.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (124 kB)
+Requirement already satisfied: bleach in /usr/lib/python3.15/site-packages (6.4.0)
+Requirement already satisfied: brotli in /usr/lib/python3.15/site-packages (1.2.1)
+Requirement already satisfied: build in /usr/lib/python3.15/site-packages (1.6.1)
+Requirement already satisfied: cclib in /usr/lib/python3.15/site-packages (1.8.1)
+Requirement already satisfied: certifi in /usr/lib/python3.15/site-packages (2026.10.23)
+Collecting certifi
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: cffi in /usr/lib/python3.15/site-packages (2.1.1)
+Requirement already satisfied: chardet in /usr/lib/python3.15/site-packages (5.2.0)
+Collecting chardet
+  Using cached chardet-7.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Requirement already satisfied: click in /usr/lib/python3.15/site-packages (8.5.1)
+Requirement already satisfied: colorama in /usr/lib/python3.15/site-packages (0.4.6)
+Requirement already satisfied: columnize in /usr/lib/python3.15/site-packages (0.3.11)
+Requirement already satisfied: comm in /usr/lib/python3.15/site-packages (0.2.3)
+Requirement already satisfied: contourpy in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: cryptography in /usr/lib/python3.15/site-packages (50.0.2)
+Collecting cryptography
+  Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+Requirement already satisfied: cssselect in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: cycler in /usr/lib/python3.15/site-packages (0.12.1)
+Requirement already satisfied: dateutils in /usr/lib/python3.15/site-packages (0.6.12)
+Requirement already satisfied: debugpy in /usr/lib/python3.15/site-packages (1.8.22)
+Requirement already satisfied: decorator in /usr/lib/python3.15/site-packages (5.3.2)
+Requirement already satisfied: defusedxml in /usr/lib/python3.15/site-packages (0.7.1)
+Requirement already satisfied: dill in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: docutils in /usr/lib/python3.15/site-packages (0.22.4)
+Collecting docutils
+  Using cached docutils-0.23.1-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: doxypypy in /usr/lib/python3.15/site-packages (0.8.8.7)
+Requirement already satisfied: doxyqml in /usr/lib/python3.15/site-packages (0.6.0)
+Requirement already satisfied: editables in /usr/lib/python3.15/site-packages (0.6)
+Requirement already satisfied: executing in /usr/lib/python3.15/site-packages (2.3.0)
+Requirement already satisfied: fastjsonschema in /usr/lib/python3.15/site-packages (2.22.3)
+Requirement already satisfied: flake8 in /usr/lib/python3.15/site-packages (7.5.0)
+Requirement already satisfied: flexcache in /usr/lib/python3.15/site-packages (0.3)
+Requirement already satisfied: flexparser in /usr/lib/python3.15/site-packages (0.4)
+Requirement already satisfied: flit_core in /usr/lib/python3.15/site-packages (4.2.0)
+Requirement already satisfied: fonttools in /usr/lib/python3.15/site-packages (4.68.0)
+Collecting fonttools
+  Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Requirement already satisfied: fqdn in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: gobject in /usr/lib/python3.15/site-packages (0.1.0)
+Requirement already satisfied: h11 in /usr/lib/python3.15/site-packages (0.16.0)
+Requirement already satisfied: hatchling in /usr/lib/python3.15/site-packages (1.33.0)
+Requirement already satisfied: html5lib in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: httpcore in /usr/lib/python3.15/site-packages (1.0.9)
+Requirement already satisfied: httpx in /usr/lib/python3.15/site-packages (0.28.1)
+Collecting httpx
+  Using cached httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: idna in /usr/lib/python3.15/site-packages (3.20)
+Collecting idna
+  Using cached idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Requirement already satisfied: imagesize in /usr/lib/python3.15/site-packages (2.0.1)
+Requirement already satisfied: installer in /usr/lib/python3.15/site-packages (1.1.0)
+Requirement already satisfied: ipykernel in /usr/lib/python3.15/site-packages (7.4.0)
+Requirement already satisfied: ipython in /usr/lib/python3.15/site-packages (9.18.1)
+Collecting ipython
+  Using cached ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: ipython_pygments_lexers in /usr/lib/python3.15/site-packages (1.1.1)
+Collecting ipython_pygments_lexers
+  Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+Requirement already satisfied: isoduration in /usr/lib/python3.15/site-packages (20.11.0)
+Requirement already satisfied: isort in /usr/lib/python3.15/site-packages (9.0.2)
+Requirement already satisfied: jedi in /usr/lib/python3.15/site-packages (0.20.1)
+Requirement already satisfied: json5 in /usr/lib/python3.15/site-packages (0.17.3)
+Requirement already satisfied: jsonpointer in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: jsonschema in /usr/lib/python3.15/site-packages (4.26.0)
+Requirement already satisfied: jupyter_builder in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting jupyter_builder
+  Using cached jupyter_builder-1.3.1-py3-none-any.whl.metadata (8.5 kB)
+Requirement already satisfied: jupyter_client in /usr/lib/python3.15/site-packages (8.10.0)
+Requirement already satisfied: jupyter_core in /usr/lib/python3.15/site-packages (5.9.1)
+Requirement already satisfied: jupyter_server in /usr/lib/python3.15/site-packages (2.21.1)
+Requirement already satisfied: jupyter_server_terminals in /usr/lib/python3.15/site-packages (0.5.4)
+Requirement already satisfied: jupyterlab in /usr/lib/python3.15/site-packages (4.6.6)
+Collecting jupyterlab
+  Using cached jupyterlab-4.6.7-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: jupyterlab_pygments in /usr/lib/python3.15/site-packages (0.3.0)
+Requirement already satisfied: jupyterlab_server in /usr/lib/python3.15/site-packages (2.28.1)
+Requirement already satisfied: kiwisolver in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: lark in /usr/lib/python3.15/site-packages (1.3.1)
+Requirement already satisfied: lxml in /usr/lib/python3.15/site-packages (6.1.3)
+Collecting lxml
+  Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+Requirement already satisfied: mathics3_notebook_frontends in /usr/lib/python3.15/site-packages (1.0.1)
+Requirement already satisfied: mathicsscript in /usr/lib/python3.15/site-packages (10.0.0)
+Requirement already satisfied: matplotlib in /usr/lib/python3.15/site-packages (3.11.2)
+Requirement already satisfied: mccabe in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: meson in /usr/lib/python3.15/site-packages (1.12.1)
+Requirement already satisfied: metakernel in /usr/lib/python3.15/site-packages (1.0.7)
+Requirement already satisfied: mistune in /usr/lib/python3.15/site-packages (3.4.0)
+Requirement already satisfied: mpmath in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting mpmath
+  Using cached mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Requirement already satisfied: msgpack in /usr/lib/python3.15/site-packages (1.2.4)
+Requirement already satisfied: mypy_extensions in /usr/lib/python3.15/site-packages (1.2.0)
+Requirement already satisfied: narwhals in /usr/lib/python3.15/site-packages (2.29.0)
+Collecting narwhals
+  Using cached narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: nbclient in /usr/lib/python3.15/site-packages (0.11.0)
+Requirement already satisfied: nbconvert in /usr/lib/python3.15/site-packages (7.17.2)
+Requirement already satisfied: nbformat in /usr/lib/python3.15/site-packages (5.11.1)
+Requirement already satisfied: networkx in /usr/lib/python3.15/site-packages (3.7)
+Requirement already satisfied: notebook_shim in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: numpy in /usr/lib/python3.15/site-packages (2.5.5)
+Requirement already satisfied: octave_kernel in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: packaging in /usr/lib/python3.15/site-packages (26.3)
+Collecting packaging
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: palettable in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pandocfilters in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: parameterized in /usr/lib/python3.15/site-packages (0.9.0)
+Requirement already satisfied: parso in /usr/lib/python3.15/site-packages (0.8.7)
+Requirement already satisfied: pathspec in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: periodictable in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: pexpect in /usr/lib/python3.15/site-packages (4.9.0)
+Requirement already satisfied: pillow in /usr/lib/python3.15/site-packages (13.0.0)
+Requirement already satisfied: pip in /usr/lib/python3.15/site-packages (26.3)
+Requirement already satisfied: platformdirs in /usr/lib/python3.15/site-packages (4.14.8)
+Collecting platformdirs
+  Using cached platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+Requirement already satisfied: pluggy in /usr/lib/python3.15/site-packages (1.7.0)
+Requirement already satisfied: prometheus_client in /usr/lib/python3.15/site-packages (0.26.0)
+Requirement already satisfied: prompt_toolkit in /usr/lib/python3.15/site-packages (3.0.53)
+Requirement already satisfied: psutil in /usr/lib/python3.15/site-packages (7.2.2)
+Requirement already satisfied: ptyprocess in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: pure_eval in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: pyasn1 in /usr/lib/python3.15/site-packages (0.6.5)
+Requirement already satisfied: pybind11 in /usr/lib/python3.15/site-packages (3.1.0)
+Requirement already satisfied: pycairo in /usr/lib/python3.15/site-packages (1.29.2)
+Requirement already satisfied: pycodestyle in /usr/lib/python3.15/site-packages (2.15.0)
+Requirement already satisfied: pycparser in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: pydeck in /usr/lib/python3.15/site-packages (0.9.3)
+Requirement already satisfied: pyelftools in /usr/lib/python3.15/site-packages (0.33)
+Requirement already satisfied: pyflakes in /usr/lib/python3.15/site-packages (4.1.0)
+Requirement already satisfied: pygdbmi in /usr/lib/python3.15/site-packages (0.11.0.0)
+Requirement already satisfied: pylint in /usr/lib/python3.15/site-packages (4.1.4)
+Collecting pylint
+  Using cached pylint-4.1.5-py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: Pympler in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: pyparsing in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pyproject_hooks in /usr/lib/python3.15/site-packages (1.3.3)
+Requirement already satisfied: pyserial in /usr/lib/python3.15/site-packages (3.5)
+Requirement already satisfied: pyte in /usr/lib/python3.15/site-packages (0.8.2)
+Requirement already satisfied: pytokens in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: pytz in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: pyzmq in /usr/lib/python3.15/site-packages (27.3.0)
+Requirement already satisfied: rasterio in /usr/lib/python3.15/site-packages (1.5.2)
+Requirement already satisfied: rdflib in /usr/lib/python3.15/site-packages (7.6.0)
+Requirement already satisfied: referencing in /usr/lib/python3.15/site-packages (0.37.0)
+Requirement already satisfied: requests in /usr/lib/python3.15/site-packages (2.34.2)
+Requirement already satisfied: rnc2rng in /usr/lib/python3.15/site-packages (2.8.0)
+Collecting rnc2rng
+  Using cached rnc2rng-2.9.0-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: rply in /usr/lib/python3.15/site-packages (0.7.8)
+Requirement already satisfied: scikit_build_core in /usr/lib/python3.15/site-packages (1.1.2)
+Requirement already satisfied: scipy in /usr/lib/python3.15/site-packages (1.18.1)
+Requirement already satisfied: scour in /usr/lib/python3.15/site-packages (0.38.2)
+Requirement already satisfied: setuptools in /usr/lib/python3.15/site-packages (84.2.1)
+Requirement already satisfied: sip in /usr/lib/python3.15/site-packages (6.17.3)
+Requirement already satisfied: six in /usr/lib/python3.15/site-packages (1.17.0)
+Requirement already satisfied: smartypants in /usr/lib/python3.15/site-packages (2.0.2)
+Requirement already satisfied: snowballstemmer in /usr/lib/python3.15/site-packages (3.1.1)
+Collecting snowballstemmer
+  Using cached snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+Requirement already satisfied: soupsieve in /usr/lib/python3.15/site-packages (4.1.3)
+Collecting soupsieve
+  Using cached soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+Requirement already satisfied: sphinx_lv2_theme in /usr/lib/python3.15/site-packages (1.4.6)
+Requirement already satisfied: sphinxygen in /usr/lib/python3.15/site-packages (1.0.12)
+Requirement already satisfied: sqlparse in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: sympy in /usr/lib/python3.15/site-packages (1.14.0)
+Requirement already satisfied: terminado in /usr/lib/python3.15/site-packages (0.18.1)
+Requirement already satisfied: tinycss2 in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: tomlkit in /usr/lib/python3.15/site-packages (0.15.2)
+Collecting tomlkit
+  Using cached tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Requirement already satisfied: tornado in /usr/lib/python3.15/site-packages (6.6.1)
+Collecting tornado
+  Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+Requirement already satisfied: traitlets in /usr/lib/python3.15/site-packages (5.16.1)
+Requirement already satisfied: typing_extensions in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: typogrify in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: tzdata in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: urllib3 in /usr/lib/python3.15/site-packages (2.8.0)
+Requirement already satisfied: wcwidth in /usr/lib/python3.15/site-packages (0.9.4)
+Collecting wcwidth
+  Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Requirement already satisfied: webcolors in /usr/lib/python3.15/site-packages (25.10.0)
+Requirement already satisfied: webencodings in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: wheel in /usr/lib/python3.15/site-packages (0.48.0)
+Requirement already satisfied: python-dateutil>=2.7.0 in /usr/lib/python3.15/site-packages (from arrow) (3.0.0)
+Requirement already satisfied: trove-classifiers in /usr/lib/python3.15/site-packages (from hatchling) (2026.6.1.19)
+Requirement already satisfied: matplotlib-inline>=0.1 in /usr/lib/python3.15/site-packages (from ipykernel) (0.2.2)
+Requirement already satisfied: nest-asyncio2>=1.7.0 in /usr/lib/python3.15/site-packages (from ipykernel) (1.7.4)
+Requirement already satisfied: pygments>=2.14.0 in /usr/lib/python3.15/site-packages (from ipython) (2.21.0)
+Requirement already satisfied: stack_data>=0.6.0 in /usr/lib/python3.15/site-packages (from ipython) (0.6.3)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /usr/lib/python3.15/site-packages (from jsonschema) (2025.9.1)
+Requirement already satisfied: rpds-py>=0.25.0 in /usr/lib/python3.15/site-packages (from jsonschema) (2026.9.1)
+Requirement already satisfied: argon2-cffi>=21.1 in /usr/lib/python3.15/site-packages (from jupyter_server) (25.1.0)
+Requirement already satisfied: jinja2>=3.0.3 in /usr/lib/python3.15/site-packages (from jupyter_server) (3.1.6)
+Requirement already satisfied: jupyter-events>=0.11.0 in /usr/lib/python3.15/site-packages (from jupyter_server) (0.12.1)
+Requirement already satisfied: send2trash>=1.8.2 in /usr/lib/python3.15/site-packages (from jupyter_server) (2.1.0)
+Requirement already satisfied: websocket-client>=1.7 in /usr/lib/python3.15/site-packages (from jupyter_server) (1.9.2)
+Requirement already satisfied: async-lru>=1.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.4.0)
+Requirement already satisfied: jupyter-lsp>=2.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.3.1)
+Requirement already satisfied: Mathics3>=10.0.1 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (10.0.1)
+Requirement already satisfied: charset-normalizer<4.0.0,>=2.0.0 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (3.5.2)
+Requirement already satisfied: Mathics3_Scanner>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.1)
+Requirement already satisfied: Mathics3_pygments>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.0)
+Requirement already satisfied: term-background>=1.0.5 in /usr/lib/python3.15/site-packages (from mathicsscript) (1.0.5)
+Requirement already satisfied: markupsafe>=2.0 in /usr/lib/python3.15/site-packages (from nbconvert) (3.0.4)
+Collecting astroid
+  Using cached astroid-4.4.0-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: sphinx in /usr/lib/python3.15/site-packages (from sphinx_lv2_theme) (9.1.0)
+Requirement already satisfied: argon2-cffi-bindings in /usr/lib/python3.15/site-packages (from argon2-cffi>=21.1->jupyter_server) (26.1.0)
+Requirement already satisfied: python-json-logger>=2.0.4 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (4.2.0)
+Requirement already satisfied: pyyaml>=5.3 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (6.0.3)
+Requirement already satisfied: rfc3339-validator in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.4)
+Requirement already satisfied: rfc3986-validator>=0.1.1 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.1)
+Requirement already satisfied: rfc3987-syntax>=1.1.0 in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.1.0)
+Requirement already satisfied: uri-template in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.3.0)
+Requirement already satisfied: pint>=0.24 in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (0.26.2)
+Requirement already satisfied: Timed-Threads in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (2.0.0)
+Requirement already satisfied: sphinxcontrib-applehelp>=1.0.7 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-devhelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-htmlhelp>=2.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.1.0)
+Requirement already satisfied: sphinxcontrib-jsmath>=1.0.1 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (1.0.1)
+Requirement already satisfied: sphinxcontrib-qthelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-serializinghtml>=1.1.9 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: roman-numerals>=1.0.0 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (4.1.0)
+Using cached argcomplete-3.8.0-py3-none-any.whl (45 kB)
+Using cached babel-2.19.0-py3-none-any.whl (11.0 MB)
+Using cached black-26.12.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.0 MB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl (5.2 MB)
+Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+Using cached httpx-0.29.0-py3-none-any.whl (73 kB)
+Using cached idna-3.21-py3-none-any.whl (69 kB)
+Using cached ipython-9.19.1-py3-none-any.whl (649 kB)
+Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+Using cached jupyter_builder-1.3.1-py3-none-any.whl (950 kB)
+Using cached jupyterlab-4.6.7-py3-none-any.whl (17.3 MB)
+Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+Using cached narwhals-2.30.0-py3-none-any.whl (510 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached platformdirs-4.14.9-py3-none-any.whl (94 kB)
+Using cached pylint-4.1.5-py3-none-any.whl (591 kB)
+Using cached astroid-4.4.0-py3-none-any.whl (303 kB)
+Using cached rnc2rng-2.9.0-py3-none-any.whl (16 kB)
+Using cached snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+Using cached soupsieve-4.1.4-py3-none-any.whl (62 kB)
+Using cached tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+WARNING: Error parsing dependencies of certifi: No package metadata was found.
+WARNING: Error parsing dependencies of wcwidth: No package metadata was found.
+Installing collected packages: wcwidth, tornado, tomlkit, soupsieve, snowballstemmer, platformdirs, packaging, narwhals, lxml, ipython_pygments_lexers, idna, fonttools, certifi, babel, astroid, argcomplete, rnc2rng, pylint, cryptography, black, jupyter_builder, ipython, httpx, jupyterlab
+  Attempting uninstall: wcwidth
+ERROR: Could not install packages due to an OSError: No package metadata was found.
+
+
+Checking system health before committing updates...
+System healthy. Triggering automated registry commit...
+Committing updates in /var/lib/custom-packages: sqlite: 3540100->3550000.
+[master 7143a17] sqlite: 3540100->3550000.
+ 1 file changed, 1055 insertions(+), 1055 deletions(-)
+Pushing changes in /var/lib/custom-packages...
+Committing changes in ~/build_duration: sqlite: 3540100->3550000.
+[master ceba1c0] sqlite: 3540100->3550000.
+ 1 file changed, 1 insertion(+)
+Pushing changes in ~/build_duration...
+r13.1-46
+r13.1-803
+[LFS-AUTOBUILD] Generating dependency and package caches. This ensures accurate and fast cleanup...
+Dependency cache is up-to-date.
+[LFS-AUTOBUILD] Caches generated. Evaluating system libraries...
+cand_dir=/usr/lib
+cand_base=libffi.so.8.5.2
+cand_sobase=libffi.so
+search_base=libffi
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpango-1.0.so.0.5800.2
+cand_sobase=libpango.so
+search_base=libpango
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpango-1.0.so.0.5800.3
+cand_sobase=libpango.so
+search_base=libpango
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpangocairo-1.0.so.0.5800.2
+cand_sobase=libpangocairo.so
+search_base=libpangocairo
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libpangocairo-1.0.so.0.5800.3
+cand_sobase=libpangocairo.so
+search_base=libpangocairo
+replacement_found=true
+Skipping registered directory: /usr/lib/gnome-settings-daemon-3.0 (belongs to an installed package)
+Skipping registered directory: /usr/lib/gtk-3.0 (belongs to an installed package)
+------------------------------------------------
+Checking obsolete version (file): libffi.so.8.5.2
+Path: /usr/lib/libffi.so.8.5.2
+Skipping generic/unsafe name 'libffi.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 4 remaining dependents.
+Names tracked: libffi.so.8 libffi.so.8.5.2
+Example dependents: ./.codex/packages/app-server-daemon/releases/0.172.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0 ./.codex/packages/app-server-daemon/releases/0.173.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0 ./miniconda3/lib/python3.14/lib-dynload/_ctypes.cpython-314-x86_64-linux-gnu.so ...
+Warning: No parent package found for ANY of the 4 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libffi.so.8.5.2:
+  - ./.codex/packages/app-server-daemon/releases/0.172.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.173.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0
+  - ./miniconda3/lib/python3.14/lib-dynload/_ctypes.cpython-314-x86_64-linux-gnu.so
+  - ./miniconda3/lib/python3.14/site-packages/_cffi_backend.cpython-314-x86_64-linux-gnu.so
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libffi.so.8.5.2.
+------------------------------------------------
+Checking obsolete version (file): libpango-1.0.so.0.5800.2
+Path: /usr/lib/libpango-1.0.so.0.5800.2
+Skipping generic/unsafe name 'libpango-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 49 remaining dependents.
+Names tracked: libpango-1.0.so.0 libpango-1.0.so.0.5800.2
+Example dependents: ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so ...
+Warning: No parent package found for ANY of the 49 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpango-1.0.so.0.5800.2:
+  - ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-model
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-words
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-iter
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-languagemanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language-specs
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-mark
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-regex
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-region
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-search-context
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-space-drawer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-style
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-stylescheme
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschememanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschemeparser
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-undo-manager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-view
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tepl/libgedit-tepl-6.so.5
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-gutter-renderer-folds
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-dialog
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-widget
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-switcher-menu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-space-drawer-prefs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-status-menu-button
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-tab
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-code-comment
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-utils-gsettings
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-info-bar
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata-manager
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-item
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-simple
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-view
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpango-1.0.so.0.5800.2.
+------------------------------------------------
+Checking obsolete version (file): libpango-1.0.so.0.5800.3
+Path: /usr/lib/libpango-1.0.so.0.5800.3
+Skipping generic/unsafe name 'libpango-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 49 remaining dependents.
+Names tracked: libpango-1.0.so.0 libpango-1.0.so.0.5800.3
+Example dependents: ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so ...
+Warning: No parent package found for ANY of the 49 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpango-1.0.so.0.5800.3:
+  - ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-model
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-words
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-iter
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-languagemanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language-specs
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-mark
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-regex
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-region
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-search-context
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-space-drawer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-style
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-stylescheme
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschememanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschemeparser
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-undo-manager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-view
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tepl/libgedit-tepl-6.so.5
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-gutter-renderer-folds
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-dialog
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-widget
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-switcher-menu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-space-drawer-prefs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-status-menu-button
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-tab
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-code-comment
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-utils-gsettings
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-info-bar
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata-manager
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-item
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-simple
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-view
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpango-1.0.so.0.5800.3.
+------------------------------------------------
+Checking obsolete version (file): libpangocairo-1.0.so.0.5800.2
+Path: /usr/lib/libpangocairo-1.0.so.0.5800.2
+Skipping generic/unsafe name 'libpangocairo-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 3 remaining dependents.
+Names tracked: libpangocairo-1.0.so.0 libpangocairo-1.0.so.0.5800.2
+Example dependents: ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6 ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor ...
+Warning: No parent package found for ANY of the 3 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpangocairo-1.0.so.0.5800.2:
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpangocairo-1.0.so.0.5800.2.
+------------------------------------------------
+Checking obsolete version (file): libpangocairo-1.0.so.0.5800.3
+Path: /usr/lib/libpangocairo-1.0.so.0.5800.3
+Skipping generic/unsafe name 'libpangocairo-1.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 3 remaining dependents.
+Names tracked: libpangocairo-1.0.so.0 libpangocairo-1.0.so.0.5800.3
+Example dependents: ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6 ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor ...
+Warning: No parent package found for ANY of the 3 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libpangocairo-1.0.so.0.5800.3:
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libpangocairo-1.0.so.0.5800.3.
+------------------------------------------------
+Checking obsolete version (file): libsqlite3.so.3.54.1
+Path: /usr/lib/libsqlite3.so.3.54.1
+Skipping generic/unsafe name 'libsqlite3.so.' to prevent false positive matches.
+i_dir=/usr/lib
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libsqlite3.so.3.54.1...
+Scanning /usr/share/doc for stale old-version directories...
+Removing stale: sqlite-3.54.1  (newer: sqlite-3.55.0)
+---
+Removed : 1
+Kept    : 0
+Deleting kernels older than 7.3.8...
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.3.8-lfs-r13.1-45
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Scanning /usr/share for orphaned directories...
+No orphaned versioned directories were found to delete.
+Cleanup of /usr/share complete.
+~
+~/logs ~ ~/lfs_packaging

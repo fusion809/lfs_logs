@@ -1,0 +1,49 @@
+[02:22:52] Found custom package for sqlite, bypassing BLFS aliases.
+[02:22:53] Custom package detected at /home/fusion809/lfs_packaging/sqlite (package: sqlite)
+[02:22:53] Extracting dependencies for custom package 'sqlite'...
+[02:22:53] Required deps: glibc ncurses readline zlib 
+[02:22:53] Dependency 'glibc' already installed.
+[02:22:53] Dependency 'ncurses' already installed.
+[02:22:53] Dependency 'readline' already installed.
+[02:22:53] Dependency 'zlib' already installed.
+[VERSION] sqlite: 3550000
+[02:22:54] Installing sqlite version: 3550000
+[02:22:54] Starting remote custom build for sqlite...
+--2026-12-08 02:23:17--  https://sqlite.org/2026/sqlite-autoconf-3550000.tar.gz
+Resolving sqlite.org (sqlite.org)... 194.195.208.62, 2600:3c02::f03c:95ff:fe07:695
+Connecting to sqlite.org (sqlite.org)|194.195.208.62|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 3418982 (3.3M) [application/x-gzip]
+Saving to: ‘sqlite-autoconf-3550000.tar.gz’
+
+          sqlite-au   0%[                    ]       0  --.-KB/s                        sqlite-aut   0%[                    ]  16.00K  74.1KB/s                       sqlite-auto   1%[                    ]  48.00K   111KB/s                      sqlite-autoc   3%[                    ] 112.00K   172KB/s                     sqlite-autoco   5%[>                   ] 192.00K   221KB/s                    sqlite-autocon  11%[=>                  ] 400.00K   369KB/s                   sqlite-autoconf  24%[===>                ] 816.00K   626KB/s                  sqlite-autoconf-  49%[========>           ]   1.61M  1.06MB/s                 sqlite-autoconf-3  85%[================>   ]   2.78M  1.50MB/s                sqlite-autoconf-35  92%[=================>  ]   3.02M  1.45MB/s               sqlite-autoconf-355 100%[===================>]   3.26M  1.56MB/s    in 2.1s    
+
+2026-12-08 02:23:20 (1.56 MB/s) - ‘sqlite-autoconf-3550000.tar.gz’ saved [3418982/3418982]
+
+--2026-12-08 02:23:20--  https://sqlite.org/2026/sqlite-doc-3550000.zip
+Resolving sqlite.org (sqlite.org)... 194.195.208.62, 2600:3c02::f03c:95ff:fe07:695
+Connecting to sqlite.org (sqlite.org)|194.195.208.62|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 12010735 (11M) [application/zip]
+Saving to: ‘sqlite-doc-3550000.zip’
+
+sqlite-doc-3550000.   0%[                    ]       0  --.-KB/s               sqlite-doc-3550000.   0%[                    ]  16.00K  57.1KB/s               sqlite-doc-3550000.   0%[                    ]  48.00K  85.7KB/s               sqlite-doc-3550000.   0%[                    ]  96.00K   114KB/s               sqlite-doc-3550000.   1%[                    ] 208.00K   186KB/s               sqlite-doc-3550000.   3%[                    ] 416.00K   296KB/s               sqlite-doc-3550000.   7%[>                   ] 848.00K   503KB/s               sqlite-doc-3550000.  14%[=>                  ]   1.67M   871KB/s               sqlite-doc-3550000.  26%[====>               ]   3.02M  1.19MB/s               sqlite-doc-3550000.  40%[=======>            ]   4.67M  1.68MB/s               sqlite-doc-3550000.  55%[==========>         ]   6.41M  1.91MB/s    eta 3s     sqlite-doc-3550000.  84%[===============>    ]   9.70M  2.62MB/s    eta 3s     sqlite-doc-3550000.  97%[==================> ]  11.17M  2.64MB/s    eta 3s     sqlite-doc-3550000. 100%[===================>]  11.45M  2.69MB/s    in 4.3s    
+
+2026-12-08 02:23:25 (2.69 MB/s) - ‘sqlite-doc-3550000.zip’ saved [12010735/12010735]
+
+Configuring SQLite version 3.55.0
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+Source dir = /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000
+Build dir  = /home/fusion809/lfs_packaging/sqlite/sqlite-autoconf-3550000
+C compiler... cc  -D SQLITE_ENABLE_COLUMN_METADATA=1                       -D SQLITE_ENABLE_UNLOCK_NOTIFY=1                         -D SQLITE_ENABLE_DBSTAT_VTAB=1     		      -D SQLITE_SECURE_DELETE=1
+C++ compiler... c++  -D SQLITE_ENABLE_COLUMN_METADATA=1                       -D SQLITE_ENABLE_UNLOCK_NOTIFY=1                         -D SQLITE_ENABLE_DBSTAT_VTAB=1     		      -D SQLITE_SECURE_DELETE=1
+Build C compiler...cc
+Checking for stdlib.h...ok
+auto.def:6: Error: use: No such module: cc-db
+[ERROR] build.sh exited with code 1 for sqlite
+[ERROR] Custom build failed for sqlite
+[02:23:26] ========================================
+[02:23:26] Build completed with 1 failure(s):
+[02:23:26]   - sqlite
+[02:23:26] ========================================
