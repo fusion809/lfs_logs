@@ -1,0 +1,40 @@
+===== Update check started: 2026-12-07 19:50:18 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261207_195018
+Packages needing attention: elmerfem-git reshiki-git
+===== Starting updatec: 2026-12-07 19:50:20 AEST =====
+Checking for packages with missing file inventories...
+name=elmerfem-git
+local_ver=ebbf9d3
+remote_ver=c40c1f7
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - elmerfem-git
+  - reshiki-git
+
+Building custom package elmerfem-git...
+[19:50:21] Found custom package for elmerfem-git, bypassing BLFS aliases.
+[19:50:21] Custom package detected at /home/fusion809/lfs_packaging/elmerfem-git (package: elmerfem-git)
+[19:50:21] Extracting dependencies for custom package 'elmerfem-git'...
+[19:50:21] Required deps: cli11 mumps netcdf-fortran openmpi qwt 
+[19:50:21] Dependency 'cli11' already installed.
+[19:50:21] Dependency 'mumps' already installed.
+[19:50:21] Dependency 'netcdf-fortran' already installed.
+[19:50:21] Dependency 'openmpi' already installed.
+[19:50:21] Dependency 'qwt' already installed.
+[VERSION] elmerfem-git: c40c1f77ce9f54b296ffd58de618ca96cb8b3118
+[19:50:22] Installing elmerfem-git version: c40c1f77ce9f54b296ffd58de618ca96cb8b3118
+[19:50:22] Starting remote custom build for elmerfem-git...
+Repository size: 139.65 MiB
+Updated cmake/Modules/FindMumps.cmake
+mkdir: missing operand
+Try 'mkdir --help' for more information.
+[ERROR] build.sh exited with code 1 for elmerfem-git
+[ERROR] Custom build failed for elmerfem-git
+[19:50:27] ========================================
+[19:50:27] Build completed with 1 failure(s):
+[19:50:27]   - elmerfem-git
+[19:50:27] ========================================
+Error: Build failed for elmerfem-git. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-07 19:50:28 AEST
+Exit status: 1
