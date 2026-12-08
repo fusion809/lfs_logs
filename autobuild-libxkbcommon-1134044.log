@@ -1,0 +1,60 @@
+[17:21:00] Found custom package for libxkbcommon, bypassing BLFS aliases.
+[17:21:00] Custom package detected at /home/fusion809/lfs_packaging/libxkbcommon (package: libxkbcommon)
+[17:21:00] Extracting dependencies for custom package 'libxkbcommon'...
+[17:21:00] Required deps: gcc glibc icu libffi libxau libxcb libxdmcp libxml2 wayland wayland-protocols 
+[17:21:00] Dependency 'gcc' already installed.
+[17:21:00] Dependency 'glibc' already installed.
+[17:21:00] Dependency 'icu' already installed.
+[17:21:00] Dependency 'libffi' already installed.
+[17:21:00] Dependency 'libxau' already installed.
+[17:21:00] Dependency 'libxcb' already installed.
+[17:21:00] Dependency 'libxdmcp' already installed.
+[17:21:00] Dependency 'libxml2' already installed.
+[17:21:00] Dependency 'wayland' already installed.
+[17:21:00] Dependency 'wayland-protocols' already installed.
+[VERSION] libxkbcommon: 1.13.3
+[17:21:02] Installing libxkbcommon version: 1.13.3
+[17:21:02] Starting remote custom build for libxkbcommon...
+--2026-12-08 17:21:21--  https://github.com/lfs-book/libxkbcommon/archive/v1.13.3.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/lfs-book/libxkbcommon/tar.gz/refs/tags/v1.13.3 [following]
+--2026-12-08 17:21:22--  https://codeload.github.com/lfs-book/libxkbcommon/tar.gz/refs/tags/v1.13.3
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘libxkbcommon-1.13.3.tar.gz’
+
+          libxkbcom     [<=>                 ]       0  --.-KB/s                        libxkbcomm     [ <=>                ]   1.06M  5.28MB/s               libxkbcommon-1.13.3     [  <=>               ]   1.20M  5.69MB/s    in 0.2s    
+
+2026-12-08 17:21:23 (5.69 MB/s) - ‘libxkbcommon-1.13.3.tar.gz’ saved [1256964]
+
+Getting and applying libxkbcommon-1.13.2-upstream_fix-1.patch
+--2026-12-08 17:21:26--  https://www.linuxfromscratch.org/patches/lfs/development/libxkbcommon-1.13.2-upstream_fix-1.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-08 17:21:27 ERROR 404: Not Found.
+
+--2026-12-08 17:21:27--  https://www.linuxfromscratch.org/patches/blfs/svn/libxkbcommon-1.13.2-upstream_fix-1.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1812 (1.8K)
+Saving to: ‘libxkbcommon-1.13.2-upstream_fix-1.patch’
+
+          libxkbcom   0%[                    ]       0  --.-KB/s               libxkbcommon-1.13.2 100%[===================>]   1.77K  --.-KB/s    in 0s      
+
+2026-12-08 17:21:28 (617 MB/s) - ‘libxkbcommon-1.13.2-upstream_fix-1.patch’ saved [1812/1812]
+
+patching file tools/info.c
+Reversed (or previously applied) patch detected!  Skipping patch.
+1 out of 1 hunk ignored -- saving rejects to file tools/info.c.rej
+[ERROR] build.sh exited with code 1 for libxkbcommon
+[ERROR] Custom build failed for libxkbcommon
+[17:21:29] ========================================
+[17:21:29] Build completed with 1 failure(s):
+[17:21:29]   - libxkbcommon
+[17:21:29] ========================================

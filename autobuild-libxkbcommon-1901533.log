@@ -1,0 +1,866 @@
+[17:58:08] Found custom package for libxkbcommon, bypassing BLFS aliases.
+[17:58:08] Custom package detected at /home/fusion809/lfs_packaging/libxkbcommon (package: libxkbcommon)
+[17:58:08] Extracting dependencies for custom package 'libxkbcommon'...
+[17:58:08] Required deps: gcc glibc icu libffi libxau libxcb libxdmcp libxml2 wayland wayland-protocols 
+[17:58:08] Dependency 'gcc' already installed.
+[17:58:08] Dependency 'glibc' already installed.
+[17:58:08] Dependency 'icu' already installed.
+[17:58:08] Dependency 'libffi' already installed.
+[17:58:08] Dependency 'libxau' already installed.
+[17:58:08] Dependency 'libxcb' already installed.
+[17:58:08] Dependency 'libxdmcp' already installed.
+[17:58:09] Dependency 'libxml2' already installed.
+[17:58:09] Dependency 'wayland' already installed.
+[17:58:09] Dependency 'wayland-protocols' already installed.
+[VERSION] libxkbcommon: 1.13.3
+[17:58:10] Installing libxkbcommon version: 1.13.3
+[17:58:10] Starting remote custom build for libxkbcommon...
+libxkbcommon-1.13.3.tar.gz already present and appears valid.
+Getting and applying libxkbcommon-1.13.2-upstream_fix-1.patch
+--2026-12-08 17:58:18--  https://www.linuxfromscratch.org/patches/lfs/development/libxkbcommon-1.13.2-upstream_fix-1.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-08 17:58:19 ERROR 404: Not Found.
+
+--2026-12-08 17:58:19--  https://www.linuxfromscratch.org/patches/blfs/svn/libxkbcommon-1.13.2-upstream_fix-1.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1812 (1.8K)
+Saving to: ‘libxkbcommon-1.13.2-upstream_fix-1.patch’
+
+          libxkbcom   0%[                    ]       0  --.-KB/s               libxkbcommon-1.13.2 100%[===================>]   1.77K  --.-KB/s    in 0s      
+
+2026-12-08 17:58:20 (1022 MB/s) - ‘libxkbcommon-1.13.2-upstream_fix-1.patch’ saved [1812/1812]
+
+patching file tools/info.c
+Reversed (or previously applied) patch detected!  Skipping patch.
+1 out of 1 hunk ignored -- saving rejects to file tools/info.c.rej
+Patching failed.
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <enable-docs=false>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <enable-docs=false> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3
+Build dir: /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/build
+Build type: native build
+Project name: libxkbcommon
+Project version: 1.13.3
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wbad-function-cast: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wdate-time: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wno-documentation-deprecated-sync: NO 
+Compiler for C supports arguments -Wno-pedantic: YES 
+Compiler for C supports arguments /utf-8: NO 
+Compiler for C supports arguments /wd4100: NO 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency xkeyboard-config-2 found: YES 2.46
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency xkeyboard-config-12 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-11 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-10 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-9 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-8 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-7 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-6 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-5 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-4 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-3 found: NO  (tried pkg-config and cmake)
+Dependency xkeyboard-config-2 for host machine found: YES 2.46 (cached)
+Has header "unistd.h" : YES 
+Has header "dirent.h" : YES 
+Checking if "__builtin_expect" links: YES 
+Header "unistd.h" has symbol "eaccess" : YES 
+Header "unistd.h" has symbol "euidaccess" : YES 
+Header "sys/mman.h" has symbol "mmap" : YES 
+Header "stdlib.h" has symbol "mkostemp" : YES 
+Header "fcntl.h" has symbol "posix_fallocate" : YES 
+Header "string.h" has symbol "strndup" : YES 
+Header "stdio.h" has symbol "asprintf" : YES 
+Header "stdio.h" has symbol "open_memstream" : YES 
+Header "stdlib.h" has symbol "secure_getenv" : YES 
+Header "stdlib.h" has symbol "realpath" : YES 
+Header "limits.h" has symbol "PATH_MAX" : YES 
+Checking for function "gnu_get_libc_version" : YES 
+Header "locale.h" has symbol "newlocale" : YES 
+Checking if "newlocale fails on invalid locales" runs: YES
+Checking if "-Wl,--version-script" links: YES 
+Program scripts/map-to-def found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/scripts/map-to-def)
+Program bison found: YES 3.8.2 3.8.2 (/usr/bin/bison)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency xcb found: YES 1.17.0
+Run-time dependency xcb-xkb found: YES 1.17.0
+Run-time dependency libxml-2.0 found: YES 2.15.4
+Header "libxml/parser.h" has symbol "xmlCtxtSetErrorHandler" with dependency libxml-2.0: YES 
+Header "libxml/parser.h" has symbol "xmlCtxtParseDtd" with dependency libxml-2.0: YES 
+Run-time dependency icu-uc found: YES 79.1
+Header "getopt.h" has symbol "getopt_long" : YES 
+Run-time dependency bash-completion found: YES 2.17.0
+Has header "linux/input.h" : YES 
+Run-time dependency wayland-client found: YES 1.26.0
+Run-time dependency wayland-protocols found: YES 1.50
+Run-time dependency wayland-scanner found: YES 1.26.0
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Configuring xkeyboard-config-test using configuration
+Configuring test-config.h using configuration
+Library m found: YES
+Configuring introspection-query using configuration
+Program python3 (jinja2) found: YES (/usr/bin/python3) modules: jinja2
+Program scripts/update-merge-modes-tests.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/scripts/update-merge-modes-tests.py)
+Program test/symbols-leak-test.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/test/symbols-leak-test.py)
+Program Xvfb found: YES (/usr/bin/Xvfb)
+Program xkbcomp found: YES (/usr/bin/xkbcomp)
+Program test/tool-option-parsing.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/test/tool-option-parsing.py)
+Program test/test-keysym.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/test/test-keysym.py)
+Program valgrind found: YES (/usr/bin/valgrind)
+Header "getopt.h" has symbol "getopt_long" : YES (cached)
+Configuring config.h using configuration
+Build targets in project: 60
+
+libxkbcommon 1.13.3
+
+  Compiler
+    backend                               : ninja
+    buildtype                             : release
+    id                                    : gcc
+    c_args                                : -O2
+                                            -fPIC
+    c_link_args                           : -O2
+                                            -fPIC
+    yacc                                  : /usr/bin/bison 3.8.2
+    glibc                                 : true
+
+  Directories
+    prefix                                : /usr
+    bindir                                : bin
+    libdir                                : lib
+    datadir                               : share
+    xkb-config-root                       : /usr/share/xkeyboard-config-2
+    xkb-legacy-root                       : /usr/share/X11/xkb
+    xkb-config-unversioned-extensions-path: /usr/share/xkeyboard-config.d
+    xkb-config-versioned-extensions-path  : /usr/share/xkeyboard-config-2.d
+    xkb-config-extra-path                 : /etc/xkb
+    xlocaledir                            : /usr/share/X11/locale
+
+  Features
+    docs                                  : false
+    tools                                 : true
+    wayland                               : true
+    x11                                   : true
+    compose locale fallback               : true
+    XKB extensions directories            : true
+
+  Defaults
+    layout                                : us
+    model                                 : pc105
+    options                               : 
+    rules                                 : evdev
+    variant                               : 
+
+  Tests
+    merge-modes                           : true
+
+  User defined options
+    buildtype                             : release
+    enable-docs                           : false
+    prefix                                : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[0/1] Regenerating build files
+Cleaning... 0 files.
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3
+Build dir: /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/build
+Build type: native build
+Project name: libxkbcommon
+Project version: 1.13.3
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -fno-strict-aliasing: YES (cached)
+Compiler for C supports arguments -Wno-unused-parameter: YES (cached)
+Compiler for C supports arguments -Wno-missing-field-initializers: YES (cached)
+Compiler for C supports arguments -Wpointer-arith: YES (cached)
+Compiler for C supports arguments -Wmissing-declarations: YES (cached)
+Compiler for C supports arguments -Wformat=2: YES (cached)
+Compiler for C supports arguments -Wstrict-prototypes: YES (cached)
+Compiler for C supports arguments -Wmissing-prototypes: YES (cached)
+Compiler for C supports arguments -Wnested-externs: YES (cached)
+Compiler for C supports arguments -Wbad-function-cast: YES (cached)
+Compiler for C supports arguments -Wshadow: YES (cached)
+Compiler for C supports arguments -Wlogical-op: YES (cached)
+Compiler for C supports arguments -Wdate-time: YES (cached)
+Compiler for C supports arguments -Wwrite-strings: YES (cached)
+Compiler for C supports arguments -Wno-documentation-deprecated-sync: NO (cached)
+Compiler for C supports arguments -Wno-pedantic: YES (cached)
+Compiler for C supports arguments /utf-8: NO (cached)
+Compiler for C supports arguments /wd4100: NO (cached)
+Dependency xkeyboard-config-2 for host machine found: YES 2.46 (cached)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency xkeyboard-config-12 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-11 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-10 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-9 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-8 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-7 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-6 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-5 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-4 found: NO  (tried pkg-config and cmake)
+Run-time dependency xkeyboard-config-3 found: NO  (tried pkg-config and cmake)
+Dependency xkeyboard-config-2 for host machine found: YES 2.46 (cached)
+Has header "unistd.h" : YES (cached)
+Has header "dirent.h" : YES (cached)
+Checking if "__builtin_expect" links: YES (cached)
+Header "unistd.h" has symbol "eaccess" : YES (cached)
+Header "unistd.h" has symbol "euidaccess" : YES (cached)
+Header "sys/mman.h" has symbol "mmap" : YES (cached)
+Header "stdlib.h" has symbol "mkostemp" : YES (cached)
+Header "fcntl.h" has symbol "posix_fallocate" : YES (cached)
+Header "string.h" has symbol "strndup" : YES (cached)
+Header "stdio.h" has symbol "asprintf" : YES (cached)
+Header "stdio.h" has symbol "open_memstream" : YES (cached)
+Header "stdlib.h" has symbol "secure_getenv" : YES (cached)
+Header "stdlib.h" has symbol "realpath" : YES (cached)
+Header "limits.h" has symbol "PATH_MAX" : YES (cached)
+Checking for function "gnu_get_libc_version" : YES (cached)
+Header "locale.h" has symbol "newlocale" : YES (cached)
+Checking if "newlocale fails on invalid locales" runs: YES
+Checking if "-Wl,--version-script" links: YES (cached)
+Program scripts/map-to-def found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/scripts/map-to-def)
+Program bison found: YES 3.8.2 3.8.2 (/usr/bin/bison)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency xcb for host machine found: YES 1.17.0 (cached)
+Dependency xcb-xkb for host machine found: YES 1.17.0 (cached)
+Dependency libxml-2.0 for host machine found: YES 2.15.4 (cached)
+Header "libxml/parser.h" has symbol "xmlCtxtSetErrorHandler" with dependency libxml-2.0: YES (cached)
+Header "libxml/parser.h" has symbol "xmlCtxtParseDtd" with dependency libxml-2.0: YES (cached)
+Dependency icu-uc for host machine found: YES 79.1 (cached)
+Header "getopt.h" has symbol "getopt_long" : YES (cached)
+Dependency bash-completion for host machine found: YES 2.17.0 (cached)
+Has header "linux/input.h" : YES (cached)
+Dependency wayland-client for host machine found: YES 1.26.0 (cached)
+Dependency wayland-protocols for host machine found: YES 1.50 (cached)
+Dependency wayland-scanner for host machine found: YES 1.26.0 (cached)
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Configuring xkeyboard-config-test using configuration
+Configuring test-config.h using configuration
+Library m found: YES
+Configuring introspection-query using configuration
+Program python3 (jinja2) found: YES (/usr/bin/python3) modules: jinja2
+Program scripts/update-merge-modes-tests.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/scripts/update-merge-modes-tests.py)
+Program test/symbols-leak-test.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/test/symbols-leak-test.py)
+Program Xvfb found: YES (/usr/bin/Xvfb)
+Program xkbcomp found: YES (/usr/bin/xkbcomp)
+Program test/tool-option-parsing.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/test/tool-option-parsing.py)
+Program test/test-keysym.py found: YES (/home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/test/test-keysym.py)
+Program valgrind found: YES (/usr/bin/valgrind)
+Header "getopt.h" has symbol "getopt_long" : YES (cached)
+Configuring config.h using configuration
+Build targets in project: 60
+
+libxkbcommon 1.13.3
+
+  Compiler
+    backend                               : ninja
+    buildtype                             : release
+    id                                    : gcc
+    c_args                                : -O2
+                                            -fPIC
+    c_link_args                           : -O2
+                                            -fPIC
+    yacc                                  : /usr/bin/bison 3.8.2
+    glibc                                 : true
+
+  Directories
+    prefix                                : /usr
+    bindir                                : bin
+    libdir                                : lib
+    datadir                               : share
+    xkb-config-root                       : /usr/share/xkeyboard-config-2
+    xkb-legacy-root                       : /usr/share/X11/xkb
+    xkb-config-unversioned-extensions-path: /usr/share/xkeyboard-config.d
+    xkb-config-versioned-extensions-path  : /usr/share/xkeyboard-config-2.d
+    xkb-config-extra-path                 : /etc/xkb
+    xlocaledir                            : /usr/share/X11/locale
+
+  Features
+    docs                                  : false
+    tools                                 : true
+    wayland                               : true
+    x11                                   : true
+    compose locale fallback               : true
+    XKB extensions directories            : true
+
+  Defaults
+    layout                                : us
+    model                                 : pc105
+    options                               : 
+    rules                                 : evdev
+    variant                               : 
+
+  Tests
+    merge-modes                           : true
+
+  User defined options
+    buildtype                             : release
+    enable-docs                           : false
+    prefix                                : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/475] Generating from 'src/xkbcomp/parser.y'
+[2/475] Generating from 'src/xkbcomp/parser.y'
+[3/475] Compiling C object libxkbregistry.so.0.13.3.p/src_registry.c.o
+[4/475] Compiling C object libxkbcommon.so.0.13.3.p/meson-generated_parser.c.o
+[5/475] Compiling C object libxkbcommon-test-internal.so.p/meson-generated_parser.c.o
+[6/475] Compiling C object libxkbcommon.so.0.13.3.p/src_compose_paths.c.o
+[7/475] Compiling C object libxkbcommon.so.0.13.3.p/src_compose_state.c.o
+[8/475] Compiling C object libxkbcommon.so.0.13.3.p/src_compose_table.c.o
+[9/475] Compiling C object libxkbcommon.so.0.13.3.p/src_compose_parser.c.o
+[10/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_action.c.o
+[11/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_ast-build.c.o
+[12/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_include.c.o
+[13/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_expr.c.o
+[14/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_compat.c.o
+[15/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_keycodes.c.o
+[16/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_keymap.c.o
+[17/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_keywords.c.o
+[18/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_keymap-dump.c.o
+[19/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_scanner.c.o
+[20/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_types.c.o
+[21/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_vmod.c.o
+[22/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_rules.c.o
+[23/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_xkbcomp.c.o
+[24/475] Compiling C object libxkbcommon.so.0.13.3.p/src_atom.c.o
+[25/475] Compiling C object libxkbcommon.so.0.13.3.p/src_xkbcomp_symbols.c.o
+[26/475] Compiling C object libxkbcommon.so.0.13.3.p/src_context-priv.c.o
+[27/475] Compiling C object libxkbcommon.so.0.13.3.p/src_context.c.o
+[28/475] Compiling C object libxkbcommon.so.0.13.3.p/src_keysym-utf.c.o
+[29/475] Compiling C object libxkbcommon.so.0.13.3.p/src_keysym-case-mappings.c.o
+[30/475] Compiling C object libxkbcommon.so.0.13.3.p/src_keysym.c.o
+[31/475] Compiling C object libxkbcommon.so.0.13.3.p/src_keymap-priv.c.o
+[32/475] Compiling C object libxkbcommon.so.0.13.3.p/src_keymap-compare.c.o
+[33/475] Compiling C object libxkbcommon.so.0.13.3.p/src_scanner-utils.c.o
+[34/475] Compiling C object libxkbcommon.so.0.13.3.p/src_rmlvo.c.o
+[35/475] Compiling C object libxkbcommon.so.0.13.3.p/src_keymap.c.o
+[36/475] Compiling C object libxkbcommon.so.0.13.3.p/src_utf8.c.o
+[37/475] Compiling C object libxkbcommon.so.0.13.3.p/src_text.c.o
+[38/475] Compiling C object libxkbcommon.so.0.13.3.p/src_utf8-decoding.c.o
+[39/475] Compiling C object libxkbcommon.so.0.13.3.p/src_utils.c.o
+[40/475] Compiling C object libxkbcommon.so.0.13.3.p/src_utils-paths.c.o
+[41/475] Compiling C object libxkbcommon-test-internal.so.p/src_compose_paths.c.o
+[42/475] Compiling C object libxkbcommon-test-internal.so.p/src_compose_state.c.o
+[43/475] Compiling C object libxkbcommon.so.0.13.3.p/src_state.c.o
+[44/475] Compiling C object libxkbcommon-test-internal.so.p/src_compose_parser.c.o
+[45/475] Compiling C object libxkbcommon-test-internal.so.p/src_compose_table.c.o
+[46/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_action.c.o
+[47/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_ast-build.c.o
+[48/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_expr.c.o
+[49/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_include.c.o
+[50/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_compat.c.o
+[51/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_keycodes.c.o
+[52/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_keymap.c.o
+[53/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_keywords.c.o
+[54/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_keymap-dump.c.o
+[55/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_scanner.c.o
+[56/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_types.c.o
+[57/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_rules.c.o
+[58/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_vmod.c.o
+[59/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_xkbcomp.c.o
+[60/475] Compiling C object libxkbcommon-test-internal.so.p/src_atom.c.o
+[61/475] Compiling C object libxkbcommon-test-internal.so.p/src_context-priv.c.o
+[62/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_symbols.c.o
+[63/475] Compiling C object libxkbcommon-test-internal.so.p/src_context.c.o
+[64/475] Compiling C object libxkbcommon-test-internal.so.p/src_keysym-case-mappings.c.o
+[65/475] Compiling C object libxkbcommon-test-internal.so.p/src_keysym-utf.c.o
+[66/475] Compiling C object libxkbcommon-test-internal.so.p/src_keysym.c.o
+[67/475] Compiling C object libxkbcommon-test-internal.so.p/src_keymap-compare.c.o
+[68/475] Compiling C object libxkbcommon-test-internal.so.p/src_keymap-priv.c.o
+[69/475] Compiling C object libxkbcommon-test-internal.so.p/src_keymap.c.o
+[70/475] Compiling C object libxkbcommon-test-internal.so.p/src_scanner-utils.c.o
+[71/475] Compiling C object libxkbcommon-test-internal.so.p/src_rmlvo.c.o
+[72/475] Compiling C object libxkbcommon-test-internal.so.p/src_text.c.o
+[73/475] Compiling C object libxkbcommon-test-internal.so.p/src_utf8.c.o
+[74/475] Compiling C object libxkbcommon-test-internal.so.p/src_utf8-decoding.c.o
+[75/475] Compiling C object libxkbcommon-test-internal.so.p/src_utils.c.o
+[76/475] Compiling C object libxkbcommon-test-internal.so.p/src_utils-paths.c.o
+[77/475] Linking target libxkbcommon.so.0.13.3
+[78/475] Generating symbol file libxkbcommon.so.0.13.3.p/libxkbcommon.so.0.13.3.symbols
+[79/475] Compiling C object libxkbcommon-test-internal.so.p/src_xkbcomp_keymap-file-iterator.c.o
+[80/475] Compiling C object libxkbcommon-test-internal.so.p/src_state.c.o
+[81/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_x11_state.c.o
+[82/475] Linking target libxkbcommon-test-internal.so
+[83/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_x11_util.c.o
+[84/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_context.c.o
+[85/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_x11_keymap.c.o
+[86/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_context-priv.c.o
+[87/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_keymap-priv.c.o
+[88/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_utils.c.o
+[89/475] Compiling C object libxkbcommon-x11.so.0.13.3.p/src_atom.c.o
+[90/475] Compiling C object libxkbregistry.so.0.13.3.p/src_util-list.c.o
+[91/475] Compiling C object libxkbregistry.so.0.13.3.p/src_utils.c.o
+[92/475] Compiling C object libxkbcommon-x11-internal.so.p/src_x11_state.c.o
+[93/475] Generating symbol file libxkbcommon-test-internal.so.p/libxkbcommon-test-internal.so.symbols
+[94/475] Compiling C object libxkbcommon-x11-internal.so.p/src_x11_util.c.o
+[95/475] Compiling C object libxkbcommon-x11-internal.so.p/src_context.c.o
+[96/475] Compiling C object libxkbcommon-x11-internal.so.p/src_context-priv.c.o
+[97/475] Compiling C object libxkbcommon-x11-internal.so.p/src_x11_keymap.c.o
+[98/475] Compiling C object libxkbcommon-x11-internal.so.p/src_keymap-priv.c.o
+[99/475] Compiling C object libxkbcommon-x11-internal.so.p/src_atom.c.o
+[100/475] Linking target libxkbcommon-x11.so.0.13.3
+[101/475] Compiling C object libxkbcommon-x11-internal.so.p/src_utils.c.o
+[102/475] Linking target libxkbregistry.so.0.13.3
+[103/475] Generating 'xkbcli-interactive-wayland.p/xdg-shell-protocol.c'
+[104/475] Generating 'xkbcli-interactive-wayland.p/xdg-shell-client-protocol.h'
+[105/475] Generating 'xkbcli-interactive-wayland.p/xdg-decoration-unstable-v1-protocol.c'
+[106/475] Generating 'xkbcli-interactive-wayland.p/xdg-decoration-unstable-v1-client-protocol.h'
+[107/475] Generating 'xkbcli-dump-keymap-wayland.p/xdg-shell-protocol.c'
+[108/475] Generating 'xkbcli-dump-keymap-wayland.p/xdg-decoration-unstable-v1-protocol.c'
+[109/475] Generating 'xkbcli-dump-keymap-wayland.p/xdg-shell-client-protocol.h'
+[110/475] Generating 'xkbcli-dump-keymap-wayland.p/xdg-decoration-unstable-v1-client-protocol.h'
+[111/475] Linking target libxkbcommon-x11-internal.so
+[112/475] Generating from 'src/xkbcomp/parser.y'
+[113/475] Generating symbol file libxkbcommon-x11.so.0.13.3.p/libxkbcommon-x11.so.0.13.3.symbols
+[114/475] Generating symbol file libxkbregistry.so.0.13.3.p/libxkbregistry.so.0.13.3.symbols
+[115/475] Compiling C object export-keysyms.p/tools_export-keysyms.c.o
+[116/475] Generating merge-modes.c with a custom command
+[117/475] Compiling C object export-keysyms.p/src_compose_paths.c.o
+[118/475] Compiling C object export-keysyms.p/src_compose_state.c.o
+[119/475] Compiling C object export-keysyms.p/src_compose_table.c.o
+[120/475] Compiling C object export-keysyms.p/meson-generated_parser.c.o
+[121/475] Compiling C object export-keysyms.p/src_compose_parser.c.o
+[122/475] Compiling C object export-keysyms.p/src_xkbcomp_ast-build.c.o
+[123/475] Compiling C object export-keysyms.p/src_xkbcomp_action.c.o
+[124/475] Compiling C object export-keysyms.p/src_xkbcomp_include.c.o
+[125/475] Compiling C object export-keysyms.p/src_xkbcomp_compat.c.o
+[126/475] Compiling C object export-keysyms.p/src_xkbcomp_expr.c.o
+[127/475] Compiling C object export-keysyms.p/src_xkbcomp_keycodes.c.o
+[128/475] Compiling C object export-keysyms.p/src_xkbcomp_keywords.c.o
+[129/475] Compiling C object export-keysyms.p/src_xkbcomp_keymap.c.o
+[130/475] Compiling C object export-keysyms.p/src_xkbcomp_scanner.c.o
+[131/475] Compiling C object export-keysyms.p/src_xkbcomp_keymap-dump.c.o
+[132/475] Compiling C object export-keysyms.p/src_xkbcomp_types.c.o
+[133/475] Compiling C object export-keysyms.p/src_xkbcomp_vmod.c.o
+[134/475] Compiling C object export-keysyms.p/src_xkbcomp_xkbcomp.c.o
+[135/475] Compiling C object export-keysyms.p/src_atom.c.o
+[136/475] Compiling C object export-keysyms.p/src_xkbcomp_rules.c.o
+[137/475] Compiling C object export-keysyms.p/src_context-priv.c.o
+[138/475] Compiling C object export-keysyms.p/src_xkbcomp_symbols.c.o
+[139/475] Compiling C object export-keysyms.p/src_context.c.o
+[140/475] Compiling C object export-keysyms.p/src_keysym-utf.c.o
+[141/475] Compiling C object export-keysyms.p/src_keysym-case-mappings.c.o
+[142/475] Compiling C object export-keysyms.p/src_keysym.c.o
+[143/475] Compiling C object export-keysyms.p/src_keymap-priv.c.o
+[144/475] Compiling C object export-keysyms.p/src_keymap-compare.c.o
+[145/475] Compiling C object export-keysyms.p/src_keymap.c.o
+[146/475] Compiling C object export-keysyms.p/src_scanner-utils.c.o
+[147/475] Compiling C object export-keysyms.p/src_text.c.o
+[148/475] Compiling C object export-keysyms.p/src_rmlvo.c.o
+[149/475] Compiling C object export-keysyms.p/src_utf8-decoding.c.o
+[150/475] Compiling C object export-keysyms.p/src_utf8.c.o
+[151/475] Compiling C object export-keysyms.p/src_utils.c.o
+[152/475] Compiling C object export-keysyms.p/src_utils-paths.c.o
+[153/475] Compiling C object xkbcli.p/tools_xkbcli.c.o
+[154/475] Compiling C object export-keysyms.p/src_state.c.o
+[155/475] Compiling C object xkbcli.p/src_utf8-decoding.c.o
+[156/475] Compiling C object xkbcli.p/tools_tools-common.c.o
+[157/475] Compiling C object export-keysyms.p/tools_tools-common.c.o
+[158/475] Compiling C object xkbcli-info.p/tools_info.c.o
+[159/475] Compiling C object xkbcli-info.p/src_utf8-decoding.c.o
+[160/475] Compiling C object xkbcli-compile-keymap.p/src_keymap-formats.c.o
+[161/475] Compiling C object xkbcli-compile-keymap.p/tools_compile-keymap.c.o
+[162/475] Compiling C object xkbcli-compile-keymap.p/src_utf8-decoding.c.o
+[163/475] Compiling C object xkbcli-info.p/tools_tools-common.c.o
+[164/475] Compiling C object xkbcli-compile-compose.p/tools_compile-compose.c.o
+[165/475] Compiling C object xkbcli-compile-compose.p/src_compose_dump.c.o
+[166/475] Compiling C object xkbcli-compile-compose.p/src_utf8-decoding.c.o
+[167/475] Compiling C object xkbcli-compile-keymap.p/tools_tools-common.c.o
+[168/475] Compiling C object xkbcli-how-to-type.p/src_keymap-formats.c.o
+[169/475] Compiling C object xkbcli-compile-compose.p/tools_tools-common.c.o
+[170/475] Compiling C object xkbcli-how-to-type.p/src_utf8-decoding.c.o
+[171/475] Compiling C object xkbcli-how-to-type.p/tools_how-to-type.c.o
+[172/475] Compiling C object xkbcli-interactive-evdev.p/src_keymap-formats.c.o
+[173/475] Compiling C object xkbcli-how-to-type.p/tools_tools-common.c.o
+[174/475] Compiling C object xkbcli-interactive-evdev.p/src_utf8-decoding.c.o
+[175/475] Compiling C object xkbcli-interactive-evdev.p/tools_interactive-evdev.c.o
+[176/475] Compiling C object xkbcli-interactive-x11.p/src_keymap-formats.c.o
+[177/475] Compiling C object xkbcli-interactive-x11.p/tools_interactive-x11.c.o
+[178/475] Compiling C object xkbcli-interactive-evdev.p/tools_tools-common.c.o
+[179/475] Compiling C object xkbcli-interactive-x11.p/src_utf8-decoding.c.o
+[180/475] Compiling C object xkbcli-dump-keymap-x11.p/tools_interactive-x11.c.o
+[181/475] Compiling C object xkbcli-dump-keymap-x11.p/src_keymap-formats.c.o
+[182/475] Compiling C object xkbcli-dump-keymap-x11.p/src_utf8-decoding.c.o
+[183/475] Compiling C object xkbcli-interactive-wayland.p/meson-generated_xdg-shell-protocol.c.o
+[184/475] Compiling C object xkbcli-interactive-x11.p/tools_tools-common.c.o
+[185/475] Compiling C object xkbcli-interactive-wayland.p/meson-generated_xdg-decoration-unstable-v1-protocol.c.o
+[186/475] Compiling C object xkbcli-interactive-wayland.p/src_keymap-formats.c.o
+[187/475] Compiling C object xkbcli-dump-keymap-x11.p/tools_tools-common.c.o
+[188/475] Compiling C object xkbcli-interactive-wayland.p/src_utf8-decoding.c.o
+[189/475] Compiling C object xkbcli-interactive-wayland.p/tools_interactive-wayland.c.o
+[190/475] Compiling C object xkbcli-dump-keymap-wayland.p/meson-generated_xdg-shell-protocol.c.o
+[191/475] Compiling C object xkbcli-dump-keymap-wayland.p/meson-generated_xdg-decoration-unstable-v1-protocol.c.o
+[192/475] Compiling C object xkbcli-dump-keymap-wayland.p/src_keymap-formats.c.o
+[193/475] Compiling C object xkbcli-interactive-wayland.p/tools_tools-common.c.o
+[194/475] Compiling C object xkbcli-dump-keymap-wayland.p/src_utf8-decoding.c.o
+[195/475] Compiling C object xkbcli-dump-keymap-wayland.p/tools_interactive-wayland.c.o
+[196/475] Compiling C object xkbcli-interactive.p/tools_interactive.c.o
+[197/475] Compiling C object xkbcli-interactive.p/src_utf8-decoding.c.o
+[198/475] Compiling C object xkbcli-dump-keymap.p/tools_interactive.c.o
+[199/475] Compiling C object xkbcli-dump-keymap-wayland.p/tools_tools-common.c.o
+[200/475] Compiling C object xkbcli-dump-keymap.p/src_utf8-decoding.c.o
+[201/475] Compiling C object xkbcli-interactive.p/tools_tools-common.c.o
+[202/475] Compiling C object xkbcli-list.p/tools_registry-list.c.o
+[203/475] Compiling C object xkbcli-dump-keymap.p/tools_tools-common.c.o
+[204/475] Compiling C object xkb-check-messages.p/tools_check-messages.c.o
+[205/475] Compiling C object xkb-check-messages.p/tools_messages.c.o
+[206/475] Compiling C object xkb-check-messages.p/src_utf8-decoding.c.o
+[207/475] Compiling C object introspection.p/src_utils.c.o
+[208/475] Compiling C object introspection.p/src_keymap-formats.c.o
+[209/475] Compiling C object introspection.p/bench_bench.c.o
+[210/475] Compiling C object xkb-check-messages.p/tools_tools-common.c.o
+[211/475] Compiling C object introspection.p/src_utf8-decoding.c.o
+[212/475] Compiling C object introspection.p/tools_tools-common.c.o
+[213/475] Compiling C object introspection.p/test_common.c.o
+[214/475] Compiling C object introspection.p/tools_introspection.c.o
+[215/475] Generating symbol file libxkbcommon-x11-internal.so.p/libxkbcommon-x11-internal.so.symbols
+[216/475] Compiling C object test-keysym.p/src_utf8-decoding.c.o
+[217/475] Compiling C object test-keysym.p/bench_bench.c.o
+[218/475] Compiling C object test-keysym.p/test_common.c.o
+[219/475] Compiling C object test-keysym.p/tools_tools-common.c.o
+[220/475] Compiling C object test-keysym-unicode.p/test_keysym-unicode.c.o
+[221/475] Compiling C object test-keysym-unicode.p/bench_bench.c.o
+[222/475] Compiling C object test-keysym-unicode.p/src_utf8-decoding.c.o
+[223/475] Compiling C object test-keysym.p/test_keysym.c.o
+[224/475] Compiling C object test-keysym-unicode.p/test_common.c.o
+[225/475] Compiling C object test-keysym-unicode.p/tools_tools-common.c.o
+[226/475] Compiling C object test-keymap.p/src_keymap-formats.c.o
+[227/475] Compiling C object test-keymap.p/src_utf8-decoding.c.o
+[228/475] Compiling C object test-keymap.p/bench_bench.c.o
+[229/475] Compiling C object test-keymap.p/test_keymap.c.o
+[230/475] Compiling C object test-filecomp.p/test_filecomp.c.o
+[231/475] Compiling C object test-keymap.p/test_common.c.o
+[232/475] Compiling C object test-filecomp.p/src_utf8-decoding.c.o
+[233/475] Compiling C object test-keymap.p/tools_tools-common.c.o
+[234/475] Compiling C object test-filecomp.p/bench_bench.c.o
+[235/475] Compiling C object test-filecomp.p/tools_tools-common.c.o
+[236/475] Compiling C object test-context.p/test_context.c.o
+[237/475] Compiling C object test-filecomp.p/test_common.c.o
+[238/475] Compiling C object test-context.p/src_utf8-decoding.c.o
+[239/475] Compiling C object test-context.p/bench_bench.c.o
+[240/475] Compiling C object test-context.p/tools_tools-common.c.o
+[241/475] Compiling C object test-context.p/test_common.c.o
+[242/475] Compiling C object test-rules-file.p/bench_bench.c.o
+[243/475] Compiling C object test-rules-file.p/src_utf8-decoding.c.o
+[244/475] Compiling C object test-rules-file.p/test_rules-file.c.o
+[245/475] Compiling C object test-rules-file-includes.p/test_rules-file-includes.c.o
+[246/475] Compiling C object test-rules-file.p/test_common.c.o
+[247/475] Compiling C object test-rules-file-includes.p/bench_bench.c.o
+[248/475] Compiling C object test-rules-file-includes.p/src_utf8-decoding.c.o
+[249/475] Compiling C object test-rules-file.p/tools_tools-common.c.o
+[250/475] Compiling C object test-stringcomp.p/test_stringcomp.c.o
+[251/475] Compiling C object test-rules-file-includes.p/test_common.c.o
+[252/475] Compiling C object test-rules-file-includes.p/tools_tools-common.c.o
+[253/475] Compiling C object test-stringcomp.p/test_utils-text.c.o
+[254/475] Compiling C object test-stringcomp.p/src_utf8-decoding.c.o
+[255/475] Compiling C object test-stringcomp.p/bench_bench.c.o
+[256/475] Compiling C object test-stringcomp.p/tools_tools-common.c.o
+[257/475] Compiling C object test-buffercomp.p/bench_bench.c.o
+[258/475] Compiling C object test-stringcomp.p/test_common.c.o
+[259/475] Compiling C object test-buffercomp.p/src_utf8-decoding.c.o
+[260/475] Compiling C object test-buffercomp.p/test_buffercomp.c.o
+[261/475] Compiling C object test-buffercomp.p/tools_tools-common.c.o
+[262/475] Compiling C object extensions-directories.p/test_extensions-directories.c.o
+[263/475] Compiling C object extensions-directories.p/bench_bench.c.o
+[264/475] Compiling C object test-buffercomp.p/test_common.c.o
+[265/475] Compiling C object extensions-directories.p/src_utf8-decoding.c.o
+[266/475] Compiling C object extensions-directories.p/test_common.c.o
+[267/475] Compiling C object test-introspection.p/test_introspection.c.o
+[268/475] Compiling C object extensions-directories.p/tools_tools-common.c.o
+[269/475] Compiling C object test-introspection.p/src_utf8-decoding.c.o
+[270/475] Compiling C object test-introspection.p/bench_bench.c.o
+[271/475] Compiling C object test-merge-modes.p/meson-generated_.._merge-modes.c.o
+[272/475] Compiling C object test-introspection.p/tools_tools-common.c.o
+[273/475] Compiling C object test-merge-modes.p/bench_bench.c.o
+[274/475] Compiling C object test-merge-modes.p/src_utf8-decoding.c.o
+[275/475] Compiling C object test-introspection.p/test_common.c.o
+[276/475] Compiling C object test-log.p/test_log.c.o
+[277/475] Compiling C object test-merge-modes.p/tools_tools-common.c.o
+[278/475] Compiling C object test-log.p/bench_bench.c.o
+[279/475] Compiling C object test-merge-modes.p/test_common.c.o
+[280/475] Compiling C object test-log.p/src_utf8-decoding.c.o
+[281/475] Compiling C object test-atom.p/test_atom.c.o
+[282/475] Compiling C object test-log.p/test_common.c.o
+[283/475] Compiling C object test-log.p/tools_tools-common.c.o
+[284/475] Compiling C object test-atom.p/bench_bench.c.o
+[285/475] Compiling C object test-atom.p/src_utf8-decoding.c.o
+[286/475] Compiling C object test-atom.p/tools_tools-common.c.o
+[287/475] Compiling C object test-utf8.p/test_utf8.c.o
+[288/475] Compiling C object test-atom.p/test_common.c.o
+[289/475] Compiling C object test-utf8.p/src_utf8-decoding.c.o
+[290/475] Compiling C object test-utf8.p/bench_bench.c.o
+[291/475] Compiling C object test-utf8.p/test_common.c.o
+[292/475] Compiling C object test-utf8.p/tools_tools-common.c.o
+[293/475] Compiling C object test-state.p/bench_bench.c.o
+[294/475] Compiling C object test-state.p/src_utf8-decoding.c.o
+[295/475] Compiling C object test-state.p/tools_tools-common.c.o
+[296/475] Compiling C object test-state.p/test_common.c.o
+[297/475] Compiling C object test-keyseq.p/bench_bench.c.o
+[298/475] Compiling C object test-keyseq.p/src_utf8-decoding.c.o
+[299/475] Compiling C object test-keyseq.p/test_keyseq.c.o
+[300/475] Compiling C object test-keyseq.p/test_common.c.o
+[301/475] Compiling C object test-keyseq.p/tools_tools-common.c.o
+[302/475] Compiling C object test-rulescomp.p/test_rulescomp.c.o
+[303/475] Compiling C object test-rulescomp.p/src_utf8-decoding.c.o
+[304/475] Compiling C object test-rulescomp.p/bench_bench.c.o
+[305/475] Compiling C object test-state.p/test_state.c.o
+[306/475] Compiling C object test-rulescomp.p/tools_tools-common.c.o
+[307/475] Compiling C object test-compose.p/test_compose-iter.c.o
+[308/475] Compiling C object test-rulescomp.p/test_common.c.o
+[309/475] Compiling C object test-compose.p/src_compose_dump.c.o
+[310/475] Compiling C object test-compose.p/test_utils-text.c.o
+[311/475] Compiling C object test-compose.p/src_utf8-decoding.c.o
+[312/475] Compiling C object test-compose.p/bench_bench.c.o
+[313/475] Compiling C object test-compose.p/test_compose.c.o
+[314/475] Compiling C object test-compose.p/tools_tools-common.c.o
+[315/475] Compiling C object test-compose.p/test_common.c.o
+[316/475] Compiling C object test-utils.p/bench_bench.c.o
+[317/475] Compiling C object test-utils.p/test_utils.c.o
+[318/475] Compiling C object test-utils.p/test_utils-text.c.o
+[319/475] Compiling C object test-utils.p/src_utf8-decoding.c.o
+[320/475] Compiling C object test-utils.p/tools_tools-common.c.o
+[321/475] Compiling C object test-modifiers.p/bench_bench.c.o
+[322/475] Compiling C object test-utils.p/test_common.c.o
+[323/475] Compiling C object test-modifiers.p/test_modifiers.c.o
+[324/475] Compiling C object test-modifiers.p/src_utf8-decoding.c.o
+[325/475] Compiling C object test-messages.p/test_messages.c.o
+[326/475] Compiling C object test-messages.p/tools_messages.c.o
+[327/475] Compiling C object test-messages.p/bench_bench.c.o
+[328/475] Compiling C object test-messages.p/src_utf8-decoding.c.o
+[329/475] Compiling C object test-modifiers.p/tools_tools-common.c.o
+[330/475] Compiling C object test-modifiers.p/test_common.c.o
+[331/475] Compiling C object test-x11.p/test_x11.c.o
+[332/475] Compiling C object test-x11.p/test_xvfb-wrapper.c.o
+[333/475] Compiling C object test-x11.p/bench_bench.c.o
+[334/475] Compiling C object test-messages.p/tools_tools-common.c.o
+[335/475] Compiling C object test-messages.p/test_common.c.o
+[336/475] Compiling C object test-x11.p/src_utf8-decoding.c.o
+[337/475] Compiling C object test-x11comp.p/test_x11comp.c.o
+[338/475] Compiling C object test-x11.p/tools_tools-common.c.o
+[339/475] Compiling C object test-x11.p/test_common.c.o
+[340/475] Compiling C object test-x11comp.p/test_utils-text.c.o
+[341/475] Compiling C object test-x11comp.p/test_xvfb-wrapper.c.o
+[342/475] Compiling C object test-x11comp.p/src_utf8-decoding.c.o
+[343/475] Compiling C object test-x11comp.p/bench_bench.c.o
+[344/475] Compiling C object test-x11comp.p/test_common.c.o
+[345/475] Compiling C object test-registry.p/bench_bench.c.o
+[346/475] Compiling C object test-x11comp.p/tools_tools-common.c.o
+[347/475] Compiling C object test-registry.p/src_utf8-decoding.c.o
+[348/475] Compiling C object test-registry.p/tools_tools-common.c.o
+[349/475] Compiling C object fuzz-keymap.p/fuzz_keymap_target.c.o
+[350/475] Compiling C object test-registry.p/test_registry.c.o
+[351/475] Compiling C object test-registry.p/test_common.c.o
+[352/475] Compiling C object fuzz-keymap.p/bench_bench.c.o
+[353/475] Compiling C object fuzz-keymap.p/src_utf8-decoding.c.o
+[354/475] Compiling C object fuzz-compose.p/fuzz_compose_target.c.o
+[355/475] Compiling C object fuzz-compose.p/bench_bench.c.o
+[356/475] Compiling C object fuzz-keymap.p/test_common.c.o
+[357/475] Compiling C object fuzz-compose.p/src_utf8-decoding.c.o
+[358/475] Compiling C object fuzz-keymap.p/tools_tools-common.c.o
+[359/475] Compiling C object bench-key-proc.p/bench_key-proc.c.o
+[360/475] Compiling C object bench-key-proc.p/bench_bench.c.o
+[361/475] Compiling C object fuzz-compose.p/tools_tools-common.c.o
+[362/475] Compiling C object bench-key-proc.p/src_utf8-decoding.c.o
+[363/475] Compiling C object fuzz-compose.p/test_common.c.o
+[364/475] Compiling C object bench-keysym-case-mappings.p/bench_keysym-case-mappings.c.o
+[365/475] Compiling C object bench-keysym-case-mappings.p/bench_bench.c.o
+[366/475] Compiling C object bench-keysym-case-mappings.p/src_utf8-decoding.c.o
+[367/475] Compiling C object bench-key-proc.p/tools_tools-common.c.o
+[368/475] Compiling C object bench-key-proc.p/test_common.c.o
+[369/475] Compiling C object bench-rulescomp.p/bench_rulescomp.c.o
+[370/475] Compiling C object bench-rulescomp.p/bench_bench.c.o
+[371/475] Compiling C object bench-rulescomp.p/src_utf8-decoding.c.o
+[372/475] Compiling C object bench-keysym-case-mappings.p/test_common.c.o
+[373/475] Compiling C object bench-keysym-case-mappings.p/tools_tools-common.c.o
+[374/475] Compiling C object bench-rules.p/bench_rules.c.o
+[375/475] Compiling C object bench-rules.p/bench_bench.c.o
+[376/475] Compiling C object bench-rules.p/src_utf8-decoding.c.o
+[377/475] Compiling C object bench-rulescomp.p/test_common.c.o
+[378/475] Compiling C object bench-rulescomp.p/tools_tools-common.c.o
+[379/475] Compiling C object bench-compile-keymap.p/bench_compile-keymap.c.o
+[380/475] Compiling C object bench-compile-keymap.p/src_keymap-formats.c.o
+[381/475] Compiling C object bench-rules.p/tools_tools-common.c.o
+[382/475] Compiling C object bench-rules.p/test_common.c.o
+[383/475] Compiling C object bench-compile-keymap.p/src_utils.c.o
+[384/475] Compiling C object bench-compile-keymap.p/bench_bench.c.o
+[385/475] Compiling C object bench-compile-keymap.p/src_utf8-decoding.c.o
+[386/475] Compiling C object bench-dump-keymap.p/bench_compile-keymap.c.o
+[387/475] Compiling C object bench-compile-keymap.p/tools_tools-common.c.o
+[388/475] Compiling C object bench-dump-keymap.p/src_keymap-formats.c.o
+[389/475] Compiling C object bench-dump-keymap.p/bench_bench.c.o
+[390/475] Compiling C object bench-dump-keymap.p/src_utf8-decoding.c.o
+[391/475] Compiling C object bench-compile-keymap.p/test_common.c.o
+[392/475] Compiling C object bench-custom-parsers.p/bench_custom-parsers.c.o
+[393/475] Compiling C object bench-custom-parsers.p/src_utils.c.o
+[394/475] Compiling C object bench-dump-keymap.p/tools_tools-common.c.o
+[395/475] Compiling C object bench-custom-parsers.p/bench_bench.c.o
+[396/475] Compiling C object bench-custom-parsers.p/src_utf8-decoding.c.o
+[397/475] Compiling C object bench-dump-keymap.p/test_common.c.o
+[398/475] Compiling C object bench-compose.p/bench_compose.c.o
+[399/475] Compiling C object bench-compose.p/bench_bench.c.o
+[400/475] Compiling C object bench-compose.p/src_utf8-decoding.c.o
+[401/475] Compiling C object bench-custom-parsers.p/tools_tools-common.c.o
+[402/475] Compiling C object bench-custom-parsers.p/test_common.c.o
+[403/475] Compiling C object bench-compose-traversal.p/bench_compose-traversal.c.o
+[404/475] Compiling C object bench-compose.p/tools_tools-common.c.o
+[405/475] Compiling C object bench-compose.p/test_common.c.o
+[406/475] Compiling C object bench-compose-traversal.p/test_compose-iter.c.o
+[407/475] Compiling C object bench-compose-traversal.p/src_utf8-decoding.c.o
+[408/475] Compiling C object bench-compose-traversal.p/bench_bench.c.o
+[409/475] Compiling C object bench-atom.p/bench_atom.c.o
+[410/475] Compiling C object bench-atom.p/bench_bench.c.o
+[411/475] Compiling C object bench-compose-traversal.p/tools_tools-common.c.o
+[412/475] Compiling C object bench-atom.p/src_utf8-decoding.c.o
+[413/475] Compiling C object bench-compose-traversal.p/test_common.c.o
+[414/475] Compiling C object bench-x11.p/bench_x11.c.o
+[415/475] Compiling C object bench-atom.p/tools_tools-common.c.o
+[416/475] Compiling C object bench-x11.p/src_utf8-decoding.c.o
+[417/475] Compiling C object bench-x11.p/bench_bench.c.o
+[418/475] Compiling C object bench-atom.p/test_common.c.o
+[419/475] Linking target export-keysyms
+[420/475] Linking target xkbcli
+[421/475] Linking target xkbcli-info
+[422/475] Compiling C object bench-x11.p/test_common.c.o
+[423/475] Linking target xkbcli-compile-keymap
+[424/475] Linking target xkbcli-how-to-type
+[425/475] Linking target xkbcli-compile-compose
+[426/475] Compiling C object bench-x11.p/tools_tools-common.c.o
+[427/475] Linking target xkbcli-interactive-evdev
+[428/475] Linking target xkbcli-interactive-x11
+[429/475] Linking target xkbcli-interactive-wayland
+[430/475] Linking target xkbcli-dump-keymap-x11
+[431/475] Linking target xkbcli-interactive
+[432/475] Linking target xkbcli-dump-keymap-wayland
+[433/475] Linking target xkbcli-dump-keymap
+[434/475] Linking target xkb-check-messages
+[435/475] Linking target introspection
+[436/475] Linking target xkbcli-list
+[437/475] Linking target test-keysym
+[438/475] Linking target test-keymap
+[439/475] Linking target test-keysym-unicode
+[440/475] Linking target test-context
+[441/475] Linking target test-rules-file
+[442/475] Linking target test-filecomp
+[443/475] Linking target test-rules-file-includes
+[444/475] Linking target test-stringcomp
+[445/475] Linking target test-buffercomp
+[446/475] Linking target test-introspection
+[447/475] Linking target test-merge-modes
+[448/475] Linking target test-log
+[449/475] Linking target extensions-directories
+[450/475] Linking target test-atom
+[451/475] Linking target test-utf8
+[452/475] Linking target test-keyseq
+[453/475] Linking target test-state
+[454/475] Linking target test-compose
+[455/475] Linking target test-rulescomp
+[456/475] Linking target test-utils
+[457/475] Linking target test-modifiers
+[458/475] Linking target test-x11comp
+[459/475] Linking target test-messages
+[460/475] Linking target test-x11
+[461/475] Linking target fuzz-keymap
+[462/475] Linking target test-registry
+[463/475] Linking target bench-key-proc
+[464/475] Linking target bench-keysym-case-mappings
+[465/475] Linking target fuzz-compose
+[466/475] Linking target bench-rulescomp
+[467/475] Linking target bench-compile-keymap
+[468/475] Linking target bench-rules
+[469/475] Linking target bench-dump-keymap
+[470/475] Linking target bench-compose
+[471/475] Linking target bench-compose-traversal
+[472/475] Linking target bench-custom-parsers
+[473/475] Linking target bench-x11
+[474/475] Linking target bench-atom
+[1/65] Compiling C object libxkbcommon-test-internal.so.p/meson-generated_parser.c.o
+[2/65] Compiling C object libxkbcommon.so.0.13.3.p/meson-generated_parser.c.o
+[3/65] Linking target libxkbcommon-test-internal.so
+[4/65] Linking target libxkbcommon.so.0.13.3
+[5/65] Compiling C object export-keysyms.p/meson-generated_parser.c.o
+[6/65] Generating symbol file libxkbcommon-test-internal.so.p/libxkbcommon-test-internal.so.symbols
+[7/24] Generating symbol file libxkbcommon.so.0.13.3.p/libxkbcommon.so.0.13.3.symbols
+[8/9] Linking target export-keysyms
+[8/9] Installing files
+Installing libxkbcommon.so.0.13.3 to /usr/lib
+Installing libxkbcommon-x11.so.0.13.3 to /usr/lib
+Installing libxkbregistry.so.0.13.3 to /usr/lib
+Installing xkbcli to /usr/bin
+Installing xkbcli-info to /usr/libexec/xkbcommon
+Installing xkbcli-compile-keymap to /usr/libexec/xkbcommon
+Installing xkbcli-compile-compose to /usr/libexec/xkbcommon
+Installing xkbcli-how-to-type to /usr/libexec/xkbcommon
+Installing xkbcli-interactive-evdev to /usr/libexec/xkbcommon
+Installing xkbcli-interactive-x11 to /usr/libexec/xkbcommon
+Installing xkbcli-dump-keymap-x11 to /usr/libexec/xkbcommon
+Installing xkbcli-interactive-wayland to /usr/libexec/xkbcommon
+Installing xkbcli-dump-keymap-wayland to /usr/libexec/xkbcommon
+Installing xkbcli-interactive to /usr/libexec/xkbcommon
+Installing xkbcli-dump-keymap to /usr/libexec/xkbcommon
+Installing xkbcli-list to /usr/libexec/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/include/xkbcommon/xkbcommon.h to /usr/include/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/include/xkbcommon/xkbcommon-compat.h to /usr/include/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/include/xkbcommon/xkbcommon-compose.h to /usr/include/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/include/xkbcommon/xkbcommon-keysyms.h to /usr/include/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/include/xkbcommon/xkbcommon-names.h to /usr/include/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/include/xkbcommon/xkbcommon-x11.h to /usr/include/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/include/xkbcommon/xkbregistry.h to /usr/include/xkbcommon
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-info.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-compile-keymap.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-compile-compose.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-how-to-type.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-interactive-evdev.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-interactive-x11.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-dump-keymap-x11.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-interactive-wayland.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-dump-keymap-wayland.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-list.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/build/meson-private/xkbcommon.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/build/meson-private/xkbcommon-x11.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/build/meson-private/xkbregistry.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libxkbcommon/libxkbcommon-1.13.3/tools/xkbcli-bash-completion.sh to /usr/share/bash-completion/completions
+Installing symlink pointing to libxkbcommon.so.0.13.3 to /usr/lib/libxkbcommon.so.0
+Installing symlink pointing to libxkbcommon.so.0 to /usr/lib/libxkbcommon.so
+Installing symlink pointing to libxkbcommon-x11.so.0.13.3 to /usr/lib/libxkbcommon-x11.so.0
+Installing symlink pointing to libxkbcommon-x11.so.0 to /usr/lib/libxkbcommon-x11.so
+Installing symlink pointing to libxkbregistry.so.0.13.3 to /usr/lib/libxkbregistry.so.0
+Installing symlink pointing to libxkbregistry.so.0 to /usr/lib/libxkbregistry.so
+1.13.3
+Updated registry for libxkbcommon to version 1.13.3
+[VERSION] libxkbcommon: 1.13.3
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package libxkbcommon in /var/lib/custom-packages/
