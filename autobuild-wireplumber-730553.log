@@ -1,0 +1,681 @@
+[17:10:16] Found custom package for wireplumber, bypassing BLFS aliases.
+[17:10:16] Custom package detected at /home/fusion809/lfs_packaging/wireplumber (package: wireplumber)
+[17:10:16] Extracting dependencies for custom package 'wireplumber'...
+[17:10:16] Required deps: glib2 glibc libffi lua pcre2 pipewire systemd util-linux zlib 
+[17:10:16] Dependency 'glib2' already installed.
+[17:10:16] Dependency 'glibc' already installed.
+[17:10:16] Dependency 'libffi' already installed.
+[17:10:16] Dependency 'lua' already installed.
+[17:10:16] Dependency 'pcre2' already installed.
+[17:10:16] Dependency 'pipewire' already installed.
+[17:10:16] Dependency 'systemd' already installed.
+[17:10:16] Dependency 'util-linux' already installed.
+[17:10:16] Dependency 'zlib' already installed.
+[VERSION] wireplumber: 0.5.20
+[17:10:18] Installing wireplumber version: 0.5.20
+[17:10:18] Starting remote custom build for wireplumber...
+--2026-12-08 17:11:04--  https://gitlab.freedesktop.org/pipewire/wireplumber/-/archive/0.5.20/wireplumber-0.5.20.tar.bz2
+Resolving gitlab.freedesktop.org (gitlab.freedesktop.org)... 151.101.195.52, 151.101.3.52, 151.101.131.52, ...
+Connecting to gitlab.freedesktop.org (gitlab.freedesktop.org)|151.101.195.52|:443... connected.
+HTTP request sent, awaiting response... 200 
+Length: unspecified [application/octet-stream]
+Saving to: ‘wireplumber-0.5.20.tar.bz2’
+
+          wireplumb     [<=>                 ]       0  --.-KB/s                        wireplumbe     [ <=>                ]   1.68K  6.11KB/s                       wireplumber     [  <=>               ]  22.81K  41.4KB/s                      wireplumber-     [   <=>              ]  96.58K   117KB/s                     wireplumber-0     [    <=>             ] 192.39K   174KB/s                    wireplumber-0.     [     <=>            ] 399.97K   290KB/s               wireplumber-0.5.20.     [      <=>           ] 547.67K   393KB/s    in 1.4s    
+
+2026-12-08 17:11:06 (393 KB/s) - ‘wireplumber-0.5.20.tar.bz2’ saved [560813]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <system-lua=true>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <system-lua=true> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20
+Build dir: /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build
+Build type: native build
+Project name: wireplumber
+Project version: 0.5.20
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Checking if "check short_name" compiles: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.91.0
+Run-time dependency gobject-2.0 found: YES 2.91.0
+Run-time dependency gmodule-2.0 found: YES 2.91.0
+Run-time dependency gio-2.0 found: YES 2.91.0
+Run-time dependency gio-unix-2.0 found: YES 2.91.0
+Run-time dependency libspa-0.2 found: YES 0.2
+Run-time dependency libpipewire-0.3 found: YES 1.6.12
+Library m found: YES
+Run-time dependency threads found: YES
+Run-time dependency intl found: YES
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency lua-5.5 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua5.5 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua55 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua-5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua54 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua-5.3 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua5.3 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua53 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua found: YES 5.5.1
+Run-time dependency systemd found: YES 262
+Run-time dependency libsystemd found: YES 262
+Run-time dependency libelogind found: NO  (tried pkg-config and cmake)
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports arguments -Wsuggest-attribute=format: YES 
+Compiler for C supports arguments -Wsign-compare: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wpointer-sign: YES 
+Compiler for C supports arguments -Wformat: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wimplicit-fallthrough: YES 
+Compiler for C supports arguments -Wmissing-braces: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wvariadic-macros: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wno-pedantic: YES 
+Compiler for C supports arguments -Wold-style-declaration: YES 
+Compiler for C supports arguments -Wunused-result: YES 
+Checking if "SPA_AUDIO_MAX_CHANNELS override" with dependency libspa-0.2 compiles: YES 
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Configuring wpversion.h using configuration
+Configuring wpbuildbasedirs.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency gio-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/gdbus-codegen found: YES (/usr/bin/gdbus-codegen)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency gio-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Dependency gio-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Has header "sys/vfs.h" : YES 
+Configuring wireplumber.service using configuration
+Configuring wireplumber@.service using configuration
+Program python3 found: YES (/usr/bin/python3)
+Program spa-json-dump found: YES (/usr/bin/spa-json-dump)
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program python3 (sphinx, sphinx_rtd_theme, breathe, sphinx.ext.graphviz) found: NO modules: sphinx, sphinx.ext.graphviz
+Program python3 (lxml) found: YES (/usr/bin/python3) modules: lxml
+Program doxygen found: NO
+Program sphinx-build found: YES 9.1.0 9.1.0 (/usr/bin/sphinx-build)
+Program g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Program valgrind found: YES (/usr/bin/valgrind)
+Message: Using glib.supp: /usr/share/glib-2.0/valgrind/glib.supp
+Configuring wp-uninstalled.sh.in using configuration
+Build targets in project: 127
+
+wireplumber 0.5.20
+
+    Lua version                    : 5.5.1 (system)
+    systemd conf data              : YES
+    libsystemd                     : YES
+    libelogind                     : NO
+    SPA_AUDIO_MAX_CHANNELS         : 128
+
+  For documentation
+    Python 3 Sphinx related modules: NO
+    Doxygen                        : NO
+    sphinx-build                   : YES
+
+  For introspection
+    Python 3 lxml module           : YES
+    Doxygen                        : NO
+    g-ir-scanner                   : YES
+
+  User defined options
+    buildtype                      : release
+    prefix                         : /usr
+    system-lua                     : true
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/239] Generating modules/module-lua-scripting/wplua/wplua-resources_c with a custom command
+[2/239] Generating modules/module-lua-scripting/wplua/wplua-resources_h with a custom command
+[3/239] Generating GObject enum file lib/wp/wpenums.h (wrapped by meson because command contains newlines, to capture output)
+WARNING: Failed to parse "(WP_BASE_DIRS_ENV_CONFIG |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_CONFIG_HOME |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_CONFIG_DIRS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_SYSCONFDIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_DATA_DIRS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_DATADIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_SUBDIR_WIREPLUMBER)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "(WP_BASE_DIRS_ENV_DATA |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_DATA_HOME |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_DATA_DIRS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_DATADIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_SUBDIR_WIREPLUMBER)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "(WP_BASE_DIRS_ENV_MODULE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_LIBDIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_MODULE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_SUBDIR_WIREPLUMBER)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "(WP_INTEREST_MATCH_GTYPE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "WP_INTEREST_MATCH_PW_GLOBAL_PROPERTIES |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "WP_INTEREST_MATCH_PW_PROPERTIES |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "WP_INTEREST_MATCH_G_PROPERTIES)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "(WP_PROXY_FEATURE_BOUND | WP_PIPEWIRE_OBJECT_FEATURE_INFO)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "(WP_PIPEWIRE_OBJECT_FEATURES_MINIMAL |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_PROPS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_FORMAT |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_PROFILE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_PORT_CONFIG |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_ROUTE)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+
+[4/239] Generating GObject enum file modules/dbus-connection-enums.c (wrapped by meson because command contains newlines, to capture output)
+[5/239] Generating GObject enum file lib/wp/wpenums.c (wrapped by meson because command contains newlines, to capture output)
+WARNING: Failed to parse "(WP_BASE_DIRS_ENV_CONFIG |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_CONFIG_HOME |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_CONFIG_DIRS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_SYSCONFDIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_DATA_DIRS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_DATADIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_SUBDIR_WIREPLUMBER)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "(WP_BASE_DIRS_ENV_DATA |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_DATA_HOME |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_XDG_DATA_DIRS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_DATADIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_SUBDIR_WIREPLUMBER)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "(WP_BASE_DIRS_ENV_MODULE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_BUILD_LIBDIR |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_MODULE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "WP_BASE_DIRS_FLAG_SUBDIR_WIREPLUMBER)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/base-dirs.h
+WARNING: Failed to parse "(WP_INTEREST_MATCH_GTYPE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "WP_INTEREST_MATCH_PW_GLOBAL_PROPERTIES |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "WP_INTEREST_MATCH_PW_PROPERTIES |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "WP_INTEREST_MATCH_G_PROPERTIES)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/object-interest.h
+WARNING: Failed to parse "(WP_PROXY_FEATURE_BOUND | WP_PIPEWIRE_OBJECT_FEATURE_INFO)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "(WP_PIPEWIRE_OBJECT_FEATURES_MINIMAL |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_PROPS |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_FORMAT |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_PROFILE |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_PORT_CONFIG |" in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+WARNING: Failed to parse "WP_PIPEWIRE_OBJECT_FEATURE_PARAM_ROUTE)," in /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/../lib/wp/proxy.h
+
+[6/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/base-dirs.c.o
+[7/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/meson-generated_.._wpenums.c.o
+[8/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/client.c.o
+[9/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/component-loader.c.o
+[10/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/dynamic-rules.c.o
+[11/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/conf.c.o
+[12/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/error.c.o
+[13/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/device.c.o
+[14/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/core.c.o
+[15/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/event.c.o
+[16/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/factory.c.o
+[17/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/event-hook.c.o
+[18/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/event-dispatcher.c.o
+[19/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/iterator.c.o
+[20/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/global-proxy.c.o
+[21/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/json-utils.c.o
+[22/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/link.c.o
+[23/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/metadata.c.o
+[24/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/log.c.o
+[25/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/settings.c.o
+[26/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/module.c.o
+[27/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/node.c.o
+[28/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/object.c.o
+[29/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/object-manager.c.o
+[30/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/object-interest.c.o
+[31/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/plugin.c.o
+[32/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/permission-manager.c.o
+[33/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/port.c.o
+[34/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/proc-utils.c.o
+[35/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/properties.c.o
+[36/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/proxy-interfaces.c.o
+[37/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/session-item.c.o
+[38/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/proxy.c.o
+[39/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/si-factory.c.o
+[40/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/si-interfaces.c.o
+[41/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/spa-type.c.o
+[42/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/spa-json.c.o
+[43/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/state.c.o
+[44/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/transition.c.o
+[45/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/wp.c.o
+[46/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/private_client-context.c.o
+[47/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/private_pipewire-object-mixin.c.o
+[48/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/private_internal-comp-loader.c.o
+[49/239] Generating GObject enum file modules/dbus-connection-enums.h (wrapped by meson because command contains newlines, to capture output)
+[50/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/private_registry.c.o
+[51/239] Generating gdbus source modules/module-reserve-device/reserve-device-interface.c
+[52/239] Generating gdbus header modules/module-reserve-device/reserve-device-interface.h
+[53/239] Generating GObject enum file modules/module-reserve-device/reserve-device-enums.c (wrapped by meson because command contains newlines, to capture output)
+[54/239] Generating GObject enum file modules/module-reserve-device/reserve-device-enums.h (wrapped by meson because command contains newlines, to capture output)
+[55/239] Compiling C object modules/module-lua-scripting/wplua/libwplua-0.5.a.p/meson-generated_.._wplua-resources.c.o
+[56/239] Compiling C object modules/module-lua-scripting/wplua/libwplua-0.5.a.p/closure.c.o
+[57/239] Compiling C object modules/module-lua-scripting/wplua/libwplua-0.5.a.p/boxed.c.o
+[58/239] Compiling C object modules/module-lua-scripting/wplua/libwplua-0.5.a.p/userdata.c.o
+[59/239] Compiling C object modules/module-lua-scripting/wplua/libwplua-0.5.a.p/object.c.o
+[60/239] Compiling C object modules/module-lua-scripting/wplua/libwplua-0.5.a.p/value.c.o
+[61/239] Generating modules/module-lua-scripting/api/m-lua-scripting-resources_c with a custom command
+[62/239] Generating modules/module-lua-scripting/api/m-lua-scripting-resources_h with a custom command
+[63/239] Compiling C object modules/module-lua-scripting/wplua/libwplua-0.5.a.p/wplua.c.o
+[64/239] Compiling C object lib/wp/libwireplumber-0.5.so.0.520.0.p/spa-pod.c.o
+[65/239] Compiling C object modules/libwireplumber-module-dbus-connection.so.p/meson-generated_.._dbus-connection-enums.c.o
+[66/239] Linking target lib/wp/libwireplumber-0.5.so.0.520.0
+[67/239] Generating symbol file lib/wp/libwireplumber-0.5.so.0.520.0.p/libwireplumber-0.5.so.0.520.0.symbols
+[68/239] Compiling C object modules/libwireplumber-module-settings.so.p/module-settings.c.o
+[69/239] Compiling C object modules/libwireplumber-module-dbus-connection.so.p/module-dbus-connection.c.o
+[70/239] Compiling C object modules/libwireplumber-module-default-nodes-api.so.p/module-default-nodes-api.c.o
+[71/239] Compiling C object modules/libwireplumber-module-reserve-device.so.p/meson-generated_.._module-reserve-device_reserve-device-enums.c.o
+[72/239] Compiling C object modules/libwireplumber-module-reserve-device.so.p/module-reserve-device_plugin.c.o
+[73/239] Compiling C object modules/libwireplumber-module-reserve-device.so.p/meson-generated_.._module-reserve-device_reserve-device-interface.c.o
+[74/239] Compiling C object modules/libwireplumber-module-reserve-device.so.p/module-reserve-device_reserve-device.c.o
+[75/239] Compiling C object modules/libwireplumber-module-reserve-device.so.p/module-reserve-device_transitions.c.o
+[76/239] Compiling C object modules/libwireplumber-module-portal-permissionstore.so.p/module-portal-permissionstore.c.o
+[77/239] Compiling C object modules/libwireplumber-module-notifications-api.so.p/module-notifications-api.c.o
+[78/239] Compiling C object modules/libwireplumber-module-si-node.so.p/module-si-node.c.o
+[79/239] Linking static target modules/module-lua-scripting/wplua/libwplua-0.5.a
+[80/239] Compiling C object modules/libwireplumber-module-lua-scripting.so.p/meson-generated_.._module-lua-scripting_api_m-lua-scripting-resources.c.o
+[81/239] Compiling C object modules/libwireplumber-module-si-standard-link.so.p/module-si-standard-link.c.o
+[82/239] Compiling C object modules/libwireplumber-module-si-audio-adapter.so.p/module-si-audio-adapter.c.o
+[83/239] Compiling C object modules/libwireplumber-module-lua-scripting.so.p/module-lua-scripting_module.c.o
+[84/239] Compiling C object modules/libwireplumber-module-lua-scripting.so.p/module-lua-scripting_script.c.o
+[85/239] Compiling C object modules/libwireplumber-module-lua-scripting.so.p/module-lua-scripting_api_json.c.o
+[86/239] Compiling C object modules/libwireplumber-module-lua-scripting.so.p/module-lua-scripting_api_pod.c.o
+[87/239] Compiling C object modules/libwireplumber-module-file-monitor-api.so.p/module-file-monitor-api.c.o
+[88/239] Compiling C object modules/libwireplumber-module-mixer-api.so.p/module-mixer-api.c.o
+[89/239] Compiling C object modules/libwireplumber-module-log-settings.so.p/module-log-settings.c.o
+[90/239] Compiling C object modules/libwireplumber-module-logind.so.p/module-logind.c.o
+[91/239] Compiling C object modules/libwireplumber-module-lua-scripting.so.p/module-lua-scripting_api_api.c.o
+[92/239] Compiling C object modules/libwireplumber-module-standard-event-source.so.p/module-standard-event-source.c.o
+[93/239] Compiling C object modules/libwireplumber-module-mpris.so.p/module-mpris.c.o
+[94/239] Compiling C object modules/libwireplumber-module-modem-manager.so.p/module-modem-manager.c.o
+[95/239] Compiling C object src/tools/wpexec.p/wpexec.c.o
+[96/239] Compiling C object src/wireplumber.p/main.c.o
+[97/239] Compiling C object tests/wp/test-component-loader.p/component-loader.c.o
+[98/239] Compiling C object tests/wp/test-core.p/core.c.o
+[99/239] Compiling C object src/tools/wpctl.p/wpctl.c.o
+[100/239] Compiling C object tests/wp/test-events.p/events.c.o
+[101/239] Compiling C object tests/wp/test-client-context.p/client-context.c.o
+[102/239] Compiling C object tests/wp/test-permission-manager.p/permission-manager.c.o
+[103/239] Compiling C object tests/wp/test-object.p/object.c.o
+[104/239] Compiling C object tests/wp/test-metadata.p/metadata.c.o
+[105/239] Compiling C object tests/wp/test-properties.p/properties.c.o
+[106/239] Compiling C object tests/wp/test-object-manager.p/object-manager.c.o
+[107/239] Compiling C object tests/wp/test-object-interest.p/object-interest.c.o
+[108/239] Compiling C object tests/wp/test-session-item.p/session-item.c.o
+[109/239] Compiling C object tests/wp/test-proxy.p/proxy.c.o
+[110/239] Compiling C object tests/wp/test-spa-type.p/spa-type.c.o
+[111/239] Compiling C object tests/wp/test-spa-json.p/spa-json.c.o
+[112/239] Compiling C object tests/wp/test-state.p/state.c.o
+[113/239] Compiling C object tests/wp/test-spa-pod.p/spa-pod.c.o
+[114/239] Compiling C object tests/wp/test-transition.p/transition.c.o
+[115/239] Compiling C object tests/wp/test-factory.p/factory.c.o
+[116/239] Compiling C object tests/wp/test-json-utils.p/json-utils.c.o
+[117/239] Compiling C object tests/wp/test-conf.p/conf.c.o
+[118/239] Compiling C object tests/wp/test-settings.p/settings.c.o
+[119/239] Compiling C object tests/wplua/test-wplua.p/wplua.c.o
+[120/239] Compiling C object tests/wp/test-dynamic-rules.p/dynamic-rules.c.o
+[121/239] Compiling C object tests/modules/test-dbus-connection.p/dbus-connection.c.o
+[122/239] Compiling C object tests/modules/test-reserve-device.p/reserve-device.c.o
+[123/239] Compiling C object tests/modules/test-file-monitor.p/file-monitor.c.o
+[124/239] Compiling C object tests/wplua/script-tester.p/.._script-tester.c.o
+[125/239] Compiling C object tests/scripts/script-tester.p/.._script-tester.c.o
+[126/239] Compiling C object tests/modules/test-si-node.p/si-node.c.o
+[127/239] Compiling C object tests/modules/test-si-audio-adapter.p/si-audio-adapter.c.o
+[128/239] Linking target modules/libwireplumber-module-settings.so
+[129/239] Linking target modules/libwireplumber-module-dbus-connection.so
+[130/239] Compiling C object tests/examples/node-extra-params.p/node-extra-params.c.o
+[131/239] Linking target modules/libwireplumber-module-default-nodes-api.so
+[132/239] Linking target modules/libwireplumber-module-reserve-device.so
+[133/239] Linking target modules/libwireplumber-module-portal-permissionstore.so
+[134/239] Compiling C object tests/modules/test-si-standard-link.p/si-standard-link.c.o
+[135/239] Linking target modules/libwireplumber-module-notifications-api.so
+[136/239] Linking target modules/libwireplumber-module-si-audio-adapter.so
+[137/239] Linking target modules/libwireplumber-module-si-standard-link.so
+[138/239] Linking target modules/libwireplumber-module-si-node.so
+[139/239] Linking target modules/libwireplumber-module-lua-scripting.so
+[140/239] Linking target modules/libwireplumber-module-file-monitor-api.so
+[141/239] Linking target modules/libwireplumber-module-mixer-api.so
+[142/239] Linking target modules/libwireplumber-module-standard-event-source.so
+[143/239] Linking target modules/libwireplumber-module-log-settings.so
+[144/239] Linking target modules/libwireplumber-module-logind.so
+[145/239] Linking target modules/libwireplumber-module-mpris.so
+[146/239] Linking target modules/libwireplumber-module-modem-manager.so
+[147/239] Linking target src/tools/wpctl
+[148/239] Linking target src/tools/wpexec
+[149/239] Building translation po/af/LC_MESSAGES/wireplumber-af.mo
+[150/239] Linking target src/wireplumber
+[151/239] Building translation po/as/LC_MESSAGES/wireplumber-as.mo
+[152/239] Building translation po/be/LC_MESSAGES/wireplumber-be.mo
+[153/239] Building translation po/bg/LC_MESSAGES/wireplumber-bg.mo
+[154/239] Building translation po/bn_IN/LC_MESSAGES/wireplumber-bn_IN.mo
+[155/239] Building translation po/cs/LC_MESSAGES/wireplumber-cs.mo
+[156/239] Building translation po/ca/LC_MESSAGES/wireplumber-ca.mo
+[157/239] Building translation po/da/LC_MESSAGES/wireplumber-da.mo
+[158/239] Building translation po/de/LC_MESSAGES/wireplumber-de.mo
+[159/239] Building translation po/de_CH/LC_MESSAGES/wireplumber-de_CH.mo
+[160/239] Building translation po/el/LC_MESSAGES/wireplumber-el.mo
+[161/239] Building translation po/eo/LC_MESSAGES/wireplumber-eo.mo
+[162/239] Generating po/conf.pot with a custom command (wrapped by meson to capture output)
+[163/239] Building translation po/es/LC_MESSAGES/wireplumber-es.mo
+[164/239] Building translation po/fa/LC_MESSAGES/wireplumber-fa.mo
+[165/239] Building translation po/fi/LC_MESSAGES/wireplumber-fi.mo
+[166/239] Building translation po/fr/LC_MESSAGES/wireplumber-fr.mo
+[167/239] Building translation po/gl/LC_MESSAGES/wireplumber-gl.mo
+[168/239] Building translation po/gu/LC_MESSAGES/wireplumber-gu.mo
+[169/239] Building translation po/he/LC_MESSAGES/wireplumber-he.mo
+[170/239] Building translation po/hi/LC_MESSAGES/wireplumber-hi.mo
+[171/239] Building translation po/hr/LC_MESSAGES/wireplumber-hr.mo
+[172/239] Building translation po/hu/LC_MESSAGES/wireplumber-hu.mo
+[173/239] Building translation po/id/LC_MESSAGES/wireplumber-id.mo
+[174/239] Building translation po/it/LC_MESSAGES/wireplumber-it.mo
+[175/239] Building translation po/ka/LC_MESSAGES/wireplumber-ka.mo
+[176/239] Building translation po/ja/LC_MESSAGES/wireplumber-ja.mo
+[177/239] Building translation po/kn/LC_MESSAGES/wireplumber-kn.mo
+[178/239] Building translation po/kk/LC_MESSAGES/wireplumber-kk.mo
+[179/239] Building translation po/ko/LC_MESSAGES/wireplumber-ko.mo
+[180/239] Building translation po/lt/LC_MESSAGES/wireplumber-lt.mo
+[181/239] Building translation po/ml/LC_MESSAGES/wireplumber-ml.mo
+[182/239] Building translation po/mr/LC_MESSAGES/wireplumber-mr.mo
+[183/239] Building translation po/my/LC_MESSAGES/wireplumber-my.mo
+[184/239] Building translation po/nb/LC_MESSAGES/wireplumber-nb.mo
+[185/239] Building translation po/nl/LC_MESSAGES/wireplumber-nl.mo
+[186/239] Building translation po/nn/LC_MESSAGES/wireplumber-nn.mo
+[187/239] Building translation po/oc/LC_MESSAGES/wireplumber-oc.mo
+[188/239] Building translation po/or/LC_MESSAGES/wireplumber-or.mo
+[189/239] Building translation po/pa/LC_MESSAGES/wireplumber-pa.mo
+[190/239] Building translation po/pl/LC_MESSAGES/wireplumber-pl.mo
+[191/239] Building translation po/pt/LC_MESSAGES/wireplumber-pt.mo
+[192/239] Building translation po/ro/LC_MESSAGES/wireplumber-ro.mo
+[193/239] Building translation po/pt_BR/LC_MESSAGES/wireplumber-pt_BR.mo
+[194/239] Building translation po/ru/LC_MESSAGES/wireplumber-ru.mo
+[195/239] Building translation po/sk/LC_MESSAGES/wireplumber-sk.mo
+[196/239] Building translation po/si/LC_MESSAGES/wireplumber-si.mo
+[197/239] Building translation po/sl/LC_MESSAGES/wireplumber-sl.mo
+[198/239] Building translation po/sr@latin/LC_MESSAGES/wireplumber-sr@latin.mo
+[199/239] Building translation po/sr/LC_MESSAGES/wireplumber-sr.mo
+[200/239] Building translation po/sv/LC_MESSAGES/wireplumber-sv.mo
+[201/239] Building translation po/ta/LC_MESSAGES/wireplumber-ta.mo
+[202/239] Building translation po/tr/LC_MESSAGES/wireplumber-tr.mo
+[203/239] Building translation po/te/LC_MESSAGES/wireplumber-te.mo
+[204/239] Building translation po/uk/LC_MESSAGES/wireplumber-uk.mo
+[205/239] Building translation po/zh_TW/LC_MESSAGES/wireplumber-zh_TW.mo
+[206/239] Building translation po/zh_CN/LC_MESSAGES/wireplumber-zh_CN.mo
+[207/239] Linking target tests/wp/test-component-loader
+[208/239] Linking target tests/wp/test-events
+[209/239] Linking target tests/wp/test-core
+[210/239] Linking target tests/wp/test-client-context
+[211/239] Linking target tests/wp/test-metadata
+[212/239] Linking target tests/wp/test-permission-manager
+[213/239] Linking target tests/wp/test-object
+[214/239] Linking target tests/wp/test-object-interest
+[215/239] Linking target tests/wp/test-object-manager
+[216/239] Linking target tests/wp/test-properties
+[217/239] Linking target tests/wp/test-spa-json
+[218/239] Linking target tests/wp/test-session-item
+[219/239] Linking target tests/wp/test-proxy
+[220/239] Linking target tests/wp/test-spa-pod
+[221/239] Linking target tests/wp/test-state
+[222/239] Linking target tests/wp/test-settings
+[223/239] Linking target tests/wp/test-spa-type
+[224/239] Linking target tests/wp/test-factory
+[225/239] Linking target tests/wp/test-conf
+[226/239] Linking target tests/wp/test-transition
+[227/239] Linking target tests/wp/test-dynamic-rules
+[228/239] Linking target tests/wp/test-json-utils
+[229/239] Linking target tests/wplua/test-wplua
+[230/239] Linking target tests/scripts/script-tester
+[231/239] Linking target tests/wplua/script-tester
+[232/239] Linking target tests/modules/test-file-monitor
+[233/239] Linking target tests/modules/test-dbus-connection
+[234/239] Linking target tests/modules/test-reserve-device
+[235/239] Linking target tests/modules/test-si-node
+[236/239] Linking target tests/modules/test-si-standard-link
+[237/239] Linking target tests/modules/test-si-audio-adapter
+[238/239] Generating wp-uninstalled with a custom command
+[239/239] Linking target tests/examples/node-extra-params
+[0/1] Installing files
+Installing subdir /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d to /usr/share/wireplumber/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d/alsa-vm.conf to /usr/share/wireplumber/wireplumber.conf.d
+Installing subdir /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/v4l2.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/device.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/stream.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/libcamera.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/media-role-nodes.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/log.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/bluetooth.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/filter-graph.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/alsa.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/access.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/linking.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/smart-equalizer.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf.d.examples/profile.conf to /usr/share/doc/wireplumber/examples/wireplumber.conf.d
+Installing subdir /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts to /usr/share/wireplumber/scripts
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/session-services.lua to /usr/share/wireplumber/scripts
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/metadata.lua to /usr/share/wireplumber/scripts
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/fallback-sink.lua to /usr/share/wireplumber/scripts
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/sm-objects.lua to /usr/share/wireplumber/scripts
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/default-nodes/find-best-default-node.lua to /usr/share/wireplumber/scripts/default-nodes
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/default-nodes/state-default-nodes.lua to /usr/share/wireplumber/scripts/default-nodes
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/default-nodes/rescan.lua to /usr/share/wireplumber/scripts/default-nodes
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/default-nodes/find-selected-default-node.lua to /usr/share/wireplumber/scripts/default-nodes
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/default-nodes/apply-default-node.lua to /usr/share/wireplumber/scripts/default-nodes
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/find-defined-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/prepare-link.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/find-default-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/rescan-media-role-links.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/find-audio-group-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/mpris-pause.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/find-media-role-sink-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/find-media-role-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/rescan.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/rescan-on-linkable.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/find-filter-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/find-best-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/link-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/linking/get-filter-from-target.lua to /usr/share/wireplumber/scripts/linking
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/common-utils.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/audio-group-utils.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/profile-utils.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/monitor-utils.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/filter-utils.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/linking-utils.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/node-utils.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/lib/device-info-cache.lua to /usr/share/wireplumber/scripts/lib
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/find-preferred-profile.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/find-best-routes.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/state-routes.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/state-profile.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/apply-profile.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/find-best-profile.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/select-routes.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/automute-alsa-routes.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/autoswitch-bluetooth-profile.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/select-profile.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/find-voice-call-profile.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/device/apply-routes.lua to /usr/share/wireplumber/scripts/device
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/client/find-config-access.lua to /usr/share/wireplumber/scripts/client
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/client/find-snap-access.lua to /usr/share/wireplumber/scripts/client
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/client/apply-access.lua to /usr/share/wireplumber/scripts/client
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/client/find-default-access.lua to /usr/share/wireplumber/scripts/client
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/client/select-access.lua to /usr/share/wireplumber/scripts/client
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/client/find-portal-access.lua to /usr/share/wireplumber/scripts/client
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/client/find-flatpak-access.lua to /usr/share/wireplumber/scripts/client
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/node/create-item.lua to /usr/share/wireplumber/scripts/node
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/node/suspend-node.lua to /usr/share/wireplumber/scripts/node
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/node/state-stream.lua to /usr/share/wireplumber/scripts/node
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/node/filter-graph.lua to /usr/share/wireplumber/scripts/node
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/node/audio-group.lua to /usr/share/wireplumber/scripts/node
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/node/software-dsp.lua to /usr/share/wireplumber/scripts/node
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/node/find-media-role-default-volume.lua to /usr/share/wireplumber/scripts/node
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/alsa.lua to /usr/share/wireplumber/scripts/monitors
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez-midi.lua to /usr/share/wireplumber/scripts/monitors
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/alsa-midi.lua to /usr/share/wireplumber/scripts/monitors
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/v4l2/create-node.lua to /usr/share/wireplumber/scripts/monitors/v4l2
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/v4l2/name-node.lua to /usr/share/wireplumber/scripts/monitors/v4l2
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/v4l2/name-device.lua to /usr/share/wireplumber/scripts/monitors/v4l2
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/v4l2/create-device.lua to /usr/share/wireplumber/scripts/monitors/v4l2
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/v4l2/enumerate-device.lua to /usr/share/wireplumber/scripts/monitors/v4l2
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/libcamera/create-node.lua to /usr/share/wireplumber/scripts/monitors/libcamera
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/libcamera/name-node.lua to /usr/share/wireplumber/scripts/monitors/libcamera
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/libcamera/name-device.lua to /usr/share/wireplumber/scripts/monitors/libcamera
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/libcamera/create-device.lua to /usr/share/wireplumber/scripts/monitors/libcamera
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/libcamera/enumerate-device.lua to /usr/share/wireplumber/scripts/monitors/libcamera
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/create-set-node.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/create-loopback-node.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/create-node.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/name-node.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/name-device.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/remove-node.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/create-offload-node.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/create-device.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/remove-device.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/scripts/monitors/bluez/enumerate-device.lua to /usr/share/wireplumber/scripts/monitors/bluez
+Installing lib/wp/wpenums.h to /usr/include/wireplumber-0.5/wp
+Installing lib/wp/libwireplumber-0.5.so.0.520.0 to /usr/lib
+Installing modules/libwireplumber-module-settings.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-dbus-connection.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-default-nodes-api.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-reserve-device.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-portal-permissionstore.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-notifications-api.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-si-audio-adapter.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-si-node.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-si-standard-link.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-lua-scripting.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-mixer-api.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-file-monitor-api.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-log-settings.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-logind.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-standard-event-source.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-mpris.so to /usr/lib/wireplumber-0.5
+Installing modules/libwireplumber-module-modem-manager.so to /usr/lib/wireplumber-0.5
+Installing src/tools/wpctl to /usr/bin
+Installing src/tools/wpexec to /usr/bin
+Installing src/wireplumber to /usr/bin
+Installing po/af/LC_MESSAGES/wireplumber.mo to /usr/share/locale/af/LC_MESSAGES
+Installing po/as/LC_MESSAGES/wireplumber.mo to /usr/share/locale/as/LC_MESSAGES
+Installing po/be/LC_MESSAGES/wireplumber.mo to /usr/share/locale/be/LC_MESSAGES
+Installing po/bg/LC_MESSAGES/wireplumber.mo to /usr/share/locale/bg/LC_MESSAGES
+Installing po/bn_IN/LC_MESSAGES/wireplumber.mo to /usr/share/locale/bn_IN/LC_MESSAGES
+Installing po/ca/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ca/LC_MESSAGES
+Installing po/cs/LC_MESSAGES/wireplumber.mo to /usr/share/locale/cs/LC_MESSAGES
+Installing po/da/LC_MESSAGES/wireplumber.mo to /usr/share/locale/da/LC_MESSAGES
+Installing po/de/LC_MESSAGES/wireplumber.mo to /usr/share/locale/de/LC_MESSAGES
+Installing po/de_CH/LC_MESSAGES/wireplumber.mo to /usr/share/locale/de_CH/LC_MESSAGES
+Installing po/el/LC_MESSAGES/wireplumber.mo to /usr/share/locale/el/LC_MESSAGES
+Installing po/eo/LC_MESSAGES/wireplumber.mo to /usr/share/locale/eo/LC_MESSAGES
+Installing po/es/LC_MESSAGES/wireplumber.mo to /usr/share/locale/es/LC_MESSAGES
+Installing po/fa/LC_MESSAGES/wireplumber.mo to /usr/share/locale/fa/LC_MESSAGES
+Installing po/fi/LC_MESSAGES/wireplumber.mo to /usr/share/locale/fi/LC_MESSAGES
+Installing po/fr/LC_MESSAGES/wireplumber.mo to /usr/share/locale/fr/LC_MESSAGES
+Installing po/gl/LC_MESSAGES/wireplumber.mo to /usr/share/locale/gl/LC_MESSAGES
+Installing po/gu/LC_MESSAGES/wireplumber.mo to /usr/share/locale/gu/LC_MESSAGES
+Installing po/he/LC_MESSAGES/wireplumber.mo to /usr/share/locale/he/LC_MESSAGES
+Installing po/hi/LC_MESSAGES/wireplumber.mo to /usr/share/locale/hi/LC_MESSAGES
+Installing po/hr/LC_MESSAGES/wireplumber.mo to /usr/share/locale/hr/LC_MESSAGES
+Installing po/hu/LC_MESSAGES/wireplumber.mo to /usr/share/locale/hu/LC_MESSAGES
+Installing po/id/LC_MESSAGES/wireplumber.mo to /usr/share/locale/id/LC_MESSAGES
+Installing po/it/LC_MESSAGES/wireplumber.mo to /usr/share/locale/it/LC_MESSAGES
+Installing po/ja/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ja/LC_MESSAGES
+Installing po/ka/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ka/LC_MESSAGES
+Installing po/kk/LC_MESSAGES/wireplumber.mo to /usr/share/locale/kk/LC_MESSAGES
+Installing po/kn/LC_MESSAGES/wireplumber.mo to /usr/share/locale/kn/LC_MESSAGES
+Installing po/ko/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ko/LC_MESSAGES
+Installing po/lt/LC_MESSAGES/wireplumber.mo to /usr/share/locale/lt/LC_MESSAGES
+Installing po/ml/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ml/LC_MESSAGES
+Installing po/mr/LC_MESSAGES/wireplumber.mo to /usr/share/locale/mr/LC_MESSAGES
+Installing po/my/LC_MESSAGES/wireplumber.mo to /usr/share/locale/my/LC_MESSAGES
+Installing po/nb/LC_MESSAGES/wireplumber.mo to /usr/share/locale/nb/LC_MESSAGES
+Installing po/nl/LC_MESSAGES/wireplumber.mo to /usr/share/locale/nl/LC_MESSAGES
+Installing po/nn/LC_MESSAGES/wireplumber.mo to /usr/share/locale/nn/LC_MESSAGES
+Installing po/oc/LC_MESSAGES/wireplumber.mo to /usr/share/locale/oc/LC_MESSAGES
+Installing po/or/LC_MESSAGES/wireplumber.mo to /usr/share/locale/or/LC_MESSAGES
+Installing po/pa/LC_MESSAGES/wireplumber.mo to /usr/share/locale/pa/LC_MESSAGES
+Installing po/pl/LC_MESSAGES/wireplumber.mo to /usr/share/locale/pl/LC_MESSAGES
+Installing po/pt/LC_MESSAGES/wireplumber.mo to /usr/share/locale/pt/LC_MESSAGES
+Installing po/pt_BR/LC_MESSAGES/wireplumber.mo to /usr/share/locale/pt_BR/LC_MESSAGES
+Installing po/ro/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ro/LC_MESSAGES
+Installing po/ru/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ru/LC_MESSAGES
+Installing po/si/LC_MESSAGES/wireplumber.mo to /usr/share/locale/si/LC_MESSAGES
+Installing po/sk/LC_MESSAGES/wireplumber.mo to /usr/share/locale/sk/LC_MESSAGES
+Installing po/sl/LC_MESSAGES/wireplumber.mo to /usr/share/locale/sl/LC_MESSAGES
+Installing po/sr/LC_MESSAGES/wireplumber.mo to /usr/share/locale/sr/LC_MESSAGES
+Installing po/sr@latin/LC_MESSAGES/wireplumber.mo to /usr/share/locale/sr@latin/LC_MESSAGES
+Installing po/sv/LC_MESSAGES/wireplumber.mo to /usr/share/locale/sv/LC_MESSAGES
+Installing po/ta/LC_MESSAGES/wireplumber.mo to /usr/share/locale/ta/LC_MESSAGES
+Installing po/te/LC_MESSAGES/wireplumber.mo to /usr/share/locale/te/LC_MESSAGES
+Installing po/tr/LC_MESSAGES/wireplumber.mo to /usr/share/locale/tr/LC_MESSAGES
+Installing po/uk/LC_MESSAGES/wireplumber.mo to /usr/share/locale/uk/LC_MESSAGES
+Installing po/zh_CN/LC_MESSAGES/wireplumber.mo to /usr/share/locale/zh_CN/LC_MESSAGES
+Installing po/zh_TW/LC_MESSAGES/wireplumber.mo to /usr/share/locale/zh_TW/LC_MESSAGES
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/base-dirs.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/client.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/dynamic-rules.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/component-loader.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/conf.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/core.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/defs.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/device.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/error.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/event.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/event-dispatcher.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/event-hook.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/global-proxy.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/iterator.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/json-utils.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/link.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/log.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/metadata.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/settings.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/module.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/node.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/object.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/object-interest.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/object-manager.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/permission-manager.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/plugin.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/port.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/proc-utils.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/properties.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/proxy.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/proxy-interfaces.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/session-item.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/si-factory.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/si-interfaces.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/spa-json.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/spa-pod.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/spa-type.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/state.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/transition.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/wp.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/lib/wp/factory.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/lib/wp/wpversion.h to /usr/include/wireplumber-0.5/wp
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/meson-private/wireplumber-0.5.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/tools/shell-completion/wpctl.bash to /usr/share/bash-completion/completions
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/tools/shell-completion/wpctl.zsh to /usr/share/zsh/site-functions
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/src/config/wireplumber.conf to /usr/share/wireplumber
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/src/systemd/user/wireplumber.service to /usr/lib/systemd/user
+Installing /home/fusion809/lfs_packaging/wireplumber/wireplumber-0.5.20/build/src/systemd/user/wireplumber@.service to /usr/lib/systemd/user
+Installing symlink pointing to libwireplumber-0.5.so.0.520.0 to /usr/lib/libwireplumber-0.5.so.0
+Installing symlink pointing to libwireplumber-0.5.so.0 to /usr/lib/libwireplumber-0.5.so
+renamed '/usr/share/doc/wireplumber' -> '/usr/share/doc/wireplumber-0.5.20'
+0.5.20
+Updated registry for wireplumber to version 0.5.20
+[VERSION] wireplumber: 0.5.20
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package wireplumber in /var/lib/custom-packages/
