@@ -1,0 +1,50 @@
+===== Update check started: 2026-12-09 03:30:22 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261209_033022
+Packages needing attention: grub
+===== Starting updatec: 2026-12-09 03:30:24 AEST =====
+Checking for packages with missing file inventories...
+Applying updates in dependency order:
+  - grub
+
+Building custom package grub...
+[03:30:26] Found custom package for grub, bypassing BLFS aliases.
+[03:30:26] Custom package detected at /home/fusion809/lfs_packaging/grub (package: grub)
+[03:30:26] Extracting dependencies for custom package 'grub'...
+[03:30:26] Required deps: brotli bzip2 freetype fuse gcc git glibc libpng libselinux libtasn1 lvm2 make pcre2 systemd tar wget xz zlib 
+[03:30:26] Dependency 'brotli' already installed.
+[03:30:26] Dependency 'bzip2' already installed.
+[03:30:26] Dependency 'freetype' already installed.
+[03:30:26] Dependency 'fuse' already installed.
+[03:30:26] Dependency 'gcc' already installed.
+[03:30:26] Dependency 'git' already installed.
+[03:30:26] Dependency 'glibc' already installed.
+[03:30:26] Dependency 'libpng' already installed.
+[03:30:26] Dependency 'libselinux' already installed.
+[03:30:26] Dependency 'libtasn1' already installed.
+[03:30:26] Dependency 'lvm2' already installed.
+[03:30:26] Dependency 'make' already installed.
+[03:30:26] Dependency 'pcre2' already installed.
+[03:30:26] Dependency 'systemd' already installed.
+[03:30:26] Dependency 'tar' already installed.
+[03:30:26] Dependency 'wget' already installed.
+[03:30:26] Dependency 'xz' already installed.
+[03:30:26] Dependency 'zlib' already installed.
+[VERSION] grub: 2.18
+[03:30:28] Installing grub version: 2.18
+[03:30:28] Starting remote custom build for grub...
+--2026-12-09 03:30:33--  https://gitlab.freedesktop.org/gnu-grub/grub/-/archive/grub-2.18/grub-2.18.tar.bz2
+Resolving gitlab.freedesktop.org (gitlab.freedesktop.org)... 151.101.3.52, 151.101.67.52, 151.101.131.52, ...
+Connecting to gitlab.freedesktop.org (gitlab.freedesktop.org)|151.101.3.52|:443... connected.
+HTTP request sent, awaiting response... 404 
+2026-12-09 03:30:35 ERROR 404: (no description).
+
+[ERROR] build.sh exited with code 8 for grub
+[ERROR] Custom build failed for grub
+[03:30:35] ========================================
+[03:30:35] Build completed with 1 failure(s):
+[03:30:35]   - grub
+[03:30:35] ========================================
+Error: Build failed for grub. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-09 03:30:35 AEST
+Exit status: 1
