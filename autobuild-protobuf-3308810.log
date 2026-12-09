@@ -1,0 +1,835 @@
+[06:24:54] Found custom package for protobuf, bypassing BLFS aliases.
+[06:24:54] Custom package detected at /home/fusion809/lfs_packaging/protobuf (package: protobuf)
+[06:24:54] Extracting dependencies for custom package 'protobuf'...
+[06:24:54] Required deps: abseil-cpp gcc glibc zlib 
+[06:24:54] Dependency 'abseil-cpp' already installed.
+[06:24:54] Dependency 'gcc' already installed.
+[06:24:54] Dependency 'glibc' already installed.
+[06:24:54] Dependency 'zlib' already installed.
+[VERSION] protobuf: 37.0
+[06:24:55] Installing protobuf version: 37.0
+[06:24:55] Starting remote custom build for protobuf...
+--2026-12-10 06:25:00--  https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://release-assets.githubusercontent.com/github-production-release-asset/23357588/968fce24-eb43-46e2-a1fa-8ef8fb14d2c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-09T21%3A03%3A02Z&rscd=attachment%3B+filename%3Dprotobuf-37.0.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-09T20%3A02%3A56Z&ske=2026-12-09T21%3A03%3A02Z&sks=b&skv=2018-11-09&sig=pj3QyPLvbABkFke4NIfDvM3TFzbrxYO5v2FEt0VoMV8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Njg0ODIwMCwibmJmIjoxNzk2ODQ3OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.savZZzaI1VYdtSazGz_QgncwgNu5xNBsXqXDi8NySbQ&response-content-disposition=attachment%3B%20filename%3Dprotobuf-37.0.tar.gz&response-content-type=application%2Foctet-stream [following]
+--2026-12-10 06:25:00--  https://release-assets.githubusercontent.com/github-production-release-asset/23357588/968fce24-eb43-46e2-a1fa-8ef8fb14d2c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-09T21%3A03%3A02Z&rscd=attachment%3B+filename%3Dprotobuf-37.0.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-09T20%3A02%3A56Z&ske=2026-12-09T21%3A03%3A02Z&sks=b&skv=2018-11-09&sig=pj3QyPLvbABkFke4NIfDvM3TFzbrxYO5v2FEt0VoMV8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Njg0ODIwMCwibmJmIjoxNzk2ODQ3OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.savZZzaI1VYdtSazGz_QgncwgNu5xNBsXqXDi8NySbQ&response-content-disposition=attachment%3B%20filename%3Dprotobuf-37.0.tar.gz&response-content-type=application%2Foctet-stream
+Resolving release-assets.githubusercontent.com (release-assets.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
+Connecting to release-assets.githubusercontent.com (release-assets.githubusercontent.com)|185.199.111.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 7686705 (7.3M) [application/octet-stream]
+Saving to: ‘protobuf-37.0.tar.gz’
+
+protobuf-37.0.tar.g   0%[                    ]       0  --.-KB/s               protobuf-37.0.tar.g  26%[====>               ]   1.91M  9.51MB/s               protobuf-37.0.tar.g  56%[==========>         ]   4.15M  10.4MB/s               protobuf-37.0.tar.g  87%[================>   ]   6.39M  10.6MB/s               protobuf-37.0.tar.g 100%[===================>]   7.33M  10.7MB/s    in 0.7s    
+
+2026-12-10 06:25:01 (10.7 MB/s) - ‘protobuf-37.0.tar.gz’ saved [7686705/7686705]
+
+CMake Warning (deprecated) at CMakeLists.txt:7 (cmake_policy):
+  The OLD behavior for policy CMP0141 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- protobuf version: 37.0.0
+-- Performing Test protobuf_HAVE_LD_VERSION_SCRIPT
+-- Performing Test protobuf_HAVE_LD_VERSION_SCRIPT - Success
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Performing Test protobuf_HAVE_BUILTIN_ATOMICS
+-- Performing Test protobuf_HAVE_BUILTIN_ATOMICS - Success
+-- Configuring done (1.6s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/protobuf/protobuf-37.0/build
+[1/400] Building C object third_party/utf8_range/CMakeFiles/utf8_validity.dir/utf8_range.c.o
+[2/400] Building C object third_party/utf8_range/CMakeFiles/utf8_range.dir/utf8_range.c.o
+[3/400] Linking C shared library third_party/utf8_range/libutf8_validity.so.37.0.0
+[4/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/any.pb.cc.o
+[5/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/duration.pb.cc.o
+[6/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/api.pb.cc.o
+[7/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/empty.pb.cc.o
+[8/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/field_mask.pb.cc.o
+[9/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/source_context.pb.cc.o
+[10/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/timestamp.pb.cc.o
+[11/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/struct.pb.cc.o
+[12/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/type.pb.cc.o
+[13/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/any.cc.o
+[14/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/wrappers.pb.cc.o
+[15/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/any_lite.cc.o
+[16/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/arena_allocation_policy.cc.o
+[17/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/arena_align.cc.o
+[18/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/arenaz_sampler.cc.o
+[19/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/arena.cc.o
+[20/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/arenastring.cc.o
+[21/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/compiler/importer.cc.o
+[22/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/cpp_features.pb.cc.o
+[23/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/cpp_file_options.pb.cc.o
+[24/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/compiler/parser.cc.o
+[25/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/descriptor_database.cc.o
+[26/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/descriptor.pb.cc.o
+[27/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/dynamic_message.cc.o
+[28/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/extension_set.cc.o
+[29/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/extension_set_heavy.cc.o
+[30/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/generated_enum_util.cc.o
+[31/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/feature_resolver.cc.o
+[32/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/generated_message_bases.cc.o
+[33/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/descriptor.cc.o
+[34/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/generated_message_tctable_full.cc.o
+[35/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/generated_message_tctable_gen.cc.o
+[36/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/generated_message_util.cc.o
+[37/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/implicit_weak_message.cc.o
+[38/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/generated_message_reflection.cc.o
+[39/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/inlined_string_field.cc.o
+[40/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/generated_message_tctable_lite.cc.o
+[41/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/internal_feature_helper.cc.o
+[42/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/io_win32.cc.o
+[43/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/gzip_stream.cc.o
+[44/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/coded_stream.cc.o
+[45/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/strtod.cc.o
+[46/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/tokenizer.cc.o
+[47/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/zero_copy_sink.cc.o
+[48/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/printer.cc.o
+[49/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/zero_copy_stream.cc.o
+[50/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/zero_copy_stream_impl.cc.o
+[51/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/io/zero_copy_stream_impl_lite.cc.o
+[52/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/internal/message_path.cc.o
+[53/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/internal/lexer.cc.o
+[54/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/internal/untyped_message.cc.o
+[55/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/internal/parser.cc.o
+[56/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/internal/unparser.cc.o
+[57/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/internal/writer.cc.o
+[58/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/internal/zero_copy_buffered_stream.cc.o
+[59/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json/json.cc.o
+[60/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/json_enumvalue_options.pb.cc.o
+[61/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/map.cc.o
+[62/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/map_field.cc.o
+[63/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/message_lite.cc.o
+[64/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/micro_string.cc.o
+[65/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/offset_ptr.cc.o
+[66/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/message.cc.o
+[67/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/naming_style.cc.o
+[68/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/port.cc.o
+[69/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/parse_context.cc.o
+[70/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/raw_ptr.cc.o
+[71/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/reflection_mode.cc.o
+[72/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/private_access.cc.o
+[73/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/option_interpreter.cc.o
+[74/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/repeated_field.cc.o
+[75/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/service.cc.o
+[76/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/reflection_ops.cc.o
+[77/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/repeated_ptr_field.cc.o
+[78/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/stubs/common.cc.o
+[79/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/symbol.cc.o
+[80/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/symbol_checker.cc.o
+[81/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/type_id.cc.o
+[82/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/unknown_field_set_lite.cc.o
+[83/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/unknown_field_set.cc.o
+[84/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/util/delimited_message_util.cc.o
+[85/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/util/field_comparator.cc.o
+[86/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/text_format.cc.o
+[87/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/util/field_mask_util.cc.o
+[88/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/util/time_util.cc.o
+[89/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/util/type_resolver_util.cc.o
+[90/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/util/message_differencer.cc.o
+[91/400] Linking C shared library third_party/utf8_range/libutf8_range.so.37.0.0
+[92/400] Creating library symlink third_party/utf8_range/libutf8_validity.so
+[93/400] Building C object CMakeFiles/libupb.dir/upb/base/status.c.o
+[94/400] Building C object CMakeFiles/libupb.dir/upb/hash/common.c.o
+[95/400] Building C object CMakeFiles/libupb.dir/upb/json/decode.c.o
+[96/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/wire_format_lite.cc.o
+[97/400] Building CXX object CMakeFiles/libprotobuf.dir/src/google/protobuf/wire_format.cc.o
+[98/400] Building C object CMakeFiles/libupb.dir/upb/lex/atoi.c.o
+[99/400] Building C object CMakeFiles/libupb.dir/upb/lex/round_trip.c.o
+[100/400] Building C object CMakeFiles/libupb.dir/upb/lex/unicode.c.o
+[101/400] Building C object CMakeFiles/libupb.dir/upb/mem/alloc.c.o
+[102/400] Linking CXX shared library libprotobuf.so.37.0.0
+[103/400] Building C object CMakeFiles/libupb.dir/upb/json/encode.c.o
+[104/400] Building C object CMakeFiles/libupb.dir/upb/message/accessors.c.o
+[105/400] Building C object CMakeFiles/libupb.dir/upb/mem/arena.c.o
+[106/400] Building C object CMakeFiles/libupb.dir/upb/message/compare.c.o
+[107/400] Building C object CMakeFiles/libupb.dir/upb/message/array.c.o
+[108/400] Building C object CMakeFiles/libupb.dir/upb/message/compat.c.o
+[109/400] Building C object CMakeFiles/libupb.dir/upb/message/internal/compare_unknown.c.o
+[110/400] Building C object CMakeFiles/libupb.dir/upb/message/copy.c.o
+[111/400] Building C object CMakeFiles/libupb.dir/upb/message/internal/extension.c.o
+[112/400] Building C object CMakeFiles/libupb.dir/upb/message/internal/iterator.c.o
+[113/400] Building C object CMakeFiles/libupb.dir/upb/message/internal/message.c.o
+[114/400] Building C object CMakeFiles/libupb.dir/upb/message/map.c.o
+[115/400] Building C object CMakeFiles/libupb.dir/upb/message/convert.c.o
+[116/400] Building C object CMakeFiles/libupb.dir/upb/message/merge.c.o
+[117/400] Building C object CMakeFiles/libupb.dir/upb/message/map_sorter.c.o
+[118/400] Building C object CMakeFiles/libupb.dir/upb/mini_descriptor/build_enum.c.o
+[119/400] Building C object CMakeFiles/libupb.dir/upb/message/unknown_fields.c.o
+[120/400] Building C object CMakeFiles/libupb.dir/upb/message/message.c.o
+[121/400] Building C object CMakeFiles/libupb.dir/upb/mini_descriptor/internal/base92.c.o
+[122/400] Building C object CMakeFiles/libupb.dir/upb/mini_descriptor/internal/encode.c.o
+[123/400] Building C object CMakeFiles/libupb.dir/upb/mini_descriptor/link.c.o
+[124/400] Building C object CMakeFiles/libupb.dir/upb/mini_descriptor/decode.c.o
+[125/400] Building C object CMakeFiles/libupb.dir/upb/mini_table/compat.c.o
+[126/400] Building C object CMakeFiles/libupb.dir/upb/mini_table/extension_registry.c.o
+[127/400] Building C object CMakeFiles/libupb.dir/upb/mini_table/debug_string.c.o
+[128/400] Building C object CMakeFiles/libupb.dir/upb/mini_table/internal/message.c.o
+[129/400] Building C object CMakeFiles/libupb.dir/upb/mini_table/generated_registry.c.o
+[130/400] Building C object CMakeFiles/libupb.dir/upb/mini_table/message.c.o
+[131/400] Building C object CMakeFiles/libupb.dir/upb/port/port.c.o
+[132/400] Building C object CMakeFiles/libupb.dir/upb/reflection/def_type.c.o
+[133/400] Building C object CMakeFiles/libupb.dir/upb/reflection/desc_state.c.o
+[134/400] Building C object CMakeFiles/libupb.dir/upb/reflection/enum_reserved_range.c.o
+[135/400] Building C object CMakeFiles/libupb.dir/upb/reflection/def_pool.c.o
+[136/400] Building C object CMakeFiles/libupb.dir/upb/reflection/enum_def.c.o
+[137/400] Building C object CMakeFiles/libupb.dir/upb/reflection/enum_value_def.c.o
+[138/400] Building C object CMakeFiles/libupb.dir/upb/reflection/extension_range.c.o
+[139/400] Building C object CMakeFiles/libupb.dir/upb/reflection/internal/def_builder.c.o
+[140/400] Building C object CMakeFiles/libupb.dir/upb/reflection/internal/strdup2.c.o
+[141/400] Building C object CMakeFiles/libupb.dir/upb/reflection/field_def.c.o
+[142/400] Building C object CMakeFiles/libupb.dir/upb/reflection/file_def.c.o
+[143/400] Building C object CMakeFiles/libupb.dir/upb/reflection/message_reserved_range.c.o
+[144/400] Building C object CMakeFiles/libupb.dir/upb/reflection/message.c.o
+[145/400] Building C object CMakeFiles/libupb.dir/upb/reflection/method_def.c.o
+[146/400] Building C object CMakeFiles/libupb.dir/upb/reflection/message_def.c.o
+[147/400] Building C object CMakeFiles/libupb.dir/upb/text/debug_string.c.o
+[148/400] Building C object CMakeFiles/libupb.dir/upb/reflection/oneof_def.c.o
+[149/400] Building C object CMakeFiles/libupb.dir/upb/reflection/service_def.c.o
+[150/400] Building C object CMakeFiles/libupb.dir/upb/text/encode.c.o
+[151/400] Building C object CMakeFiles/libupb.dir/upb/text/internal/encode.c.o
+[152/400] Building C object CMakeFiles/libupb.dir/upb/util/required_fields.c.o
+[153/400] Building C object CMakeFiles/libupb.dir/upb/wire/byte_size.c.o
+[154/400] Building C object CMakeFiles/libupb.dir/upb/wire/decode_fast/select.c.o
+[155/400] Building C object CMakeFiles/libupb.dir/upb/wire/encode.c.o
+[156/400] Building C object CMakeFiles/libupb.dir/upb/wire/encode_extension.c.o
+[157/400] Building C object CMakeFiles/libupb.dir/upb/wire/eps_copy_input_stream.c.o
+[158/400] Building C object CMakeFiles/libupb.dir/upb/wire/internal/back_alloc.c.o
+[159/400] Building C object CMakeFiles/libupb.dir/upb/wire/internal/decoder.c.o
+[160/400] Building C object CMakeFiles/libupb.dir/upb/util/def_to_proto.c.o
+[161/400] Building C object CMakeFiles/libupb.dir/upb/wire/decode.c.o
+[162/400] Building C object CMakeFiles/libupb.dir/upb/wire/reader.c.o
+[163/400] Building C object CMakeFiles/libupb.dir/upb/reflection/cmake/google/protobuf/descriptor.upb_minitable.c.o
+[164/400] Creating library symlink third_party/utf8_range/libutf8_range.so
+[165/400] Creating library symlink libprotobuf.so
+[166/400] Building C object CMakeFiles/libupb.dir/upb/reflection/cmake/google/protobuf/json_enumvalue_options.upb_minitable.c.o
+[167/400] Building C object CMakeFiles/libupb.dir/upb/wire/internal/encoder.c.o
+[168/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/code_generator.cc.o
+[169/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/code_generator_lite.cc.o
+[170/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/extension.cc.o
+[171/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/enum.cc.o
+[172/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/command_line_interface.cc.o
+[173/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_chunk.cc.o
+[174/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field.cc.o
+[175/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_generators/enum_field.cc.o
+[176/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_generators/cord_field.cc.o
+[177/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_generators/map_field.cc.o
+[178/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_generators/primitive_field.cc.o
+[179/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_generators/message_field.cc.o
+[180/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_layout.cc.o
+[181/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_generators/string_field.cc.o
+[182/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/field_generators/string_view_field.cc.o
+[183/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/generator.cc.o
+[184/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/ifndef_guard.cc.o
+[185/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/helpers.cc.o
+[186/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/file.cc.o
+[187/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/namespace_printer.cc.o
+[188/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/message_layout_helper.cc.o
+[189/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/parse_function_generator.cc.o
+[190/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/service.cc.o
+[191/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/c_sharp_features.pb.cc.o
+[192/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/tracker.cc.o
+[193/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/cpp/message.cc.o
+[194/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_doc_comment.cc.o
+[195/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_enum.cc.o
+[196/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_enum_field.cc.o
+[197/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_generator.cc.o
+[198/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_helpers.cc.o
+[199/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_field_base.cc.o
+[200/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_map_field.cc.o
+[201/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_message_field.cc.o
+[202/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_message.cc.o
+[203/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_primitive_field.cc.o
+[204/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_reflection_class.cc.o
+[205/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_repeated_enum_field.cc.o
+[206/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_repeated_message_field.cc.o
+[207/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_source_generator_base.cc.o
+[208/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_repeated_primitive_field.cc.o
+[209/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/names.cc.o
+[210/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/csharp/csharp_wrapper_field.cc.o
+[211/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/context.cc.o
+[212/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/doc_comment.cc.o
+[213/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/field_common.cc.o
+[214/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/file.cc.o
+[215/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/enum.cc.o
+[216/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/enum_field.cc.o
+[217/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/field_generator.cc.o
+[218/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/extension.cc.o
+[219/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/make_field_gens.cc.o
+[220/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/generator_factory.cc.o
+[221/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/map_field.cc.o
+[222/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/message_builder.cc.o
+[223/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/message.cc.o
+[224/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/oneof_generator.cc.o
+[225/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/message_field.cc.o
+[226/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/primitive_field.cc.o
+[227/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/service.cc.o
+[228/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/full/string_field.cc.o
+[229/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/generator.cc.o
+[230/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/helpers.cc.o
+[231/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/java_features.pb.cc.o
+[232/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/internal_helpers.cc.o
+[233/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/enum.cc.o
+[234/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/extension.cc.o
+[235/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/enum_field.cc.o
+[236/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/generator_factory.cc.o
+[237/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/make_field_gens.cc.o
+[238/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/map_field.cc.o
+[239/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/message.cc.o
+[240/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/message_builder.cc.o
+[241/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/message_field.cc.o
+[242/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/string_field.cc.o
+[243/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/lite/primitive_field.cc.o
+[244/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/message_serialization.cc.o
+[245/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/names.cc.o
+[246/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/name_resolver.cc.o
+[247/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/java/shared_code_generator.cc.o
+[248/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/kotlin/file.cc.o
+[249/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/kotlin/field.cc.o
+[250/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/kotlin/generator.cc.o
+[251/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/enum.cc.o
+[252/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/kotlin/message.cc.o
+[253/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/enum_field.cc.o
+[254/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/extension.cc.o
+[255/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/field.cc.o
+[256/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/file.cc.o
+[257/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/generator.cc.o
+[258/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/helpers.cc.o
+[259/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/line_consumer.cc.o
+[260/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/import_writer.cc.o
+[261/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/map_field.cc.o
+[262/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/message_field.cc.o
+[263/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/message.cc.o
+[264/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/names.cc.o
+[265/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/oneof.cc.o
+[266/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/primitive_field.cc.o
+[267/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/objectivec/tf_decode_data.cc.o
+[268/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/php/names.cc.o
+[269/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/plugin.cc.o
+[270/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/plugin.pb.cc.o
+[271/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/php/php_generator.cc.o
+[272/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/python/helpers.cc.o
+[273/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/python/names.cc.o
+[274/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/python/generator.cc.o
+[275/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/python/pyi_generator.cc.o
+[276/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/retention.cc.o
+[277/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/accessor_case.cc.o
+[278/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/ruby/rbs_generator.cc.o
+[279/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/ruby/ruby_generator.cc.o
+[280/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/accessors.cc.o
+[281/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/default_value.cc.o
+[282/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/map.cc.o
+[283/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/repeated_field.cc.o
+[284/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/singular_cord.cc.o
+[285/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/singular_message.cc.o
+[286/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/singular_scalar.cc.o
+[287/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/singular_string.cc.o
+[288/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/unsupported_field.cc.o
+[289/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/accessors/with_presence.cc.o
+[290/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/context.cc.o
+[291/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/crate_mapping.cc.o
+[292/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/extension.cc.o
+[293/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/enum.cc.o
+[294/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/generator.cc.o
+[295/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/naming.cc.o
+[296/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/message.cc.o
+[297/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/relative_path.cc.o
+[298/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/rust_field_type.cc.o
+[299/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/oneof.cc.o
+[300/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/rust_keywords.cc.o
+[301/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/subprocess.cc.o
+[302/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/rust/upb_helpers.cc.o
+[303/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/versions.cc.o
+[304/400] Building CXX object CMakeFiles/libprotoc.dir/src/google/protobuf/compiler/zip_writer.cc.o
+[305/400] Building CXX object CMakeFiles/libprotoc.dir/upb_generator/common/names.cc.o
+[306/400] Building CXX object CMakeFiles/libprotoc.dir/upb_generator/minitable/names.cc.o
+[307/400] Building CXX object CMakeFiles/libprotoc.dir/upb_generator/common.cc.o
+[308/400] Building CXX object CMakeFiles/libprotoc.dir/upb_generator/minitable/names_internal.cc.o
+[309/400] Linking C static library libupb.a
+[310/400] Building CXX object CMakeFiles/libprotoc.dir/upb_generator/file_layout.cc.o
+[311/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/any_lite.cc.o
+[312/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/arena_align.cc.o
+[313/400] Building CXX object CMakeFiles/libprotoc.dir/upb_generator/plugin.cc.o
+[314/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/arena_allocation_policy.cc.o
+[315/400] Linking CXX shared library libprotoc.so.37.0.0
+[316/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/arena.cc.o
+[317/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/arenaz_sampler.cc.o
+[318/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/arenastring.cc.o
+[319/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/generated_enum_util.cc.o
+[320/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/generated_message_util.cc.o
+[321/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/extension_set.cc.o
+[322/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/implicit_weak_message.cc.o
+[323/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/inlined_string_field.cc.o
+[324/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/io/io_win32.cc.o
+[325/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/io/coded_stream.cc.o
+[326/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/io/zero_copy_stream.cc.o
+[327/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/io/zero_copy_stream_impl.cc.o
+[328/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/generated_message_tctable_lite.cc.o
+[329/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/io/zero_copy_stream_impl_lite.cc.o
+[330/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/message_lite.cc.o
+[331/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/micro_string.cc.o
+[332/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/map.cc.o
+[333/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/offset_ptr.cc.o
+[334/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/port.cc.o
+[335/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/raw_ptr.cc.o
+[336/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/private_access.cc.o
+[337/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/parse_context.cc.o
+[338/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/repeated_field.cc.o
+[339/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/repeated_ptr_field.cc.o
+[340/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/type_id.cc.o
+[341/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/stubs/common.cc.o
+[342/400] Creating library symlink libprotoc.so
+[343/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/unknown_field_set_lite.cc.o
+[344/400] Building CXX object CMakeFiles/libprotobuf-lite.dir/src/google/protobuf/wire_format_lite.cc.o
+[345/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/src/google/protobuf/compiler/code_generator.cc.o
+[346/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/src/google/protobuf/compiler/code_generator_lite.cc.o
+[347/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/src/google/protobuf/compiler/plugin.cc.o
+[348/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/src/google/protobuf/compiler/plugin.pb.cc.o
+[349/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/src/google/protobuf/compiler/retention.cc.o
+[350/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/c/names.cc.o
+[351/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/c/names_internal.cc.o
+[352/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/common/names.cc.o
+[353/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/common.cc.o
+[354/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/minitable/names.cc.o
+[355/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/minitable/names_internal.cc.o
+[356/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/c/generator.cc.o
+[357/400] Building C object CMakeFiles/protoc-gen-upb.dir/upb_generator/cmake/google/protobuf/compiler/plugin.upb_minitable.c.o
+[358/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/file_layout.cc.o
+[359/400] Building CXX object CMakeFiles/protoc-gen-upb.dir/upb_generator/plugin.cc.o
+[360/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/src/google/protobuf/compiler/code_generator.cc.o
+[361/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/src/google/protobuf/compiler/code_generator_lite.cc.o
+[362/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/src/google/protobuf/compiler/plugin.cc.o
+[363/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/src/google/protobuf/compiler/plugin.pb.cc.o
+[364/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/common/names.cc.o
+[365/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/src/google/protobuf/compiler/retention.cc.o
+[366/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/common.cc.o
+[367/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/minitable/names.cc.o
+[368/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/minitable/names_internal.cc.o
+[369/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/file_layout.cc.o
+[370/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/plugin.cc.o
+[371/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/reflection/names.cc.o
+[372/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/reflection/generator.cc.o
+[373/400] Building C object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/cmake/google/protobuf/compiler/plugin.upb_minitable.c.o
+[374/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/reflection/header.cc.o
+[375/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/src/google/protobuf/compiler/code_generator.cc.o
+[376/400] Building CXX object CMakeFiles/protoc-gen-upbdefs.dir/upb_generator/reflection/source.cc.o
+[377/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/src/google/protobuf/compiler/code_generator_lite.cc.o
+[378/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/src/google/protobuf/compiler/plugin.cc.o
+[379/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/common.cc.o
+[380/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/src/google/protobuf/compiler/plugin.pb.cc.o
+[381/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/common/names.cc.o
+[382/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/src/google/protobuf/compiler/retention.cc.o
+[383/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/file_layout.cc.o
+[384/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/minitable/names.cc.o
+[385/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/minitable/names_internal.cc.o
+[386/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/minitable/main.cc.o
+[387/400] Building C object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/cmake/google/protobuf/compiler/plugin.upb_minitable.c.o
+[388/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/minitable/generator.cc.o
+[389/400] Linking CXX shared library libprotobuf-lite.so.37.0.0
+[390/400] Linking CXX executable protoc-gen-upb-37.0.0
+[391/400] Linking CXX executable protoc-gen-upbdefs-37.0.0
+[392/400] Creating library symlink libprotobuf-lite.so
+[393/400] Creating executable symlink protoc-gen-upb
+[394/400] Creating executable symlink protoc-gen-upbdefs
+[395/400] Building CXX object CMakeFiles/protoc-gen-upb_minitable.dir/upb_generator/plugin.cc.o
+[396/400] Linking CXX executable protoc-gen-upb_minitable-37.0.0
+[397/400] Creating executable symlink protoc-gen-upb_minitable
+[398/400] Building CXX object CMakeFiles/protoc.dir/src/google/protobuf/compiler/main.cc.o
+[399/400] Linking CXX executable protoc-37.0.0
+[400/400] Creating executable symlink protoc
+[0/1] Install the project...
+-- Install configuration: "Release"
+-- Old export file "/usr/lib/cmake/utf8_range/utf8_range-targets.cmake" will be replaced.  Removing files [/usr/lib/cmake/utf8_range/utf8_range-targets-release.cmake].
+-- Installing: /usr/lib/cmake/utf8_range/utf8_range-targets.cmake
+-- Installing: /usr/lib/cmake/utf8_range/utf8_range-targets-release.cmake
+-- Installing: /usr/lib/libutf8_validity.so.37.0.0
+-- Installing: /usr/lib/libutf8_validity.so
+-- Installing: /usr/lib/libutf8_range.so.37.0.0
+-- Installing: /usr/lib/libutf8_range.so
+-- Installing: /usr/lib/cmake/utf8_range/utf8_range-config.cmake
+-- Installing: /usr/lib/pkgconfig/utf8_range.pc
+-- Installing: /usr/include/utf8_range.h
+-- Installing: /usr/include/utf8_validity.h
+-- Installing: /usr/lib/libprotobuf-lite.so.37.0.0
+-- Set non-toolchain portion of runtime path of "/usr/lib/libprotobuf-lite.so.37.0.0" to ""
+-- Installing: /usr/lib/libprotobuf-lite.so
+-- Installing: /usr/lib/libprotobuf.so.37.0.0
+-- Set non-toolchain portion of runtime path of "/usr/lib/libprotobuf.so.37.0.0" to ""
+-- Installing: /usr/lib/libprotobuf.so
+-- Installing: /usr/lib/libprotoc.so.37.0.0
+-- Set non-toolchain portion of runtime path of "/usr/lib/libprotoc.so.37.0.0" to ""
+-- Installing: /usr/lib/libprotoc.so
+-- Installing: /usr/lib/libupb.a
+-- Installing: /usr/bin/protoc-37.0.0
+-- Installing: /usr/bin/protoc
+-- Set non-toolchain portion of runtime path of "/usr/bin/protoc-37.0.0" to ""
+-- Installing: /usr/bin/protoc-gen-upb-37.0.0
+-- Installing: /usr/bin/protoc-gen-upb
+-- Set non-toolchain portion of runtime path of "/usr/bin/protoc-gen-upb-37.0.0" to ""
+-- Installing: /usr/bin/protoc-gen-upbdefs-37.0.0
+-- Installing: /usr/bin/protoc-gen-upbdefs
+-- Set non-toolchain portion of runtime path of "/usr/bin/protoc-gen-upbdefs-37.0.0" to ""
+-- Installing: /usr/bin/protoc-gen-upb_minitable-37.0.0
+-- Installing: /usr/bin/protoc-gen-upb_minitable
+-- Set non-toolchain portion of runtime path of "/usr/bin/protoc-gen-upb_minitable-37.0.0" to ""
+-- Installing: /usr/lib/pkgconfig/protobuf-lite.pc
+-- Installing: /usr/lib/pkgconfig/protobuf.pc
+-- Installing: /usr/lib/pkgconfig/upb.pc
+-- Installing: /usr/include/google/protobuf/descriptor.upb.h
+-- Installing: /usr/include/google/protobuf/descriptor.upb_minitable.h
+-- Installing: /usr/include/google/protobuf/json_enumvalue_options.upb.h
+-- Installing: /usr/include/google/protobuf/json_enumvalue_options.upb_minitable.h
+-- Installing: /usr/include/google/protobuf/any.pb.h
+-- Installing: /usr/include/google/protobuf/api.pb.h
+-- Installing: /usr/include/google/protobuf/duration.pb.h
+-- Installing: /usr/include/google/protobuf/empty.pb.h
+-- Installing: /usr/include/google/protobuf/field_mask.pb.h
+-- Installing: /usr/include/google/protobuf/source_context.pb.h
+-- Installing: /usr/include/google/protobuf/struct.pb.h
+-- Installing: /usr/include/google/protobuf/timestamp.pb.h
+-- Installing: /usr/include/google/protobuf/type.pb.h
+-- Installing: /usr/include/google/protobuf/wrappers.pb.h
+-- Installing: /usr/include/google/protobuf/any.h
+-- Installing: /usr/include/google/protobuf/arena.h
+-- Installing: /usr/include/google/protobuf/arena_align.h
+-- Installing: /usr/include/google/protobuf/arena_allocation_policy.h
+-- Installing: /usr/include/google/protobuf/arena_cleanup.h
+-- Installing: /usr/include/google/protobuf/arenastring.h
+-- Installing: /usr/include/google/protobuf/arenaz_sampler.h
+-- Installing: /usr/include/google/protobuf/class_data.h
+-- Installing: /usr/include/google/protobuf/compiler/importer.h
+-- Installing: /usr/include/google/protobuf/compiler/parser.h
+-- Installing: /usr/include/google/protobuf/cpp_edition_defaults.h
+-- Installing: /usr/include/google/protobuf/cpp_features.pb.h
+-- Installing: /usr/include/google/protobuf/cpp_file_options.pb.h
+-- Installing: /usr/include/google/protobuf/descriptor.h
+-- Installing: /usr/include/google/protobuf/descriptor.pb.h
+-- Installing: /usr/include/google/protobuf/descriptor_builder.h
+-- Installing: /usr/include/google/protobuf/descriptor_database.h
+-- Installing: /usr/include/google/protobuf/descriptor_legacy.h
+-- Installing: /usr/include/google/protobuf/descriptor_lite.h
+-- Installing: /usr/include/google/protobuf/descriptor_visitor.h
+-- Installing: /usr/include/google/protobuf/dynamic_message.h
+-- Installing: /usr/include/google/protobuf/endian.h
+-- Installing: /usr/include/google/protobuf/explicitly_constructed.h
+-- Installing: /usr/include/google/protobuf/extension_set.h
+-- Installing: /usr/include/google/protobuf/extension_set_inl.h
+-- Installing: /usr/include/google/protobuf/feature_resolver.h
+-- Installing: /usr/include/google/protobuf/field_access_listener.h
+-- Installing: /usr/include/google/protobuf/field_with_arena.h
+-- Installing: /usr/include/google/protobuf/generated_enum_reflection.h
+-- Installing: /usr/include/google/protobuf/generated_enum_util.h
+-- Installing: /usr/include/google/protobuf/generated_message_bases.h
+-- Installing: /usr/include/google/protobuf/generated_message_reflection.h
+-- Installing: /usr/include/google/protobuf/generated_message_tctable_decl.h
+-- Installing: /usr/include/google/protobuf/generated_message_tctable_gen.h
+-- Installing: /usr/include/google/protobuf/generated_message_tctable_impl.h
+-- Installing: /usr/include/google/protobuf/generated_message_util.h
+-- Installing: /usr/include/google/protobuf/has_bits.h
+-- Installing: /usr/include/google/protobuf/implicit_weak_message.h
+-- Installing: /usr/include/google/protobuf/inlined_string_field.h
+-- Installing: /usr/include/google/protobuf/internal_feature_helper.h
+-- Installing: /usr/include/google/protobuf/internal_metadata_locator.h
+-- Installing: /usr/include/google/protobuf/internal_visibility.h
+-- Installing: /usr/include/google/protobuf/io/coded_stream.h
+-- Installing: /usr/include/google/protobuf/io/gzip_stream.h
+-- Installing: /usr/include/google/protobuf/io/io_win32.h
+-- Installing: /usr/include/google/protobuf/io/printer.h
+-- Installing: /usr/include/google/protobuf/io/strtod.h
+-- Installing: /usr/include/google/protobuf/io/tokenizer.h
+-- Installing: /usr/include/google/protobuf/io/zero_copy_sink.h
+-- Installing: /usr/include/google/protobuf/io/zero_copy_stream.h
+-- Installing: /usr/include/google/protobuf/io/zero_copy_stream_impl.h
+-- Installing: /usr/include/google/protobuf/io/zero_copy_stream_impl_lite.h
+-- Installing: /usr/include/google/protobuf/json/internal/descriptor_traits.h
+-- Installing: /usr/include/google/protobuf/json/internal/lexer.h
+-- Installing: /usr/include/google/protobuf/json/internal/message_path.h
+-- Installing: /usr/include/google/protobuf/json/internal/parser.h
+-- Installing: /usr/include/google/protobuf/json/internal/parser_traits.h
+-- Installing: /usr/include/google/protobuf/json/internal/unparser.h
+-- Installing: /usr/include/google/protobuf/json/internal/unparser_traits.h
+-- Installing: /usr/include/google/protobuf/json/internal/untyped_message.h
+-- Installing: /usr/include/google/protobuf/json/internal/writer.h
+-- Installing: /usr/include/google/protobuf/json/internal/zero_copy_buffered_stream.h
+-- Installing: /usr/include/google/protobuf/json/json.h
+-- Installing: /usr/include/google/protobuf/json_enumvalue_options.pb.h
+-- Installing: /usr/include/google/protobuf/map.h
+-- Installing: /usr/include/google/protobuf/map_entry.h
+-- Installing: /usr/include/google/protobuf/map_field.h
+-- Installing: /usr/include/google/protobuf/map_field_lite.h
+-- Installing: /usr/include/google/protobuf/map_type_handler.h
+-- Installing: /usr/include/google/protobuf/message.h
+-- Installing: /usr/include/google/protobuf/message_lite.h
+-- Installing: /usr/include/google/protobuf/message_traits.h
+-- Installing: /usr/include/google/protobuf/metadata.h
+-- Installing: /usr/include/google/protobuf/metadata_lite.h
+-- Installing: /usr/include/google/protobuf/micro_string.h
+-- Installing: /usr/include/google/protobuf/naming_style.h
+-- Installing: /usr/include/google/protobuf/offset_ptr.h
+-- Installing: /usr/include/google/protobuf/option_interpreter.h
+-- Installing: /usr/include/google/protobuf/os_macros_restore.inc
+-- Installing: /usr/include/google/protobuf/os_macros_undef.inc
+-- Installing: /usr/include/google/protobuf/parse_context.h
+-- Installing: /usr/include/google/protobuf/port.h
+-- Installing: /usr/include/google/protobuf/port_def.inc
+-- Installing: /usr/include/google/protobuf/port_undef.inc
+-- Installing: /usr/include/google/protobuf/private_access.h
+-- Installing: /usr/include/google/protobuf/raw_ptr.h
+-- Installing: /usr/include/google/protobuf/reflection.h
+-- Installing: /usr/include/google/protobuf/reflection_internal.h
+-- Installing: /usr/include/google/protobuf/reflection_mode.h
+-- Installing: /usr/include/google/protobuf/reflection_ops.h
+-- Installing: /usr/include/google/protobuf/reflection_visit_field_info.h
+-- Installing: /usr/include/google/protobuf/reflection_visit_fields.h
+-- Installing: /usr/include/google/protobuf/repeated_field.h
+-- Installing: /usr/include/google/protobuf/repeated_field_proxy.h
+-- Installing: /usr/include/google/protobuf/repeated_field_proxy_iterator.h
+-- Installing: /usr/include/google/protobuf/repeated_field_proxy_traits.h
+-- Installing: /usr/include/google/protobuf/repeated_ptr_field.h
+-- Installing: /usr/include/google/protobuf/runtime_version.h
+-- Installing: /usr/include/google/protobuf/serial_arena.h
+-- Installing: /usr/include/google/protobuf/service.h
+-- Installing: /usr/include/google/protobuf/static_message_factory.h
+-- Installing: /usr/include/google/protobuf/string_block.h
+-- Installing: /usr/include/google/protobuf/stubs/callback.h
+-- Installing: /usr/include/google/protobuf/stubs/common.h
+-- Installing: /usr/include/google/protobuf/stubs/platform_macros.h
+-- Installing: /usr/include/google/protobuf/stubs/port.h
+-- Installing: /usr/include/google/protobuf/stubs/status_macros.h
+-- Installing: /usr/include/google/protobuf/symbol.h
+-- Installing: /usr/include/google/protobuf/symbol_checker.h
+-- Installing: /usr/include/google/protobuf/text_format.h
+-- Installing: /usr/include/google/protobuf/thread_safe_arena.h
+-- Installing: /usr/include/google/protobuf/type_id.h
+-- Installing: /usr/include/google/protobuf/unknown_field_set.h
+-- Installing: /usr/include/google/protobuf/util/delimited_message_util.h
+-- Installing: /usr/include/google/protobuf/util/field_comparator.h
+-- Installing: /usr/include/google/protobuf/util/field_mask_util.h
+-- Installing: /usr/include/google/protobuf/util/internal_timeval.h
+-- Installing: /usr/include/google/protobuf/util/json_util.h
+-- Installing: /usr/include/google/protobuf/util/message_differencer.h
+-- Installing: /usr/include/google/protobuf/util/time_util.h
+-- Installing: /usr/include/google/protobuf/util/type_resolver.h
+-- Installing: /usr/include/google/protobuf/util/type_resolver_util.h
+-- Installing: /usr/include/google/protobuf/varint_shuffle.h
+-- Installing: /usr/include/google/protobuf/wire_format.h
+-- Installing: /usr/include/google/protobuf/wire_format_lite.h
+-- Installing: /usr/include/google/protobuf/compiler/code_generator.h
+-- Installing: /usr/include/google/protobuf/compiler/code_generator_lite.h
+-- Installing: /usr/include/google/protobuf/compiler/command_line_interface.h
+-- Installing: /usr/include/google/protobuf/compiler/cpp/helpers.h
+-- Installing: /usr/include/google/protobuf/compiler/cpp/names.h
+-- Installing: /usr/include/google/protobuf/compiler/cpp/options.h
+-- Installing: /usr/include/google/protobuf/compiler/csharp/names.h
+-- Installing: /usr/include/google/protobuf/compiler/java/doc_comment.h
+-- Installing: /usr/include/google/protobuf/compiler/java/generator.h
+-- Installing: /usr/include/google/protobuf/compiler/java/helpers.h
+-- Installing: /usr/include/google/protobuf/compiler/java/java_features.pb.h
+-- Installing: /usr/include/google/protobuf/compiler/java/name_resolver.h
+-- Installing: /usr/include/google/protobuf/compiler/java/names.h
+-- Installing: /usr/include/google/protobuf/compiler/java/names_internal.h
+-- Installing: /usr/include/google/protobuf/compiler/java/options.h
+-- Installing: /usr/include/google/protobuf/compiler/notices.h
+-- Installing: /usr/include/google/protobuf/compiler/objectivec/line_consumer.h
+-- Installing: /usr/include/google/protobuf/compiler/objectivec/names.h
+-- Installing: /usr/include/google/protobuf/compiler/objectivec/nsobject_methods.h
+-- Installing: /usr/include/google/protobuf/compiler/php/names.h
+-- Installing: /usr/include/google/protobuf/compiler/plugin.h
+-- Installing: /usr/include/google/protobuf/compiler/plugin.pb.h
+-- Installing: /usr/include/google/protobuf/compiler/python/names.h
+-- Installing: /usr/include/google/protobuf/compiler/retention.h
+-- Installing: /usr/include/google/protobuf/compiler/scc.h
+-- Installing: /usr/include/google/protobuf/compiler/subprocess.h
+-- Installing: /usr/include/google/protobuf/compiler/versions.h
+-- Installing: /usr/include/google/protobuf/compiler/zip_writer.h
+-- Installing: /usr/include/google/protobuf/compiler/plugin.proto
+-- Installing: /usr/include/google/protobuf/c_sharp_features.proto
+-- Installing: /usr/include/google/protobuf/go_features.proto
+-- Installing: /usr/include/google/protobuf/java_features.proto
+-- Installing: /usr/include/google/protobuf/any.proto
+-- Installing: /usr/include/google/protobuf/api.proto
+-- Installing: /usr/include/google/protobuf/cpp_features.proto
+-- Installing: /usr/include/google/protobuf/cpp_file_options.proto
+-- Installing: /usr/include/google/protobuf/cpp_options.proto
+-- Installing: /usr/include/google/protobuf/descriptor.proto
+-- Installing: /usr/include/google/protobuf/duration.proto
+-- Installing: /usr/include/google/protobuf/empty.proto
+-- Installing: /usr/include/google/protobuf/field_mask.proto
+-- Installing: /usr/include/google/protobuf/json_enumvalue_options.proto
+-- Installing: /usr/include/google/protobuf/json_options.proto
+-- Installing: /usr/include/google/protobuf/source_context.proto
+-- Installing: /usr/include/google/protobuf/struct.proto
+-- Installing: /usr/include/google/protobuf/timestamp.proto
+-- Installing: /usr/include/google/protobuf/type.proto
+-- Installing: /usr/include/google/protobuf/wrappers.proto
+-- Installing: /usr/include/upb/base/descriptor_constants.h
+-- Installing: /usr/include/upb/base/error_handler.h
+-- Installing: /usr/include/upb/base/internal/endian.h
+-- Installing: /usr/include/upb/base/internal/log2.h
+-- Installing: /usr/include/upb/base/status.h
+-- Installing: /usr/include/upb/base/status.hpp
+-- Installing: /usr/include/upb/base/string_view.h
+-- Installing: /usr/include/upb/base/upcast.h
+-- Installing: /usr/include/upb/generated_code_support.h
+-- Installing: /usr/include/upb/hash/common.h
+-- Installing: /usr/include/upb/hash/ext_table.h
+-- Installing: /usr/include/upb/hash/int_table.h
+-- Installing: /usr/include/upb/hash/str_table.h
+-- Installing: /usr/include/upb/json/decode.h
+-- Installing: /usr/include/upb/json/encode.h
+-- Installing: /usr/include/upb/lex/atoi.h
+-- Installing: /usr/include/upb/lex/round_trip.h
+-- Installing: /usr/include/upb/lex/unicode.h
+-- Installing: /usr/include/upb/mem/alloc.h
+-- Installing: /usr/include/upb/mem/arena.h
+-- Installing: /usr/include/upb/mem/arena.hpp
+-- Installing: /usr/include/upb/mem/internal/alloc.h
+-- Installing: /usr/include/upb/mem/internal/arena.h
+-- Installing: /usr/include/upb/message/accessors.h
+-- Installing: /usr/include/upb/message/array.h
+-- Installing: /usr/include/upb/message/compare.h
+-- Installing: /usr/include/upb/message/compat.h
+-- Installing: /usr/include/upb/message/convert.h
+-- Installing: /usr/include/upb/message/copy.h
+-- Installing: /usr/include/upb/message/internal/accessors.h
+-- Installing: /usr/include/upb/message/internal/array.h
+-- Installing: /usr/include/upb/message/internal/compare_unknown.h
+-- Installing: /usr/include/upb/message/internal/extension.h
+-- Installing: /usr/include/upb/message/internal/field_data.h
+-- Installing: /usr/include/upb/message/internal/iterator.h
+-- Installing: /usr/include/upb/message/internal/map.h
+-- Installing: /usr/include/upb/message/internal/map_entry.h
+-- Installing: /usr/include/upb/message/internal/map_sorter.h
+-- Installing: /usr/include/upb/message/internal/message.h
+-- Installing: /usr/include/upb/message/internal/types.h
+-- Installing: /usr/include/upb/message/map.h
+-- Installing: /usr/include/upb/message/map_gencode_util.h
+-- Installing: /usr/include/upb/message/merge.h
+-- Installing: /usr/include/upb/message/message.h
+-- Installing: /usr/include/upb/message/unknown_fields.h
+-- Installing: /usr/include/upb/message/value.h
+-- Installing: /usr/include/upb/mini_descriptor/build_enum.h
+-- Installing: /usr/include/upb/mini_descriptor/decode.h
+-- Installing: /usr/include/upb/mini_descriptor/internal/base92.h
+-- Installing: /usr/include/upb/mini_descriptor/internal/decoder.h
+-- Installing: /usr/include/upb/mini_descriptor/internal/encode.h
+-- Installing: /usr/include/upb/mini_descriptor/internal/encode.hpp
+-- Installing: /usr/include/upb/mini_descriptor/internal/modifiers.h
+-- Installing: /usr/include/upb/mini_descriptor/internal/wire_constants.h
+-- Installing: /usr/include/upb/mini_descriptor/link.h
+-- Installing: /usr/include/upb/mini_table/compat.h
+-- Installing: /usr/include/upb/mini_table/debug_string.h
+-- Installing: /usr/include/upb/mini_table/enum.h
+-- Installing: /usr/include/upb/mini_table/extension.h
+-- Installing: /usr/include/upb/mini_table/extension_registry.h
+-- Installing: /usr/include/upb/mini_table/field.h
+-- Installing: /usr/include/upb/mini_table/file.h
+-- Installing: /usr/include/upb/mini_table/generated_registry.h
+-- Installing: /usr/include/upb/mini_table/internal/enum.h
+-- Installing: /usr/include/upb/mini_table/internal/extension.h
+-- Installing: /usr/include/upb/mini_table/internal/field.h
+-- Installing: /usr/include/upb/mini_table/internal/file.h
+-- Installing: /usr/include/upb/mini_table/internal/generated_registry.h
+-- Installing: /usr/include/upb/mini_table/internal/message.h
+-- Installing: /usr/include/upb/mini_table/internal/size_log2.h
+-- Installing: /usr/include/upb/mini_table/internal/sub.h
+-- Installing: /usr/include/upb/mini_table/message.h
+-- Installing: /usr/include/upb/mini_table/sub.h
+-- Installing: /usr/include/upb/port/atomic.h
+-- Installing: /usr/include/upb/port/def.inc
+-- Installing: /usr/include/upb/port/overflow.h
+-- Installing: /usr/include/upb/port/sanitizers.h
+-- Installing: /usr/include/upb/port/undef.inc
+-- Installing: /usr/include/upb/port/vsnprintf_compat.h
+-- Installing: /usr/include/upb/reflection/common.h
+-- Installing: /usr/include/upb/reflection/def.h
+-- Installing: /usr/include/upb/reflection/def_pool.h
+-- Installing: /usr/include/upb/reflection/def_type.h
+-- Installing: /usr/include/upb/reflection/descriptor_bootstrap.h
+-- Installing: /usr/include/upb/reflection/enum_def.h
+-- Installing: /usr/include/upb/reflection/enum_reserved_range.h
+-- Installing: /usr/include/upb/reflection/enum_value_def.h
+-- Installing: /usr/include/upb/reflection/extension_range.h
+-- Installing: /usr/include/upb/reflection/field_def.h
+-- Installing: /usr/include/upb/reflection/file_def.h
+-- Installing: /usr/include/upb/reflection/internal/def_pool.h
+-- Installing: /usr/include/upb/reflection/internal/desc_state.h
+-- Installing: /usr/include/upb/reflection/internal/enum_def.h
+-- Installing: /usr/include/upb/reflection/internal/enum_reserved_range.h
+-- Installing: /usr/include/upb/reflection/internal/enum_value_def.h
+-- Installing: /usr/include/upb/reflection/internal/extension_range.h
+-- Installing: /usr/include/upb/reflection/internal/field_def.h
+-- Installing: /usr/include/upb/reflection/internal/file_def.h
+-- Installing: /usr/include/upb/reflection/internal/message_def.h
+-- Installing: /usr/include/upb/reflection/internal/message_reserved_range.h
+-- Installing: /usr/include/upb/reflection/internal/method_def.h
+-- Installing: /usr/include/upb/reflection/internal/oneof_def.h
+-- Installing: /usr/include/upb/reflection/internal/service_def.h
+-- Installing: /usr/include/upb/reflection/internal/upb_edition_defaults.h
+-- Installing: /usr/include/upb/reflection/json_enumvalue_options_bootstrap.h
+-- Installing: /usr/include/upb/reflection/message.h
+-- Installing: /usr/include/upb/reflection/message_def.h
+-- Installing: /usr/include/upb/reflection/message_reserved_range.h
+-- Installing: /usr/include/upb/reflection/method_def.h
+-- Installing: /usr/include/upb/reflection/oneof_def.h
+-- Installing: /usr/include/upb/reflection/service_def.h
+-- Installing: /usr/include/upb/text/debug_string.h
+-- Installing: /usr/include/upb/text/encode.h
+-- Installing: /usr/include/upb/text/internal/encode.h
+-- Installing: /usr/include/upb/text/options.h
+-- Installing: /usr/include/upb/util/def_to_proto.h
+-- Installing: /usr/include/upb/util/required_fields.h
+-- Installing: /usr/include/upb/wire/byte_size.h
+-- Installing: /usr/include/upb/wire/decode.h
+-- Installing: /usr/include/upb/wire/decode_fast/combinations.h
+-- Installing: /usr/include/upb/wire/decode_fast/data.h
+-- Installing: /usr/include/upb/wire/decode_fast/select.h
+-- Installing: /usr/include/upb/wire/encode.h
+-- Installing: /usr/include/upb/wire/encode_extension.h
+-- Installing: /usr/include/upb/wire/eps_copy_input_stream.h
+-- Installing: /usr/include/upb/wire/internal/back_alloc.h
+-- Installing: /usr/include/upb/wire/internal/constants.h
+-- Installing: /usr/include/upb/wire/internal/decoder.h
+-- Installing: /usr/include/upb/wire/internal/encoder.h
+-- Installing: /usr/include/upb/wire/internal/eps_copy_input_stream.h
+-- Installing: /usr/include/upb/wire/internal/reader.h
+-- Installing: /usr/include/upb/wire/reader.h
+-- Installing: /usr/include/upb/wire/types.h
+-- Installing: /usr/include/upb/wire/writer.h
+-- Old export file "/usr/lib/cmake/protobuf/protobuf-targets.cmake" will be replaced.  Removing files [/usr/lib/cmake/protobuf/protobuf-targets-release.cmake].
+-- Installing: /usr/lib/cmake/protobuf/protobuf-targets.cmake
+-- Installing: /usr/lib/cmake/protobuf/protobuf-targets-release.cmake
+-- Up-to-date: /usr/lib/cmake/protobuf
+-- Installing: /usr/lib/cmake/protobuf/protobuf-module.cmake
+-- Installing: /usr/lib/cmake/protobuf/protobuf-generate.cmake
+-- Installing: /usr/lib/cmake/protobuf/protobuf-config.cmake
+-- Installing: /usr/lib/cmake/protobuf/protobuf-config-version.cmake
+-- Installing: /usr/lib/cmake/protobuf/protobuf-options.cmake
+37.0
+Updated registry for protobuf to version 37.0
+[VERSION] protobuf: 37.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package protobuf in /var/lib/custom-packages/
