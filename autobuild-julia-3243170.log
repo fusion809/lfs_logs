@@ -1,0 +1,1161 @@
+[17:50:17] Found custom package for julia, bypassing BLFS aliases.
+[17:50:17] Custom package detected at /home/fusion809/lfs_packaging/julia (package: julia)
+[17:50:17] Checking conflicting package(s) for 'julia': julia-bin 
+[17:50:17] Extracting dependencies for custom package 'julia'...
+[17:50:17] Required deps: blas-lapack-git gcc glibc gmp libopenssl3 libssh2 lz4 mpfr nghttp2 openssl pcre2 suitesparse xz zlib zstd 
+[17:50:17] Dependency 'blas-lapack-git' already installed.
+[17:50:17] Dependency 'gcc' already installed.
+[17:50:17] Dependency 'glibc' already installed.
+[17:50:17] Dependency 'gmp' already installed.
+[17:50:17] Dependency 'libopenssl3' already installed.
+[17:50:17] Dependency 'libssh2' already installed.
+[17:50:17] Dependency 'lz4' already installed.
+[17:50:17] Dependency 'mpfr' already installed.
+[17:50:17] Dependency 'nghttp2' already installed.
+[17:50:17] Dependency 'openssl' already installed.
+[17:50:17] Dependency 'pcre2' already installed.
+[17:50:17] Dependency 'suitesparse' already installed.
+[17:50:17] Dependency 'xz' already installed.
+[17:50:17] Dependency 'zlib' already installed.
+[17:50:17] Dependency 'zstd' already installed.
+[VERSION] julia: 1.13.5
+[17:50:19] Installing julia version: 1.13.5
+[17:50:19] Starting remote custom build for julia...
+--2026-12-10 17:50:43--  https://github.com/julialang/julia/archive/v1.13.5.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/JuliaLang/julia/tar.gz/refs/tags/v1.13.5 [following]
+--2026-12-10 17:50:43--  https://codeload.github.com/JuliaLang/julia/tar.gz/refs/tags/v1.13.5
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘julia-1.13.5.tar.gz’
+
+julia-1.13.5.tar.gz     [<=>                 ]       0  --.-KB/s               julia-1.13.5.tar.gz     [ <=>                ]   1.07M  5.33MB/s               julia-1.13.5.tar.gz     [  <=>               ]   3.30M  8.25MB/s               julia-1.13.5.tar.gz     [   <=>              ]   5.53M  9.21MB/s               julia-1.13.5.tar.gz     [    <=>             ]   7.74M  9.67MB/s               julia-1.13.5.tar.gz     [     <=>            ]   8.27M  9.67MB/s    in 0.9s    
+
+2026-12-10 17:50:44 (9.67 MB/s) - ‘julia-1.13.5.tar.gz’ saved [8675081]
+
+Upstream version and arch ver differ, so patch may fail.
+--2026-12-10 17:50:48--  https://gitlab.archlinux.org/archlinux/packaging/packages/julia/-/raw/main/system-zstd.patch?ref_type=heads&inline=false
+Resolving gitlab.archlinux.org (gitlab.archlinux.org)... 213.133.111.15, 2a01:4f8:222:174c::1
+Connecting to gitlab.archlinux.org (gitlab.archlinux.org)|213.133.111.15|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-10 17:50:49 ERROR 404: Not Found.
+
+system-zstd.patch is invalid or incomplete; removing it.
+--2026-12-10 17:50:49--  https://aur.archlinux.org/cgit/aur.git/plain/system-zstd.patch?h=julia-git
+Resolving aur.archlinux.org (aur.archlinux.org)... 209.126.35.78, 2604:cac0:a104:d::2
+Connecting to aur.archlinux.org (aur.archlinux.org)|209.126.35.78|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 880 [text/plain]
+Saving to: ‘system-zstd.patch’
+
+system-zstd.patch     0%[                    ]       0  --.-KB/s               system-zstd.patch   100%[===================>]     880  --.-KB/s    in 0s      
+
+2026-12-10 17:50:51 (222 MB/s) - ‘system-zstd.patch’ saved [880/880]
+
+patching file base/Makefile
+Reversed (or previously applied) patch detected!  Assume -R? [n] 
+Apply anyway? [n] 
+Skipping patch.
+1 out of 1 hunk ignored -- saving rejects to file base/Makefile.rej
+Patching failed, continuing build anyway
+Warning: git information unavailable; versioning information limited
+mkdir -p /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/julia/
+Creating usr/etc/julia/startup.jl
+Copying in usr/share/man/man1/julia.1
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/julia-config.jl /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/julia/
+Warning: git information unavailable; versioning information limited
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    471 100    471   0      0    451      0   00:01   00:01              0100    471 100    471   0      0    451      0   00:01   00:01              0
+100    439 100    439   0      0    402      0   00:01   00:01              0100    439 100    439   0      0    402      0   00:01   00:01              0
+100    477 100    477   0      0    403      0   00:01   00:01              0100    477 100    477   0      0    403      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:01              0 20 739.4k  20 152.3k   0      0  60422      0   00:12   00:02   00:10 150.8k 82 185.0k  82 152.4k   0      0  59871      0   00:03   00:02   00:01 152.3k100 185.0k 100 185.0k   0      0  72610      0   00:02   00:02         152.3k100 185.0k 100 185.0k   0      0  72609      0   00:02   00:02         152.3k100 185.0k 100 185.0k   0      0  72608      0   00:02   00:02         152.3k
+100 197.8k 100 197.8k   0      0  75567      0   00:02   00:02              0100 197.8k 100 197.8k   0      0  75559      0   00:02   00:02              0100 197.8k 100 197.8k   0      0  75559      0   00:02   00:02              0
+100 739.4k 100 739.4k   0      0 241.1k      0   00:03   00:03         150.8k100 739.4k 100 739.4k   0      0 241.1k      0   00:03   00:03         150.8k100 739.4k 100 739.4k   0      0 241.1k      0   00:03   00:03         150.8k
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    461 100    461   0      0    470      0                              0100    461 100    461   0      0    470      0                              0
+100    477 100    477   0      0    481      0                              0100    477 100    477   0      0    481      0                              0
+100    477 100    477   0      0    474      0   00:01   00:01              0100    477 100    477   0      0    474      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:01              0100   7691 100   7691   0      0   4377      0   00:01   00:01              0100   7691 100   7691   0      0   4377      0   00:01   00:01              0100   7691 100   7691   0      0   4377      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 72 464.9k  72 339.3k   0      0 135.2k      0   00:03   00:02   00:01 333.5k100 464.9k 100 464.9k   0      0 171.4k      0   00:02   00:02         333.5k100 464.9k 100 464.9k   0      0 171.4k      0   00:02   00:02         333.5k100 464.9k 100 464.9k   0      0 171.4k      0   00:02   00:02         333.5k
+100    495 100    495   0      0    498      0                              0100    495 100    495   0      0    498      0                              0
+ 92 182.6k  92 169.3k   0      0  67928      0   00:02   00:02         168.0k100 182.6k 100 182.6k   0      0  73258      0   00:02   00:02         168.0k100 182.6k 100 182.6k   0      0  73257      0   00:02   00:02         168.0k100 182.6k 100 182.6k   0      0  73257      0   00:02   00:02         168.0k
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    533 100    533   0      0    540      0                              0100    533 100    533   0      0    539      0                              0
+100    469 100    469   0      0    483      0                              0100    469 100    469   0      0    483      0                              0
+  0      0   0      0   0      0      0      0           00:01              0 17 968.6k  17 169.2k   0      0  67593      0   00:14   00:02   00:12 161.5k  0      0   0      0   0      0      0      0           00:01              0100 968.6k 100 968.6k   0      0 315.9k      0   00:03   00:03         161.5k100 968.6k 100 968.6k   0      0 315.8k      0   00:03   00:03         161.5k100 968.6k 100 968.6k   0      0 315.8k      0   00:03   00:03         161.5k
+  0 27.30M   0  87967   0      0  34309      0   13:54   00:02   13:52  83346  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 18 907.4k  18 169.3k   0      0  68289      0   00:13   00:02   00:11 161.7k100    477 100    477   0      0    483      0                              0100    477 100    477   0      0    483      0                              0
+100 907.4k 100 907.4k   0      0 296.9k      0   00:03   00:03         161.7k100 907.4k 100 907.4k   0      0 296.9k      0   00:03   00:03         161.7k100 907.4k 100 907.4k   0      0 296.9k      0   00:03   00:03         161.7k
+  5 27.30M   5  1.52M   0      0 439.0k      0   01:03   00:03   01:00 761.2k  0      0   0      0   0      0      0      0           00:01              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    443 100    443   0      0    450      0                              0100    443 100    443   0      0    450      0                              0
+ 14 27.30M  14  4.06M   0      0 878.9k      0   00:31   00:04   00:27  1.25M 12  1.35M  12 169.3k   0      0  67890      0   00:20   00:02   00:18 162.1k  0      0   0      0   0      0      0      0           00:01              0100  1.35M 100  1.35M   0      0 448.4k      0   00:03   00:03         162.1k100  1.35M 100  1.35M   0      0 448.4k      0   00:03   00:03         162.1k100  1.35M 100  1.35M   0      0 448.4k      0   00:03   00:03         162.1k
+ 24 27.30M  24  6.58M   0      0  1.14M      0   00:23   00:05   00:18  1.55M100 198.3k 100 198.3k   0      0  82988      0   00:02   00:02              0100 198.3k 100 198.3k   0      0  82987      0   00:02   00:02              0100 198.3k 100 198.3k   0      0  82986      0   00:02   00:02              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    475 100    475   0      0    498      0                              0100    475 100    475   0      0    498      0                              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 33 27.30M  33  9.03M   0      0  1.34M      0   00:20   00:06   00:14  1.72M  0      0   0      0   0      0      0      0           00:01              0100    469 100    469   0      0    477      0                              0100    469 100    469   0      0    477      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   6617 100   6617   0      0   3712      0   00:01   00:01              0100   6617 100   6617   0      0   3712      0   00:01   00:01              0100   6617 100   6617   0      0   3712      0   00:01   00:01              0
+ 41 27.30M  41 11.36M   0      0  1.46M      0   00:18   00:07   00:11  2.17M 92 276.4k  92 254.3k   0      0 101.5k      0   00:02   00:02         246.1k100 276.4k 100 276.4k   0      0 102.4k      0   00:02   00:02         246.1k100 276.4k 100 276.4k   0      0 102.4k      0   00:02   00:02         246.1k100 276.4k 100 276.4k   0      0 102.4k      0   00:02   00:02         246.1k
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    519 100    519   0      0    680      0                              0100    519 100    519   0      0    680      0                              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 50 27.30M  50 13.84M   0      0  1.58M      0   00:17   00:08   00:09  2.37M  0      0   0      0   0      0      0      0           00:01              0100    511 100    511   0      0    533      0                              0100    511 100    511   0      0    533      0                              0
+  0      0   0      0   0      0      0      0           00:01              0 59 27.30M  59 16.20M   0      0  1.65M      0   00:16   00:09   00:07  2.39M  0 102.6M   0 160.9k   0      0  69937      0   25:39   00:02   25:37 149.6k  2  5.90M   2 152.3k   0      0  62291      0   01:39   00:02   01:37 147.3k 68 27.30M  68 18.65M   0      0  1.72M      0   00:15   00:10   00:05  2.37M  2 102.6M   2  2.57M   0      0 740.3k      0   02:22   00:03   02:19  1.12M 33  5.90M  33  1.96M   0      0 569.8k      0   00:10   00:03   00:07 976.4k 73 27.30M  73 20.12M   0      0  1.66M      0   00:16   00:12   00:04  2.07M 10 102.6M  10 10.45M   0      0  2.22M      0   00:46   00:04   00:42  3.05M 63  5.90M  63  3.74M   0      0 844.0k      0   00:07   00:04   00:03  1.21M 77 27.30M  77 21.18M   0      0  1.61M      0   00:16   00:13   00:03  1.83M 16 102.6M  16 16.78M   0      0  2.94M      0   00:34   00:05   00:29  3.79M 95  5.90M  95  5.66M   0      0  1.02M      0   00:05   00:05          1.39M100  5.90M 100  5.90M   0      0  1.02M      0   00:05   00:05          1.39M100  5.90M 100  5.90M   0      0  1.02M      0   00:05   00:05          1.39M100  5.90M 100  5.90M   0      0  1.02M      0   00:05   00:05          1.39M
+ 81 27.30M  81 22.17M   0      0  1.57M      0   00:17   00:14   00:03  1.55M  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 22 102.6M  22 23.51M   0      0  3.50M      0   00:29   00:06   00:23  4.33M100    475 100    475   0      0    470      0   00:01   00:01              0100    475 100    475   0      0    470      0   00:01   00:01              0
+ 85 27.30M  85 23.29M   0      0  1.54M      0   00:17   00:15   00:02  1.33M  0      0   0      0   0      0      0      0           00:01              0 29 102.6M  29 30.25M   0      0  3.92M      0   00:26   00:07   00:19  5.63M 88 27.30M  88 24.26M   0      0  1.49M      0   00:18   00:16   00:02  1.02M 27 921.1k  27 254.3k   0      0 101.0k      0   00:09   00:02   00:07 253.9k 36 102.6M  36 37.31M   0      0  4.28M      0   00:23   00:08   00:15  6.76M100 921.1k 100 921.1k   0      0 307.2k      0   00:02   00:02         253.9k100 921.1k 100 921.1k   0      0 307.2k      0   00:02   00:02         253.9k100 921.1k 100 921.1k   0      0 307.2k      0   00:02   00:02         253.9k
+ 92 27.30M  92 25.34M   0      0  1.46M      0   00:18   00:17   00:01  1.00M 43 102.6M  43 44.44M   0      0  4.58M      0   00:22   00:09   00:13  6.79M  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    473 100    473   0      0    489      0                              0100    473 100    473   0      0    489      0                              0
+  0      0   0      0   0      0      0      0           00:01              0 96 27.30M  96 26.45M   0      0  1.43M      0   00:19   00:18   00:01  0.97M 50 102.6M  50 51.69M   0      0  4.82M      0   00:21   00:10   00:11  6.97M100 27.30M 100 27.30M   0      0  1.42M      0   00:19   00:19          0.97M100 27.30M 100 27.30M   0      0  1.42M      0   00:19   00:19          0.97M100 27.30M 100 27.30M   0      0  1.42M      0   00:19   00:19          0.97M
+ 57 102.6M  57 58.92M   0      0  5.03M      0   00:20   00:11   00:09  7.07M 29 929.6k  29 271.3k   0      0 102.0k      0   00:09   00:02   00:07 228.7k100 929.6k 100 929.6k   0      0 316.0k      0   00:02   00:02         228.7k100 929.6k 100 929.6k   0      0 316.0k      0   00:02   00:02         228.7k100 929.6k 100 929.6k   0      0 316.0k      0   00:02   00:02         228.7k
+mkdir -p . bin share share/licenses share/licenses/p7zip
+ 64 102.6M  64 66.17M   0      0  5.20M      0   00:19   00:12   00:07  7.17Mmkdir -p . include include/libblastrampoline include/libblastrampoline/ILP64 include/libblastrampoline/ILP64/aarch64-linux-gnu include/libblastrampoline/ILP64/aarch64-linux-musl include/libblastrampoline/ILP64/armv7l-linux-gnueabihf include/libblastrampoline/ILP64/armv7l-linux-musleabihf include/libblastrampoline/ILP64/common include/libblastrampoline/ILP64/i686-linux-gnu include/libblastrampoline/ILP64/i686-linux-musl include/libblastrampoline/ILP64/i686-w64-mingw32 include/libblastrampoline/ILP64/powerpc64le-linux-gnu include/libblastrampoline/ILP64/riscv64-linux-gnu include/libblastrampoline/ILP64/riscv64-linux-musl include/libblastrampoline/ILP64/x86_64-apple-darwin include/libblastrampoline/ILP64/x86_64-linux-gnu include/libblastrampoline/ILP64/x86_64-linux-musl include/libblastrampoline/ILP64/x86_64-unknown-freebsd include/libblastrampoline/ILP64/x86_64-w64-mingw32 include/libblastrampoline/LP64 include/libblastrampoline/LP64/aarch64-linux-gnu include/libblastrampoline/LP64/aarch64-linux-musl include/libblastrampoline/LP64/armv7l-linux-gnueabihf include/libblastrampoline/LP64/armv7l-linux-musleabihf include/libblastrampoline/LP64/common include/libblastrampoline/LP64/i686-linux-gnu include/libblastrampoline/LP64/i686-linux-musl include/libblastrampoline/LP64/i686-w64-mingw32 include/libblastrampoline/LP64/powerpc64le-linux-gnu include/libblastrampoline/LP64/riscv64-linux-gnu include/libblastrampoline/LP64/riscv64-linux-musl include/libblastrampoline/LP64/x86_64-apple-darwin include/libblastrampoline/LP64/x86_64-linux-gnu include/libblastrampoline/LP64/x86_64-linux-musl include/libblastrampoline/LP64/x86_64-unknown-freebsd include/libblastrampoline/LP64/x86_64-w64-mingw32 include/libblastrampoline/common lib share share/licenses share/licenses/libblastrampoline
+mkdir -p . lib lib/gcc lib/gcc/x86_64-linux-gnu lib/gcc/x86_64-linux-gnu/15 share share/licenses share/licenses/CompilerSupportLibraries
+ 71 102.6M  71 73.45M   0      0  5.35M      0   00:19   00:13   00:06  7.21Mmkdir -p . include include/uv lib lib/pkgconfig share share/licenses share/licenses/LibUV
+mkdir -p . include lib lib/pkgconfig share share/licenses share/licenses/LibUnwind
+mkdir -p . lib share share/licenses share/licenses/dSFMT
+ 78 102.6M  78 80.81M   0      0  5.49M      0   00:18   00:14   00:04  7.26Mmkdir -p . include include/openlibm lib lib/pkgconfig share share/licenses share/licenses/OpenLibm
+mkdir -p . include include/lld include/lld/Common lib lib/cmake lib/cmake/lld share share/licenses share/licenses/LLD tools
+ 85 102.6M  85 88.10M   0      0  5.60M      0   00:18   00:15   00:03  7.27Mmkdir -p . include include/git2 include/git2/sys lib lib/cmake lib/cmake/libgit2 lib/pkgconfig share share/licenses share/licenses/LibGit2
+ 92 102.6M  92 95.38M   0      0  5.70M      0   00:17   00:16   00:01  7.28Mmkdir -p . bin include include/curl lib lib/pkgconfig share share/aclocal share/licenses share/licenses/LibCURL share/man share/man/man1 share/man/man3
+100 102.6M 100 102.6M   0      0  5.79M      0   00:17   00:17          7.28M100 102.6M 100 102.6M   0      0  5.79M      0   00:17   00:17          7.28M100 102.6M 100 102.6M   0      0  5.79M      0   00:17   00:17          7.28M
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking for strip... strip
+checking for objdump... objdump
+checking for objcopy... objcopy
+checking for readelf... readelf
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc -march=native -mtune=native -m64 
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc -march=native -mtune=native -m64  accepts -g... yes
+checking for gcc -march=native -mtune=native -m64  option to enable C11 features... none needed
+checking whether gcc -march=native -mtune=native -m64  understands -c and -o together... yes
+checking dependency style of gcc -march=native -mtune=native -m64 ... gcc3
+checking whether the compiler supports GNU C++... yes
+checking whether g++ -march=native -mtune=native -m64  accepts -g... yes
+checking for g++ -march=native -mtune=native -m64  option to enable C++11 features... none needed
+checking dependency style of g++ -march=native -mtune=native -m64 ... gcc3
+checking dependency style of gcc -march=native -mtune=native -m64 ... gcc3
+checking whether g++ -march=native -mtune=native -m64  supports C++17 features with -std=c++17... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating tests/Makefile
+config.status: creating patchelf.spec
+config.status: executing depfiles commands
+Making all in src
+mkdir -p . include include/llvm include/llvm-c include/llvm-c/Transforms include/llvm/ADT include/llvm/Analysis include/llvm/Analysis/Utils include/llvm/AsmParser include/llvm/BinaryFormat include/llvm/BinaryFormat/ELFRelocs include/llvm/Bitcode include/llvm/Bitstream include/llvm/CGData include/llvm/CodeGen include/llvm/CodeGen/GlobalISel include/llvm/CodeGen/MIRParser include/llvm/CodeGen/PBQP include/llvm/CodeGenTypes include/llvm/Config include/llvm/DWARFLinker include/llvm/DWARFLinker/Classic include/llvm/DWARFLinker/Parallel include/llvm/DWP include/llvm/DebugInfo include/llvm/DebugInfo/BTF include/llvm/DebugInfo/CodeView include/llvm/DebugInfo/DWARF include/llvm/DebugInfo/GSYM include/llvm/DebugInfo/LogicalView include/llvm/DebugInfo/LogicalView/Core include/llvm/DebugInfo/LogicalView/Readers include/llvm/DebugInfo/MSF include/llvm/DebugInfo/PDB include/llvm/DebugInfo/PDB/DIA include/llvm/DebugInfo/PDB/Native include/llvm/DebugInfo/Symbolize include/llvm/Debuginfod include/llvm/Demangle include/llvm/ExecutionEngine include/llvm/ExecutionEngine/JITLink include/llvm/ExecutionEngine/Orc include/llvm/ExecutionEngine/Orc/Debugging include/llvm/ExecutionEngine/Orc/Shared include/llvm/ExecutionEngine/Orc/TargetProcess include/llvm/FileCheck include/llvm/Frontend include/llvm/Frontend/Atomic include/llvm/Frontend/Debug include/llvm/Frontend/Directive include/llvm/Frontend/Driver include/llvm/Frontend/HLSL include/llvm/Frontend/Offloading include/llvm/Frontend/OpenACC include/llvm/Frontend/OpenMP include/llvm/FuzzMutate include/llvm/IR include/llvm/IRPrinter include/llvm/IRReader include/llvm/InterfaceStub include/llvm/LTO include/llvm/LTO/legacy include/llvm/LineEditor include/llvm/Linker include/llvm/MC include/llvm/MC/MCDisassembler include/llvm/MC/MCParser include/llvm/MCA include/llvm/MCA/HardwareUnits include/llvm/MCA/Stages include/llvm/ObjCopy include/llvm/ObjCopy/COFF include/llvm/ObjCopy/ELF include/llvm/ObjCopy/MachO include/llvm/ObjCopy/XCOFF include/llvm/ObjCopy/wasm include/llvm/Object include/llvm/ObjectYAML include/llvm/Option include/llvm/Passes include/llvm/ProfileData include/llvm/ProfileData/Coverage include/llvm/Remarks include/llvm/SandboxIR include/llvm/Support include/llvm/Support/FileSystem include/llvm/Support/Solaris include/llvm/Support/Solaris/sys include/llvm/Support/SystemZ include/llvm/Support/Windows include/llvm/TableGen include/llvm/Target include/llvm/Target/GlobalISel include/llvm/TargetParser include/llvm/Telemetry include/llvm/Testing include/llvm/Testing/ADT include/llvm/Testing/Annotations include/llvm/Testing/Support include/llvm/TextAPI include/llvm/ToolDrivers include/llvm/ToolDrivers/llvm-dlltool include/llvm/ToolDrivers/llvm-lib include/llvm/Transforms include/llvm/Transforms/AggressiveInstCombine include/llvm/Transforms/Coroutines include/llvm/Transforms/HipStdPar include/llvm/Transforms/IPO include/llvm/Transforms/InstCombine include/llvm/Transforms/Instrumentation include/llvm/Transforms/Scalar include/llvm/Transforms/Utils include/llvm/Transforms/Vectorize include/llvm/Transforms/Vectorize/SandboxVectorizer include/llvm/Transforms/Vectorize/SandboxVectorizer/Passes include/llvm/WindowsDriver include/llvm/WindowsManifest include/llvm/WindowsResource include/llvm/XRay lib lib/cmake lib/cmake/llvm share share/licenses share/licenses/libLLVM tools
+Making all in tests
+Making install in src
+ /usr/bin/mkdir -p '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr-staging/patchelf-0.17.2/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools'
+  /usr/bin/install -c patchelf '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr-staging/patchelf-0.17.2/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools'
+Making install in tests
+ /usr/bin/mkdir -p '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr-staging/patchelf-0.17.2/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/doc/patchelf'
+ /usr/bin/install -c -m 644 /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/srccache/patchelf-0.17.2/README.md '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr-staging/patchelf-0.17.2/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/doc/patchelf'
+ /usr/bin/mkdir -p '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr-staging/patchelf-0.17.2/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/man/man1'
+ /usr/bin/install -c -m 644 /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/srccache/patchelf-0.17.2/patchelf.1 '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr-staging/patchelf-0.17.2/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/man/man1'
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+    [34mCC[0m [33mcli/loader_exe.o[0m
+Warning: git information unavailable; versioning information limited
+    [34mCC[0m [33mcli/loader_lib.o[0m
+    [34mCC[0m [33mcli/loader_symbol_probe.o[0m
+    [34mCC[0m [33mcli/loader_library_probe.o[0m
+    [34mCC[0m [33mcli/loader_trampolines.o[0m
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0    [34;1mLINK[0m [37;1musr/lib/libjulia.so.1.13.5[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia.so.1.13[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia.so[0m
+    [34;1mLINK[0m [37;1musr/bin/julia[0m
+100    477 100    477   0      0    472      0   00:01   00:01              0100    477 100    477   0      0    472      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0    [34mCC[0m [33msrc/support/hashing.o[0m
+100  22610 100  22610   0      0  12702      0   00:01   00:01              0100  22610 100  22610   0      0  12702      0   00:01   00:01              0100  22610 100  22610   0      0  12702      0   00:01   00:01              0
+100    477 100    477   0      0    465      0   00:01   00:01              0100    477 100    477   0      0    465      0   00:01   00:01              0
+    [34mCC[0m [33msrc/support/timefuncs.o[0m
+    [34mCC[0m [33msrc/support/ptrhash.o[0m
+    [34mCC[0m [33msrc/support/operators.o[0m
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0    [34mCC[0m [33msrc/support/utf8.o[0m
+100   4710 100   4710   0      0   2584      0   00:01   00:01              0100   4710 100   4710   0      0   2583      0   00:01   00:01              0100   4710 100   4710   0      0   2583      0   00:01   00:01              0
+100    477 100    477   0      0    462      0   00:01   00:01              0100    477 100    477   0      0    462      0   00:01   00:01              0
+Warning: git information unavailable; versioning information limited
+  0      0   0      0   0      0      0      0           00:01              0    [34mCC[0m [33msrc/support/ios.o[0m
+100  30126 100  30126   0      0  14900      0   00:02   00:02              0100  30126 100  30126   0      0  14899      0   00:02   00:02              0100  30126 100  30126   0      0  14899      0   00:02   00:02              0
+    [34mCC[0m [33msrc/support/htable.o[0m
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0    [34mCC[0m [33msrc/support/bitvector.o[0m
+    [34mCC[0m [33msrc/support/int2str.o[0m
+    [34mCC[0m [33msrc/support/libsupportinit.o[0m
+    [35mPERL[0m [37;1mbase/pcre_h.jl[0m
+    [35mPERL[0m [37;1mbase/errno_h.jl[0m
+    [34mCC[0m [33msrc/support/arraylist.o[0m
+100    477 100    477   0      0    369      0   00:01   00:01              0100    477 100    477   0      0    369      0   00:01   00:01              0
+    [34mCC[0m [33msrc/support/strtod.o[0m
+    [34mCC[0m [33msrc/support/rle.o[0m
+    [35mPERL[0m [37;1mbase/build_h.jl.phony[0m
+    [35mPERL[0m [37;1mbase/features_h.jl[0m
+    [35mPERL[0m [37;1mbase/features_h.jl[0m
+    [35mPERL[0m [37;1mbase/features_h.jl[0m
+    [35mPERL[0m [37;1mbase/file_constants.jl[0m
+Makefile:114: "WARNING: Generating boilerplate git version info"
+    [35mPERL[0m [37;1mbase/uv_constants.jl[0m
+  0      0   0      0   0      0      0      0           00:01              0ln -sf /usr/lib/libpcre2-8.so.0 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libpcre2-8.so
+ln -sf /usr/lib/libblas.so.3 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libblas.so
+    [34;1mLINK[0m [37;1msrc/support/libsupport.a[0m
+ln -sf /usr/lib/liblapack.so.3 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/liblapack.so
+ln -sf /usr/lib/libgmp.so.10 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libgmp.so
+100  15515 100  15515   0      0   7426      0   00:02   00:02              0100  15515 100  15515   0      0   7426      0   00:02   00:02              0100  15515 100  15515   0      0   7426      0   00:02   00:02              0
+ln -sf /usr/lib/libmpfr.so.6 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libmpfr.so
+Warning: git information unavailable; versioning information limited
+ln -sf /usr/lib/libcrypto.so.4 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libcrypto.so
+ln -sf /usr/lib/libssl.so.4 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libssl.so
+ln -sf /usr/lib/libssh2.so.1 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libssh2.so
+ln -sf /usr/lib/libnghttp2.so.14 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libnghttp2.so
+ln -sf /usr/lib/libamd.so.3 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libamd.so
+ln -sf /usr/lib/libcamd.so.3 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libcamd.so
+ln -sf /usr/lib/libccolamd.so.3 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libccolamd.so
+ln -sf /usr/lib/libcholmod.so.5 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libcholmod.so
+ln -sf /usr/lib/libcolamd.so.3 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libcolamd.so
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0ln -sf /usr/lib/libumfpack.so.6 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libumfpack.so
+ln -sf /usr/lib/libspqr.so.4 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libspqr.so
+ln -sf /usr/lib/libsuitesparseconfig.so.7 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libsuitesparseconfig.so
+Warning: git information unavailable; versioning information limited
+100    477 100    477   0      0    446      0   00:01   00:01              0100    477 100    477   0      0    446      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0100  31407 100  31407   0      0  14958      0   00:02   00:02              0100  31407 100  31407   0      0  14958      0   00:02   00:02              0100  31407 100  31407   0      0  14958      0   00:02   00:02              0
+    [34mCC[0m [33msrc/flisp/flisp.o[0m
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    477 100    477   0      0    476      0   00:01   00:01              0100    477 100    477   0      0    476      0   00:01   00:01              0
+    [34mCC[0m [33musr/lib/libccalltest.so[0m
+  0      0   0      0   0      0      0      0           00:01              0    [34;1mLINK[0m [37;1musr/lib/libccalltest.so[0m
+100  10500 100  10500   0      0   5932      0   00:01   00:01              0100  10500 100  10500   0      0   5932      0   00:01   00:01              0100  10500 100  10500   0      0   5932      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    477 100    477   0      0    456      0   00:01   00:01              0100    477 100    477   0      0    456      0   00:01   00:01              0
+100    477 100    477   0      0    455      0   00:01   00:01              0100    477 100    477   0      0    455      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:01              0100  13262 100  13262   0      0   7177      0   00:01   00:01              0100  13262 100  13262   0      0   7176      0   00:01   00:01              0100  13262 100  13262   0      0   7176      0   00:01   00:01              0
+100  41713 100  41713   0      0  20023      0   00:02   00:02              0100  41713 100  41713   0      0  20023      0   00:02   00:02              0100  41713 100  41713   0      0  20022      0   00:02   00:02              0
+    [34mCC[0m [33msrc/flisp/builtins.o[0m
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    477 100    477   0      0    468      0   00:01   00:01              0100    477 100    477   0      0    468      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100    477 100    477   0      0    457      0   00:01   00:01              0100    477 100    477   0      0    457      0   00:01   00:01              0
+100   2762 100   2762   0      0   1513      0   00:01   00:01              0100   2762 100   2762   0      0   1513      0   00:01   00:01              0100   2762 100   2762   0      0   1513      0   00:01   00:01              0
+    [34mCC[0m [33msrc/flisp/string.o[0m
+  0      0   0      0   0      0      0      0           00:01              0Warning: git information unavailable; versioning information limited
+ 31 271.6k  31  86329   0      0  33468      0   00:08   00:02   00:06  85180100 271.6k 100 271.6k   0      0  98282      0   00:02   00:02          85180100 271.6k 100 271.6k   0      0  98265      0   00:02   00:02          85180100 271.6k 100 271.6k   0      0  98255      0   00:02   00:02          85180
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    477 100    477   0      0    463      0   00:01   00:01              0100    477 100    477   0      0    463      0   00:01   00:01              0
+    [34mCC[0m [33musr/lib/libccalllazyfoo.so[0m
+  0      0   0      0   0      0      0      0           00:01              0    [34;1mLINK[0m [37;1musr/lib/libccalllazyfoo.so[0m
+100  50084 100  50084   0      0  24268      0   00:02   00:02              0100  50084 100  50084   0      0  24268      0   00:02   00:02              0100  50084 100  50084   0      0  24267      0   00:02   00:02              0
+Warning: git information unavailable; versioning information limited
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    477 100    477   0      0    464      0   00:01   00:01              0100    477 100    477   0      0    463      0   00:01   00:01              0
+    [34mCC[0m [33msrc/flisp/equalhash.o[0m
+    [34mCC[0m [33msrc/flisp/table.o[0m
+  0      0   0      0   0      0      0      0           00:01              0    [34mCC[0m [33msrc/flisp/iostream.o[0m
+100  28017 100  28017   0      0  13846      0   00:02   00:02              0100  28017 100  28017   0      0  13846      0   00:02   00:02              0100  28017 100  28017   0      0  13846      0   00:02   00:02              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0    [34mCC[0m [33msrc/flisp/julia_extensions.o[0m
+    [34mCC[0m [33musr/lib/libllvmcalltest.so[0m
+100    477 100    477   0      0    468      0   00:01   00:01              0100    477 100    477   0      0    468      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0    [34mCC[0m [33msrc/flisp/flmain.o[0m
+100  71498 100  71498   0      0  34631      0   00:02   00:02              0100  71498 100  71498   0      0  34630      0   00:02   00:02              0100  71498 100  71498   0      0  34630      0   00:02   00:02              0
+    [34;1mLINK[0m [37;1msrc/flisp/libflisp.a[0m
+    [34;1mLINK[0m [37;1msrc/flisp/flisp[0m
+Warning: git information unavailable; versioning information limited
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    477 100    477   0      0    466      0   00:01   00:01              0100    477 100    477   0      0    466      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0100   9083 100   9083   0      0   5071      0   00:01   00:01              0100   9083 100   9083   0      0   5067      0   00:01   00:01              0100   9083 100   9083   0      0   5067      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0    [32mFLISP[0m [37;1msrc/julia_flisp.boot[0m
+100    477 100    477   0      0    451      0   00:01   00:01              0100    477 100    477   0      0    451      0   00:01   00:01              0
+    [32mFLISP[0m [37;1msrc/julia_flisp.boot.inc[0m
+  0      0   0      0   0      0      0      0           00:01              0 47 468.3k  47 220.3k   0      0  87610      0   00:05   00:02   00:03 220.2k  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 468.3k 100 468.3k   0      0 165.9k      0   00:02   00:02         220.2k100 468.3k 100 468.3k   0      0 165.9k      0   00:02   00:02         220.2k100 468.3k 100 468.3k   0      0 165.9k      0   00:02   00:02         220.2k
+    [34;1mLINK[0m [37;1musr/lib/libllvmcalltest.so[0m
+100    425 100    425   0      0    382      0   00:01   00:01              0100    425 100    425   0      0    382      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0Warning: git information unavailable; versioning information limited
+  0      0   0      0   0      0      0      0           00:01              0100    425 100    425   0      0    427      0                              0100    425 100    425   0      0    427      0                              0
+100   6757 100   6757   0      0   3604      0   00:01   00:01              0100   6757 100   6757   0      0   3604      0   00:01   00:01              0100   6757 100   6757   0      0   3604      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0100  12297 100  12297   0      0   6842      0   00:01   00:01              0100  12297 100  12297   0      0   6842      0   00:01   00:01              0100  12297 100  12297   0      0   6842      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    450      0                              0100    425 100    425   0      0    449      0                              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0    [34mCC[0m [33musr/lib/libccalllazybar.so[0m
+    [34;1mLINK[0m [37;1musr/lib/libccalllazybar.so[0m
+  0      0   0      0   0      0      0      0           00:01              0100    425 100    425   0      0    450      0                              0100    425 100    425   0      0    450      0                              0
+Warning: git information unavailable; versioning information limited
+100   6985 100   6985   0      0   4038      0   00:01   00:01              0100   6985 100   6985   0      0   4038      0   00:01   00:01              0100   6985 100   6985   0      0   4038      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0100   6947 100   6947   0      0   4011      0   00:01   00:01              0100   6947 100   6947   0      0   4011      0   00:01   00:01              0100   6947 100   6947   0      0   4011      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    419      0   00:01   00:01              0100    425 100    425   0      0    419      0   00:01   00:01              0
+100    425 100    425   0      0    432      0                              0100    425 100    425   0      0    432      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100  15676 100  15676   0      0   8720      0   00:01   00:01              0100  15676 100  15676   0      0   8719      0   00:01   00:01              0100  15676 100  15676   0      0   8719      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0100   7061 100   7061   0      0   3996      0   00:01   00:01              0100   7061 100   7061   0      0   3996      0   00:01   00:01              0100   7061 100   7061   0      0   3996      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    436      0                              0100    425 100    425   0      0    436      0                              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0    [34mCC[0m [33msrc/codegen.o[0m
+  0      0   0      0   0      0      0      0           00:01              0100    425 100    425   0      0    415      0   00:01   00:01              0100    425 100    425   0      0    415      0   00:01   00:01              0
+100   6776 100   6776   0      0   3807      0   00:01   00:01              0100   6776 100   6776   0      0   3807      0   00:01   00:01              0100   6776 100   6776   0      0   3807      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0100   6586 100   6586   0      0   3631      0   00:01   00:01              0100   6586 100   6586   0      0   3631      0   00:01   00:01              0100   6586 100   6586   0      0   3631      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    445      0                              0100    425 100    425   0      0    445      0                              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100    425 100    425   0      0    437      0                              0100    425 100    425   0      0    437      0                              0
+100   6662 100   6662   0      0   3807      0   00:01   00:01              0100   6662 100   6662   0      0   3807      0   00:01   00:01              0100   6662 100   6662   0      0   3807      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0100   6985 100   6985   0      0   3970      0   00:01   00:01              0100   6985 100   6985   0      0   3970      0   00:01   00:01              0100   6985 100   6985   0      0   3970      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    429      0                              0100    425 100    425   0      0    429      0                              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0100    425 100    425   0      0    409      0   00:01   00:01              0100    425 100    425   0      0    409      0   00:01   00:01              0
+100   7935 100   7935   0      0   4470      0   00:01   00:01              0100   7935 100   7935   0      0   4470      0   00:01   00:01              0100   7935 100   7935   0      0   4470      0   00:01   00:01              0
+  0      0   0      0   0      0      0      0           00:01              0  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100   7854 100   7854   0      0   4260      0   00:01   00:01              0100   7854 100   7854   0      0   4260      0   00:01   00:01              0100   7854 100   7854   0      0   4260      0   00:01   00:01              0
+    [34mCC[0m [33msrc/jitlayers.o[0m
+100    425 100    425   0      0    438      0                              0100    425 100    425   0      0    438      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   7042 100   7042   0      0   4010      0   00:01   00:01              0100   7042 100   7042   0      0   4010      0   00:01   00:01              0100   7042 100   7042   0      0   4010      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    454      0                              0100    425 100    425   0      0    454      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   6406 100   6406   0      0   3679      0   00:01   00:01              0100   6406 100   6406   0      0   3679      0   00:01   00:01              0100   6406 100   6406   0      0   3679      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    436      0                              0100    425 100    425   0      0    435      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   6833 100   6833   0      0   3864      0   00:01   00:01              0100   6833 100   6833   0      0   3863      0   00:01   00:01              0100   6833 100   6833   0      0   3863      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    445      0                              0100    425 100    425   0      0    445      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   6946 100   6946   0      0   4020      0   00:01   00:01              0100   6946 100   6946   0      0   4019      0   00:01   00:01              0100   6946 100   6946   0      0   4019      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    433      0                              0100    425 100    425   0      0    432      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   6662 100   6662   0      0   3706      0   00:01   00:01              0100   6662 100   6662   0      0   3706      0   00:01   00:01              0100   6662 100   6662   0      0   3706      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    489      0                              0100    425 100    425   0      0    489      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   6280 100   6280   0      0   3786      0   00:01   00:01              0100   6280 100   6280   0      0   3786      0   00:01   00:01              0100   6280 100   6280   0      0   3786      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    498      0                              0100    425 100    425   0      0    498      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   6731 100   6731   0      0   4092      0   00:01   00:01              0100   6731 100   6731   0      0   4092      0   00:01   00:01              0100   6731 100   6731   0      0   4092      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    503      0                              0100    425 100    425   0      0    503      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   8854 100   8854   0      0   5426      0   00:01   00:01              0100   8854 100   8854   0      0   5426      0   00:01   00:01              0100   8854 100   8854   0      0   5426      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    488      0                              0100    425 100    425   0      0    488      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100   5701 100   5701   0      0   3499      0   00:01   00:01              0100   5701 100   5701   0      0   3499      0   00:01   00:01              0100   5701 100   5701   0      0   3499      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    425 100    425   0      0    490      0                              0100    425 100    425   0      0    490      0                              0
+  0      0   0      0   0      0      0      0           00:01              0100  14956 100  14956   0      0   9002      0   00:01   00:01              0100  14956 100  14956   0      0   9002      0   00:01   00:01              0100  14956 100  14956   0      0   9002      0   00:01   00:01              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    477 100    477   0      0    496      0                              0100    477 100    477   0      0    495      0                              0
+  0      0   0      0   0      0      0      0           00:01              0 48 736.1k  48 356.3k   0      0 143.1k      0   00:05   00:02   00:03 349.4k100 736.1k 100 736.1k   0      0 272.1k      0   00:02   00:02         349.4k100 736.1k 100 736.1k   0      0 272.1k      0   00:02   00:02         349.4k100 736.1k 100 736.1k   0      0 272.1k      0   00:02   00:02         349.4k
+    [34mCC[0m [33msrc/aotcompile.o[0m
+    [34mCC[0m [33msrc/debuginfo.o[0m
+    [34mCC[0m [33msrc/disasm.o[0m
+    [34mCC[0m [33msrc/llvm-simdloop.o[0m
+    [34mCC[0m [33msrc/llvm-pass-helpers.o[0m
+    [34mCC[0m [33msrc/llvm-ptls.o[0m
+    [34mCC[0m [33msrc/llvm-propagate-addrspaces.o[0m
+    [34mCC[0m [33msrc/llvm-multiversioning.o[0m
+    [34mCC[0m [33msrc/llvm-alloc-opt.o[0m
+    [34mCC[0m [33msrc/llvm-alloc-helpers.o[0m
+    [34mCC[0m [33msrc/cgmemmgr.o[0m
+    [34mCC[0m [33msrc/llvm-remove-addrspaces.o[0m
+    [34mCC[0m [33msrc/llvm-remove-ni.o[0m
+    [34mCC[0m [33msrc/llvm-julia-licm.o[0m
+    [34mCC[0m [33msrc/llvm-demote-float16.o[0m
+    [34mCC[0m [33msrc/llvm-cpufeatures.o[0m
+    [34mCC[0m [33msrc/llvm-expand-atomic-modify.o[0m
+    [34mCC[0m [33msrc/pipeline.o[0m
+    [34mCC[0m [33msrc/llvm_api.o[0m
+    [34mCC[0m [33msrc/llvm-linker.o[0m
+    [34mCC[0m [33msrc/llvm-final-gc-lowering.o[0m
+    [34mCC[0m [33msrc/llvm-late-gc-lowering.o[0m
+    [34mCC[0m [33msrc/llvm-gc-invariant-verifier.o[0m
+    [34mCC[0m [33msrc/llvm-late-gc-lowering-stock.o[0m
+    [34mCC[0m [33msrc/jltypes.o[0m
+    [34mCC[0m [33msrc/gf.o[0m
+    [34mCC[0m [33msrc/typemap.o[0m
+    [34mCC[0m [33msrc/smallintset.o[0m
+    [34mCC[0m [33msrc/ast.o[0m
+    [34mCC[0m [33msrc/builtins.o[0m
+    [34mCC[0m [33msrc/module.o[0m
+    [34mCC[0m [33msrc/interpreter.o[0m
+    [34mCC[0m [33msrc/symbol.o[0m
+    [34mCC[0m [33msrc/dlload.o[0m
+    [34mCC[0m [33msrc/sys.o[0m
+    [34mCC[0m [33msrc/init.o[0m
+    [34mCC[0m [33msrc/task.o[0m
+    [34mCC[0m [33msrc/array.o[0m
+    [34mCC[0m [33msrc/genericmemory.o[0m
+    [34mCC[0m [33msrc/staticdata.o[0m
+    [34mCC[0m [33msrc/toplevel.o[0m
+    [34mCC[0m [33msrc/jl_uv.o[0m
+    [34mCC[0m [33msrc/datatype.o[0m
+    [34mCC[0m [33msrc/simplevector.o[0m
+    [34mCC[0m [33msrc/runtime_intrinsics.o[0m
+    [34mCC[0m [33msrc/precompile.o[0m
+    [34mCC[0m [33msrc/jloptions.o[0m
+    [34mCC[0m [33msrc/mtarraylist.o[0m
+    [34mCC[0m [33msrc/threading.o[0m
+    [34mCC[0m [33msrc/scheduler.o[0m
+    [34mCC[0m [33msrc/stackwalk.o[0m
+    [34mCC[0m [33msrc/null_sysimage.o[0m
+    [34mCC[0m [33msrc/method.o[0m
+    [34mCC[0m [33msrc/signal-handling.o[0m
+    [34mCC[0m [33msrc/jlapi.o[0m
+    [34mCC[0m [33msrc/safepoint.o[0m
+    [34mCC[0m [33msrc/timing.o[0m
+    [34mCC[0m [33msrc/subtype.o[0m
+    [34mCC[0m [33msrc/rtutils.o[0m
+    [34mCC[0m [33msrc/crc32c.o[0m
+    [34mCC[0m [33msrc/APInt-C.o[0m
+    [34mCC[0m [33msrc/processor.o[0m
+    [34mCC[0m [33msrc/ircode.o[0m
+    [34mCC[0m [33msrc/opaque_closure.o[0m
+    [34mCC[0m [33msrc/codegen-stubs.o[0m
+    [34mCC[0m [33msrc/coverage.o[0m
+    [34mCC[0m [33msrc/runtime_ccall.o[0m
+    [34mCC[0m [33msrc/engine.o[0m
+    [34mCC[0m [33msrc/gc-common.o[0m
+    [34mCC[0m [33msrc/gc-stacks.o[0m
+    [34mCC[0m [33msrc/gc-alloc-profiler.o[0m
+    [34mCC[0m [33msrc/gc-heap-snapshot.o[0m
+    [34mCC[0m [33msrc/gc-stock.o[0m
+    [34mCC[0m [33msrc/gc-debug.o[0m
+    [34mCC[0m [33msrc/gc-pages.o[0m
+    [34mCC[0m [33msrc/gc-page-profiler.o[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia-internal.so.1.13.5[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia-internal.so[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia-internal.so.1.13[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia-codegen.so.1.13.5[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia-codegen.so[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia-codegen.so.1.13[0m
+Warning: git information unavailable; versioning information limited
+find: '/home/fusion809/lfs_packaging/julia/julia-1.13.5/JuliaSyntax/src': No such file or directory
+find: '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/julia/JuliaLowering/src': No such file or directory
+    [32;1mJULIA[0m [37;1musr/lib/julia/basecompiler-o.a[0m
+coreio.jl
+exports.jl
+docs/core.jl
+public.jl
+essentials.jl
+ctypes.jl
+gcutils.jl
+generator.jl
+runtime_internals.jl
+options.jl
+promotion.jl
+tuple.jl
+expr.jl
+pair.jl
+traits.jl
+range.jl
+error.jl
+bool.jl
+number.jl
+int.jl
+operators.jl
+pointer.jl
+refvalue.jl
+cmem.jl
+rounding.jl
+float.jl
+strings/lazy.jl
+checked.jl
+indices.jl
+genericmemory.jl
+array.jl
+abstractarray.jl
+baseext.jl
+c.jl
+abstractset.jl
+bitarray.jl
+bitset.jl
+abstractdict.jl
+iddict.jl
+idset.jl
+ntuple.jl
+iterators.jl
+namedtuple.jl
+anyall.jl
+ordering.jl
+coreir.jl
+module.jl
+../usr/share/julia/Compiler/src/Compiler.jl
+../usr/share/julia/Compiler/src/timing.jl
+../usr/share/julia/Compiler/src/sort.jl
+../usr/share/julia/Compiler/src/cicache.jl
+../usr/share/julia/Compiler/src/methodtable.jl
+../usr/share/julia/Compiler/src/effects.jl
+../usr/share/julia/Compiler/src/types.jl
+../usr/share/julia/Compiler/src/utilities.jl
+../usr/share/julia/Compiler/src/validation.jl
+../usr/share/julia/Compiler/src/ssair/basicblock.jl
+../usr/share/julia/Compiler/src/ssair/domtree.jl
+../usr/share/julia/Compiler/src/ssair/ir.jl
+../usr/share/julia/Compiler/src/ssair/tarjan.jl
+../usr/share/julia/Compiler/src/abstractlattice.jl
+../usr/share/julia/Compiler/src/stmtinfo.jl
+../usr/share/julia/Compiler/src/inferenceresult.jl
+../usr/share/julia/Compiler/src/inferencestate.jl
+../usr/share/julia/Compiler/src/typeutils.jl
+../usr/share/julia/Compiler/src/typelimits.jl
+../usr/share/julia/Compiler/src/typelattice.jl
+../usr/share/julia/Compiler/src/tfuncs.jl
+../usr/share/julia/Compiler/src/abstractinterpretation.jl
+../usr/share/julia/Compiler/src/typeinfer.jl
+../usr/share/julia/Compiler/src/optimize.jl
+../usr/share/julia/Compiler/src/ssair/heap.jl
+../usr/share/julia/Compiler/src/ssair/slot2ssa.jl
+../usr/share/julia/Compiler/src/ssair/inlining.jl
+../usr/share/julia/Compiler/src/ssair/verify.jl
+../usr/share/julia/Compiler/src/ssair/legacy.jl
+../usr/share/julia/Compiler/src/ssair/EscapeAnalysis.jl
+../usr/share/julia/Compiler/src/ssair/disjoint_set.jl
+../usr/share/julia/Compiler/src/ssair/passes.jl
+../usr/share/julia/Compiler/src/ssair/irinterp.jl
+../usr/share/julia/Compiler/src/bootstrap.jl
+../usr/share/julia/Compiler/src/precompile.jl
+../usr/share/julia/Compiler/src/reflection_interface.jl
+../usr/share/julia/Compiler/src/opaque_closure.jl
+../usr/share/julia/Compiler/src/reinfer.jl
+../usr/share/julia/Compiler/src/bindinginvalidations.jl
+Compiling the compiler. This may take several minutes ...
+Base.Compiler ──── 838.03504586219788 seconds
+flfrontend.jl
+    [34;1mLINK[0m [37;1musr/lib/julia/basecompiler.so[0m
+    [32;1mJULIA[0m [37;1musr/lib/julia/sysbase-o.a[0m
+Base.jl
+reflection.jl
+refpointer.jl
+./build_h.jl
+./version_git.jl
+meta.jl
+multimedia.jl
+char.jl
+strings/basic.jl
+strings/string.jl
+strings/substring.jl
+strings/cstring.jl
+cartesian.jl
+hashing.jl
+osutils.jl
+subarray.jl
+views.jl
+div.jl
+twiceprecision.jl
+complex.jl
+rational.jl
+multinverses.jl
+abstractarraymath.jl
+arraymath.jl
+slicearray.jl
+simdloop.jl
+reduce.jl
+reshapedarray.jl
+reinterpretarray.jl
+some.jl
+dict.jl
+hamt.jl
+set.jl
+io.jl
+iobuffer.jl
+linked_list.jl
+condition.jl
+threads.jl
+threadingconstructs.jl
+locks-mt.jl
+lock.jl
+intfuncs.jl
+strings/strings.jl
+strings/annotated.jl
+strings/search.jl
+strings/unicode.jl
+strings/util.jl
+strings/io.jl
+strings/annotated_io.jl
+regex.jl
+pcre.jl
+./pcre_h.jl
+parse.jl
+shell.jl
+stacktraces.jl
+show.jl
+../usr/share/julia/Compiler/src/ssair/show.jl
+../usr/share/julia/Compiler/src/verifytrim.jl
+arrayshow.jl
+methodshow.jl
+multidimensional.jl
+broadcast.jl
+missing.jl
+version.jl
+sysinfo.jl
+libc.jl
+./errno_h.jl
+libdl.jl
+atomics.jl
+channels.jl
+partr.jl
+task.jl
+threads_overloads.jl
+weakkeydict.jl
+scopedvalues.jl
+logging/logging.jl
+logging/ConsoleLogger.jl
+env.jl
+libuv.jl
+./uv_constants.jl
+asyncevent.jl
+iostream.jl
+stream.jl
+filesystem.jl
+path.jl
+stat.jl
+file.jl
+./file_constants.jl
+cmd.jl
+process.jl
+terminfo.jl
+terminfo_data.jl
+Terminals.jl
+secretbuffer.jl
+floatfuncs.jl
+math.jl
+special/cbrt.jl
+special/exp.jl
+special/hyperbolic.jl
+special/trig.jl
+special/rem_pio2.jl
+special/rem2pi.jl
+special/log.jl
+special/pow.jl
+reducedim.jl
+accumulate.jl
+permuteddimsarray.jl
+sort.jl
+fastmath.jl
+Enums.jl
+gmp.jl
+ryu/Ryu.jl
+ryu/utils.jl
+ryu/shortest.jl
+ryu/fixed.jl
+ryu/exp.jl
+mpfr.jl
+rawbigfloats.jl
+combinatorics.jl
+irrationals.jl
+mathconstants.jl
+experimental.jl
+opaque_closure.jl
+deepcopy.jl
+download.jl
+summarysize.jl
+errorshow.jl
+util.jl
+initdefs.jl
+threadcall.jl
+uuid.jl
+pkgid.jl
+toml/toml.jl
+toml/parser.jl
+toml/printer.jl
+linking.jl
+loading.jl
+binaryplatforms.jl
+cpuid.jl
+features_h.jl
+timing.jl
+client.jl
+asyncmap.jl
+deprecated.jl
+docs/basedocs.jl
+docs/intrinsicsdocs.jl
+docs/Docs.jl
+docs/bindings.jl
+docs/utils.jl
+precompilation.jl
+JuliaSyntax/src/JuliaSyntax.jl
+Base  ────────── 77.130438 seconds
+FileWatching  ── 10.706771 seconds
+Libdl  ─────────  0.003635 seconds
+Artifacts  ─────  0.879789 seconds
+SHA  ───────────  0.454345 seconds
+Sockets  ───────  0.583280 seconds
+LinearAlgebra  ─ 15.910702 seconds
+Random  ────────  2.445224 seconds
+Stdlibs total  ─ 30.996941 seconds
+Sysimage built. Summary:
+Base ────────  77.130438 seconds 71.3297%
+Stdlibs ─────  30.996941 seconds 28.6658%
+Total ─────── 108.132296 seconds
+    [34;1mLINK[0m [37;1musr/lib/julia/sysbase.so[0m
+    [32;1mJULIA[0m [37;1musr/lib/julia/sys-o.a[0m
+Collecting precompile statements
+Executing precompile statements
+Executed 348 precompile statements
+Precompilation complete. Summary:
+Total ───────  17.303153 seconds
+Outputting sysimage file...
+Output ────── 638.379709 seconds
+    [34;1mLINK[0m [37;1musr/lib/julia/sys.so[0m
+Warning: git information unavailable; versioning information limited
+    [32;1mJULIA[0m [37;1mstdlib/release.image[0m
+Precompiling for 2 compilation configurations...
+   0.6 s  ✓ PCRE2_jll -g2 -O3
+   0.9 s  ✓ PCRE2_jll -g2 --check-bounds=yes -O3
+   1.1 s  ✓ dSFMT_jll -g2 -O3
+   1.0 s  ✓ dSFMT_jll -g2 --check-bounds=yes -O3
+   1.3 s  ✓ Statistics -g2 -O3
+   1.2 s  ✓ UUIDs -g2 -O3
+   1.2 s  ✓ UUIDs -g2 --check-bounds=yes -O3
+   1.5 s  ✓ Statistics -g2 --check-bounds=yes -O3
+   1.2 s  ✓ Base64 -g2 --check-bounds=yes -O3
+   1.4 s  ✓ Base64 -g2 -O3
+   0.8 s  ✓ CompilerSupportLibraries_jll -g2 -O3
+   1.5 s  ✓ CompilerSupportLibraries_jll -g2 --check-bounds=yes -O3
+   0.9 s  ✓ Logging -g2 -O3
+   0.6 s  ✓ CRC32c -g2 -O3
+   1.1 s  ✓ Logging -g2 --check-bounds=yes -O3
+   0.8 s  ✓ CRC32c -g2 --check-bounds=yes -O3
+   0.9 s  ✓ OpenSSL_jll -g2 -O3
+   1.1 s  ✓ OpenSSL_jll -g2 --check-bounds=yes -O3
+   0.9 s  ✓ LLVMLibUnwind_jll -g2 -O3
+   1.3 s  ✓ LLVMLibUnwind_jll -g2 --check-bounds=yes -O3
+   1.1 s  ✓ Future -g2 -O3
+   0.6 s  ✓ Future -g2 --check-bounds=yes -O3
+   1.8 s  ✓ Serialization -g2 -O3
+   2.2 s  ✓ Serialization -g2 --check-bounds=yes -O3
+   1.0 s  ✓ Zlib_jll -g2 -O3
+   0.8 s  ✓ Zlib_jll -g2 --check-bounds=yes -O3
+   1.0 s  ✓ Unicode -g2 -O3
+   1.1 s  ✓ Unicode -g2 --check-bounds=yes -O3
+   6.1 s  ✓ ArgTools -g2 --check-bounds=yes -O3
+   7.0 s  ✓ ArgTools -g2 -O3
+   0.5 s  ✓ LibUV_jll -g2 --check-bounds=yes -O3
+   1.1 s  ✓ LibUV_jll -g2 -O3
+   0.7 s  ✓ MozillaCACerts_jll -g2 -O3
+   1.0 s  ✓ MozillaCACerts_jll -g2 --check-bounds=yes -O3
+   1.7 s  ✓ NetworkOptions -g2 -O3
+   2.0 s  ✓ NetworkOptions -g2 --check-bounds=yes -O3
+   1.4 s  ✓ Mmap -g2 -O3
+   0.9 s  ✓ Mmap -g2 --check-bounds=yes -O3
+   0.8 s  ✓ p7zip_jll -g2 -O3
+   1.0 s  ✓ GMP_jll -g2 -O3
+   1.5 s  ✓ SuiteSparse_jll -g2 -O3
+   0.8 s  ✓ nghttp2_jll -g2 -O3
+   1.1 s  ✓ Zstd_jll -g2 -O3
+   0.8 s  ✓ OpenLibm_jll -g2 -O3
+   1.2 s  ✓ p7zip_jll -g2 --check-bounds=yes -O3
+   1.3 s  ✓ SuiteSparse_jll -g2 --check-bounds=yes -O3
+   1.0 s  ✓ GMP_jll -g2 --check-bounds=yes -O3
+   0.6 s  ✓ nghttp2_jll -g2 --check-bounds=yes -O3
+   1.1 s  ✓ Zstd_jll -g2 --check-bounds=yes -O3
+   0.9 s  ✓ OpenLibm_jll -g2 --check-bounds=yes -O3
+   9.5 s  ✓ Distributed -g2 -O3
+  10.3 s  ✓ Distributed -g2 --check-bounds=yes -O3
+   1.7 s  ✓ LibUnwind_jll -g2 -O3
+   0.7 s  ✓ LibSSH2_jll -g2 -O3
+   0.9 s  ✓ LibSSH2_jll -g2 --check-bounds=yes -O3
+   1.1 s  ✓ LibUnwind_jll -g2 --check-bounds=yes -O3
+   1.1 s  ✓ Printf -g2 --check-bounds=yes -O3
+   1.6 s  ✓ Printf -g2 -O3
+   1.6 s  ✓ Tar -g2 --check-bounds=yes -O3
+   1.6 s  ✓ Tar -g2 -O3
+   1.3 s  ✓ DelimitedFiles -g2 -O3
+   0.9 s  ✓ DelimitedFiles -g2 --check-bounds=yes -O3
+   1.3 s  ✓ MPFR_jll -g2 -O3
+   0.9 s  ✓ libLLVM_jll -g2 -O3
+  52.1 s  ✓ StyledStrings -g2 -O3
+   1.0 s  ✓ MPFR_jll -g2 --check-bounds=yes -O3
+   1.1 s  ✓ libLLVM_jll -g2 --check-bounds=yes -O3
+   1.5 s  ✓ SharedArrays -g2 -O3
+   1.7 s  ✓ SharedArrays -g2 --check-bounds=yes -O3
+   1.2 s  ✓ LibGit2_jll -g2 -O3
+  14.3 s  ✓ SparseArrays -g2 -O3
+  58.4 s  ✓ StyledStrings -g2 --check-bounds=yes -O3
+   0.6 s  ✓ LibCURL_jll -g2 --check-bounds=yes -O3
+   0.9 s  ✓ LibCURL_jll -g2 -O3
+   1.0 s  ✓ LibGit2_jll -g2 --check-bounds=yes -O3
+   1.4 s  ✓ LLD_jll -g2 -O3
+  15.6 s  ✓ SparseArrays -g2 --check-bounds=yes -O3
+  10.0 s  ✓ Dates -g2 --check-bounds=yes -O3
+  10.4 s  ✓ Dates -g2 -O3
+   8.2 s  ✓ JuliaSyntaxHighlighting -g2 -O3
+   1.3 s  ✓ LLD_jll -g2 --check-bounds=yes -O3
+   1.7 s  ✓ Statistics → SparseArraysExt -g2 -O3
+   8.5 s  ✓ LibGit2 -g2 -O3
+   2.4 s  ✓ LibCURL -g2 --check-bounds=yes -O3
+   9.0 s  ✓ JuliaSyntaxHighlighting -g2 --check-bounds=yes -O3
+   2.1 s  ✓ LibCURL -g2 -O3
+   2.2 s  ✓ Statistics → SparseArraysExt -g2 --check-bounds=yes -O3
+   8.1 s  ✓ LibGit2 -g2 --check-bounds=yes -O3
+  34.0 s  ✓ Profile -g2 -O3
+  15.6 s  ✓ TOML -g2 --check-bounds=yes -O3
+  14.3 s  ✓ TOML -g2 -O3
+  35.3 s  ✓ Profile -g2 --check-bounds=yes -O3
+  18.7 s  ✓ Downloads -g2 --check-bounds=yes -O3
+  27.4 s  ✓ Markdown -g2 -O3
+  18.7 s  ✓ Downloads -g2 -O3
+   3.1 s  ✓ InteractiveUtils -g2 -O3
+  26.5 s  ✓ Markdown -g2 --check-bounds=yes -O3
+   5.4 s  ✓ InteractiveUtils -g2 --check-bounds=yes -O3
+  28.4 s  ✓ Test -g2 -O3
+  23.6 s  ✓ Test -g2 --check-bounds=yes -O3
+ 306.0 s  ✓ REPL -g2 -O3
+ 303.5 s  ✓ REPL -g2 --check-bounds=yes -O3
+ 440.1 s  ✓ Pkg -g2 -O3
+   2.3 s  ✓ LazyArtifacts -g2 -O3
+  12.9 s  ✓ Pkg → REPLExt -g2 -O3
+ 468.0 s  ✓ Pkg -g2 --check-bounds=yes -O3
+   1.6 s  ✓ LazyArtifacts -g2 --check-bounds=yes -O3
+  10.4 s  ✓ Pkg → REPLExt -g2 --check-bounds=yes -O3
+  108 dependency configurations successfully precompiled in 616 seconds
+Warning: git information unavailable; versioning information limited
+    [34mCC[0m [33musr/tools/stringreplace[0m
+make[1]: Entering directory '/home/fusion809/lfs_packaging/julia/julia-1.13.5'
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+removed './share/doc/patchelf/README.md'
+removed './share/man/man1/patchelf.1'
+removed './tools/patchelf'
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+    [34;1mLINK[0m [37;1musr/lib/libjulia.so.1.13.5[0m
+    [34;1mLINK[0m [37;1musr/lib/libjulia.so[0m
+    [34;1mLINK[0m [37;1musr/bin/julia[0m
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+WARNING: Using boilerplate git version info
+Warning: git information unavailable; versioning information limited
+find: '/home/fusion809/lfs_packaging/julia/julia-1.13.5/JuliaSyntax/src': No such file or directory
+find: '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/julia/JuliaLowering/src': No such file or directory
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    427 100    427   0      0    429      0                              0100    427 100    427   0      0    429      0                              0
+  0      0   0      0   0      0      0      0           00:01              0  7  2.09M   7 169.3k   0      0  66912      0   00:32   00:02   00:30 156.6k100  2.09M 100  2.09M   0      0 639.0k      0   00:03   00:03         156.6k100  2.09M 100  2.09M   0      0 638.9k      0   00:03   00:03         156.6k100  2.09M 100  2.09M   0      0 638.9k      0   00:03   00:03         156.6k
+Building HTML documentation.
+[32m[1m  Activating[22m[39m project at `/home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/documenter`
+[32m[1m  Installing[22m[39m known registries into `/home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot`
+[32m[1m       Added[22m[39m `General` registry to /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/registries
+[32m[1m   Installed[22m[39m MarkdownAST ───────────── v0.1.3
+[32m[1m   Installed[22m[39m OpenSSH_jll ───────────── v10.5.1+0
+[32m[1m   Installed[22m[39m CodecZlib ─────────────── v0.7.9
+[32m[1m   Installed[22m[39m AbstractTrees ─────────── v0.4.5
+[32m[1m   Installed[22m[39m Git_LFS_jll ───────────── v3.7.1+0
+[32m[1m   Installed[22m[39m TranscodingStreams ────── v0.11.3
+[32m[1m   Installed[22m[39m PrecompileTools ───────── v1.3.4
+[32m[1m   Installed[22m[39m Documenter ────────────── v1.19.0
+[32m[1m   Installed[22m[39m StructUtils ───────────── v2.8.5
+[32m[1m   Installed[22m[39m Expat_jll ─────────────── v2.8.3+0
+[32m[1m   Installed[22m[39m Git_jll ───────────────── v2.55.0+0
+[32m[1m   Installed[22m[39m Parsers ───────────────── v2.8.7
+[32m[1m   Installed[22m[39m IOCapture ─────────────── v1.0.0
+[32m[1m   Installed[22m[39m JSON ──────────────────── v1.7.1
+[32m[1m   Installed[22m[39m LazilyInitializedFields ─ v1.3.0
+[32m[1m   Installed[22m[39m Git ───────────────────── v1.5.0
+[32m[1m   Installed[22m[39m Preferences ───────────── v1.5.2
+[32m[1m   Installed[22m[39m Libiconv_jll ──────────── v1.18.0+0
+[32m[1m   Installed[22m[39m RegistryInstances ─────── v0.1.0
+[32m[1m   Installed[22m[39m JLLWrappers ───────────── v1.8.0
+[32m[1m   Installed[22m[39m DocStringExtensions ───── v0.9.5
+[32m[1m   Installed[22m[39m ANSIColoredPrinters ───── v0.0.1
+[32m[1m  Installing[22m[39m 5 artifacts
+[32m[1m   Installed[22m[39m artifact Expat    255.9 KiB
+[32m[1m   Installed[22m[39m artifact Libiconv 1022.9 KiB
+[32m[1m   Installed[22m[39m artifact OpenSSH  2.4 MiB
+[32m[1m   Installed[22m[39m artifact Git_LFS  8.8 MiB
+[32m[1m   Installed[22m[39m artifact Git      40.6 MiB
+[32m[1mPrecompiling[22m[39m packages...
+   0.9 s[32m  ✓ [39m[90mLazilyInitializedFields[39m
+   1.2 s[32m  ✓ [39m[90mDocStringExtensions[39m
+   1.4 s[32m  ✓ [39m[90mANSIColoredPrinters[39m
+   1.5 s[32m  ✓ [39m[90mAbstractTrees[39m
+   0.7 s[32m  ✓ [39m[90mIOCapture[39m
+   1.9 s[32m  ✓ [39m[90mTranscodingStreams[39m
+   2.5 s[32m  ✓ [39m[90mPreferences[39m
+   2.9 s[32m  ✓ [39m[90mStructUtils[39m
+   1.8 s[32m  ✓ [39m[90mMarkdownAST[39m
+   1.3 s[32m  ✓ [39m[90mCodecZlib[39m
+   3.5 s[32m  ✓ [39m[90mRegistryInstances[39m
+   1.2 s[32m  ✓ [39m[90mPrecompileTools[39m
+   1.8 s[32m  ✓ [39m[90mJLLWrappers[39m
+   1.9 s[32m  ✓ [39m[90mGit_LFS_jll[39m
+   2.0 s[32m  ✓ [39m[90mLibiconv_jll[39m
+   2.6 s[32m  ✓ [39m[90mOpenSSH_jll[39m
+   1.4 s[32m  ✓ [39m[90mExpat_jll[39m
+   1.2 s[32m  ✓ [39m[90mGit_jll[39m
+   0.8 s[32m  ✓ [39m[90mGit[39m
+  19.4 s[32m  ✓ [39m[90mParsers[39m
+  11.7 s[32m  ✓ [39m[90mJSON[39m
+  78.9 s[32m  ✓ [39mDocumenter
+  22 dependencies successfully precompiled in 116 seconds. 33 already precompiled.
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mUnable to determine HTML(edit_link = ...) from remote HEAD branch, defaulting to "master".
+[33m[1m│ [22m[39mCalling `git remote` failed with an exception. Set JULIA_DEBUG=Documenter to see the error.
+[33m[1m│ [22m[39mUnless this is due to a configuration error, the relevant variable should be set explicitly.
+[33m[1m└ [22m[39m[90m@ Documenter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/utilities/utilities.jl:952[39m
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mSetupBuildDirectory: setting up build directory.
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mDoctest: skipped.
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mExpandTemplates: expanding markdown templates.
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mCrossReferences: building cross-references.
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mCheckDocument: running document checks.
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mPopulate: populating indices.
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mRenderDocument: rendering document.
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mHTMLWriter: rendering HTML pages.
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mGenerated HTML over size_threshold_warn limit: base/math.md
+[33m[1m│ [22m[39m    Generated file size: 250.94 (KiB)
+[33m[1m│ [22m[39m    size_threshold_warn: 200.0 (KiB)
+[33m[1m│ [22m[39m    size_threshold:      800.0 (KiB)
+[33m[1m│ [22m[39m    HTML file:           base/math.html
+[33m[1m└ [22m[39m[90m@ Documenter.HTMLWriter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/html/HTMLWriter.jl:2015[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mGenerated HTML over size_threshold_warn limit: manual/unicode-input.md
+[33m[1m│ [22m[39m    Generated file size: 777.45 (KiB)
+[33m[1m│ [22m[39m    size_threshold_warn: 200.0 (KiB)
+[33m[1m│ [22m[39m    size_threshold:      800.0 (KiB)
+[33m[1m│ [22m[39m    HTML file:           manual/unicode-input.html
+[33m[1m└ [22m[39m[90m@ Documenter.HTMLWriter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/html/HTMLWriter.jl:2015[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mGenerated HTML over size_threshold_warn limit: stdlib/LinearAlgebra.md
+[33m[1m│ [22m[39m    Generated file size: 566.23 (KiB)
+[33m[1m│ [22m[39m    size_threshold_warn: 200.0 (KiB)
+[33m[1m│ [22m[39m    size_threshold:      800.0 (KiB)
+[33m[1m│ [22m[39m    HTML file:           stdlib/LinearAlgebra.html
+[33m[1m└ [22m[39m[90m@ Documenter.HTMLWriter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/html/HTMLWriter.jl:2015[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mGenerated HTML over size_threshold_warn limit: base/collections.md
+[33m[1m│ [22m[39m    Generated file size: 257.43 (KiB)
+[33m[1m│ [22m[39m    size_threshold_warn: 200.0 (KiB)
+[33m[1m│ [22m[39m    size_threshold:      800.0 (KiB)
+[33m[1m│ [22m[39m    HTML file:           base/collections.html
+[33m[1m└ [22m[39m[90m@ Documenter.HTMLWriter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/html/HTMLWriter.jl:2015[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mGenerated HTML over size_threshold_warn limit: base/base.md
+[33m[1m│ [22m[39m    Generated file size: 565.37 (KiB)
+[33m[1m│ [22m[39m    size_threshold_warn: 200.0 (KiB)
+[33m[1m│ [22m[39m    size_threshold:      800.0 (KiB)
+[33m[1m│ [22m[39m    HTML file:           base/base.html
+[33m[1m└ [22m[39m[90m@ Documenter.HTMLWriter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/html/HTMLWriter.jl:2015[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mGenerated HTML over size_threshold_warn limit: base/arrays.md
+[33m[1m│ [22m[39m    Generated file size: 251.01 (KiB)
+[33m[1m│ [22m[39m    size_threshold_warn: 200.0 (KiB)
+[33m[1m│ [22m[39m    size_threshold:      800.0 (KiB)
+[33m[1m│ [22m[39m    HTML file:           base/arrays.html
+[33m[1m└ [22m[39m[90m@ Documenter.HTMLWriter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/html/HTMLWriter.jl:2015[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mGenerated search index over size_threshold_warn limit:
+[33m[1m│ [22m[39m    Generated file size: 3.75 (MiB)
+[33m[1m│ [22m[39m    search_size_threshold_warn: 500.0 (KiB)
+[33m[1m│ [22m[39m    Search index file:   /home/fusion809/lfs_packaging/julia/julia-1.13.5/doc/_build/html/en/search_index.js
+[33m[1m└ [22m[39m[90m@ Documenter.HTMLWriter /home/fusion809/lfs_packaging/julia/julia-1.13.5/deps/jlutilities/depot/packages/Documenter/13nbQ/src/html/HTMLWriter.jl:933[39m
+[36m[1m[ [22m[39m[36m[1mInfo: [22m[39mSkipping deployment ('deploy' not passed)
+Build finished. The HTML pages are in _build/html.
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/julia/julia-1.13.5'
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+make[2]: Warning: File '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib' has modification time 0.31 s in the future
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+WARNING: Using boilerplate git version info
+Warning: git information unavailable; versioning information limited
+find: '/home/fusion809/lfs_packaging/julia/julia-1.13.5/JuliaSyntax/src': No such file or directory
+find: '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/julia/JuliaLowering/src': No such file or directory
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+Warning: git information unavailable; versioning information limited
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/bin/julia /usr/bin/
+for suffix in julia ; do \
+	for lib in /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/lib${suffix}.*so*; do \
+		if [ "${lib##*.}" != "dSYM" ]; then \
+			/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 $lib /usr/lib || exit 1; \
+		fi \
+	done \
+done
+for suffix in libccalltest libccalllazyfoo libccalllazybar libllvmcalltest libjulia-internal libjulia-codegen libblastrampoline libdSFMT libcurl libgit2 libuv libLLVM libLLVM-20jl libunwind libopenlibm libgfortran libquadmath libstdc++ libgcc_s libgomp libssp libatomic libpthread ; do \
+	for lib in /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/${suffix}.*so*; do \
+		if [ "${lib##*.}" != "dSYM" ]; then \
+			/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 $lib /usr/lib/julia || exit 1; \
+		fi \
+	done \
+done
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/libpthread.*so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/libpthread.*so*': No such file or directory
+for suffix in libamd libcamd libccolamd libcolamd libsuitesparseconfig libbtf libklu libldl libcholmod librbio libspqr libumfpack libpcre2-8 libgmp libgmpxx libmpfr libssh2 libnghttp2 libcrypto libssl libz libzstd libblas liblapack ; do \
+	for lib in /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/${suffix}.so*; do \
+		if [ "${lib##*.}" != "dSYM" ]; then \
+			/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 $lib /usr/lib/julia || exit 1; \
+		fi \
+	done \
+done
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libbtf.so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/libbtf.so*': No such file or directory
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libklu.so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/libklu.so*': No such file or directory
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libldl.so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/libldl.so*': No such file or directory
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/librbio.so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/librbio.so*': No such file or directory
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libgmpxx.so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/libgmpxx.so*': No such file or directory
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libz.so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/libz.so*': No such file or directory
+cp: cannot stat '/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/libzstd.so*': No such file or directory
+chmod: cannot access '/usr/lib/julia/libzstd.so*': No such file or directory
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/libgcc.a /usr/lib/julia/
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/crti.o /usr/lib/julia/
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/crtn.o /usr/lib/julia/
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/crtbeginS.o /usr/lib/julia/
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/crtendS.o /usr/lib/julia/
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/libc_nonshared.a /usr/lib/julia/
+for exe in 7z zstd zstdmt ; do \
+	/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/libexec/julia/$exe /usr/libexec/julia || exit 1; \
+done
+for exe in lld dsymutil ; do \
+	/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools/$exe /usr/libexec/julia || exit 1; \
+done
+# Copy public headers
+cp -R -L /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/include/julia/* /usr/include/julia
+# Copy system image
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 755 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/lib/julia/sys.so /usr/lib/julia
+# Copy in all .jl sources as well
+mkdir -p /usr/share/julia/base /usr/share/julia/test
+cp -R -L /home/fusion809/lfs_packaging/julia/julia-1.13.5/base/* /usr/share/julia/base
+cp -R -L /home/fusion809/lfs_packaging/julia/julia-1.13.5/test/* /usr/share/julia/test
+cp -R -L /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/julia/* /usr/share/julia
+# Set .jl sources as read-only to match package directories
+find /usr/share/julia/base -type f -name \*.jl -exec chmod 0444 '{}' \;
+find /usr/share/julia/test -type f -name \*.jl -exec chmod 0444 '{}' \;
+# Copy documentation
+cp -R -L /home/fusion809/lfs_packaging/julia/julia-1.13.5/doc/_build/html /usr/share/doc/julia/
+# Remove various files which should not be installed
+rm -f /usr/share/julia/base/version_git.sh
+rm -f /usr/share/julia/test/Makefile
+rm -f /usr/share/julia/base/*/source-extracted
+rm -f /usr/share/julia/base/*/build-configured
+rm -f /usr/share/julia/base/*/build-compiled
+rm -f /usr/share/julia/base/*/build-checked
+rm -f /usr/share/julia/stdlib/v`cut -d. -f1-2 < /home/fusion809/lfs_packaging/julia/julia-1.13.5/VERSION`/*/source-extracted
+rm -f /usr/share/julia/stdlib/v`cut -d. -f1-2 < /home/fusion809/lfs_packaging/julia/julia-1.13.5/VERSION`/*/build-configured
+rm -f /usr/share/julia/stdlib/v`cut -d. -f1-2 < /home/fusion809/lfs_packaging/julia/julia-1.13.5/VERSION`/*/build-compiled
+rm -f /usr/share/julia/stdlib/v`cut -d. -f1-2 < /home/fusion809/lfs_packaging/julia/julia-1.13.5/VERSION`/*/build-checked
+# Copy in beautiful new man page
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 644 /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/man/man1/julia.1 /usr/share/man/man1/
+# Copy .desktop file
+mkdir -p /usr/share/applications/
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 644 /home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/julia.desktop /usr/share/applications/
+# Install appdata file
+mkdir -p /usr/share/metainfo/
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/install.sh 644 /home/fusion809/lfs_packaging/julia/julia-1.13.5/contrib/julia.appdata.xml /usr/share/metainfo/
+# Install terminal info database
+cp -R -L /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/share/julia/terminfo /usr/share/julia/
+# Update RPATH entries and JL_SYSTEM_IMAGE_PATH if ../lib/julia != ../lib/julia
+# Set rpath for libjulia-internal, which is moving from `../lib` to `../lib/julia`.
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools/patchelf --set-rpath '$ORIGIN:$ORIGIN/..' /usr/lib/julia/libjulia-internal.so
+/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools/patchelf --set-rpath '$ORIGIN:$ORIGIN/..' /usr/lib/julia/libjulia-codegen.so
+for j in lld dsymutil ; do \
+	[ -L /usr/libexec/julia/$j ] && continue; \
+	/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools/patchelf --set-rpath '$ORIGIN/../../lib/julia' /usr/libexec/julia/$j || exit 1; \
+done
+for j in 7z zstd zstdmt ; do \
+	[ -L /usr/libexec/julia/$j ] && continue; \
+	/home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools/patchelf --set-rpath '$ORIGIN/../../lib/julia' /usr/libexec/julia/$j || exit 1; \
+done
+# Fix rpaths for dependencies. This should be fixed in BinaryBuilder later.
+[ -L /usr/lib/julia/libLLVM.so ] || /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools/patchelf --set-rpath '$ORIGIN' /usr/lib/julia/libLLVM.so
+# Next, overwrite relative path to libjulia-internal in our loader if $(LOADER_BUILD_DEP_LIBS) != $(LOADER_INSTALL_DEP_LIBS)
+MSYS2_ARG_CONV_EXCL='*' /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/tools/stringreplace $(strings -t x - '/usr/lib/libjulia.so.1.13.5' | grep 'libgcc_s.so.1:libopenlibm.so:@libstdc++.so.6:@libjulia-internal.so.1.13:@libjulia-codegen.so.1.13:$' | awk '{print $1;}') 'julia/libgcc_s.so.1:julia/libopenlibm.so:@julia/libstdc++.so.6:@julia/libjulia-internal.so.1.13:@julia/libjulia-codegen.so.1.13:' 255 '/usr/lib/libjulia.so.1.13.5'
+mkdir -p /etc
+cp -R /home/fusion809/lfs_packaging/julia/julia-1.13.5/usr/etc/julia /etc/
+1.13.5
+Updated registry for julia to version 1.13.5
+[VERSION] julia: 1.13.5
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package julia in /var/lib/custom-packages/
