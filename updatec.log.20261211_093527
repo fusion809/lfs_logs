@@ -1,0 +1,59 @@
+===== Update check started: 2026-12-11 09:35:27 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261211_093527
+Packages needing attention: gst-plugins-bad gst-plugins-base gst-plugins-good gstreamer
+===== Starting updatec: 2026-12-11 09:35:30 AEST =====
+Checking for packages with missing file inventories...
+name=gst-plugins-bad
+local_ver=1.28.9
+remote_ver=1.28.10
+name=gst-plugins-base
+local_ver=1.28.9
+remote_ver=1.28.10
+name=gst-plugins-good
+local_ver=1.28.9
+remote_ver=1.28.10
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - gstreamer
+  - gst-plugins-base
+  - gst-plugins-bad
+  - gst-plugins-good
+
+Building custom package gstreamer...
+[09:35:31] Found custom package for gstreamer, bypassing BLFS aliases.
+[09:35:31] Custom package detected at /home/fusion809/lfs_packaging/gstreamer (package: gstreamer)
+[09:35:31] Extracting dependencies for custom package 'gstreamer'...
+[09:35:31] Required deps: bzip2 elfutils gcc glib2 glibc libcap libffi libunwind pcre2 systemd util-linux xz zlib zstd 
+[09:35:31] Dependency 'bzip2' already installed.
+[09:35:31] Dependency 'elfutils' already installed.
+[09:35:31] Dependency 'gcc' already installed.
+[09:35:31] Dependency 'glib2' already installed.
+[09:35:31] Dependency 'glibc' already installed.
+[09:35:31] Dependency 'libcap' already installed.
+[09:35:31] Dependency 'libffi' already installed.
+[09:35:31] Dependency 'libunwind' already installed.
+[09:35:31] Dependency 'pcre2' already installed.
+[09:35:31] Dependency 'systemd' already installed.
+[09:35:31] Dependency 'util-linux' already installed.
+[09:35:31] Dependency 'xz' already installed.
+[09:35:31] Dependency 'zlib' already installed.
+[09:35:31] Dependency 'zstd' already installed.
+[VERSION] gstreamer: 1.28.10
+[09:35:34] Installing gstreamer version: 1.28.10
+[09:35:34] Starting remote custom build for gstreamer...
+--2026-12-11 09:35:39--  https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.10.tar.xz
+Resolving gstreamer.freedesktop.org (gstreamer.freedesktop.org)... 151.101.3.52, 151.101.67.52, 151.101.131.52, ...
+Connecting to gstreamer.freedesktop.org (gstreamer.freedesktop.org)|151.101.3.52|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-11 09:35:39 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for gstreamer
+[ERROR] Custom build failed for gstreamer
+[09:35:39] ========================================
+[09:35:39] Build completed with 1 failure(s):
+[09:35:39]   - gstreamer
+[09:35:39] ========================================
+Error: Build failed for gstreamer. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-11 09:35:40 AEST
+Exit status: 1
