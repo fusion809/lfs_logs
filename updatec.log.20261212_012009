@@ -1,0 +1,2810 @@
+===== Update check started: 2026-12-12 01:20:09 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261212_012009
+Packages needing attention: attica baloo bluez-qt breeze-icons extra-cmake-modules frameworkintegration karchive kauth kbookmarks kcalendarcore kcmutils kcodecs kcolorscheme kcompletion kconfig kconfigwidgets
+===== Starting updatec: 2026-12-12 01:20:11 AEST =====
+Checking for packages with missing file inventories...
+name=attica
+local_ver=6.32.0
+remote_ver=6.33.0
+name=baloo
+local_ver=6.32.0
+remote_ver=6.33.0
+name=bluez-qt
+local_ver=6.32.0
+remote_ver=6.33.0
+name=breeze-icons
+local_ver=6.32.0
+remote_ver=6.33.0
+name=extra-cmake-modules
+local_ver=6.32.0
+remote_ver=6.33.0
+name=frameworkintegration
+local_ver=6.32.0
+remote_ver=6.33.0
+name=karchive
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kauth
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kbookmarks
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kcalendarcore
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kcmutils
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kcodecs
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kcolorscheme
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kcompletion
+local_ver=6.32.0
+remote_ver=6.33.0
+name=kconfig
+local_ver=6.32.0
+remote_ver=6.33.0
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - extra-cmake-modules
+  - attica
+  - karchive
+  - kcodecs
+  - kconfig
+  - kauth
+  - kcompletion
+  - kcolorscheme
+  - kconfigwidgets
+  - kbookmarks
+  - breeze-icons
+  - kcmutils
+  - frameworkintegration
+  - bluez-qt
+  - baloo
+  - kcalendarcore
+
+Building custom package extra-cmake-modules...
+[01:20:15] Found custom package for extra-cmake-modules, bypassing BLFS aliases.
+[01:20:15] Custom package detected at /home/fusion809/lfs_packaging/extra-cmake-modules (package: extra-cmake-modules)
+[01:20:15] Extracting dependencies for custom package 'extra-cmake-modules'...
+[01:20:15] Required deps: cmake qt6 
+[01:20:15] Dependency 'cmake' already installed.
+[01:20:15] Dependency 'qt6' already installed.
+[VERSION] extra-cmake-modules: 6.33.0
+[01:20:16] Installing extra-cmake-modules version: 6.33.0
+[01:20:16] Starting remote custom build for extra-cmake-modules...
+--2026-12-12 01:20:39--  https://download.kde.org/stable/frameworks/6.33/extra-cmake-modules-6.33.0.tar.xz
+Resolving download.kde.org (download.kde.org)... 49.12.122.15, 2a01:4f8:242:53eb::4
+Connecting to download.kde.org (download.kde.org)|49.12.122.15|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://mirror.telepoint.bg/kde/stable/frameworks/6.33/extra-cmake-modules-6.33.0.tar.xz [following]
+--2026-12-12 01:20:40--  https://mirror.telepoint.bg/kde/stable/frameworks/6.33/extra-cmake-modules-6.33.0.tar.xz
+Resolving mirror.telepoint.bg (mirror.telepoint.bg)... 78.128.80.69, 78.128.80.70, 2a01:8740:ffff:fffc::31, ...
+Connecting to mirror.telepoint.bg (mirror.telepoint.bg)|78.128.80.69|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 348324 (340K) [application/octet-stream]
+Saving to: ‘extra-cmake-modules-6.33.0.tar.xz’
+
+          extra-cma   0%[                    ]       0  --.-KB/s                        extra-cmak   4%[                    ]  15.75K  46.5KB/s                       extra-cmake  14%[=>                  ]  47.75K  70.0KB/s                      extra-cmake-  29%[====>               ]  99.75K   113KB/s                     extra-cmake-m  39%[======>             ] 135.75K   125KB/s                    extra-cmake-mo  68%[============>       ] 231.75K   168KB/s               extra-cmake-modules 100%[===================>] 340.16K   224KB/s    in 1.5s    
+
+2026-12-12 01:20:43 (224 KB/s) - ‘extra-cmake-modules-6.33.0.tar.xz’ saved [348324/348324]
+
+extra-cmake-modules-6.33.0.tar.xz already present and appears valid.
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Sphinx: /usr/bin/sphinx-build (Required is at least version "1.2")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Found WrapVulkanHeaders: /usr/include
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.3") found components: Interpreter
+-- Could NOT find ReuseTool (missing: REUSETOOL_EXECUTABLE) 
+CMake Warning at modules/ECMCheckOutboundLicense.cmake:88 (message):
+  Reuse tool not found, skipping test generation
+Call Stack (most recent call first):
+  tests/ECMCheckOutboundLicenseTest/CMakeLists.txt:7 (include)
+
+
+-- Skipping execution of outbound license tests.
+-- The following features have been enabled:
+
+ * BUILD_DOC, Build documentation.
+ * BUILD_HTML_DOCS, Generate HTML documentation for installed modules.
+ * BUILD_MAN_DOCS, Generate man page documentation for installed modules.
+ * BUILD_QTHELP_DOCS, Generate QtHelp documentation for installed modules.
+ * BUILD_TESTING, Build automated tests.
+
+-- The following OPTIONAL packages have been found:
+
+ * Sphinx (required version >= 1.2), Tool to generate documentation., <https://www.sphinx-doc.org/>
+   Required to build documentation for Extra CMake Modules.
+ * Qt6ToolsTools, Qt help collection generator., <https://www.qt.io/>
+   Required to build Extra CMake Modules documentation in Qt Help format.
+ * Qt6Core, Qt core library., <https://www.qt.io/>
+   Required to run tests for the ECMQtDeclareLoggingCategory module, and for some tests of the KDEInstallDirs module.
+ * Qt6LinguistTools, Qt linguist tools., <https://www.qt.io/>
+   Required to run tests for the ECMPoQmTools module.
+ * Qt6QuickTools (required version >= 6.12.1)
+ * OpenGL
+ * Qt6GuiTools (required version >= 6.12.1)
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6DBusTools (required version >= 6.12.1)
+ * Qt6QmlTools (required version >= 6.12.1)
+ * WrapVulkanHeaders
+ * Qt6Quick, Qt Quick library., <https://www.qt.io/>
+   Required to run tests for the ECMQMLModules module.
+ * Qt6
+ * Python3
+   Required to run tests of module ECMCheckOutboundLicense
+
+-- The following features have been disabled:
+
+ * SPDX_LICENSE_TESTING, Automatic license testing based on SPDX definitions (requires reuse tool)
+
+-- The following OPTIONAL packages have not been found:
+
+ * ReuseTool
+   Required to run tests of module ECMCheckOutboundLicense
+
+-- Configuring done (4.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/build
+[ 14%] Building CXX object tests/ECMGeneratePkgConfigFile/test_no_interface_include_dirs/CMakeFiles/EGPF_lib_without_interface.dir/main.cpp.o
+[ 28%] sphinx-build html: see /home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/build/docs/build-html.log
+[ 42%] Building CXX object tests/ECMGeneratePkgConfigFile/test_imported_targets/CMakeFiles/EGPF_lib.dir/main.cpp.o
+[ 57%] Linking CXX static library libEGPF_lib_without_interface.a
+[ 71%] Linking CXX static library libEGPF_lib.a
+[ 71%] Built target EGPF_lib_without_interface
+[ 71%] Built target EGPF_lib
+/home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/modules/ECMAddAndroidApk.cmake:42: ERROR: Unexpected indentation. [docutils]
+/home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/modules/ECMAddAndroidApk.cmake:55: ERROR: Unexpected indentation. [docutils]
+/home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/modules/ECMAddAndroidApk.cmake:63: ERROR: Unexpected indentation. [docutils]
+/home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/modules/ECMAddAndroidApk.cmake:61: WARNING: Inline literal start-string without end-string. [docutils]
+/home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/modules/ECMAddAndroidApk.cmake:67: WARNING: Block quote ends without a blank line; unexpected unindent. [docutils]
+[ 85%] sphinx-build man: see /home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/build/docs/build-man.log
+[100%] sphinx-build qthelp: see /home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/build/docs/build-qthelp.log
+Reading collection config file...
+Generating help for ExtraCMakeModules.qhp...
+Building up file structure...
+Insert custom filters...
+Insert help data for filter section (1 of 1)...
+Insert files...
+Insert contents...
+Insert indices...
+Documentation successfully generated.
+Creating collection file...
+[100%] Built target documentation
+[ 14%] sphinx-build html: see /home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/build/docs/build-html.log
+[ 28%] sphinx-build man: see /home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/build/docs/build-man.log
+[ 42%] sphinx-build qthelp: see /home/fusion809/lfs_packaging/extra-cmake-modules/extra-cmake-modules-6.33.0/build/docs/build-qthelp.log
+Reading collection config file...
+Generating help for ExtraCMakeModules.qhp...
+Building up file structure...
+Insert custom filters...
+Insert help data for filter section (1 of 1)...
+Insert files...
+Insert contents...
+Insert indices...
+Documentation successfully generated.
+Creating collection file...
+[ 42%] Built target documentation
+[ 71%] Built target EGPF_lib
+[100%] Built target EGPF_lib_without_interface
+Install the project...
+-- Install configuration: ""
+-- Installing: /usr/share/man/man7/ecm.7
+-- Installing: /usr/share/man/man7/ecm-developer.7
+-- Installing: /usr/share/man/man7/ecm-find-modules.7
+-- Installing: /usr/share/man/man7/ecm-kde-modules.7
+-- Installing: /usr/share/man/man7/ecm-modules.7
+-- Installing: /usr/share/man/man7/ecm-toolchains.7
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMFindQmlModule.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMAddAndroidApk.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMDeprecationSettings.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMFindModuleHelpers.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/CheckAtomic.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMSetupQtPluginMacroNames.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGenerateExportHeader.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMMarkNonGuiExecutable.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMAddAppIcon.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMInstallIcons.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMWinResolveSymlinks.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMInstalledLibraryCheck.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMPoQmTools.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMMarkAsTest.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGeneratePriFile.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGenerateHeaders.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMAddTests.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMCreateQmFromPoFiles.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMCheckOutboundLicense.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMSourceVersionControl.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGenerateQDoc.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGeneratePkgConfigFile.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/QtVersionOption.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMPackageConfigHelpers.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMQueryQt.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMFeatureSummary.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGeneratePythonBindings.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMAddQch.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGenerateQmlTypes.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMGenerateDBusServiceFile.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMUninstallTarget.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMSetupVersion.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMCoverageOption.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMOptionalAddSubdirectory.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMQmlModule.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMUseFindModules.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMAddQtDesignerPlugin.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMQtDeclareLoggingCategory.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMConfiguredInstall.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/module/ECMEnableSanitizers.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindCanberra.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindKF5.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindOpenEXR.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindLibcap.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindSharedMimeInfo.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindWayland.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindLibGit2.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindUDev.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindKF6.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindSeccomp.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindTaglib.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindWaylandProtocols.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindIcoTool.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/Find7z.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindPhoneNumber.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindLibExiv2.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindPulseAudio.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindPoppler.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindQtWaylandScanner.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/Findepoxy.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindX11_XCB.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/Find7Zip.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindGradle.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindWaylandScanner.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindIsoCodes.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindDesktopFileUtils.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindEGL.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindSasl2.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindXCB.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindInotify.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/Findgzip.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindFFmpeg.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindGLIB2.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindLibMount.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/find-module/FindGperf.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/manual
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/manual/ecm-toolchains.7.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/manual/ecm.7.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/manual/ecm-modules.7.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/manual/ecm-kde-modules.7.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/manual/ecm-developer.7.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/manual/ecm-find-modules.7.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/searchindex.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/searchtools.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/base-stemmer.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/sphinx_highlight.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/file.png
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/plus.png
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/default.css
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/pygments.css
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/minus.png
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/doctools.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/basic.css
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/sidebar.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/documentation_options.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/language_data.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/ecm.css
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/english-stemmer.js
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/classic.css
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_static/kde-favicon.ico
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/search.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDECMakeSettings.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEMetaInfoPlatformCheck.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEInstallDirs5.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEInstallDirs6.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEPackageAppTemplates.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEClangFormat.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEFrameworkCompilerSettings.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEGitCommitHooks.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDECompilerSettings.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/kde-module/KDEInstallDirs.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGenerateQmlTypes.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMQueryQt.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/QtVersionOption.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMPoQmTools.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMFeatureSummary.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMAddQtDesignerPlugin.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMMarkNonGuiExecutable.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMUseFindModules.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGenerateExportHeader.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMAddAndroidApk.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMQmlModule.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMUninstallTarget.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMFindQmlModule.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGenerateQDoc.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMCheckOutboundLicense.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGenerateHeaders.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMDeprecationSettings.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGeneratePkgConfigFile.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMConfiguredInstall.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMCoverageOption.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/CheckAtomic.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMQtDeclareLoggingCategory.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMWinResolveSymlinks.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMEnableSanitizers.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGeneratePythonBindings.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGeneratePriFile.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMSourceVersionControl.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMMarkAsTest.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMCreateQmFromPoFiles.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMAddAppIcon.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMAddQch.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMAddTests.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMSetupVersion.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMFindModuleHelpers.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMInstalledLibraryCheck.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMSetupQtPluginMacroNames.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMOptionalAddSubdirectory.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMPackageConfigHelpers.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMInstallIcons.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/module/ECMGenerateDBusServiceFile.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindXCB.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/Findgzip.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindSasl2.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindQtWaylandScanner.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindPulseAudio.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindInotify.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindOpenEXR.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindDesktopFileUtils.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindSeccomp.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindGperf.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindLibGit2.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindFFmpeg.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindWaylandScanner.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindKF6.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindX11_XCB.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/Findepoxy.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindGradle.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindIsoCodes.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindUDev.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindSharedMimeInfo.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindWayland.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindLibcap.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindKF5.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindIcoTool.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindGLIB2.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindTaglib.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/Find7Zip.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindPhoneNumber.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindPoppler.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindWaylandProtocols.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/Find7z.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindLibMount.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindCanberra.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindEGL.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/find-module/FindLibExiv2.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/manual
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/manual/ecm-modules.7.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/manual/ecm-kde-modules.7.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/manual/ecm-find-modules.7.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/manual/ecm.7.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/manual/ecm-developer.7.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/manual/ecm-toolchains.7.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/index.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEMetaInfoPlatformCheck.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEInstallDirs6.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDECMakeSettings.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEFrameworkCompilerSettings.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEInstallDirs.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEClangFormat.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEGitCommitHooks.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEPackageAppTemplates.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDECompilerSettings.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/kde-module/KDEInstallDirs5.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/toolchain
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/_sources/toolchain/Android.rst.txt
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/index.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/genindex.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/toolchain
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/html/toolchain/Android.html
+-- Installing: /usr/share/doc/extra-cmake-modules-6.33.0/ExtraCMakeModules.qch
+-- Installing: /usr/share/ECM/modules/CheckAtomic.cmake
+-- Installing: /usr/share/ECM/modules/ECMAddAndroidApk.cmake
+-- Installing: /usr/share/ECM/modules/ECMAddAppIcon.cmake
+-- Installing: /usr/share/ECM/modules/ECMAddQch.cmake
+-- Installing: /usr/share/ECM/modules/ECMQchDoxygen.config.in
+-- Installing: /usr/share/ECM/modules/ECMQchDoxygenLayout.xml
+-- Installing: /usr/share/ECM/modules/ECMAddQtDesignerPlugin.cmake
+-- Installing: /usr/share/ECM/modules/ECMAddTests.cmake
+-- Installing: /usr/share/ECM/modules/ECMCheckOutboundLicense.cmake
+-- Installing: /usr/share/ECM/modules/check-outbound-license.py
+-- Installing: /usr/share/ECM/modules/ECMConfiguredInstall.cmake
+-- Installing: /usr/share/ECM/modules/ECMCoverageOption.cmake
+-- Installing: /usr/share/ECM/modules/ECMCreateQmFromPoFiles.cmake
+-- Installing: /usr/share/ECM/modules/ECMDeprecationSettings.cmake
+-- Installing: /usr/share/ECM/modules/ECMEnableSanitizers.cmake
+-- Installing: /usr/share/ECM/modules/ECMFeatureSummary.cmake
+-- Installing: /usr/share/ECM/modules/ECMFindModuleHelpers.cmake
+-- Installing: /usr/share/ECM/modules/ECMFindQmlModule.cmake
+-- Installing: /usr/share/ECM/modules/ECMFindQmlModule.cmake.in
+-- Installing: /usr/share/ECM/modules/ECMGenerateDBusServiceFile.cmake
+-- Installing: /usr/share/ECM/modules/ECMGenerateExportHeader.cmake
+-- Installing: /usr/share/ECM/modules/ECMGenerateHeaders.cmake
+-- Installing: /usr/share/ECM/modules/ECMGeneratePkgConfigFile.cmake
+-- Installing: /usr/share/ECM/modules/ECMGeneratePriFile.cmake
+-- Installing: /usr/share/ECM/modules/ECMGeneratePythonBindings.cmake
+-- Installing: /usr/share/ECM/modules/ECMGeneratePythonBindings.toml.in
+-- Installing: /usr/share/ECM/modules/ECMGeneratePythonBindings.toml.in.license
+-- Installing: /usr/share/ECM/modules/ECMGenerateQDoc.cmake
+-- Installing: /usr/share/ECM/modules/ECMGenerateQmlTypes.cmake
+-- Installing: /usr/share/ECM/modules/ECMInstalledLibraryCheck.cmake
+-- Installing: /usr/share/ECM/modules/ecm_create_installed_library_check.cmake
+-- Installing: /usr/share/ECM/modules/ECMInstallIcons.cmake
+-- Installing: /usr/share/ECM/modules/ECMMarkAsTest.cmake
+-- Installing: /usr/share/ECM/modules/ECMMarkNonGuiExecutable.cmake
+-- Installing: /usr/share/ECM/modules/ECMOptionalAddSubdirectory.cmake
+-- Installing: /usr/share/ECM/modules/ECMPackageConfigHelpers.cmake
+-- Installing: /usr/share/ECM/modules/ECMPoQmTools.cmake
+-- Installing: /usr/share/ECM/modules/ECMQmLoader.cpp.in
+-- Installing: /usr/share/ECM/modules/ECMQmlModule5.cmake
+-- Installing: /usr/share/ECM/modules/ECMQmlModule6.cmake
+-- Installing: /usr/share/ECM/modules/ECMQmlModule.cmake
+-- Installing: /usr/share/ECM/modules/ECMQmlModule.cpp.in
+-- Installing: /usr/share/ECM/modules/ECMQmlModule.cpp.in.license
+-- Installing: /usr/share/ECM/modules/ECMQmlModule.h.in
+-- Installing: /usr/share/ECM/modules/ECMQmlModule.h.in.license
+-- Installing: /usr/share/ECM/modules/ECMQMLModules.cmake
+-- Installing: /usr/share/ECM/modules/ECMQtDeclareLoggingCategory.cmake
+-- Installing: /usr/share/ECM/modules/ECMQtDeclareLoggingCategory.cpp.in
+-- Installing: /usr/share/ECM/modules/ECMQtDeclareLoggingCategory.h.in
+-- Installing: /usr/share/ECM/modules/ECMQueryQmake.cmake
+-- Installing: /usr/share/ECM/modules/ECMQueryQt.cmake
+-- Installing: /usr/share/ECM/modules/ECMSetupQtPluginMacroNames.cmake
+-- Installing: /usr/share/ECM/modules/ECMSetupVersion.cmake
+-- Installing: /usr/share/ECM/modules/ECMVersionHeader.h.in
+-- Installing: /usr/share/ECM/modules/ECMSourceVersionControl.cmake
+-- Installing: /usr/share/ECM/modules/ECMUninstallTarget.cmake
+-- Installing: /usr/share/ECM/modules/ecm_uninstall.cmake.in
+-- Installing: /usr/share/ECM/modules/ECMUseFindModules.cmake
+-- Installing: /usr/share/ECM/modules/ECMWinResolveSymlinks.cmake
+-- Installing: /usr/share/ECM/modules/QtVersionOption.cmake
+-- Installing: /usr/share/ECM/test-modules/test_execute_and_compare.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEClangFormat.cmake
+-- Installing: /usr/share/ECM/kde-modules/clang-format.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDECMakeSettings.cmake
+-- Installing: /usr/share/ECM/kde-modules/appstreamtest.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDECompilerSettings.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEFrameworkCompilerLegacySettings.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEFrameworkCompilerSettings.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEGitCommitHooks.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEInstallDirs5.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEInstallDirs.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEMetaInfoPlatformCheck.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDEPackageAppTemplates.cmake
+-- Installing: /usr/share/ECM/kde-modules/KDESetupPrefixScript.cmake
+-- Installing: /usr/share/ECM/kde-modules/prefix.sh.cmake
+-- Installing: /usr/share/ECM/kde-modules/prefix.sh.fish.cmake
+-- Installing: /usr/share/ECM/kde-modules/kde-git-commit-hooks/combined.schema.json.in
+-- Installing: /usr/share/ECM/kde-modules/kde-git-commit-hooks/combined.schema.json.in.license
+-- Installing: /usr/share/ECM/kde-modules/kde-git-commit-hooks/clang-format.sh
+-- Installing: /usr/share/ECM/kde-modules/kde-git-commit-hooks/json-schema.py
+-- Installing: /usr/share/ECM/kde-modules/kde-git-commit-hooks/pre-commit.in
+-- Installing: /usr/share/ECM/find-modules/ECMFindModuleHelpersStub.cmake
+-- Installing: /usr/share/ECM/find-modules/Find7z.cmake
+-- Installing: /usr/share/ECM/find-modules/Find7Zip.cmake
+-- Installing: /usr/share/ECM/find-modules/FindCanberra.cmake
+-- Installing: /usr/share/ECM/find-modules/FindDesktopFileUtils.cmake
+-- Installing: /usr/share/ECM/find-modules/FindEGL.cmake
+-- Installing: /usr/share/ECM/find-modules/Findepoxy.cmake
+-- Installing: /usr/share/ECM/find-modules/FindFFmpeg.cmake
+-- Installing: /usr/share/ECM/find-modules/FindGLIB2.cmake
+-- Installing: /usr/share/ECM/find-modules/FindGperf.cmake
+-- Installing: /usr/share/ECM/find-modules/FindGradle.cmake
+-- Installing: /usr/share/ECM/find-modules/local.properties.cmake
+-- Installing: /usr/share/ECM/find-modules/settings.gradle.cmake
+-- Installing: /usr/share/ECM/find-modules/Findgzip.cmake
+-- Installing: /usr/share/ECM/find-modules/FindIcoTool.cmake
+-- Installing: /usr/share/ECM/find-modules/FindInotify.cmake
+-- Installing: /usr/share/ECM/find-modules/FindIsoCodes.cmake
+-- Installing: /usr/share/ECM/find-modules/FindKF5.cmake
+-- Installing: /usr/share/ECM/find-modules/FindKF6.cmake
+-- Installing: /usr/share/ECM/find-modules/FindLibcap.cmake
+-- Installing: /usr/share/ECM/find-modules/FindLibExiv2.cmake
+-- Installing: /usr/share/ECM/find-modules/FindLibGit2.cmake
+-- Installing: /usr/share/ECM/find-modules/FindLibMount.cmake
+-- Installing: /usr/share/ECM/find-modules/FindOpenEXR.cmake
+-- Installing: /usr/share/ECM/find-modules/FindPhoneNumber.cmake
+-- Installing: /usr/share/ECM/find-modules/FindPoppler.cmake
+-- Installing: /usr/share/ECM/find-modules/FindPulseAudio.cmake
+-- Installing: /usr/share/ECM/find-modules/FindQHelpGenerator.cmake
+-- Installing: /usr/share/ECM/find-modules/FindQtWaylandScanner.cmake
+-- Installing: /usr/share/ECM/find-modules/FindReuseTool.cmake
+-- Installing: /usr/share/ECM/find-modules/FindSasl2.cmake
+-- Installing: /usr/share/ECM/find-modules/FindSeccomp.cmake
+-- Installing: /usr/share/ECM/find-modules/FindSharedMimeInfo.cmake
+-- Installing: /usr/share/ECM/find-modules/FindTaglib.cmake
+-- Installing: /usr/share/ECM/find-modules/FindUDev.cmake
+-- Installing: /usr/share/ECM/find-modules/FindWayland.cmake
+-- Installing: /usr/share/ECM/find-modules/FindWaylandProtocols.cmake
+-- Installing: /usr/share/ECM/find-modules/FindWaylandScanner.cmake
+-- Installing: /usr/share/ECM/find-modules/FindX11_XCB.cmake
+-- Installing: /usr/share/ECM/find-modules/FindXCB.cmake
+-- Installing: /usr/share/ECM/toolchain/Android.cmake
+-- Installing: /usr/share/ECM/toolchain/deployment-file.json.in
+-- Installing: /usr/share/ECM/toolchain/deployment-file-qt514.json.in
+-- Installing: /usr/share/ECM/toolchain/deployment-file-qt6.json.in
+-- Installing: /usr/share/ECM/toolchain/deployment-file-qt6.json.in.license
+-- Installing: /usr/share/ECM/toolchain/ECMAndroidDeployQt5.cmake
+-- Installing: /usr/share/ECM/toolchain/ecm-version.gradle.in
+-- Installing: /usr/share/ECM/toolchain/generate-fastlane-metadata.py
+-- Installing: /usr/share/ECM/toolchain/hasMainSymbol.cmake
+-- Installing: /usr/share/ECM/toolchain/specifydependencies.cmake
+-- Installing: /usr/share/ECM/cmake/ECMConfig.cmake
+-- Installing: /usr/share/ECM/cmake/ECMConfigVersion.cmake
+6.33.0
+Updated registry for extra-cmake-modules to version 6.33.0
+[VERSION] extra-cmake-modules: 6.33.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package extra-cmake-modules in /var/lib/custom-packages/
+Building custom package attica...
+[01:21:09] Found custom package for attica, bypassing BLFS aliases.
+[01:21:09] Custom package detected at /home/fusion809/lfs_packaging/attica (package: attica)
+[01:21:09] Extracting dependencies for custom package 'attica'...
+[01:21:09] Required deps: brotli double-conversion e2fsprogs extra-cmake-modules gcc glib2 glibc icu keyutils mitkrb openssl pcre2 qt6 systemd zlib zstd 
+[01:21:09] Dependency 'brotli' already installed.
+[01:21:09] Dependency 'double-conversion' already installed.
+[01:21:09] Dependency 'e2fsprogs' already installed.
+[01:21:09] Dependency 'extra-cmake-modules' already installed.
+[01:21:09] Dependency 'gcc' already installed.
+[01:21:09] Dependency 'glib2' already installed.
+[01:21:09] Dependency 'glibc' already installed.
+[01:21:09] Dependency 'icu' already installed.
+[01:21:09] Dependency 'keyutils' already installed.
+[01:21:09] Dependency 'mitkrb' already installed.
+[01:21:09] Dependency 'openssl' already installed.
+[01:21:09] Dependency 'pcre2' already installed.
+[01:21:09] Dependency 'qt6' already installed.
+[01:21:09] Dependency 'systemd' already installed.
+[01:21:09] Dependency 'zlib' already installed.
+[01:21:09] Dependency 'zstd' already installed.
+[VERSION] attica: 6.33.0
+[01:21:09] Installing attica version: 6.33.0
+[01:21:09] Starting remote custom build for attica...
+--2026-12-12 01:21:13--  https://download.kde.org/stable/frameworks/6.33/attica-6.33.0.tar.xz
+Resolving download.kde.org (download.kde.org)... 49.12.122.15, 2a01:4f8:242:53eb::4
+Connecting to download.kde.org (download.kde.org)|49.12.122.15|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://mirror.telepoint.bg/kde/stable/frameworks/6.33/attica-6.33.0.tar.xz [following]
+--2026-12-12 01:21:15--  https://mirror.telepoint.bg/kde/stable/frameworks/6.33/attica-6.33.0.tar.xz
+Resolving mirror.telepoint.bg (mirror.telepoint.bg)... 78.128.80.69, 78.128.80.70, 2a01:8740:ffff:fffc::31, ...
+Connecting to mirror.telepoint.bg (mirror.telepoint.bg)|78.128.80.69|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 68556 (67K) [application/octet-stream]
+Saving to: ‘attica-6.33.0.tar.xz’
+
+attica-6.33.0.tar.x   0%[                    ]       0  --.-KB/s               attica-6.33.0.tar.x  23%[===>                ]  15.76K  46.2KB/s               attica-6.33.0.tar.x  71%[=============>      ]  47.76K  69.4KB/s               attica-6.33.0.tar.x 100%[===================>]  66.95K  86.7KB/s    in 0.8s    
+
+2026-12-12 01:21:17 (86.7 KB/s) - ‘attica-6.33.0.tar.xz’ saved [68556/68556]
+
+attica-6.33.0.tar.xz already present and appears valid.
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- 
+
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBEXECDIR got its value from CMAKE_INSTALL_LIBEXECDIR.  In
+  most cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBEXECDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBEXECDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:270 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:14 (include)
+
+
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.3") found components: Interpreter
+Installing in /usr. Run /home/fusion809/lfs_packaging/attica/attica-6.33.0/build/prefix.sh to set the environment for Attica.
+fatal: no upstream configured for branch 'master'
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test _OFFT_IS_64BIT
+-- Performing Test _OFFT_IS_64BIT - Success
+-- Performing Test HAVE_DATE_TIME
+-- Performing Test HAVE_DATE_TIME - Success
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE - Success
+-- Could NOT find ReuseTool (missing: REUSETOOL_EXECUTABLE) 
+CMake Warning at /usr/share/ECM/modules/ECMCheckOutboundLicense.cmake:88 (message):
+  Reuse tool not found, skipping test generation
+Call Stack (most recent call first):
+  CMakeLists.txt:21 (include)
+
+
+-- Skipping execution of outbound license tests.
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- The following OPTIONAL packages have been found:
+
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6Core
+ * Python3
+   Required to run tests of module ECMCheckOutboundLicense
+ * Qt6Network (required version >= 6.10.0)
+
+-- The following REQUIRED packages have been found:
+
+ * ECM (required version >= 6.33.0), Extra CMake Modules., <https://commits.kde.org/extra-cmake-modules>
+ * Qt6
+
+-- The following features have been disabled:
+
+ * SPDX_LICENSE_TESTING, Automatic license testing based on SPDX definitions (requires reuse tool)
+
+-- The following OPTIONAL packages have not been found:
+
+ * ReuseTool
+   Required to run tests of module ECMCheckOutboundLicense
+
+-- Configuring done (4.4s)
+-- Generating done (0.2s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_PYTHON_BINDINGS
+
+
+-- Build files have been written to: /home/fusion809/lfs_packaging/attica/attica-6.33.0/build
+[  0%] Built target KF6Attica_autogen_timestamp_deps
+[  1%] Automatic MOC for target KF6Attica
+[  1%] Built target KF6Attica_autogen
+[  2%] Building CXX object src/CMakeFiles/KF6Attica.dir/accountbalanceparser.cpp.o
+[  4%] Building CXX object src/CMakeFiles/KF6Attica.dir/KF6Attica_autogen/mocs_compilation.cpp.o
+[  5%] Building CXX object src/CMakeFiles/KF6Attica.dir/accountbalance.cpp.o
+[  6%] Building CXX object src/CMakeFiles/KF6Attica.dir/achievement.cpp.o
+[  8%] Building CXX object src/CMakeFiles/KF6Attica.dir/achievementparser.cpp.o
+[  9%] Building CXX object src/CMakeFiles/KF6Attica.dir/buildservice.cpp.o
+[ 10%] Building CXX object src/CMakeFiles/KF6Attica.dir/buildserviceparser.cpp.o
+[ 12%] Building CXX object src/CMakeFiles/KF6Attica.dir/buildservicejob.cpp.o
+[ 13%] Building CXX object src/CMakeFiles/KF6Attica.dir/buildservicejobparser.cpp.o
+[ 14%] Building CXX object src/CMakeFiles/KF6Attica.dir/buildservicejoboutput.cpp.o
+[ 16%] Building CXX object src/CMakeFiles/KF6Attica.dir/buildservicejoboutputparser.cpp.o
+[ 17%] Building CXX object src/CMakeFiles/KF6Attica.dir/activity.cpp.o
+[ 18%] Building CXX object src/CMakeFiles/KF6Attica.dir/activityparser.cpp.o
+[ 20%] Building CXX object src/CMakeFiles/KF6Attica.dir/atticabasejob.cpp.o
+[ 21%] Building CXX object src/CMakeFiles/KF6Attica.dir/atticautils.cpp.o
+[ 22%] Building CXX object src/CMakeFiles/KF6Attica.dir/privatedata.cpp.o
+[ 24%] Building CXX object src/CMakeFiles/KF6Attica.dir/privatedataparser.cpp.o
+[ 25%] Building CXX object src/CMakeFiles/KF6Attica.dir/category.cpp.o
+[ 26%] Building CXX object src/CMakeFiles/KF6Attica.dir/categoryparser.cpp.o
+[ 28%] Building CXX object src/CMakeFiles/KF6Attica.dir/comment.cpp.o
+[ 29%] Building CXX object src/CMakeFiles/KF6Attica.dir/commentparser.cpp.o
+[ 30%] Building CXX object src/CMakeFiles/KF6Attica.dir/config.cpp.o
+[ 32%] Building CXX object src/CMakeFiles/KF6Attica.dir/configparser.cpp.o
+[ 33%] Building CXX object src/CMakeFiles/KF6Attica.dir/content.cpp.o
+[ 34%] Building CXX object src/CMakeFiles/KF6Attica.dir/contentparser.cpp.o
+[ 36%] Building CXX object src/CMakeFiles/KF6Attica.dir/deletejob.cpp.o
+[ 37%] Building CXX object src/CMakeFiles/KF6Attica.dir/distribution.cpp.o
+[ 38%] Building CXX object src/CMakeFiles/KF6Attica.dir/distributionparser.cpp.o
+[ 40%] Building CXX object src/CMakeFiles/KF6Attica.dir/downloaddescription.cpp.o
+[ 41%] Building CXX object src/CMakeFiles/KF6Attica.dir/downloaditem.cpp.o
+[ 42%] Building CXX object src/CMakeFiles/KF6Attica.dir/downloaditemparser.cpp.o
+[ 44%] Building CXX object src/CMakeFiles/KF6Attica.dir/event.cpp.o
+[ 45%] Building CXX object src/CMakeFiles/KF6Attica.dir/eventparser.cpp.o
+[ 46%] Building CXX object src/CMakeFiles/KF6Attica.dir/folder.cpp.o
+[ 48%] Building CXX object src/CMakeFiles/KF6Attica.dir/folderparser.cpp.o
+[ 49%] Building CXX object src/CMakeFiles/KF6Attica.dir/forum.cpp.o
+[ 50%] Building CXX object src/CMakeFiles/KF6Attica.dir/forumparser.cpp.o
+[ 52%] Building CXX object src/CMakeFiles/KF6Attica.dir/getjob.cpp.o
+[ 53%] Building CXX object src/CMakeFiles/KF6Attica.dir/homepageentry.cpp.o
+[ 54%] Building CXX object src/CMakeFiles/KF6Attica.dir/homepagetype.cpp.o
+[ 56%] Building CXX object src/CMakeFiles/KF6Attica.dir/homepagetypeparser.cpp.o
+[ 57%] Building CXX object src/CMakeFiles/KF6Attica.dir/icon.cpp.o
+[ 58%] Building CXX object src/CMakeFiles/KF6Attica.dir/itemjob.cpp.o
+[ 60%] Building CXX object src/CMakeFiles/KF6Attica.dir/knowledgebaseentry.cpp.o
+[ 61%] Building CXX object src/CMakeFiles/KF6Attica.dir/knowledgebaseentryparser.cpp.o
+[ 62%] Building CXX object src/CMakeFiles/KF6Attica.dir/license.cpp.o
+[ 64%] Building CXX object src/CMakeFiles/KF6Attica.dir/licenseparser.cpp.o
+[ 65%] Building CXX object src/CMakeFiles/KF6Attica.dir/listjob_inst.cpp.o
+[ 66%] Building CXX object src/CMakeFiles/KF6Attica.dir/message.cpp.o
+[ 68%] Building CXX object src/CMakeFiles/KF6Attica.dir/messageparser.cpp.o
+[ 69%] Building CXX object src/CMakeFiles/KF6Attica.dir/metadata.cpp.o
+[ 70%] Building CXX object src/CMakeFiles/KF6Attica.dir/parser.cpp.o
+[ 72%] Building CXX object src/CMakeFiles/KF6Attica.dir/person.cpp.o
+[ 73%] Building CXX object src/CMakeFiles/KF6Attica.dir/personparser.cpp.o
+[ 74%] Building CXX object src/CMakeFiles/KF6Attica.dir/platformdependent_v2.cpp.o
+[ 76%] Building CXX object src/CMakeFiles/KF6Attica.dir/postfiledata.cpp.o
+[ 77%] Building CXX object src/CMakeFiles/KF6Attica.dir/postjob.cpp.o
+[ 78%] Building CXX object src/CMakeFiles/KF6Attica.dir/project.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/KF6Attica.dir/projectparser.cpp.o
+[ 81%] Building CXX object src/CMakeFiles/KF6Attica.dir/putjob.cpp.o
+[ 82%] Building CXX object src/CMakeFiles/KF6Attica.dir/remoteaccount.cpp.o
+[ 84%] Building CXX object src/CMakeFiles/KF6Attica.dir/remoteaccountparser.cpp.o
+[ 85%] Building CXX object src/CMakeFiles/KF6Attica.dir/provider.cpp.o
+[ 86%] Building CXX object src/CMakeFiles/KF6Attica.dir/providermanager.cpp.o
+[ 88%] Building CXX object src/CMakeFiles/KF6Attica.dir/publisher.cpp.o
+[ 89%] Building CXX object src/CMakeFiles/KF6Attica.dir/publisherparser.cpp.o
+[ 90%] Building CXX object src/CMakeFiles/KF6Attica.dir/publisherfield.cpp.o
+[ 92%] Building CXX object src/CMakeFiles/KF6Attica.dir/publisherfieldparser.cpp.o
+[ 93%] Building CXX object src/CMakeFiles/KF6Attica.dir/qtplatformdependent.cpp.o
+[ 94%] Building CXX object src/CMakeFiles/KF6Attica.dir/topic.cpp.o
+[ 96%] Building CXX object src/CMakeFiles/KF6Attica.dir/topicparser.cpp.o
+[ 97%] Building CXX object src/CMakeFiles/KF6Attica.dir/platformdependent_v3.cpp.o
+[ 98%] Building CXX object src/CMakeFiles/KF6Attica.dir/attica_debug.cpp.o
+[100%] Linking CXX shared library ../bin/libKF6Attica.so
+[100%] Built target KF6Attica
+[  0%] Built target KF6Attica_autogen_timestamp_deps
+[  1%] Built target KF6Attica_autogen
+[100%] Built target KF6Attica
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/include/KF6/Attica/Attica/Activity
+-- Installing: /usr/include/KF6/Attica/Attica/AccountBalance
+-- Installing: /usr/include/KF6/Attica/Attica/Achievement
+-- Installing: /usr/include/KF6/Attica/Attica/Comment
+-- Installing: /usr/include/KF6/Attica/Attica/Config
+-- Installing: /usr/include/KF6/Attica/Attica/Content
+-- Installing: /usr/include/KF6/Attica/Attica/Category
+-- Installing: /usr/include/KF6/Attica/Attica/DeleteJob
+-- Installing: /usr/include/KF6/Attica/Attica/Distribution
+-- Installing: /usr/include/KF6/Attica/Attica/DownloadDescription
+-- Installing: /usr/include/KF6/Attica/Attica/DownloadItem
+-- Installing: /usr/include/KF6/Attica/Attica/Event
+-- Installing: /usr/include/KF6/Attica/Attica/Folder
+-- Installing: /usr/include/KF6/Attica/Attica/Forum
+-- Installing: /usr/include/KF6/Attica/Attica/GetJob
+-- Installing: /usr/include/KF6/Attica/Attica/HomePageEntry
+-- Installing: /usr/include/KF6/Attica/Attica/HomePageType
+-- Installing: /usr/include/KF6/Attica/Attica/Icon
+-- Installing: /usr/include/KF6/Attica/Attica/ItemJob
+-- Installing: /usr/include/KF6/Attica/Attica/KnowledgeBaseEntry
+-- Installing: /usr/include/KF6/Attica/Attica/ListJob
+-- Installing: /usr/include/KF6/Attica/Attica/License
+-- Installing: /usr/include/KF6/Attica/Attica/Message
+-- Installing: /usr/include/KF6/Attica/Attica/Metadata
+-- Installing: /usr/include/KF6/Attica/Attica/Person
+-- Installing: /usr/include/KF6/Attica/Attica/PrivateData
+-- Installing: /usr/include/KF6/Attica/Attica/PostJob
+-- Installing: /usr/include/KF6/Attica/Attica/Project
+-- Installing: /usr/include/KF6/Attica/Attica/PutJob
+-- Installing: /usr/include/KF6/Attica/Attica/RemoteAccount
+-- Installing: /usr/include/KF6/Attica/Attica/BuildService
+-- Installing: /usr/include/KF6/Attica/Attica/BuildServiceJob
+-- Installing: /usr/include/KF6/Attica/Attica/BuildServiceJobOutput
+-- Installing: /usr/include/KF6/Attica/Attica/ProviderManager
+-- Installing: /usr/include/KF6/Attica/Attica/Provider
+-- Installing: /usr/include/KF6/Attica/Attica/Publisher
+-- Installing: /usr/include/KF6/Attica/Attica/PublisherField
+-- Installing: /usr/include/KF6/Attica/Attica/Topic
+-- Installing: /usr/lib/libKF6Attica.so.6.33.0
+-- Installing: /usr/lib/libKF6Attica.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libKF6Attica.so.6.33.0" to ""
+-- Up-to-date: /usr/lib/libKF6Attica.so
+-- Installing: /usr/include/KF6/Attica/attica/activity.h
+-- Installing: /usr/include/KF6/Attica/attica/accountbalance.h
+-- Installing: /usr/include/KF6/Attica/attica/achievement.h
+-- Installing: /usr/include/KF6/Attica/attica/comment.h
+-- Installing: /usr/include/KF6/Attica/attica/config.h
+-- Installing: /usr/include/KF6/Attica/attica/content.h
+-- Installing: /usr/include/KF6/Attica/attica/category.h
+-- Installing: /usr/include/KF6/Attica/attica/deletejob.h
+-- Installing: /usr/include/KF6/Attica/attica/distribution.h
+-- Installing: /usr/include/KF6/Attica/attica/downloaddescription.h
+-- Installing: /usr/include/KF6/Attica/attica/downloaditem.h
+-- Installing: /usr/include/KF6/Attica/attica/event.h
+-- Installing: /usr/include/KF6/Attica/attica/folder.h
+-- Installing: /usr/include/KF6/Attica/attica/forum.h
+-- Installing: /usr/include/KF6/Attica/attica/getjob.h
+-- Installing: /usr/include/KF6/Attica/attica/homepageentry.h
+-- Installing: /usr/include/KF6/Attica/attica/homepagetype.h
+-- Installing: /usr/include/KF6/Attica/attica/icon.h
+-- Installing: /usr/include/KF6/Attica/attica/itemjob.h
+-- Installing: /usr/include/KF6/Attica/attica/knowledgebaseentry.h
+-- Installing: /usr/include/KF6/Attica/attica/listjob.h
+-- Installing: /usr/include/KF6/Attica/attica/license.h
+-- Installing: /usr/include/KF6/Attica/attica/message.h
+-- Installing: /usr/include/KF6/Attica/attica/metadata.h
+-- Installing: /usr/include/KF6/Attica/attica/person.h
+-- Installing: /usr/include/KF6/Attica/attica/privatedata.h
+-- Installing: /usr/include/KF6/Attica/attica/postjob.h
+-- Installing: /usr/include/KF6/Attica/attica/project.h
+-- Installing: /usr/include/KF6/Attica/attica/putjob.h
+-- Installing: /usr/include/KF6/Attica/attica/remoteaccount.h
+-- Installing: /usr/include/KF6/Attica/attica/buildservice.h
+-- Installing: /usr/include/KF6/Attica/attica/buildservicejob.h
+-- Installing: /usr/include/KF6/Attica/attica/buildservicejoboutput.h
+-- Installing: /usr/include/KF6/Attica/attica/providermanager.h
+-- Installing: /usr/include/KF6/Attica/attica/provider.h
+-- Installing: /usr/include/KF6/Attica/attica/publisher.h
+-- Installing: /usr/include/KF6/Attica/attica/publisherfield.h
+-- Installing: /usr/include/KF6/Attica/attica/topic.h
+-- Installing: /usr/include/KF6/Attica/attica/atticabasejob.h
+-- Installing: /usr/include/KF6/Attica/attica/atticautils.h
+-- Installing: /usr/include/KF6/Attica/attica/platformdependent.h
+-- Installing: /usr/include/KF6/Attica/attica/platformdependent_v2.h
+-- Installing: /usr/include/KF6/Attica/attica/platformdependent_v3.h
+-- Installing: /usr/include/KF6/Attica/attica/version.h
+-- Installing: /usr/include/KF6/Attica/attica/attica_export.h
+-- Installing: /usr/share/qlogging-categories6/attica.categories
+-- Installing: /usr/share/qlogging-categories6/attica.renamecategories
+-- Installing: /usr/lib/pkgconfig/KF6Attica.pc
+-- Installing: /usr/lib/cmake/KF6Attica/KF6AtticaConfig.cmake
+-- Installing: /usr/lib/cmake/KF6Attica/KF6AtticaConfigVersion.cmake
+-- Installing: /usr/lib/cmake/KF6Attica/KF6AtticaTargets.cmake
+-- Installing: /usr/lib/cmake/KF6Attica/KF6AtticaTargets-release.cmake
+-- Installing: /usr/include/KF6/Attica/attica_version.h
+6.33.0
+Updated registry for attica to version 6.33.0
+[VERSION] attica: 6.33.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package attica in /var/lib/custom-packages/
+Building custom package karchive...
+[01:24:16] Found custom package for karchive, bypassing BLFS aliases.
+[01:24:16] Custom package detected at /home/fusion809/lfs_packaging/karchive (package: karchive)
+[01:24:16] Extracting dependencies for custom package 'karchive'...
+[01:24:16] Required deps: brotli bzip2 double-conversion e2fsprogs gcc glib2 glibc icu keyutils mitkrb openssl pcre2 qt6 systemd xz zlib zstd 
+[01:24:16] Dependency 'brotli' already installed.
+[01:24:16] Dependency 'bzip2' already installed.
+[01:24:16] Dependency 'double-conversion' already installed.
+[01:24:16] Dependency 'e2fsprogs' already installed.
+[01:24:16] Dependency 'gcc' already installed.
+[01:24:16] Dependency 'glib2' already installed.
+[01:24:16] Dependency 'glibc' already installed.
+[01:24:16] Dependency 'icu' already installed.
+[01:24:16] Dependency 'keyutils' already installed.
+[01:24:16] Dependency 'mitkrb' already installed.
+[01:24:16] Dependency 'openssl' already installed.
+[01:24:16] Dependency 'pcre2' already installed.
+[01:24:16] Dependency 'qt6' already installed.
+[01:24:16] Dependency 'systemd' already installed.
+[01:24:16] Dependency 'xz' already installed.
+[01:24:16] Dependency 'zlib' already installed.
+[01:24:16] Dependency 'zstd' already installed.
+[VERSION] karchive: 6.33.0
+[01:24:17] Installing karchive version: 6.33.0
+[01:24:17] Starting remote custom build for karchive...
+--2026-12-12 01:24:21--  https://download.kde.org/stable/frameworks/6.33/karchive-6.33.0.tar.xz
+Resolving download.kde.org (download.kde.org)... 49.12.122.15, 2a01:4f8:242:53eb::4
+Connecting to download.kde.org (download.kde.org)|49.12.122.15|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://mirror.telepoint.bg/kde/stable/frameworks/6.33/karchive-6.33.0.tar.xz [following]
+--2026-12-12 01:24:23--  https://mirror.telepoint.bg/kde/stable/frameworks/6.33/karchive-6.33.0.tar.xz
+Resolving mirror.telepoint.bg (mirror.telepoint.bg)... 78.128.80.70, 78.128.80.69, 2a01:8740:ffff:fffc::31, ...
+Connecting to mirror.telepoint.bg (mirror.telepoint.bg)|78.128.80.70|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 842876 (823K) [application/octet-stream]
+Saving to: ‘karchive-6.33.0.tar.xz’
+
+karchive-6.33.0.tar   0%[                    ]       0  --.-KB/s               karchive-6.33.0.tar   1%[                    ]  15.75K  44.5KB/s               karchive-6.33.0.tar   5%[>                   ]  43.75K  61.0KB/s               karchive-6.33.0.tar  10%[=>                  ]  83.75K  89.9KB/s               karchive-6.33.0.tar  11%[=>                  ]  95.75K  83.2KB/s               karchive-6.33.0.tar  15%[==>                 ] 127.75K  93.8KB/s               karchive-6.33.0.tar  18%[==>                 ] 151.75K  97.0KB/s               karchive-6.33.0.tar  21%[===>                ] 179.75K   100KB/s               karchive-6.33.0.tar  26%[====>               ] 215.75K   108KB/s               karchive-6.33.0.tar  29%[====>               ] 243.75K   110KB/s               karchive-6.33.0.tar  33%[=====>              ] 275.75K   113KB/s               karchive-6.33.0.tar  37%[======>             ] 311.75K   118KB/s               karchive-6.33.0.tar  41%[=======>            ] 343.75K   120KB/s               karchive-6.33.0.tar  46%[========>           ] 379.75K   124KB/s    eta 4s     karchive-6.33.0.tar  50%[=========>          ] 415.75K   127KB/s    eta 4s     karchive-6.33.0.tar  54%[=========>          ] 451.75K   129KB/s    eta 4s     karchive-6.33.0.tar  60%[===========>        ] 495.75K   133KB/s    eta 4s     karchive-6.33.0.tar  64%[===========>        ] 531.75K   144KB/s    eta 4s     karchive-6.33.0.tar  68%[============>       ] 567.75K   153KB/s    eta 2s     karchive-6.33.0.tar  74%[=============>      ] 611.75K   155KB/s    eta 2s     karchive-6.33.0.tar  80%[===============>    ] 659.75K   164KB/s    eta 2s     karchive-6.33.0.tar  86%[================>   ] 711.75K   170KB/s    eta 2s     karchive-6.33.0.tar  92%[=================>  ] 759.75K   177KB/s    eta 2s     karchive-6.33.0.tar  99%[==================> ] 819.75K   186KB/s    eta 0s     karchive-6.33.0.tar 100%[===================>] 823.12K   186KB/s    in 5.2s    
+
+2026-12-12 01:24:30 (157 KB/s) - ‘karchive-6.33.0.tar.xz’ saved [842876/842876]
+
+karchive-6.33.0.tar.xz already present and appears valid.
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- 
+
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBEXECDIR got its value from CMAKE_INSTALL_LIBEXECDIR.  In
+  most cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBEXECDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBEXECDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:270 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:47 (include)
+
+
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.3") found components: Interpreter
+Installing in /usr. Run /home/fusion809/lfs_packaging/karchive/karchive-6.33.0/build/prefix.sh to set the environment for KArchive.
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test _OFFT_IS_64BIT
+-- Performing Test _OFFT_IS_64BIT - Success
+-- Performing Test HAVE_DATE_TIME
+-- Performing Test HAVE_DATE_TIME - Success
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE - Success
+fatal: no upstream configured for branch 'master'
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found BZip2: /usr/lib/libbz2.so (found version "1.0.8")
+-- Looking for BZ2_bzCompressInit
+-- Looking for BZ2_bzCompressInit - found
+-- Looking for lzma_auto_decoder in /usr/lib/liblzma.so
+-- Looking for lzma_auto_decoder in /usr/lib/liblzma.so - found
+-- Looking for lzma_easy_encoder in /usr/lib/liblzma.so
+-- Looking for lzma_easy_encoder in /usr/lib/liblzma.so - found
+-- Looking for lzma_lzma_preset in /usr/lib/liblzma.so
+-- Looking for lzma_lzma_preset in /usr/lib/liblzma.so - found
+-- Found LibLZMA: /usr/lib/liblzma.so (found version "5.8.5")
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "4.1.1")
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for module 'libzstd'
+--   Found libzstd, version 1.6.0
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- The following features have been enabled:
+
+ * LibZstd, Support for zstd compressed files and data streams
+
+-- The following OPTIONAL packages have been found:
+
+ * Python3
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6LinguistTools
+
+-- The following REQUIRED packages have been found:
+
+ * ECM (required version >= 6.33.0), Extra CMake Modules., <https://commits.kde.org/extra-cmake-modules>
+ * Qt6Core (required version >= 6.10.0)
+ * ZLIB, Support for gzip compressed files and data streams, <https://www.zlib.net>
+   Support for gzip compressed files and data streams
+ * BZip2, Support for BZip2 compressed files and data streams, <https://sourceware.org/bzip2/>
+   Support for BZip2 compressed files and data streams
+ * LibLZMA, Support for xz compressed files and data streams, <https://tukaani.org/xz/>
+   Support for xz compressed files and data streams
+ * OpenSSL, Support for encrypted archives, <https://www.openssl.org/>
+   Support for encrypted archives
+ * PkgConfig
+ * Qt6
+
+-- Configuring done (7.3s)
+-- Generating done (0.1s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_PYTHON_BINDINGS
+
+
+-- Build files have been written to: /home/fusion809/lfs_packaging/karchive/karchive-6.33.0/build
+[  3%] Generating ECMPoQm/ar/karchive6_qt.qm
+[  3%] Generating ECMPoQm/ast/karchive6_qt.qm
+[  4%] Generating ECMPoQm/bg/karchive6_qt.qm
+[  4%] Built target translations_2
+[  4%] Built target translations_1
+[  4%] Built target translations_3
+[  7%] Generating ECMPoQm/ca/karchive6_qt.qm
+[  7%] Generating ECMPoQm/cs/karchive6_qt.qm
+[  9%] Generating ECMPoQm/ca@valencia/karchive6_qt.qm
+[  9%] Built target translations_6
+[  9%] Built target translations_5
+[  9%] Built target translations_4
+[ 10%] Generating ECMPoQm/de/karchive6_qt.qm
+[ 12%] Generating ECMPoQm/el/karchive6_qt.qm
+[ 13%] Generating ECMPoQm/en_GB/karchive6_qt.qm
+[ 13%] Built target translations_8
+[ 13%] Built target translations_7
+[ 13%] Built target translations_9
+[ 15%] Generating ECMPoQm/eo/karchive6_qt.qm
+[ 16%] Generating ECMPoQm/es/karchive6_qt.qm
+[ 18%] Generating ECMPoQm/eu/karchive6_qt.qm
+[ 18%] Built target translations_10
+[ 18%] Built target translations_11
+[ 18%] Built target translations_12
+[ 20%] Generating ECMPoQm/fi/karchive6_qt.qm
+[ 21%] Generating ECMPoQm/fr/karchive6_qt.qm
+[ 23%] Generating ECMPoQm/ga/karchive6_qt.qm
+[ 23%] Built target translations_14
+[ 23%] Built target translations_13
+[ 24%] Generating ECMPoQm/he/karchive6_qt.qm
+[ 24%] Built target translations_15
+[ 26%] Generating ECMPoQm/gl/karchive6_qt.qm
+[ 26%] Built target translations_17
+[ 26%] Built target translations_16
+[ 27%] Generating ECMPoQm/hi/karchive6_qt.qm
+[ 29%] Generating ECMPoQm/hu/karchive6_qt.qm
+[ 30%] Generating ECMPoQm/ia/karchive6_qt.qm
+[ 30%] Built target translations_18
+[ 32%] Generating ECMPoQm/id/karchive6_qt.qm
+[ 32%] Built target translations_19
+[ 32%] Built target translations_20
+[ 32%] Built target translations_21
+[ 33%] Generating ECMPoQm/it/karchive6_qt.qm
+[ 35%] Generating ECMPoQm/ja/karchive6_qt.qm
+[ 35%] Built target translations_23
+[ 36%] Generating ECMPoQm/ka/karchive6_qt.qm
+[ 36%] Built target translations_22
+[ 38%] Generating ECMPoQm/ko/karchive6_qt.qm
+[ 40%] Generating ECMPoQm/lt/karchive6_qt.qm
+[ 40%] Built target translations_24
+[ 41%] Generating ECMPoQm/lv/karchive6_qt.qm
+[ 41%] Built target translations_27
+[ 41%] Built target translations_26
+[ 41%] Built target translations_25
+[ 43%] Generating ECMPoQm/nl/karchive6_qt.qm
+[ 44%] Generating ECMPoQm/nn/karchive6_qt.qm
+[ 46%] Generating ECMPoQm/pa/karchive6_qt.qm
+[ 46%] Built target translations_28
+[ 46%] Built target translations_30
+[ 46%] Built target translations_29
+[ 47%] Generating ECMPoQm/pl/karchive6_qt.qm
+[ 49%] Generating ECMPoQm/pt/karchive6_qt.qm
+[ 50%] Generating ECMPoQm/pt_BR/karchive6_qt.qm
+[ 50%] Built target translations_31
+[ 50%] Built target translations_32
+[ 50%] Built target translations_33
+[ 52%] Generating ECMPoQm/ro/karchive6_qt.qm
+[ 53%] Generating ECMPoQm/ru/karchive6_qt.qm
+[ 55%] Generating ECMPoQm/sa/karchive6_qt.qm
+[ 55%] Built target translations_34
+[ 55%] Built target translations_35
+[ 56%] Generating ECMPoQm/sk/karchive6_qt.qm
+[ 56%] Built target translations_36
+[ 58%] Generating ECMPoQm/sl/karchive6_qt.qm
+[ 58%] Built target translations_37
+[ 60%] Generating ECMPoQm/sv/karchive6_qt.qm
+[ 60%] Built target translations_38
+[ 61%] Generating ECMPoQm/ta/karchive6_qt.qm
+[ 61%] Built target translations_39
+[ 63%] Generating ECMPoQm/tr/karchive6_qt.qm
+[ 63%] Built target translations_41
+[ 63%] Built target translations_40
+[ 64%] Generating ECMPoQm/ug/karchive6_qt.qm
+[ 66%] Generating ECMPoQm/uk/karchive6_qt.qm
+[ 67%] Generating ECMPoQm/zh_CN/karchive6_qt.qm
+[ 67%] Built target translations_42
+[ 67%] Built target translations_44
+[ 67%] Built target translations_43
+[ 69%] Generating ECMPoQm/zh_TW/karchive6_qt.qm
+[ 69%] Built target KF6Archive_autogen_timestamp_deps
+[ 69%] Built target translations_45
+[ 70%] Automatic MOC for target KF6Archive
+[ 70%] Built target KF6Archive_autogen
+[ 72%] Building CXX object src/CMakeFiles/KF6Archive.dir/KF6Archive_autogen/mocs_compilation.cpp.o
+[ 73%] Building CXX object src/CMakeFiles/KF6Archive.dir/ECMQmLoader-karchive6_qt.cpp.o
+[ 75%] Building CXX object src/CMakeFiles/KF6Archive.dir/kbzip2filter.cpp.o
+[ 76%] Building CXX object src/CMakeFiles/KF6Archive.dir/kxzfilter.cpp.o
+[ 78%] Building CXX object src/CMakeFiles/KF6Archive.dir/klzfilter.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/KF6Archive.dir/k7zip.cpp.o
+[ 81%] Building CXX object src/CMakeFiles/KF6Archive.dir/kzstdfilter.cpp.o
+[ 83%] Building CXX object src/CMakeFiles/KF6Archive.dir/karchive.cpp.o
+[ 84%] Building CXX object src/CMakeFiles/KF6Archive.dir/kar.cpp.o
+[ 86%] Building CXX object src/CMakeFiles/KF6Archive.dir/kcompressiondevice.cpp.o
+[ 87%] Building CXX object src/CMakeFiles/KF6Archive.dir/kfilterbase.cpp.o
+[ 89%] Building CXX object src/CMakeFiles/KF6Archive.dir/kgzipfilter.cpp.o
+[ 90%] Building CXX object src/CMakeFiles/KF6Archive.dir/klimitediodevice.cpp.o
+[ 92%] Building CXX object src/CMakeFiles/KF6Archive.dir/knonefilter.cpp.o
+[ 93%] Building CXX object src/CMakeFiles/KF6Archive.dir/ktar.cpp.o
+[ 95%] Building CXX object src/CMakeFiles/KF6Archive.dir/kzip.cpp.o
+[ 96%] Building CXX object src/CMakeFiles/KF6Archive.dir/krcc.cpp.o
+[ 98%] Building CXX object src/CMakeFiles/KF6Archive.dir/loggingcategory.cpp.o
+[100%] Linking CXX shared library ../bin/libKF6Archive.so
+[100%] Built target KF6Archive
+[  1%] Built target translations_1
+[  3%] Built target translations_2
+[  4%] Built target translations_3
+[  6%] Built target translations_4
+[  7%] Built target translations_5
+[  9%] Built target translations_6
+[ 10%] Built target translations_7
+[ 12%] Built target translations_8
+[ 13%] Built target translations_9
+[ 15%] Built target translations_10
+[ 16%] Built target translations_11
+[ 18%] Built target translations_12
+[ 20%] Built target translations_13
+[ 21%] Built target translations_14
+[ 23%] Built target translations_15
+[ 24%] Built target translations_16
+[ 26%] Built target translations_17
+[ 27%] Built target translations_18
+[ 29%] Built target translations_19
+[ 30%] Built target translations_20
+[ 32%] Built target translations_21
+[ 33%] Built target translations_22
+[ 35%] Built target translations_23
+[ 36%] Built target translations_24
+[ 38%] Built target translations_25
+[ 40%] Built target translations_26
+[ 41%] Built target translations_27
+[ 43%] Built target translations_28
+[ 44%] Built target translations_29
+[ 46%] Built target translations_30
+[ 47%] Built target translations_31
+[ 49%] Built target translations_32
+[ 50%] Built target translations_33
+[ 52%] Built target translations_34
+[ 53%] Built target translations_35
+[ 55%] Built target translations_36
+[ 56%] Built target translations_37
+[ 58%] Built target translations_38
+[ 60%] Built target translations_39
+[ 61%] Built target translations_40
+[ 63%] Built target translations_41
+[ 64%] Built target translations_42
+[ 66%] Built target translations_43
+[ 67%] Built target translations_44
+[ 69%] Built target translations_45
+[ 69%] Built target KF6Archive_autogen_timestamp_deps
+[ 70%] Built target KF6Archive_autogen
+[100%] Built target KF6Archive
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/libKF6Archive.so.6.33.0
+-- Installing: /usr/lib/libKF6Archive.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libKF6Archive.so.6.33.0" to ""
+-- Up-to-date: /usr/lib/libKF6Archive.so
+-- Installing: /usr/include/KF6/KArchive/karchive_export.h
+-- Installing: /usr/include/KF6/KArchive/karchive.h
+-- Installing: /usr/include/KF6/KArchive/karchiveentry.h
+-- Installing: /usr/include/KF6/KArchive/karchivefile.h
+-- Installing: /usr/include/KF6/KArchive/karchivedirectory.h
+-- Installing: /usr/include/KF6/KArchive/kar.h
+-- Installing: /usr/include/KF6/KArchive/kcompressiondevice.h
+-- Installing: /usr/include/KF6/KArchive/kfilterbase.h
+-- Installing: /usr/include/KF6/KArchive/krcc.h
+-- Installing: /usr/include/KF6/KArchive/ktar.h
+-- Installing: /usr/include/KF6/KArchive/kzip.h
+-- Installing: /usr/include/KF6/KArchive/kzipfileentry.h
+-- Installing: /usr/include/KF6/KArchive/k7zip.h
+-- Installing: /usr/include/KF6/KArchive/KArchive
+-- Installing: /usr/include/KF6/KArchive/KArchiveEntry
+-- Installing: /usr/include/KF6/KArchive/KArchiveFile
+-- Installing: /usr/include/KF6/KArchive/KArchiveDirectory
+-- Installing: /usr/include/KF6/KArchive/KAr
+-- Installing: /usr/include/KF6/KArchive/KCompressionDevice
+-- Installing: /usr/include/KF6/KArchive/KFilterBase
+-- Installing: /usr/include/KF6/KArchive/KRcc
+-- Installing: /usr/include/KF6/KArchive/KTar
+-- Installing: /usr/include/KF6/KArchive/KZip
+-- Installing: /usr/include/KF6/KArchive/KZipFileEntry
+-- Installing: /usr/include/KF6/KArchive/K7Zip
+-- Installing: /usr/share/qlogging-categories6/karchive.categories
+-- Installing: /usr/share/qlogging-categories6/karchive.renamecategories
+-- Installing: /usr/share/locale/ar/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ast/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/bg/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ca/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ca@valencia/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/cs/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/de/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/el/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/en_GB/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/eo/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/es/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/eu/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/fi/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/fr/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ga/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/gl/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/he/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/hi/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/hu/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ia/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/id/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/it/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ja/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ka/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ko/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/lt/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/lv/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/nl/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/nn/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/pa/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/pl/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/pt/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/pt_BR/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ro/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ru/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/sa/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/sk/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/sl/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/sv/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ta/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/tr/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/ug/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/uk/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/zh_CN/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/share/locale/zh_TW/LC_MESSAGES/karchive6_qt.qm
+-- Installing: /usr/include/KF6/KArchive/karchive_version.h
+-- Installing: /usr/lib/cmake/KF6Archive/KF6ArchiveConfig.cmake
+-- Installing: /usr/lib/cmake/KF6Archive/KF6ArchiveConfigVersion.cmake
+-- Installing: /usr/lib/cmake/KF6Archive/KF6ArchiveTargets.cmake
+-- Installing: /usr/lib/cmake/KF6Archive/KF6ArchiveTargets-release.cmake
+-- Installing: /usr/lib/pkgconfig/KF6Archive.pc
+6.33.0
+Updated registry for karchive to version 6.33.0
+[VERSION] karchive: 6.33.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package karchive in /var/lib/custom-packages/
+Building custom package kcodecs...
+[01:25:36] Found custom package for kcodecs, bypassing BLFS aliases.
+[01:25:36] Custom package detected at /home/fusion809/lfs_packaging/kcodecs (package: kcodecs)
+[01:25:36] Extracting dependencies for custom package 'kcodecs'...
+[01:25:36] Required deps: brotli double-conversion e2fsprogs gcc glib2 glibc icu keyutils mitkrb openssl pcre2 qt6 systemd zlib zstd 
+[01:25:36] Dependency 'brotli' already installed.
+[01:25:36] Dependency 'double-conversion' already installed.
+[01:25:36] Dependency 'e2fsprogs' already installed.
+[01:25:36] Dependency 'gcc' already installed.
+[01:25:36] Dependency 'glib2' already installed.
+[01:25:36] Dependency 'glibc' already installed.
+[01:25:36] Dependency 'icu' already installed.
+[01:25:36] Dependency 'keyutils' already installed.
+[01:25:36] Dependency 'mitkrb' already installed.
+[01:25:36] Dependency 'openssl' already installed.
+[01:25:36] Dependency 'pcre2' already installed.
+[01:25:36] Dependency 'qt6' already installed.
+[01:25:36] Dependency 'systemd' already installed.
+[01:25:36] Dependency 'zlib' already installed.
+[01:25:36] Dependency 'zstd' already installed.
+[VERSION] kcodecs: 6.33.0
+[01:25:37] Installing kcodecs version: 6.33.0
+[01:25:37] Starting remote custom build for kcodecs...
+--2026-12-12 01:25:41--  https://download.kde.org/stable/frameworks/6.33/kcodecs-6.33.0.tar.xz
+Resolving download.kde.org (download.kde.org)... 49.12.122.15, 2a01:4f8:242:53eb::4
+Connecting to download.kde.org (download.kde.org)|49.12.122.15|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://mirror.telepoint.bg/kde/stable/frameworks/6.33/kcodecs-6.33.0.tar.xz [following]
+--2026-12-12 01:25:42--  https://mirror.telepoint.bg/kde/stable/frameworks/6.33/kcodecs-6.33.0.tar.xz
+Resolving mirror.telepoint.bg (mirror.telepoint.bg)... 78.128.80.70, 78.128.80.69, 2a01:8740:ffff:fffc::31, ...
+Connecting to mirror.telepoint.bg (mirror.telepoint.bg)|78.128.80.70|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2483456 (2.4M) [application/octet-stream]
+Saving to: ‘kcodecs-6.33.0.tar.xz’
+
+kcodecs-6.33.0.tar.   0%[                    ]       0  --.-KB/s               kcodecs-6.33.0.tar.   0%[                    ]  15.75K  46.5KB/s               kcodecs-6.33.0.tar.   1%[                    ]  43.75K  63.9KB/s               kcodecs-6.33.0.tar.   3%[                    ]  95.75K   106KB/s               kcodecs-6.33.0.tar.   5%[>                   ] 123.75K   112KB/s               kcodecs-6.33.0.tar.   8%[>                   ] 195.75K   140KB/s               kcodecs-6.33.0.tar.  12%[=>                  ] 295.75K   185KB/s               kcodecs-6.33.0.tar.  13%[=>                  ] 335.75K   186KB/s               kcodecs-6.33.0.tar.  17%[==>                 ] 427.75K   213KB/s               kcodecs-6.33.0.tar.  20%[===>                ] 503.75K   228KB/s               kcodecs-6.33.0.tar.  24%[===>                ] 599.75K   245KB/s               kcodecs-6.33.0.tar.  28%[====>               ] 699.75K   263KB/s               kcodecs-6.33.0.tar.  32%[=====>              ] 783.75K   274KB/s               kcodecs-6.33.0.tar.  36%[======>             ] 879.75K   287KB/s    eta 5s     kcodecs-6.33.0.tar.  39%[======>             ] 959.75K   294KB/s    eta 5s     kcodecs-6.33.0.tar.  43%[=======>            ]   1.04M   306KB/s    eta 5s     kcodecs-6.33.0.tar.  47%[========>           ]   1.13M   315KB/s    eta 5s     kcodecs-6.33.0.tar.  51%[=========>          ]   1.23M   360KB/s    eta 5s     kcodecs-6.33.0.tar.  56%[==========>         ]   1.34M   392KB/s    eta 3s     kcodecs-6.33.0.tar.  60%[===========>        ]   1.44M   405KB/s    eta 3s     kcodecs-6.33.0.tar.  66%[============>       ]   1.57M   435KB/s    eta 3s     kcodecs-6.33.0.tar.  70%[=============>      ]   1.67M   459KB/s    eta 3s     kcodecs-6.33.0.tar.  75%[==============>     ]   1.78M   463KB/s    eta 3s     kcodecs-6.33.0.tar.  80%[===============>    ]   1.91M   491KB/s    eta 1s     kcodecs-6.33.0.tar.  86%[================>   ]   2.04M   507KB/s    eta 1s     kcodecs-6.33.0.tar.  92%[=================>  ]   2.19M   525KB/s    eta 1s     kcodecs-6.33.0.tar.  97%[==================> ]   2.31M   541KB/s    eta 1s     kcodecs-6.33.0.tar. 100%[===================>]   2.37M   546KB/s    in 5.8s    
+
+2026-12-12 01:25:50 (417 KB/s) - ‘kcodecs-6.33.0.tar.xz’ saved [2483456/2483456]
+
+kcodecs-6.33.0.tar.xz already present and appears valid.
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- 
+
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBEXECDIR got its value from CMAKE_INSTALL_LIBEXECDIR.  In
+  most cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBEXECDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBEXECDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:270 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:14 (include)
+
+
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.3") found components: Interpreter
+Installing in /usr. Run /home/fusion809/lfs_packaging/kcodecs/kcodecs-6.33.0/build/prefix.sh to set the environment for KCodecs.
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test _OFFT_IS_64BIT
+-- Performing Test _OFFT_IS_64BIT - Success
+-- Performing Test HAVE_DATE_TIME
+-- Performing Test HAVE_DATE_TIME - Success
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE - Success
+fatal: no upstream configured for branch 'master'
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- The following OPTIONAL packages have been found:
+
+ * Python3
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6LinguistTools
+
+-- The following REQUIRED packages have been found:
+
+ * ECM (required version >= 6.33.0), Extra CMake Modules., <https://commits.kde.org/extra-cmake-modules>
+ * Qt6Core (required version >= 6.10.0)
+ * Qt6
+
+-- Configuring done (6.6s)
+-- Generating done (0.2s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_PYTHON_BINDINGS
+
+
+-- Build files have been written to: /home/fusion809/lfs_packaging/kcodecs/kcodecs-6.33.0/build
+[  1%] Generating ECMPoQm/ar/kcodecs6_qt.qm
+[  1%] Generating ECMPoQm/af/kcodecs6_qt.qm
+[  2%] Generating ECMPoQm/as/kcodecs6_qt.qm
+[  2%] Built target translations_2
+[  2%] Built target translations_3
+[  2%] Built target translations_1
+[  2%] Generating ECMPoQm/ast/kcodecs6_qt.qm
+[  3%] Generating ECMPoQm/az/kcodecs6_qt.qm
+[  4%] Generating ECMPoQm/be/kcodecs6_qt.qm
+[  4%] Built target translations_4
+[  4%] Built target translations_5
+[  4%] Generating ECMPoQm/be@latin/kcodecs6_qt.qm
+[  5%] Generating ECMPoQm/bg/kcodecs6_qt.qm
+[  5%] Built target translations_8
+[  5%] Built target translations_6
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[  6%] Generating ECMPoQm/bn/kcodecs6_qt.qm
+[  7%] Generating ECMPoQm/bn_IN/kcodecs6_qt.qm
+[  7%] Built target translations_7
+[  7%] Built target translations_10
+[  8%] Generating ECMPoQm/br/kcodecs6_qt.qm
+[  8%] Built target translations_9
+[  9%] Generating ECMPoQm/bs/kcodecs6_qt.qm
+[  9%] Generating ECMPoQm/ca/kcodecs6_qt.qm
+[  9%] Built target translations_13
+[  9%] Built target translations_11
+[ 10%] Generating ECMPoQm/ca@valencia/kcodecs6_qt.qm
+[ 10%] Built target translations_12
+[ 11%] Generating ECMPoQm/crh/kcodecs6_qt.qm
+[ 11%] Built target translations_14
+[ 11%] Generating ECMPoQm/cs/kcodecs6_qt.qm
+[ 12%] Generating ECMPoQm/csb/kcodecs6_qt.qm
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 12%] Built target translations_16
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 13%] Generating ECMPoQm/cy/kcodecs6_qt.qm
+[ 13%] Built target translations_15
+[ 13%] Generating ECMPoQm/da/kcodecs6_qt.qm
+[ 13%] Built target translations_17
+[ 14%] Generating ECMPoQm/de/kcodecs6_qt.qm
+[ 14%] Built target translations_18
+[ 14%] Generating ECMPoQm/el/kcodecs6_qt.qm
+[ 14%] Built target translations_19
+[ 15%] Generating ECMPoQm/en_GB/kcodecs6_qt.qm
+[ 15%] Built target translations_20
+[ 16%] Generating ECMPoQm/eo/kcodecs6_qt.qm
+[ 16%] Built target translations_23
+[ 16%] Built target translations_21
+[ 17%] Generating ECMPoQm/es/kcodecs6_qt.qm
+[ 17%] Built target translations_22
+[ 17%] Generating ECMPoQm/et/kcodecs6_qt.qm
+[ 17%] Built target translations_24
+[ 18%] Generating ECMPoQm/eu/kcodecs6_qt.qm
+[ 19%] Generating ECMPoQm/fa/kcodecs6_qt.qm
+[ 19%] Built target translations_25
+[ 19%] Built target translations_26
+[ 19%] Generating ECMPoQm/fi/kcodecs6_qt.qm
+[ 20%] Generating ECMPoQm/fr/kcodecs6_qt.qm
+[ 20%] Built target translations_27
+[ 20%] Generating ECMPoQm/fy/kcodecs6_qt.qm
+[ 20%] Built target translations_28
+[ 20%] Built target translations_29
+[ 21%] Generating ECMPoQm/ga/kcodecs6_qt.qm
+[ 21%] Built target translations_30
+[ 22%] Generating ECMPoQm/gd/kcodecs6_qt.qm
+[ 22%] Built target translations_32
+[ 23%] Generating ECMPoQm/gl/kcodecs6_qt.qm
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 23%] Generating ECMPoQm/gu/kcodecs6_qt.qm
+[ 23%] Built target translations_31
+[ 23%] Built target translations_34
+[ 25%] Generating ECMPoQm/ha/kcodecs6_qt.qm
+[ 25%] Built target translations_33
+[ 26%] Generating ECMPoQm/he/kcodecs6_qt.qm
+[ 26%] Built target translations_35
+[ 26%] Generating ECMPoQm/hi/kcodecs6_qt.qm
+[ 26%] Built target translations_36
+[ 27%] Generating ECMPoQm/hne/kcodecs6_qt.qm
+[ 28%] Generating ECMPoQm/hr/kcodecs6_qt.qm
+[ 28%] Built target translations_37
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 29%] Generating ECMPoQm/hsb/kcodecs6_qt.qm
+[ 29%] Built target translations_38
+[ 29%] Built target translations_39
+[ 30%] Generating ECMPoQm/hu/kcodecs6_qt.qm
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 30%] Generating ECMPoQm/hy/kcodecs6_qt.qm
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 30%] Built target translations_40
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 30%] Built target translations_41
+[ 31%] Generating ECMPoQm/ia/kcodecs6_qt.qm
+[ 31%] Built target translations_42
+[ 32%] Generating ECMPoQm/id/kcodecs6_qt.qm
+[ 33%] Generating ECMPoQm/is/kcodecs6_qt.qm
+[ 33%] Built target translations_43
+[ 33%] Built target translations_45
+[ 33%] Built target translations_44
+[ 34%] Generating ECMPoQm/ja/kcodecs6_qt.qm
+[ 34%] Generating ECMPoQm/it/kcodecs6_qt.qm
+[ 34%] Built target translations_47
+[ 35%] Generating ECMPoQm/ka/kcodecs6_qt.qm
+[ 35%] Built target translations_48
+[ 35%] Generating ECMPoQm/kk/kcodecs6_qt.qm
+[ 36%] Generating ECMPoQm/km/kcodecs6_qt.qm
+[ 36%] Built target translations_46
+[ 36%] Generating ECMPoQm/kn/kcodecs6_qt.qm
+[ 36%] Built target translations_50
+[ 36%] Built target translations_49
+[ 37%] Generating ECMPoQm/ko/kcodecs6_qt.qm
+[ 38%] Generating ECMPoQm/ku/kcodecs6_qt.qm
+[ 38%] Built target translations_51
+[ 38%] Built target translations_52
+[ 39%] Generating ECMPoQm/lt/kcodecs6_qt.qm
+[ 39%] Generating ECMPoQm/lb/kcodecs6_qt.qm
+[ 39%] Built target translations_55
+[ 39%] Built target translations_53
+[ 40%] Generating ECMPoQm/lv/kcodecs6_qt.qm
+[ 41%] Generating ECMPoQm/mai/kcodecs6_qt.qm
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 41%] Built target translations_54
+[ 41%] Built target translations_56
+[ 41%] Built target translations_57
+[ 41%] Generating ECMPoQm/mk/kcodecs6_qt.qm
+[ 42%] Generating ECMPoQm/ml/kcodecs6_qt.qm
+[ 42%] Generating ECMPoQm/mr/kcodecs6_qt.qm
+[ 42%] Built target translations_58
+[ 42%] Built target translations_59
+[ 43%] Generating ECMPoQm/ms/kcodecs6_qt.qm
+[ 43%] Built target translations_60
+[ 44%] Generating ECMPoQm/nb/kcodecs6_qt.qm
+[ 44%] Generating ECMPoQm/nds/kcodecs6_qt.qm
+[ 44%] Built target translations_62
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 45%] Generating ECMPoQm/ne/kcodecs6_qt.qm
+[ 45%] Built target translations_61
+[ 45%] Built target translations_63
+[ 46%] Generating ECMPoQm/nl/kcodecs6_qt.qm
+[ 47%] Generating ECMPoQm/nn/kcodecs6_qt.qm
+[ 47%] Built target translations_66
+[ 47%] Built target translations_64
+[ 47%] Generating ECMPoQm/oc/kcodecs6_qt.qm
+[ 48%] Generating ECMPoQm/or/kcodecs6_qt.qm
+[ 48%] Built target translations_65
+[ 50%] Generating ECMPoQm/pa/kcodecs6_qt.qm
+[ 50%] Built target translations_67
+[ 50%] Built target translations_68
+[ 51%] Generating ECMPoQm/pl/kcodecs6_qt.qm
+[ 52%] Generating ECMPoQm/ps/kcodecs6_qt.qm
+[ 52%] Built target translations_69
+[ 52%] Built target translations_70
+[ 52%] Generating ECMPoQm/pt/kcodecs6_qt.qm
+[ 53%] Generating ECMPoQm/pt_BR/kcodecs6_qt.qm
+[ 53%] Built target translations_72
+[ 53%] Built target translations_71
+[ 53%] Built target translations_73
+[ 53%] Generating ECMPoQm/ru/kcodecs6_qt.qm
+[ 54%] Generating ECMPoQm/ro/kcodecs6_qt.qm
+[ 55%] Generating ECMPoQm/sa/kcodecs6_qt.qm
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 55%] Built target translations_76
+[ 56%] Generating ECMPoQm/se/kcodecs6_qt.qm
+[ 56%] Built target translations_77
+[ 56%] Built target translations_74
+[ 56%] Built target translations_75
+[ 56%] Generating ECMPoQm/sk/kcodecs6_qt.qm
+[ 57%] Generating ECMPoQm/sl/kcodecs6_qt.qm
+[ 58%] Generating ECMPoQm/si/kcodecs6_qt.qm
+[ 58%] Built target translations_79
+[ 58%] Built target translations_80
+[ 58%] Built target translations_78
+[ 58%] Generating ECMPoQm/sq/kcodecs6_qt.qm
+[ 59%] Generating ECMPoQm/sr/kcodecs6_qt.qm
+[ 60%] Generating ECMPoQm/sr@ijekavian/kcodecs6_qt.qm
+[ 60%] Built target translations_82
+[ 60%] Built target translations_83
+[ 60%] Generating ECMPoQm/sr@ijekavianlatin/kcodecs6_qt.qm
+[ 61%] Generating ECMPoQm/sr@latin/kcodecs6_qt.qm
+[ 61%] Built target translations_81
+[ 61%] Built target translations_84
+[ 61%] Built target translations_85
+[ 62%] Generating ECMPoQm/sv/kcodecs6_qt.qm
+[ 62%] Generating ECMPoQm/ta/kcodecs6_qt.qm
+[ 62%] Built target translations_86
+[ 63%] Generating ECMPoQm/te/kcodecs6_qt.qm
+[ 64%] Generating ECMPoQm/tg/kcodecs6_qt.qm
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 64%] Built target translations_87
+[ 64%] Generating ECMPoQm/th/kcodecs6_qt.qm
+[ 64%] Built target translations_88
+[ 64%] Built target translations_89
+[ 65%] Generating ECMPoQm/tt/kcodecs6_qt.qm
+[ 66%] Generating ECMPoQm/tr/kcodecs6_qt.qm
+[ 66%] Built target translations_91
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+[ 66%] Generating ECMPoQm/ug/kcodecs6_qt.qm
+[ 66%] Built target translations_90
+[ 66%] Built target translations_92
+[ 67%] Generating ECMPoQm/uk/kcodecs6_qt.qm
+[ 68%] Generating ECMPoQm/uz/kcodecs6_qt.qm
+[ 68%] Built target translations_94
+[ 68%] Generating ECMPoQm/uz@cyrillic/kcodecs6_qt.qm
+[ 68%] Built target translations_93
+[ 69%] Generating ECMPoQm/vi/kcodecs6_qt.qm
+[ 69%] Built target translations_97
+[ 70%] Generating ECMPoQm/wa/kcodecs6_qt.qm
+[ 70%] Built target translations_95
+[ 70%] Built target translations_96
+[ 71%] Generating ECMPoQm/xh/kcodecs6_qt.qm
+[ 72%] Generating ECMPoQm/zh_CN/kcodecs6_qt.qm
+[ 72%] Built target translations_100
+[ 72%] Built target translations_98
+[ 72%] Generating ECMPoQm/zh_HK/kcodecs6_qt.qm
+[ 73%] Generating ECMPoQm/zh_TW/kcodecs6_qt.qm
+[ 73%] Built target translations_99
+[ 73%] Built target translations_102
+[ 73%] Built target KF6Codecs_autogen_timestamp_deps
+[ 73%] Built target translations_101
+[ 73%] Automatic MOC for target KF6Codecs
+[ 73%] Built target KF6Codecs_autogen
+[ 75%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcharsets.cpp.o
+[ 76%] Building CXX object src/CMakeFiles/KF6Codecs.dir/ECMQmLoader-kcodecs6_qt.cpp.o
+[ 76%] Building CXX object src/CMakeFiles/KF6Codecs.dir/KF6Codecs_autogen/mocs_compilation.cpp.o
+[ 76%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcodecsbase45.cpp.o
+[ 77%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcodecsbase64.cpp.o
+[ 78%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcodecs.cpp.o
+[ 78%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcodecsqp.cpp.o
+[ 79%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcodecsuuencode.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kemailaddress.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kencodingprober.cpp.o
+[ 81%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/CharDistribution.cpp.o
+/home/fusion809/lfs_packaging/kcodecs/kcodecs-6.33.0/src/kemailaddress.cpp: In function ‘bool KEmailAddress::isValidSimpleAddress(const QString&)’:
+/home/fusion809/lfs_packaging/kcodecs/kcodecs-6.33.0/src/kemailaddress.cpp:601:9: warning: variable ‘atCount’ set but not used [-Wunused-but-set-variable=]
+  601 |     int atCount = localPart.count(QLatin1Char('@'));
+      |         ^~~~~~~
+[ 82%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/JpCntx.cpp.o
+[ 83%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/LangBulgarianModel.cpp.o
+[ 83%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/LangCyrillicModel.cpp.o
+/home/fusion809/lfs_packaging/kcodecs/kcodecs-6.33.0/src/probers/LangBulgarianModel.cpp:148:39: warning: ‘visibility’ attribute ignored [-Wattributes]
+  148 | const SequenceModel KCODECS_NO_EXPORT Latin5BulgarianModel = {Latin5_BulgarianCharToOrderMap, BulgarianLangModel, (float)0.969392, false, "ISO-8859-5"};
+      |                                       ^~~~~~~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/kcodecs/kcodecs-6.33.0/src/probers/LangBulgarianModel.cpp:150:39: warning: ‘visibility’ attribute ignored [-Wattributes]
+  150 | const SequenceModel KCODECS_NO_EXPORT Win1251BulgarianModel = {win1251BulgarianCharToOrderMap, BulgarianLangModel, (float)0.969392, false, "windows-1251"};
+      |                                       ^~~~~~~~~~~~~~~~~~~~~
+[ 84%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/LangGreekModel.cpp.o
+[ 85%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/LangHebrewModel.cpp.o
+[ 85%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/LangHungarianModel.cpp.o
+[ 86%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/LangThaiModel.cpp.o
+[ 87%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsBig5Prober.cpp.o
+[ 87%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsCharSetProber.cpp.o
+[ 88%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsEscCharsetProber.cpp.o
+[ 89%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsEUCJPProber.cpp.o
+[ 89%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsEUCKRProber.cpp.o
+[ 90%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsGB2312Prober.cpp.o
+[ 91%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsHebrewProber.cpp.o
+[ 92%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsLatin1Prober.cpp.o
+[ 92%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsMBCSGroupProber.cpp.o
+[ 93%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsSBCharSetProber.cpp.o
+[ 94%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsSBCSGroupProber.cpp.o
+[ 94%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsSJISProber.cpp.o
+[ 95%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsUniversalDetector.cpp.o
+[ 96%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/nsUtfProber.cpp.o
+[ 96%] Building CXX object src/CMakeFiles/KF6Codecs.dir/probers/CharacterStatistics.cpp.o
+[ 97%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcodecs_debug.cpp.o
+[ 98%] Building CXX object src/CMakeFiles/KF6Codecs.dir/kcodecs_prober_debug.cpp.o
+[100%] Linking CXX shared library ../bin/libKF6Codecs.so
+[100%] Built target KF6Codecs
+[  0%] Built target translations_1
+[  1%] Built target translations_2
+[  2%] Built target translations_3
+[  2%] Built target translations_4
+[  3%] Built target translations_5
+[  4%] Built target translations_6
+[  4%] Built target translations_7
+[  5%] Built target translations_8
+[  6%] Built target translations_9
+[  7%] Built target translations_10
+[  8%] Built target translations_11
+[  9%] Built target translations_12
+[  9%] Built target translations_13
+[ 10%] Built target translations_14
+[ 11%] Built target translations_15
+[ 11%] Built target translations_16
+[ 12%] Built target translations_17
+[ 13%] Built target translations_18
+[ 13%] Built target translations_19
+[ 14%] Built target translations_20
+[ 14%] Built target translations_21
+[ 15%] Built target translations_22
+[ 16%] Built target translations_23
+[ 17%] Built target translations_24
+[ 17%] Built target translations_25
+[ 18%] Built target translations_26
+[ 19%] Built target translations_27
+[ 19%] Built target translations_28
+[ 20%] Built target translations_29
+[ 20%] Built target translations_30
+[ 21%] Built target translations_31
+[ 22%] Built target translations_32
+[ 23%] Built target translations_33
+[ 23%] Built target translations_34
+[ 25%] Built target translations_35
+[ 26%] Built target translations_36
+[ 26%] Built target translations_37
+[ 27%] Built target translations_38
+[ 28%] Built target translations_39
+[ 29%] Built target translations_40
+[ 30%] Built target translations_41
+[ 30%] Built target translations_42
+[ 31%] Built target translations_43
+[ 32%] Built target translations_44
+[ 33%] Built target translations_45
+[ 33%] Built target translations_46
+[ 34%] Built target translations_47
+[ 35%] Built target translations_48
+[ 35%] Built target translations_49
+[ 36%] Built target translations_50
+[ 36%] Built target translations_51
+[ 37%] Built target translations_52
+[ 38%] Built target translations_53
+[ 38%] Built target translations_54
+[ 39%] Built target translations_55
+[ 40%] Built target translations_56
+[ 41%] Built target translations_57
+[ 41%] Built target translations_58
+[ 42%] Built target translations_59
+[ 42%] Built target translations_60
+[ 43%] Built target translations_61
+[ 44%] Built target translations_62
+[ 44%] Built target translations_63
+[ 45%] Built target translations_64
+[ 46%] Built target translations_65
+[ 47%] Built target translations_66
+[ 47%] Built target translations_67
+[ 48%] Built target translations_68
+[ 50%] Built target translations_69
+[ 51%] Built target translations_70
+[ 52%] Built target translations_71
+[ 52%] Built target translations_72
+[ 53%] Built target translations_73
+[ 54%] Built target translations_74
+[ 54%] Built target translations_75
+[ 55%] Built target translations_76
+[ 56%] Built target translations_77
+[ 57%] Built target translations_78
+[ 57%] Built target translations_79
+[ 58%] Built target translations_80
+[ 58%] Built target translations_81
+[ 59%] Built target translations_82
+[ 60%] Built target translations_83
+[ 60%] Built target translations_84
+[ 61%] Built target translations_85
+[ 62%] Built target translations_86
+[ 62%] Built target translations_87
+[ 63%] Built target translations_88
+[ 64%] Built target translations_89
+[ 64%] Built target translations_90
+[ 65%] Built target translations_91
+[ 66%] Built target translations_92
+[ 66%] Built target translations_93
+[ 67%] Built target translations_94
+[ 68%] Built target translations_95
+[ 68%] Built target translations_96
+[ 69%] Built target translations_97
+[ 70%] Built target translations_98
+[ 71%] Built target translations_99
+[ 72%] Built target translations_100
+[ 72%] Built target translations_101
+[ 73%] Built target translations_102
+[ 73%] Built target KF6Codecs_autogen_timestamp_deps
+[ 73%] Built target KF6Codecs_autogen
+[100%] Built target KF6Codecs
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/share/locale/af/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ar/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/as/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ast/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/az/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/be/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/be@latin/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/bg/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/bn/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/bn_IN/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/br/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/bs/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ca/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ca@valencia/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/crh/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/cs/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/csb/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/cy/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/da/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/de/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/el/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/en_GB/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/eo/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/es/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/et/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/eu/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/fa/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/fi/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/fr/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/fy/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ga/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/gd/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/gl/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/gu/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ha/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/he/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/hi/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/hne/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/hr/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/hsb/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/hu/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/hy/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ia/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/id/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/is/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/it/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ja/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ka/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/kk/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/km/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/kn/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ko/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ku/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/lb/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/lt/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/lv/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/mai/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/mk/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ml/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/mr/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ms/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/nb/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/nds/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ne/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/nl/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/nn/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/oc/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/or/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/pa/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/pl/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ps/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/pt/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/pt_BR/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ro/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ru/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sa/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/se/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/si/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sk/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sl/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sq/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sr/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sr@ijekavian/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sr@latin/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/sv/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ta/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/te/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/tg/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/th/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/tr/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/tt/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/ug/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/uk/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/uz/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/uz@cyrillic/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/vi/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/wa/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/xh/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/zh_CN/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/zh_HK/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/share/locale/zh_TW/LC_MESSAGES/kcodecs6_qt.qm
+-- Installing: /usr/lib/libKF6Codecs.so.6.33.0
+-- Installing: /usr/lib/libKF6Codecs.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libKF6Codecs.so.6.33.0" to ""
+-- Up-to-date: /usr/lib/libKF6Codecs.so
+-- Installing: /usr/include/KF6/KCodecs/kcodecs_export.h
+-- Installing: /usr/include/KF6/KCodecs/kcharsets.h
+-- Installing: /usr/include/KF6/KCodecs/kcodecs.h
+-- Installing: /usr/include/KF6/KCodecs/kencodingprober.h
+-- Installing: /usr/include/KF6/KCodecs/kemailaddress.h
+-- Installing: /usr/include/KF6/KCodecs/KCharsets
+-- Installing: /usr/include/KF6/KCodecs/KCodecs
+-- Installing: /usr/include/KF6/KCodecs/KEncodingProber
+-- Installing: /usr/include/KF6/KCodecs/KEmailAddress
+-- Installing: /usr/share/qlogging-categories6/kcodecs.categories
+-- Installing: /usr/share/qlogging-categories6/kcodecs.renamecategories
+-- Installing: /usr/lib/cmake/KF6Codecs/KF6CodecsConfig.cmake
+-- Installing: /usr/lib/cmake/KF6Codecs/KF6CodecsConfigVersion.cmake
+-- Installing: /usr/lib/cmake/KF6Codecs/KF6CodecsTargets.cmake
+-- Installing: /usr/lib/cmake/KF6Codecs/KF6CodecsTargets-release.cmake
+-- Installing: /usr/include/KF6/KCodecs/kcodecs_version.h
+6.33.0
+Updated registry for kcodecs to version 6.33.0
+[VERSION] kcodecs: 6.33.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package kcodecs in /var/lib/custom-packages/
+Building custom package kconfig...
+[01:27:04] Found custom package for kconfig, bypassing BLFS aliases.
+[01:27:04] Custom package detected at /home/fusion809/lfs_packaging/kconfig (package: kconfig)
+[01:27:04] Extracting dependencies for custom package 'kconfig'...
+[01:27:04] Required deps: brotli bzip2 dbus double-conversion e2fsprogs elfutils expat fontconfig freetype gcc glib2 glibc graphite2 harfbuzz icu keyutils libdrm libffi libglvnd libpciaccess libpng libx11 libxau libxcb libxdmcp libxext libxkbcommon libxml2 libxshmfence libxxf86vm llvm lm-sensors mesa mitkrb openssl pcre2 qt6 spirv-tools systemd wayland xz zlib zstd 
+[01:27:05] Dependency 'brotli' already installed.
+[01:27:05] Dependency 'bzip2' already installed.
+[01:27:05] Dependency 'dbus' already installed.
+[01:27:05] Dependency 'double-conversion' already installed.
+[01:27:05] Dependency 'e2fsprogs' already installed.
+[01:27:05] Dependency 'elfutils' already installed.
+[01:27:05] Dependency 'expat' already installed.
+[01:27:05] Dependency 'fontconfig' already installed.
+[01:27:05] Dependency 'freetype' already installed.
+[01:27:05] Dependency 'gcc' already installed.
+[01:27:05] Dependency 'glib2' already installed.
+[01:27:05] Dependency 'glibc' already installed.
+[01:27:05] Dependency 'graphite2' already installed.
+[01:27:05] Dependency 'harfbuzz' already installed.
+[01:27:05] Dependency 'icu' already installed.
+[01:27:05] Dependency 'keyutils' already installed.
+[01:27:05] Dependency 'libdrm' already installed.
+[01:27:05] Dependency 'libffi' already installed.
+[01:27:05] Dependency 'libglvnd' already installed.
+[01:27:05] Dependency 'libpciaccess' already installed.
+[01:27:05] Dependency 'libpng' already installed.
+[01:27:05] Dependency 'libx11' already installed.
+[01:27:05] Dependency 'libxau' already installed.
+[01:27:05] Dependency 'libxcb' already installed.
+[01:27:05] Dependency 'libxdmcp' already installed.
+[01:27:05] Dependency 'libxext' already installed.
+[01:27:05] Dependency 'libxkbcommon' already installed.
+[01:27:05] Dependency 'libxml2' already installed.
+[01:27:05] Dependency 'libxshmfence' already installed.
+[01:27:05] Dependency 'libxxf86vm' already installed.
+[01:27:05] Dependency 'llvm' already installed.
+[01:27:05] Dependency 'lm-sensors' already installed.
+[01:27:05] Dependency 'mesa' already installed.
+[01:27:05] Dependency 'mitkrb' already installed.
+[01:27:05] Dependency 'openssl' already installed.
+[01:27:05] Dependency 'pcre2' already installed.
+[01:27:05] Dependency 'qt6' already installed.
+[01:27:05] Dependency 'spirv-tools' already installed.
+[01:27:05] Dependency 'systemd' already installed.
+[01:27:05] Dependency 'wayland' already installed.
+[01:27:05] Dependency 'xz' already installed.
+[01:27:05] Dependency 'zlib' already installed.
+[01:27:05] Dependency 'zstd' already installed.
+[VERSION] kconfig: 6.33.0
+[01:27:05] Installing kconfig version: 6.33.0
+[01:27:05] Starting remote custom build for kconfig...
+--2026-12-12 01:27:09--  https://download.kde.org/stable/frameworks/6.33/kconfig-6.33.0.tar.xz
+Resolving download.kde.org (download.kde.org)... 49.12.122.15, 2a01:4f8:242:53eb::4
+Connecting to download.kde.org (download.kde.org)|49.12.122.15|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://mirror.telepoint.bg/kde/stable/frameworks/6.33/kconfig-6.33.0.tar.xz [following]
+--2026-12-12 01:27:10--  https://mirror.telepoint.bg/kde/stable/frameworks/6.33/kconfig-6.33.0.tar.xz
+Resolving mirror.telepoint.bg (mirror.telepoint.bg)... 78.128.80.70, 78.128.80.69, 2a01:8740:ffff:fffc::32, ...
+Connecting to mirror.telepoint.bg (mirror.telepoint.bg)|78.128.80.70|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 399792 (390K) [application/octet-stream]
+Saving to: ‘kconfig-6.33.0.tar.xz’
+
+kconfig-6.33.0.tar.   0%[                    ]       0  --.-KB/s               kconfig-6.33.0.tar.   3%[                    ]  11.75K  37.9KB/s               kconfig-6.33.0.tar.  10%[=>                  ]  39.75K  61.0KB/s               kconfig-6.33.0.tar.  23%[===>                ]  91.75K   107KB/s               kconfig-6.33.0.tar.  31%[=====>              ] 123.75K   116KB/s               kconfig-6.33.0.tar.  53%[=========>          ] 207.75K   156KB/s               kconfig-6.33.0.tar.  58%[==========>         ] 227.75K   115KB/s               kconfig-6.33.0.tar. 100%[===================>] 390.42K   186KB/s    in 2.1s    
+
+2026-12-12 01:27:14 (186 KB/s) - ‘kconfig-6.33.0.tar.xz’ saved [399792/399792]
+
+kconfig-6.33.0.tar.xz already present and appears valid.
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- 
+
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBEXECDIR got its value from CMAKE_INSTALL_LIBEXECDIR.  In
+  most cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBEXECDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBEXECDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:270 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:13 (include)
+
+
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.3") found components: Interpreter
+Installing in /usr. Run /home/fusion809/lfs_packaging/kconfig/kconfig-6.33.0/build/prefix.sh to set the environment for KConfig.
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test _OFFT_IS_64BIT
+-- Performing Test _OFFT_IS_64BIT - Success
+-- Performing Test HAVE_DATE_TIME
+-- Performing Test HAVE_DATE_TIME - Success
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE - Success
+fatal: no upstream configured for branch 'master'
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Found WrapVulkanHeaders: /usr/include
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- The following OPTIONAL packages have been found:
+
+ * Python3
+ * Qt6Core
+ * Qt6Xml (required version >= 6.10.0)
+ * Qt6Concurrent (required version >= 6.10.0)
+ * OpenGL
+ * Qt6GuiTools (required version >= 6.12.1)
+ * Qt6CoreTools (required version >= 6.12.1)
+ * Qt6DBusTools (required version >= 6.12.1)
+ * Qt6Gui (required version >= 6.10.0)
+ * Qt6Qml
+ * Qt6QmlTools (required version >= 6.12.1)
+ * Qt6QuickTools (required version >= 6.12.1)
+ * WrapVulkanHeaders
+ * Qt6Quick (required version >= 6.10.0)
+ * Qt6LinguistTools
+
+-- The following REQUIRED packages have been found:
+
+ * ECM (required version >= 6.33.0), Extra CMake Modules., <https://commits.kde.org/extra-cmake-modules>
+ * Qt6
+
+-- Configuring done (7.4s)
+-- Generating done (0.3s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_PYTHON_BINDINGS
+
+
+-- Build files have been written to: /home/fusion809/lfs_packaging/kconfig/kconfig-6.33.0/build
+[  0%] Generating ECMPoQm/ast/kconfig6_qt.qm
+[  0%] Generating ECMPoQm/af/kconfig6_qt.qm
+[  0%] Generating ECMPoQm/ar/kconfig6_qt.qm
+[  0%] Built target translations_3
+[  0%] Built target translations_2
+[  0%] Built target translations_1
+[  1%] Generating ECMPoQm/az/kconfig6_qt.qm
+[  2%] Generating ECMPoQm/be/kconfig6_qt.qm
+[  3%] Generating ECMPoQm/be@latin/kconfig6_qt.qm
+[  3%] Built target translations_4
+[  3%] Built target translations_6
+[  4%] Generating ECMPoQm/bg/kconfig6_qt.qm
+[  4%] Built target translations_5
+[  4%] Generating ECMPoQm/bn/kconfig6_qt.qm
+[  4%] Built target translations_7
+[  4%] Generating ECMPoQm/bn_IN/kconfig6_qt.qm
+[  4%] Built target translations_9
+[  5%] Built target translations_8
+[  5%] Generating ECMPoQm/br/kconfig6_qt.qm
+[  6%] Generating ECMPoQm/bs/kconfig6_qt.qm
+[  6%] Generating ECMPoQm/ca/kconfig6_qt.qm
+[  6%] Built target translations_10
+[  6%] Built target translations_11
+[  7%] Generating ECMPoQm/ca@valencia/kconfig6_qt.qm
+[  7%] Built target translations_12
+[  7%] Generating ECMPoQm/cs/kconfig6_qt.qm
+[  8%] Generating ECMPoQm/csb/kconfig6_qt.qm
+[  8%] Built target translations_13
+[  8%] Built target translations_14
+[  8%] Generating ECMPoQm/cy/kconfig6_qt.qm
+[  8%] Built target translations_15
+[  9%] Generating ECMPoQm/da/kconfig6_qt.qm
+[  9%] Built target translations_16
+[  9%] Generating ECMPoQm/de/kconfig6_qt.qm
+[  9%] Built target translations_17
+[ 10%] Generating ECMPoQm/el/kconfig6_qt.qm
+[ 10%] Built target translations_18
+[ 11%] Generating ECMPoQm/en_GB/kconfig6_qt.qm
+[ 11%] Built target translations_19
+[ 11%] Generating ECMPoQm/eo/kconfig6_qt.qm
+[ 11%] Built target translations_20
+[ 13%] Generating ECMPoQm/es/kconfig6_qt.qm
+[ 13%] Built target translations_21
+[ 13%] Generating ECMPoQm/et/kconfig6_qt.qm
+[ 13%] Built target translations_22
+[ 14%] Generating ECMPoQm/eu/kconfig6_qt.qm
+[ 14%] Generating ECMPoQm/fa/kconfig6_qt.qm
+[ 14%] Built target translations_23
+[ 14%] Built target translations_24
+[ 14%] Built target translations_25
+[ 15%] Generating ECMPoQm/fi/kconfig6_qt.qm
+[ 16%] Generating ECMPoQm/fr/kconfig6_qt.qm
+[ 16%] Generating ECMPoQm/fy/kconfig6_qt.qm
+[ 16%] Built target translations_26
+[ 16%] Built target translations_27
+[ 16%] Built target translations_28
+[ 17%] Generating ECMPoQm/ga/kconfig6_qt.qm
+[ 18%] Generating ECMPoQm/gd/kconfig6_qt.qm
+[ 18%] Generating ECMPoQm/gl/kconfig6_qt.qm
+[ 18%] Built target translations_29
+[ 18%] Built target translations_31
+[ 18%] Built target translations_30
+[ 19%] Generating ECMPoQm/gu/kconfig6_qt.qm
+[ 19%] Generating ECMPoQm/he/kconfig6_qt.qm
+[ 20%] Generating ECMPoQm/hi/kconfig6_qt.qm
+[ 20%] Built target translations_33
+[ 20%] Built target translations_32
+[ 20%] Generating ECMPoQm/hne/kconfig6_qt.qm
+[ 20%] Built target translations_34
+[ 21%] Generating ECMPoQm/hr/kconfig6_qt.qm
+[ 21%] Built target translations_35
+[ 21%] Built target translations_36
+[ 21%] Generating ECMPoQm/hsb/kconfig6_qt.qm
+[ 22%] Generating ECMPoQm/hu/kconfig6_qt.qm
+[ 22%] Generating ECMPoQm/ia/kconfig6_qt.qm
+[ 22%] Built target translations_37
+[ 22%] Built target translations_38
+[ 23%] Generating ECMPoQm/id/kconfig6_qt.qm
+[ 23%] Built target translations_39
+[ 23%] Generating ECMPoQm/is/kconfig6_qt.qm
+[ 25%] Generating ECMPoQm/it/kconfig6_qt.qm
+[ 25%] Built target translations_41
+[ 25%] Built target translations_40
+[ 25%] Generating ECMPoQm/ja/kconfig6_qt.qm
+[ 25%] Built target translations_42
+[ 26%] Generating ECMPoQm/ka/kconfig6_qt.qm
+[ 26%] Generating ECMPoQm/kab/kconfig6_qt.qm
+[ 26%] Built target translations_43
+[ 26%] Built target translations_44
+[ 26%] Generating ECMPoQm/km/kconfig6_qt.qm
+[ 26%] Built target translations_45
+[ 27%] Generating ECMPoQm/kk/kconfig6_qt.qm
+[ 27%] Built target translations_47
+[ 28%] Generating ECMPoQm/kn/kconfig6_qt.qm
+[ 28%] Built target translations_46
+[ 28%] Generating ECMPoQm/ko/kconfig6_qt.qm
+[ 28%] Built target translations_49
+[ 28%] Built target translations_48
+[ 28%] Generating ECMPoQm/ku/kconfig6_qt.qm
+[ 28%] Generating ECMPoQm/lt/kconfig6_qt.qm
+[ 29%] Generating ECMPoQm/lb/kconfig6_qt.qm
+[ 29%] Built target translations_50
+[ 30%] Generating ECMPoQm/lv/kconfig6_qt.qm
+[ 30%] Built target translations_51
+[ 30%] Built target translations_52
+[ 30%] Built target translations_53
+[ 31%] Generating ECMPoQm/mai/kconfig6_qt.qm
+[ 31%] Generating ECMPoQm/mk/kconfig6_qt.qm
+[ 32%] Generating ECMPoQm/ml/kconfig6_qt.qm
+[ 32%] Built target translations_54
+[ 32%] Built target translations_55
+[ 32%] Generating ECMPoQm/mr/kconfig6_qt.qm
+[ 32%] Built target translations_56
+[ 33%] Generating ECMPoQm/ms/kconfig6_qt.qm
+[ 33%] Generating ECMPoQm/nan_TW/kconfig6_qt.qm
+[ 33%] Built target translations_57
+[ 33%] Generating ECMPoQm/nan_TW@latin/kconfig6_qt.qm
+[ 33%] Built target translations_58
+[ 33%] Built target translations_59
+[ 33%] Built target translations_60
+[ 34%] Generating ECMPoQm/nb/kconfig6_qt.qm
+[ 34%] Generating ECMPoQm/nds/kconfig6_qt.qm
+[ 35%] Generating ECMPoQm/ne/kconfig6_qt.qm
+[ 35%] Built target translations_61
+[ 35%] Built target translations_62
+[ 35%] Built target translations_63
+[ 35%] Generating ECMPoQm/nl/kconfig6_qt.qm
+[ 36%] Generating ECMPoQm/nn/kconfig6_qt.qm
+[ 36%] Generating ECMPoQm/or/kconfig6_qt.qm
+[ 36%] Built target translations_64
+[ 36%] Built target translations_66
+[ 36%] Built target translations_65
+[ 38%] Generating ECMPoQm/pa/kconfig6_qt.qm
+[ 38%] Generating ECMPoQm/pl/kconfig6_qt.qm
+[ 39%] Generating ECMPoQm/pt/kconfig6_qt.qm
+[ 39%] Built target translations_68
+[ 39%] Built target translations_69
+[ 39%] Built target translations_67
+[ 39%] Generating ECMPoQm/pt_BR/kconfig6_qt.qm
+[ 40%] Generating ECMPoQm/ro/kconfig6_qt.qm
+[ 40%] Generating ECMPoQm/ru/kconfig6_qt.qm
+[ 40%] Built target translations_70
+[ 40%] Built target translations_71
+[ 40%] Built target translations_72
+[ 41%] Generating ECMPoQm/sa/kconfig6_qt.qm
+[ 41%] Generating ECMPoQm/se/kconfig6_qt.qm
+[ 42%] Generating ECMPoQm/si/kconfig6_qt.qm
+[ 42%] Built target translations_73
+[ 42%] Built target translations_74
+[ 42%] Built target translations_75
+[ 42%] Generating ECMPoQm/sk/kconfig6_qt.qm
+[ 43%] Generating ECMPoQm/sl/kconfig6_qt.qm
+[ 43%] Generating ECMPoQm/sq/kconfig6_qt.qm
+[ 43%] Built target translations_76
+[ 43%] Built target translations_77
+[ 44%] Generating ECMPoQm/sr/kconfig6_qt.qm
+[ 44%] Built target translations_78
+[ 45%] Generating ECMPoQm/sr@ijekavian/kconfig6_qt.qm
+[ 45%] Built target translations_79
+[ 45%] Generating ECMPoQm/sr@ijekavianlatin/kconfig6_qt.qm
+[ 45%] Built target translations_80
+[ 46%] Generating ECMPoQm/sr@latin/kconfig6_qt.qm
+[ 46%] Built target translations_81
+[ 47%] Generating ECMPoQm/sv/kconfig6_qt.qm
+[ 47%] Generating ECMPoQm/ta/kconfig6_qt.qm
+[ 47%] Built target translations_82
+[ 47%] Built target translations_83
+[ 48%] Generating ECMPoQm/te/kconfig6_qt.qm
+[ 48%] Built target translations_84
+[ 48%] Generating ECMPoQm/tg/kconfig6_qt.qm
+[ 50%] Generating ECMPoQm/th/kconfig6_qt.qm
+[ 50%] Built target translations_85
+[ 50%] Built target translations_86
+[ 50%] Generating ECMPoQm/tr/kconfig6_qt.qm
+[ 50%] Built target translations_87
+[ 51%] Generating ECMPoQm/ug/kconfig6_qt.qm
+[ 51%] Built target translations_88
+[ 52%] Generating ECMPoQm/uk/kconfig6_qt.qm
+[ 52%] Built target translations_89
+[ 52%] Generating ECMPoQm/uz/kconfig6_qt.qm
+[ 52%] Built target translations_91
+[ 52%] Built target translations_90
+[ 53%] Generating ECMPoQm/uz@cyrillic/kconfig6_qt.qm
+[ 54%] Generating ECMPoQm/wa/kconfig6_qt.qm
+[ 54%] Generating ECMPoQm/vi/kconfig6_qt.qm
+[ 54%] Built target translations_92
+[ 54%] Generating ECMPoQm/xh/kconfig6_qt.qm
+[ 54%] Built target translations_93
+[ 54%] Built target translations_94
+[ 54%] Built target translations_95
+[ 55%] Generating ECMPoQm/zh_TW/kconfig6_qt.qm
+[ 56%] Generating ECMPoQm/zh_CN/kconfig6_qt.qm
+[ 56%] Built target KF6ConfigCore_autogen_timestamp_deps
+[ 56%] Built target translations_97
+[ 56%] Copying KF6ConfigQml qml resources into build dir
+[ 57%] Populating .qmlls.build.ini file at /home/fusion809/lfs_packaging/kconfig/kconfig-6.33.0/build/.qt/.qmlls.build.ini
+[ 57%] Built target translations_96
+[ 57%] Built target KF6ConfigQml_copy_res
+[ 57%] Built target kconfig_compiler_autogen_timestamp_deps
+[ 58%] Copying KF6ConfigQml qml sources into build dir
+[ 58%] Automatic MOC for target KF6ConfigCore
+[ 58%] Built target KF6ConfigQml_copy_qml
+[ 58%] Built target generate_qmlls_build_ini_file
+[ 59%] Automatic MOC for target kconfig_compiler
+[ 59%] Built target kconfig_compiler_autogen
+[ 59%] Building CXX object src/kconfig_compiler/CMakeFiles/kconfig_compiler.dir/kconfig_compiler_autogen/mocs_compilation.cpp.o
+[ 60%] Building CXX object src/kconfig_compiler/CMakeFiles/kconfig_compiler.dir/KConfigParameters.cpp.o
+[ 60%] Building CXX object src/kconfig_compiler/CMakeFiles/kconfig_compiler.dir/KConfigCodeGeneratorBase.cpp.o
+[ 60%] Built target KF6ConfigCore_autogen
+[ 61%] Running AUTOMOC file extraction for target KF6ConfigCore
+[ 61%] Running moc --collect-json for target KF6ConfigCore
+[ 61%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/KF6ConfigCore_autogen/mocs_compilation.cpp.o
+[ 63%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kconfig.cpp.o
+[ 64%] Building CXX object src/kconfig_compiler/CMakeFiles/kconfig_compiler.dir/KConfigHeaderGenerator.cpp.o
+[ 64%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kconfigbase.cpp.o
+[ 65%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kconfigdata.cpp.o
+[ 66%] Building CXX object src/kconfig_compiler/CMakeFiles/kconfig_compiler.dir/KConfigSourceGenerator.cpp.o
+[ 66%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kconfiggroup.cpp.o
+[ 66%] Building CXX object src/kconfig_compiler/CMakeFiles/kconfig_compiler.dir/KConfigXmlParser.cpp.o
+[ 67%] Building CXX object src/kconfig_compiler/CMakeFiles/kconfig_compiler.dir/kconfig_compiler.cpp.o
+[ 68%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kconfigini.cpp.o
+[ 68%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kdesktopfile.cpp.o
+[ 68%] Linking CXX executable ../../bin/kconfig_compiler_kf6
+[ 68%] Built target kconfig_compiler
+[ 69%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kdesktopfileaction.cpp.o
+[ 69%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/ksharedconfig.cpp.o
+[ 70%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kcoreconfigskeleton.cpp.o
+[ 70%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kauthorized.cpp.o
+[ 71%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kemailsettings.cpp.o
+[ 71%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kconfigwatcher.cpp.o
+[ 72%] Building CXX object src/core/CMakeFiles/KF6ConfigCore.dir/kconfig_core_log_settings.cpp.o
+[ 73%] Linking CXX shared library ../../bin/libKF6ConfigCore.so
+[ 73%] Built target KF6ConfigCore
+[ 73%] Built target kreadconfig6_autogen_timestamp_deps
+[ 73%] Built target kconf_update_autogen_timestamp_deps
+[ 73%] Built target KF6ConfigGui_autogen_timestamp_deps
+[ 75%] Automatic MOC for target kconf_update
+[ 75%] Built target kwriteconfig6_autogen_timestamp_deps
+[ 76%] Automatic MOC for target kreadconfig6
+[ 76%] Automatic MOC for target KF6ConfigGui
+[ 76%] Built target kconf_update_autogen
+[ 76%] Built target kreadconfig6_autogen
+[ 77%] Automatic MOC for target kwriteconfig6
+[ 78%] Building CXX object src/kconf_update/CMakeFiles/kconf_update.dir/kconf_update_autogen/mocs_compilation.cpp.o
+[ 78%] Building CXX object src/kconf_update/CMakeFiles/kconf_update.dir/kconf_update.cpp.o
+[ 78%] Built target kwriteconfig6_autogen
+[ 79%] Building CXX object src/kconf_update/CMakeFiles/kconf_update.dir/kconf_update_debug.cpp.o
+[ 79%] Built target KF6ConfigGui_autogen
+[ 79%] Building CXX object src/kreadconfig/CMakeFiles/kreadconfig6.dir/kreadconfig6_autogen/mocs_compilation.cpp.o
+[ 80%] Building CXX object src/kreadconfig/CMakeFiles/kreadconfig6.dir/kreadconfig.cpp.o
+[ 80%] Building CXX object src/kreadconfig/CMakeFiles/kwriteconfig6.dir/kwriteconfig6_autogen/mocs_compilation.cpp.o
+[ 81%] Building CXX object src/kreadconfig/CMakeFiles/kwriteconfig6.dir/kwriteconfig.cpp.o
+[ 81%] Linking CXX executable ../../bin/kreadconfig6
+[ 81%] Built target kreadconfig6
+[ 82%] Running AUTOMOC file extraction for target KF6ConfigGui
+[ 82%] Running moc --collect-json for target KF6ConfigGui
+[ 82%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/KF6ConfigGui_autogen/mocs_compilation.cpp.o
+[ 82%] Linking CXX executable ../../bin/kconf_update
+[ 82%] Built target kconf_update
+[ 83%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/ECMQmLoader-kconfig6_qt.cpp.o
+[ 83%] Linking CXX executable ../../bin/kwriteconfig6
+[ 83%] Built target kwriteconfig6
+[ 83%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kconfiggui.cpp.o
+[ 84%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kconfiggroupgui.cpp.o
+[ 84%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kconfigloader.cpp.o
+[ 85%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kconfigskeleton.cpp.o
+[ 85%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kstandardshortcut.cpp.o
+[ 86%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kstandardshortcutwatcher.cpp.o
+[ 86%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kwindowconfig.cpp.o
+[ 88%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kwindowstatesaver.cpp.o
+[ 89%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kstandardactions.cpp.o
+[ 89%] Building CXX object src/gui/CMakeFiles/KF6ConfigGui.dir/kconfig_gui_log_settings.cpp.o
+[ 90%] Linking CXX shared library ../../bin/libKF6ConfigGui.so
+[ 90%] Built target KF6ConfigGui
+[ 90%] Built target KF6ConfigQml_autogen_timestamp_deps
+[ 90%] Automatic MOC for target KF6ConfigQml
+[ 90%] Built target KF6ConfigQml_autogen
+[ 90%] Running rcc for resource qmake_org_kde_config
+[ 91%] Running AUTOMOC file extraction for target KF6ConfigQml
+[ 91%] Running moc --collect-json for target KF6ConfigQml
+[ 91%] Generating meta_types/qt6kf6configqml_metatypes.json
+[ 92%] Automatic QML type registration for target KF6ConfigQml
+[ 92%] Building CXX object src/qml/CMakeFiles/KF6ConfigQml.dir/kf6configqml_qmltyperegistrations.cpp.o
+[ 93%] Building CXX object src/qml/CMakeFiles/KF6ConfigQml.dir/KF6ConfigQml_autogen/mocs_compilation.cpp.o
+[ 94%] Building CXX object src/qml/CMakeFiles/KF6ConfigQml.dir/.qt/rcc/qrc_qmake_org_kde_config.cpp.o
+[ 94%] Building CXX object src/qml/CMakeFiles/KF6ConfigQml.dir/kconfigpropertymap.cpp.o
+[ 95%] Building CXX object src/qml/CMakeFiles/KF6ConfigQml.dir/kwindowstatesaverquick.cpp.o
+[ 96%] Building CXX object src/qml/CMakeFiles/KF6ConfigQml.dir/types.cpp.o
+[ 96%] Building CXX object src/qml/CMakeFiles/KF6ConfigQml.dir/kconfig_qml_log_settings.cpp.o
+[ 97%] Linking CXX shared library ../../bin/libKF6ConfigQml.so
+[ 97%] Built target KF6ConfigQml
+[ 97%] Built target KF6ConfigQmlplugin_autogen_timestamp_deps
+[ 98%] Automatic MOC for target KF6ConfigQmlplugin
+[ 98%] Built target KF6ConfigQmlplugin_autogen
+[100%] Building CXX object src/qml/CMakeFiles/KF6ConfigQmlplugin.dir/KF6ConfigQmlplugin_org_kde_configPlugin.cpp.o
+[100%] Building CXX object src/qml/CMakeFiles/KF6ConfigQmlplugin.dir/KF6ConfigQmlplugin_autogen/mocs_compilation.cpp.o
+[100%] Linking CXX shared module ../../bin/org/kde/config/libKF6ConfigQmlplugin.so
+[100%] Built target KF6ConfigQmlplugin
+[  0%] Built target translations_1
+[  0%] Built target translations_2
+[  0%] Built target translations_3
+[  1%] Built target translations_4
+[  2%] Built target translations_5
+[  3%] Built target translations_6
+[  4%] Built target translations_7
+[  4%] Built target translations_8
+[  4%] Built target translations_9
+[  5%] Built target translations_10
+[  6%] Built target translations_11
+[  6%] Built target translations_12
+[  7%] Built target translations_13
+[  7%] Built target translations_14
+[  8%] Built target translations_15
+[  8%] Built target translations_16
+[  9%] Built target translations_17
+[  9%] Built target translations_18
+[ 10%] Built target translations_19
+[ 11%] Built target translations_20
+[ 11%] Built target translations_21
+[ 13%] Built target translations_22
+[ 13%] Built target translations_23
+[ 14%] Built target translations_24
+[ 14%] Built target translations_25
+[ 15%] Built target translations_26
+[ 16%] Built target translations_27
+[ 16%] Built target translations_28
+[ 17%] Built target translations_29
+[ 18%] Built target translations_30
+[ 18%] Built target translations_31
+[ 19%] Built target translations_32
+[ 19%] Built target translations_33
+[ 20%] Built target translations_34
+[ 20%] Built target translations_35
+[ 21%] Built target translations_36
+[ 21%] Built target translations_37
+[ 22%] Built target translations_38
+[ 22%] Built target translations_39
+[ 23%] Built target translations_40
+[ 23%] Built target translations_41
+[ 25%] Built target translations_42
+[ 25%] Built target translations_43
+[ 26%] Built target translations_44
+[ 26%] Built target translations_45
+[ 27%] Built target translations_46
+[ 27%] Built target translations_47
+[ 28%] Built target translations_48
+[ 28%] Built target translations_49
+[ 28%] Built target translations_50
+[ 29%] Built target translations_51
+[ 29%] Built target translations_52
+[ 30%] Built target translations_53
+[ 31%] Built target translations_54
+[ 31%] Built target translations_55
+[ 32%] Built target translations_56
+[ 32%] Built target translations_57
+[ 33%] Built target translations_58
+[ 33%] Built target translations_59
+[ 33%] Built target translations_60
+[ 34%] Built target translations_61
+[ 34%] Built target translations_62
+[ 35%] Built target translations_63
+[ 35%] Built target translations_64
+[ 36%] Built target translations_65
+[ 36%] Built target translations_66
+[ 38%] Built target translations_67
+[ 38%] Built target translations_68
+[ 39%] Built target translations_69
+[ 39%] Built target translations_70
+[ 40%] Built target translations_71
+[ 40%] Built target translations_72
+[ 41%] Built target translations_73
+[ 41%] Built target translations_74
+[ 42%] Built target translations_75
+[ 42%] Built target translations_76
+[ 43%] Built target translations_77
+[ 43%] Built target translations_78
+[ 44%] Built target translations_79
+[ 45%] Built target translations_80
+[ 45%] Built target translations_81
+[ 46%] Built target translations_82
+[ 47%] Built target translations_83
+[ 47%] Built target translations_84
+[ 48%] Built target translations_85
+[ 48%] Built target translations_86
+[ 50%] Built target translations_87
+[ 50%] Built target translations_88
+[ 51%] Built target translations_89
+[ 52%] Built target translations_90
+[ 52%] Built target translations_91
+[ 53%] Built target translations_92
+[ 53%] Built target translations_93
+[ 54%] Built target translations_94
+[ 54%] Built target translations_95
+[ 55%] Built target translations_96
+[ 56%] Built target translations_97
+[ 56%] Built target KF6ConfigCore_autogen_timestamp_deps
+[ 56%] Built target KF6ConfigCore_autogen
+[ 66%] Built target KF6ConfigCore
+[ 66%] Built target KF6ConfigGui_autogen_timestamp_deps
+[ 66%] Built target KF6ConfigGui_autogen
+[ 75%] Built target KF6ConfigGui
+[ 75%] Built target KF6ConfigQml_copy_res
+[ 76%] Built target generate_qmlls_build_ini_file
+[ 77%] Built target KF6ConfigQml_copy_qml
+[ 77%] Built target KF6ConfigQml_autogen_timestamp_deps
+[ 77%] Built target KF6ConfigQml_autogen
+[ 84%] Built target KF6ConfigQml
+[ 84%] Built target KF6ConfigQmlplugin_autogen_timestamp_deps
+[ 85%] Built target KF6ConfigQmlplugin_autogen
+[ 86%] Built target KF6ConfigQmlplugin
+[ 86%] Built target kconfig_compiler_autogen_timestamp_deps
+[ 88%] Built target kconfig_compiler_autogen
+[ 92%] Built target kconfig_compiler
+[ 92%] Built target kconf_update_autogen_timestamp_deps
+[ 93%] Built target kconf_update_autogen
+[ 94%] Building CXX object src/kconf_update/CMakeFiles/kconf_update.dir/kconf_update_autogen/mocs_compilation.cpp.o
+[ 94%] Linking CXX executable ../../bin/kconf_update
+[ 95%] Built target kconf_update
+[ 95%] Built target kreadconfig6_autogen_timestamp_deps
+[ 96%] Built target kreadconfig6_autogen
+[ 97%] Built target kreadconfig6
+[ 97%] Built target kwriteconfig6_autogen_timestamp_deps
+[ 98%] Built target kwriteconfig6_autogen
+[100%] Built target kwriteconfig6
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /usr/lib/libKF6ConfigCore.so.6.33.0
+-- Installing: /usr/lib/libKF6ConfigCore.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libKF6ConfigCore.so.6.33.0" to ""
+-- Up-to-date: /usr/lib/libKF6ConfigCore.so
+-- Installing: /usr/include/KF6/KConfigCore/kconfigcore_export.h
+-- Installing: /usr/include/KF6/KConfigCore/kauthorized.h
+-- Installing: /usr/include/KF6/KConfigCore/kconfig.h
+-- Installing: /usr/include/KF6/KConfigCore/kconfigbase.h
+-- Installing: /usr/include/KF6/KConfigCore/kconfiggroup.h
+-- Installing: /usr/include/KF6/KConfigCore/kdesktopfile.h
+-- Installing: /usr/include/KF6/KConfigCore/kdesktopfileaction.h
+-- Installing: /usr/include/KF6/KConfigCore/ksharedconfig.h
+-- Installing: /usr/include/KF6/KConfigCore/kcoreconfigskeleton.h
+-- Installing: /usr/include/KF6/KConfigCore/kemailsettings.h
+-- Installing: /usr/include/KF6/KConfigCore/kconfigwatcher.h
+-- Installing: /usr/include/KF6/KConfigCore/kconfigconversioncheck_p.h
+-- Installing: /usr/include/KF6/KConfigCore/KAuthorized
+-- Installing: /usr/include/KF6/KConfigCore/KConfig
+-- Installing: /usr/include/KF6/KConfigCore/KConfigBase
+-- Installing: /usr/include/KF6/KConfigCore/KConfigGroup
+-- Installing: /usr/include/KF6/KConfigCore/KDesktopFile
+-- Installing: /usr/include/KF6/KConfigCore/KDesktopFileAction
+-- Installing: /usr/include/KF6/KConfigCore/KSharedConfig
+-- Installing: /usr/include/KF6/KConfigCore/KCoreConfigSkeleton
+-- Installing: /usr/include/KF6/KConfigCore/KEMailSettings
+-- Installing: /usr/include/KF6/KConfigCore/KConfigWatcher
+-- Installing: /usr/metatypes/qt6kf6configcore_metatypes.json
+-- Installing: /usr/metatypes/qt6kf6configgui_metatypes.json
+-- Installing: /usr/lib/libKF6ConfigGui.so.6.33.0
+-- Installing: /usr/lib/libKF6ConfigGui.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libKF6ConfigGui.so.6.33.0" to ""
+-- Up-to-date: /usr/lib/libKF6ConfigGui.so
+-- Installing: /usr/include/KF6/KConfigGui/kconfiggui_export.h
+-- Installing: /usr/include/KF6/KConfigGui/kstandardactions_p.h
+-- Installing: /usr/include/KF6/KConfigGui/kconfiggui.h
+-- Installing: /usr/include/KF6/KConfigGui/kconfigloader.h
+-- Installing: /usr/include/KF6/KConfigGui/kconfigskeleton.h
+-- Installing: /usr/include/KF6/KConfigGui/kstandardshortcut.h
+-- Installing: /usr/include/KF6/KConfigGui/kstandardshortcutwatcher.h
+-- Installing: /usr/include/KF6/KConfigGui/kwindowconfig.h
+-- Installing: /usr/include/KF6/KConfigGui/kwindowstatesaver.h
+-- Installing: /usr/include/KF6/KConfigGui/kstandardactions.h
+-- Installing: /usr/include/KF6/KConfigGui/KConfigGui
+-- Installing: /usr/include/KF6/KConfigGui/KConfigLoader
+-- Installing: /usr/include/KF6/KConfigGui/KConfigSkeleton
+-- Installing: /usr/include/KF6/KConfigGui/KStandardShortcut
+-- Installing: /usr/include/KF6/KConfigGui/KStandardShortcutWatcher
+-- Installing: /usr/include/KF6/KConfigGui/KWindowConfig
+-- Installing: /usr/include/KF6/KConfigGui/KWindowStateSaver
+-- Installing: /usr/include/KF6/KConfigGui/KStandardActions
+-- Installing: /usr/include/KF6/KConfigGui/kconfigguistaticinitializer.cpp
+-- Installing: /usr/lib/libKF6ConfigQml.so.6.33.0
+-- Installing: /usr/lib/libKF6ConfigQml.so.6
+-- Set non-toolchain portion of runtime path of "/usr/lib/libKF6ConfigQml.so.6.33.0" to ""
+-- Up-to-date: /usr/lib/libKF6ConfigQml.so
+-- Installing: /usr/include/KF6/KConfigQml/kconfigqml_export.h
+-- Installing: /usr/include/KF6/KConfigQml/kconfigpropertymap.h
+-- Installing: /usr/include/KF6/KConfigQml/KConfigPropertyMap
+-- Installing: /usr/lib/qml/org/kde/config/libKF6ConfigQmlplugin.so
+-- Set non-toolchain portion of runtime path of "/usr/lib/qml/org/kde/config/libKF6ConfigQmlplugin.so" to ""
+-- Installing: /usr/lib/qml/org/kde/config/qmldir
+-- Installing: /usr/lib/qml/org/kde/config/KF6ConfigQml.qmltypes
+-- Installing: /usr/lib/qml/org/kde/config/kde-qmlmodule.version
+-- Installing: /usr/libexec/kf6/kconfig_compiler_kf6
+-- Set non-toolchain portion of runtime path of "/usr/libexec/kf6/kconfig_compiler_kf6" to ""
+-- Installing: /usr/libexec/kf6/kconf_update
+-- Set non-toolchain portion of runtime path of "/usr/libexec/kf6/kconf_update" to ""
+-- Installing: /usr/bin/kreadconfig6
+-- Set non-toolchain portion of runtime path of "/usr/bin/kreadconfig6" to ""
+-- Installing: /usr/bin/kwriteconfig6
+-- Set non-toolchain portion of runtime path of "/usr/bin/kwriteconfig6" to ""
+-- Installing: /usr/share/qlogging-categories6/kconfig.categories
+-- Installing: /usr/share/qlogging-categories6/kconfig.renamecategories
+-- Installing: /usr/share/locale/af/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ar/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ast/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/az/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/be/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/be@latin/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/bg/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/bn/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/bn_IN/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/br/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/bs/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ca/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ca@valencia/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/cs/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/csb/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/cy/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/da/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/de/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/el/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/en_GB/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/eo/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/es/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/et/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/eu/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/fa/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/fi/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/fr/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/fy/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ga/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/gd/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/gl/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/gu/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/he/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/hi/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/hne/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/hr/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/hsb/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/hu/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ia/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/id/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/is/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/it/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ja/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ka/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/kab/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/kk/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/km/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/kn/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ko/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ku/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/lb/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/lt/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/lv/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/mai/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/mk/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ml/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/mr/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ms/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/nan_TW/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/nan_TW@latin/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/nb/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/nds/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ne/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/nl/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/nn/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/or/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/pa/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/pl/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/pt/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/pt_BR/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ro/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ru/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sa/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/se/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/si/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sk/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sl/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sq/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sr/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sr@ijekavian/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sr@latin/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/sv/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ta/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/te/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/tg/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/th/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/tr/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/ug/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/uk/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/uz/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/uz@cyrillic/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/vi/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/wa/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/xh/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/zh_CN/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/share/locale/zh_TW/LC_MESSAGES/kconfig6_qt.qm
+-- Installing: /usr/lib/cmake/KF6Config/KF6ConfigConfig.cmake
+-- Installing: /usr/lib/cmake/KF6Config/KF6ConfigConfigVersion.cmake
+-- Installing: /usr/lib/cmake/KF6Config/KF6ConfigMacros.cmake
+-- Installing: /usr/lib/cmake/KF6Config/KF6ConfigTargets.cmake
+-- Installing: /usr/lib/cmake/KF6Config/KF6ConfigTargets-release.cmake
+-- Installing: /usr/lib/cmake/KF6Config/KF6ConfigCompilerTargets.cmake
+-- Installing: /usr/lib/cmake/KF6Config/KF6ConfigCompilerTargets-release.cmake
+-- Installing: /usr/include/KF6/KConfig/kconfig_version.h
+6.33.0
+Updated registry for kconfig to version 6.33.0
+[VERSION] kconfig: 6.33.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package kconfig in /var/lib/custom-packages/
+Building custom package kauth...
+[01:30:11] Found custom package for kauth, bypassing BLFS aliases.
+[01:30:11] Custom package detected at /home/fusion809/lfs_packaging/kauth (package: kauth)
+[01:30:11] Extracting dependencies for custom package 'kauth'...
+[01:30:11] Required deps: brotli bzip2 dbus double-conversion e2fsprogs elfutils expat fontconfig freetype gcc glib2 glibc graphite2 harfbuzz icu kcoreaddons keyutils kwindowsystem libdrm libffi libglvnd libpciaccess libpng libx11 libxau libxcb libxdmcp libxext libxfixes libxkbcommon libxml2 libxshmfence libxxf86vm llvm lm-sensors mesa mitkrb openssl pcre2 polkit polkit-qt-1 qt6 spirv-tools systemd util-linux wayland xcb-util-keysyms xz zlib zstd 
+[01:30:11] Dependency 'brotli' already installed.
+[01:30:11] Dependency 'bzip2' already installed.
+[01:30:11] Dependency 'dbus' already installed.
+[01:30:11] Dependency 'double-conversion' already installed.
+[01:30:11] Dependency 'e2fsprogs' already installed.
+[01:30:11] Dependency 'elfutils' already installed.
+[01:30:11] Dependency 'expat' already installed.
+[01:30:11] Dependency 'fontconfig' already installed.
+[01:30:11] Dependency 'freetype' already installed.
+[01:30:11] Dependency 'gcc' already installed.
+[01:30:11] Dependency 'glib2' already installed.
+[01:30:11] Dependency 'glibc' already installed.
+[01:30:11] Dependency 'graphite2' already installed.
+[01:30:12] Dependency 'harfbuzz' already installed.
+[01:30:12] Dependency 'icu' already installed.
+[01:30:12] Dependency 'kcoreaddons' already installed.
+[01:30:12] Dependency 'keyutils' already installed.
+[01:30:12] Dependency 'kwindowsystem' already installed.
+[01:30:12] Dependency 'libdrm' already installed.
+[01:30:12] Dependency 'libffi' already installed.
+[01:30:12] Dependency 'libglvnd' already installed.
+[01:30:12] Dependency 'libpciaccess' already installed.
+[01:30:12] Dependency 'libpng' already installed.
+[01:30:12] Dependency 'libx11' already installed.
+[01:30:12] Dependency 'libxau' already installed.
+[01:30:12] Dependency 'libxcb' already installed.
+[01:30:12] Dependency 'libxdmcp' already installed.
+[01:30:12] Dependency 'libxext' already installed.
+[01:30:12] Dependency 'libxfixes' already installed.
+[01:30:12] Dependency 'libxkbcommon' already installed.
+[01:30:12] Dependency 'libxml2' already installed.
+[01:30:12] Dependency 'libxshmfence' already installed.
+[01:30:12] Dependency 'libxxf86vm' already installed.
+[01:30:12] Dependency 'llvm' already installed.
+[01:30:12] Dependency 'lm-sensors' already installed.
+[01:30:12] Dependency 'mesa' already installed.
+[01:30:12] Dependency 'mitkrb' already installed.
+[01:30:12] Dependency 'openssl' already installed.
+[01:30:12] Dependency 'pcre2' already installed.
+[01:30:12] Dependency 'polkit' already installed.
+[01:30:12] Dependency 'polkit-qt-1' already installed.
+[01:30:12] Dependency 'qt6' already installed.
+[01:30:12] Dependency 'spirv-tools' already installed.
+[01:30:12] Dependency 'systemd' already installed.
+[01:30:12] Dependency 'util-linux' already installed.
+[01:30:12] Dependency 'wayland' already installed.
+[01:30:12] Dependency 'xcb-util-keysyms' already installed.
+[01:30:12] Dependency 'xz' already installed.
+[01:30:12] Dependency 'zlib' already installed.
+[01:30:12] Dependency 'zstd' already installed.
+[VERSION] kauth: 6.33.0
+[01:30:12] Installing kauth version: 6.33.0
+[01:30:12] Starting remote custom build for kauth...
+--2026-12-12 01:30:17--  https://download.kde.org/stable/frameworks/6.33/kauth-6.33.0.tar.xz
+Resolving download.kde.org (download.kde.org)... 49.12.122.15, 2a01:4f8:242:53eb::4
+Connecting to download.kde.org (download.kde.org)|49.12.122.15|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://mirror.telepoint.bg/kde/stable/frameworks/6.33/kauth-6.33.0.tar.xz [following]
+--2026-12-12 01:30:18--  https://mirror.telepoint.bg/kde/stable/frameworks/6.33/kauth-6.33.0.tar.xz
+Resolving mirror.telepoint.bg (mirror.telepoint.bg)... 78.128.80.69, 78.128.80.70, 2a01:8740:ffff:fffc::31, ...
+Connecting to mirror.telepoint.bg (mirror.telepoint.bg)|78.128.80.69|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2273856 (2.2M) [application/octet-stream]
+Saving to: ‘kauth-6.33.0.tar.xz’
+
+kauth-6.33.0.tar.xz   0%[                    ]       0  --.-KB/s               kauth-6.33.0.tar.xz   0%[                    ]  11.75K  37.0KB/s               kauth-6.33.0.tar.xz   1%[                    ]  39.75K  60.2KB/s               kauth-6.33.0.tar.xz   3%[                    ]  71.75K  41.0KB/s               kauth-6.33.0.tar.xz   3%[                    ]  75.75K  29.8KB/s               kauth-6.33.0.tar.xz   4%[                    ]  95.75K  33.2KB/s               kauth-6.33.0.tar.xz   6%[>                   ] 139.75K  43.3KB/s    eta 48s    kauth-6.33.0.tar.xz   9%[>                   ] 219.75K  64.1KB/s    eta 48s    kauth-6.33.0.tar.xz  12%[=>                  ] 271.75K  74.7KB/s    eta 48s    kauth-6.33.0.tar.xz  16%[==>                 ] 363.75K  92.9KB/s    eta 48s    kauth-6.33.0.tar.xz  28%[====>               ] 631.75K   154KB/s    eta 48s    kauth-6.33.0.tar.xz  32%[=====>              ] 727.75K   169KB/s    eta 9s     kauth-6.33.0.tar.xz  42%[=======>            ] 951.75K   210KB/s    eta 9s     kauth-6.33.0.tar.xz  51%[=========>          ]   1.11M   241KB/s    eta 9s     kauth-6.33.0.tar.xz  62%[===========>        ]   1.35M   280KB/s    eta 9s     kauth-6.33.0.tar.xz  71%[=============>      ]   1.54M   308KB/s    eta 9s     kauth-6.33.0.tar.xz  80%[===============>    ]   1.74M   334KB/s    eta 1s     kauth-6.33.0.tar.xz  91%[=================>  ]   1.99M   389KB/s    eta 1s     kauth-6.33.0.tar.xz 100%[===================>]   2.17M   418KB/s    in 5.7s    
+
+2026-12-12 01:30:25 (389 KB/s) - ‘kauth-6.33.0.tar.xz’ saved [2273856/2273856]
+
+kauth-6.33.0.tar.xz already present and appears valid.
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- 
+
+CMake Warning at /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:169 (message):
+  KDE_INSTALL_LIBEXECDIR got its value from CMAKE_INSTALL_LIBEXECDIR.  In
+  most cases this is unintended, check if you included GNUInstallDirs before
+  KDEInstallDirs.  Some third party modules include GNUInstallDirs too so eg.
+  find_package(Qt6 ...) is equivalent to include(GNUInstallDirs).  If you set
+  CMAKE_INSTALL_LIBEXECDIR deliberately before including KDEInstallDirs its
+  recommended to use KDE_INSTALL_LIBEXECDIR instead to suppress this message.
+Call Stack (most recent call first):
+  /usr/share/ECM/kde-modules/KDEInstallDirsCommon.cmake:270 (_define_relative)
+  /usr/share/ECM/kde-modules/KDEInstallDirs6.cmake:203 (include)
+  /usr/share/ECM/kde-modules/KDEInstallDirs.cmake:17 (include)
+  CMakeLists.txt:19 (include)
+
+
+-- Found Python3: /usr/bin/python3.15 (found version "3.15.3") found components: Interpreter
+Installing in /usr. Run /home/fusion809/lfs_packaging/kauth/kauth-6.33.0/build/prefix.sh to set the environment for KAuth.
+-- Performing Test HAVE_STDATOMIC
+-- Performing Test HAVE_STDATOMIC - Success
+-- Found WrapAtomic: TRUE
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - found
+-- Performing Test _OFFT_IS_64BIT
+-- Performing Test _OFFT_IS_64BIT - Success
+-- Performing Test HAVE_DATE_TIME
+-- Performing Test HAVE_DATE_TIME - Success
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE
+-- Performing Test BSYMBOLICFUNCTIONS_AVAILABLE - Success
+fatal: no upstream configured for branch 'master'
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Found WrapVulkanHeaders: /usr/include
+CMake Error at CMakeLists.txt:48 (find_package):
+  Could not find a configuration file for package "KF6CoreAddons" that is
+  compatible with requested version "6.33.0".
+
+  The following configuration files were considered but not accepted:
+
+    /usr/lib64/cmake/KF6CoreAddons/KF6CoreAddonsConfig.cmake, version: 6.32.0
+      The version found is not compatible with the version requested.
+    /usr/lib/cmake/KF6CoreAddons/KF6CoreAddonsConfig.cmake, version: 6.32.0
+      The version found is not compatible with the version requested.
+    /lib/cmake/KF6CoreAddons/KF6CoreAddonsConfig.cmake, version: 6.32.0
+      The version found is not compatible with the version requested.
+
+
+
+-- Configuring incomplete, errors occurred!
+[ERROR] build.sh exited with code 1 for kauth
+[ERROR] Custom build failed for kauth
+[01:30:29] ========================================
+[01:30:29] Build completed with 1 failure(s):
+[01:30:29]   - kauth
+[01:30:29] ========================================
+Error: Build failed for kauth. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-12 01:30:29 AEST
+Exit status: 1
