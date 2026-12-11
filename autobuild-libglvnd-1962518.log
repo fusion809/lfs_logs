@@ -1,0 +1,325 @@
+[05:07:27] Found custom package for libglvnd, bypassing BLFS aliases.
+[05:07:27] Custom package detected at /home/fusion809/lfs_packaging/libglvnd (package: libglvnd)
+[05:07:27] Extracting dependencies for custom package 'libglvnd'...
+[05:07:27] Required deps: glibc libx11 libxau libxcb libxdmcp 
+[05:07:27] Dependency 'glibc' already installed.
+[05:07:27] Dependency 'libx11' already installed.
+[05:07:27] Dependency 'libxau' already installed.
+[05:07:27] Dependency 'libxcb' already installed.
+[05:07:27] Dependency 'libxdmcp' already installed.
+[VERSION] libglvnd: 1.7.1
+[05:07:29] Installing libglvnd version: 1.7.1
+[05:07:29] Starting remote custom build for libglvnd...
+--2026-12-12 05:07:35--  https://gitlab.freedesktop.org/glvnd/libglvnd/-/archive/v1.7.1/libglvnd-v1.7.1.tar.gz
+Resolving gitlab.freedesktop.org (gitlab.freedesktop.org)... 151.101.131.52, 151.101.3.52, 151.101.195.52, ...
+Connecting to gitlab.freedesktop.org (gitlab.freedesktop.org)|151.101.131.52|:443... connected.
+HTTP request sent, awaiting response... 200 
+Length: unspecified [application/octet-stream]
+Saving to: ‘libglvnd-v1.7.1.tar.gz’
+
+libglvnd-v1.7.1.tar     [<=>                 ]       0  --.-KB/s               libglvnd-v1.7.1.tar     [ <=>                ]  10.99K  34.4KB/s               libglvnd-v1.7.1.tar     [  <=>               ]  32.01K  50.0KB/s               libglvnd-v1.7.1.tar     [   <=>              ]  93.96K  97.5KB/s               libglvnd-v1.7.1.tar     [    <=>             ] 198.84K   155KB/s               libglvnd-v1.7.1.tar     [     <=>            ] 410.83K   256KB/s               libglvnd-v1.7.1.tar     [      <=>           ] 827.21K   429KB/s               libglvnd-v1.7.1.tar     [       <=>          ] 827.21K   429KB/s    in 1.9s    
+
+2026-12-12 05:07:38 (429 KB/s) - ‘libglvnd-v1.7.1.tar.gz’ saved [847058]
+
+Getting and applying libglvnd-v1.7.0-ext_device-1.patch
+--2026-12-12 05:07:40--  https://www.linuxfromscratch.org/patches/lfs/development/libglvnd-v1.7.0-ext_device-1.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-12 05:07:42 ERROR 404: Not Found.
+
+--2026-12-12 05:07:42--  https://www.linuxfromscratch.org/patches/blfs/svn/libglvnd-v1.7.0-ext_device-1.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-12 05:07:43 ERROR 404: Not Found.
+
+--2026-12-12 05:07:43--  https://www.linuxfromscratch.org/glfs/view/dev/download/libglvnd/libglvnd-v1.7.0-ext_device-1.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 6148 (6.0K)
+Saving to: ‘libglvnd-v1.7.0-ext_device-1.patch’
+
+          libglvnd-   0%[                    ]       0  --.-KB/s               libglvnd-v1.7.0-ext 100%[===================>]   6.00K  --.-KB/s    in 0s      
+
+2026-12-12 05:07:43 (2.86 GB/s) - ‘libglvnd-v1.7.0-ext_device-1.patch’ saved [6148/6148]
+
+patching file src/EGL/libegl.c
+patching file src/EGL/libeglvendor.c
+patching file src/EGL/libeglvendor.h
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <hgl=false>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <hgl=false> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1
+Build dir: /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build
+Build type: native build
+Project name: glvnd
+Project version: 1.7.1
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program python3 found: YES (/usr/bin/python3.15)
+Program nm found: YES (/usr/bin/nm)
+Message: Host CPU family: x86_64
+Message: Host CPU: x86_64
+Library dl found: YES
+Library m found: YES
+Run-time dependency threads found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency x11 found: YES 1.8.13
+Run-time dependency xext found: YES 1.3.7
+Run-time dependency glproto found: YES 1.4.17
+Checking if "typeof" compiles: YES 
+Checking if "__thread" compiles: YES 
+Message: Using TLS variable for dispatch table: true
+Header "features.h" has symbol "__GLIBC__" : YES 
+Message: Using dispatch stub type: x86_64_tls
+Compiler for C supports function attribute constructor: YES 
+Checking if "pthread rwlock" compiles: YES 
+Checking if "sync intrinsics" compiles: YES 
+Checking for function "mincore" : YES 
+Header "dlfcn.h" has symbol "RTLD_NOLOAD" : YES 
+Checking whether type "struct dirent" has member "d_type" : YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program cp found: YES (/usr/bin/cp)
+Build targets in project: 51
+NOTICE: Future-deprecated features used:
+ * 0.55.0: {'Program.path'}
+
+glvnd 1.7.1
+
+  User defined options
+    buildtype: release
+    hgl      : false
+    prefix   : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/133] Compiling C object src/util/libapp_error_check.a.p/app_error_check.c.o
+[2/133] Compiling C object src/util/libutils_misc.a.p/utils_misc.c.o
+[3/133] Compiling C object src/util/libglvnd_pthread.a.p/glvnd_pthread.c.o
+[4/133] Linking static target src/util/libglvnd_pthread.a
+[5/133] Linking static target src/util/libapp_error_check.a
+[6/133] Linking static target src/util/libutils_misc.a
+[7/133] Compiling C object src/util/libtrace.a.p/trace.c.o
+[8/133] Linking static target src/util/libtrace.a
+[9/133] Compiling C object src/GLdispatch/libGLdispatch.so.0.0.0.p/GLdispatch.c.o
+[10/133] Compiling C object src/util/libwinsys_dispatch.a.p/winsys_dispatch.c.o
+[11/133] Linking static target src/util/libwinsys_dispatch.a
+[12/133] Generating src/GLX/g_glx_dispatch_stub_list.h with a custom command (wrapped by meson to capture output)
+[13/133] Generating src/generate/glapi_mapi_tmp.h with a custom command (wrapped by meson to capture output)
+[14/133] Compiling C object src/GLdispatch/vnd-glapi/liblibglapi.a.p/mapi_glapi.c.o
+[15/133] Generating src/generate/g_glapi_mapi_opengl_tmp.h with a custom command (wrapped by meson to capture output)
+[16/133] Generating src/generate/g_glapi_mapi_gl_tmp.h with a custom command (wrapped by meson to capture output)
+[17/133] Compiling C object src/GLdispatch/vnd-glapi/liblibglapi.a.p/u_current_tls.c.o
+[18/133] Compiling C object src/GLdispatch/vnd-glapi/liblibglapi.a.p/entry_common.c.o
+[19/133] Compiling C object src/GLdispatch/vnd-glapi/liblibglapi.a.p/stub.c.o
+[20/133] Compiling C object src/GLdispatch/vnd-glapi/liblibglapi.a.p/table.c.o
+In file included from ../src/GLdispatch/vnd-glapi/mapi_tmp.h:34,
+                 from ../src/GLdispatch/vnd-glapi/table.c:50:
+/home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/src/generate/glapi_mapi_tmp.h:1563:60: warning: argument 1 of type ‘const GLdouble *’ {aka ‘const double *’} declared as a pointer [-Warray-parameter=]
+ 1563 | GLAPI void APIENTRY glLoadTransposeMatrixd(const GLdouble *m);
+      |                                            ~~~~~~~~~~~~~~~~^
+In file included from ../src/GLdispatch/vnd-glapi/glapi.h:48,
+                 from ../src/GLdispatch/vnd-glapi/table.h:33,
+                 from ../src/GLdispatch/vnd-glapi/table.c:31:
+../include/GL/gl.h:1901:62: note: previously declared as an array ‘const GLdouble[16]’ {aka ‘const double[16]’}
+ 1901 | GLAPI void GLAPIENTRY glLoadTransposeMatrixd( const GLdouble m[16] );
+      |                                               ~~~~~~~~~~~~~~~^~~~~
+/home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/src/generate/glapi_mapi_tmp.h:1565:59: warning: argument 1 of type ‘const GLfloat *’ {aka ‘const float *’} declared as a pointer [-Warray-parameter=]
+ 1565 | GLAPI void APIENTRY glLoadTransposeMatrixf(const GLfloat *m);
+      |                                            ~~~~~~~~~~~~~~~^
+../include/GL/gl.h:1903:61: note: previously declared as an array ‘const GLfloat[16]’ {aka ‘const float[16]’}
+ 1903 | GLAPI void GLAPIENTRY glLoadTransposeMatrixf( const GLfloat m[16] );
+      |                                               ~~~~~~~~~~~~~~^~~~~
+/home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/src/generate/glapi_mapi_tmp.h:1668:60: warning: argument 1 of type ‘const GLdouble *’ {aka ‘const double *’} declared as a pointer [-Warray-parameter=]
+ 1668 | GLAPI void APIENTRY glMultTransposeMatrixd(const GLdouble *m);
+      |                                            ~~~~~~~~~~~~~~~~^
+../include/GL/gl.h:1905:62: note: previously declared as an array ‘const GLdouble[16]’ {aka ‘const double[16]’}
+ 1905 | GLAPI void GLAPIENTRY glMultTransposeMatrixd( const GLdouble m[16] );
+      |                                               ~~~~~~~~~~~~~~~^~~~~
+/home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/src/generate/glapi_mapi_tmp.h:1670:59: warning: argument 1 of type ‘const GLfloat *’ {aka ‘const float *’} declared as a pointer [-Warray-parameter=]
+ 1670 | GLAPI void APIENTRY glMultTransposeMatrixf(const GLfloat *m);
+      |                                            ~~~~~~~~~~~~~~~^
+../include/GL/gl.h:1907:61: note: previously declared as an array ‘const GLfloat[16]’ {aka ‘const float[16]’}
+ 1907 | GLAPI void GLAPIENTRY glMultTransposeMatrixf( const GLfloat m[16] );
+      |                                               ~~~~~~~~~~~~~~^~~~~
+[21/133] Compiling C object src/GLdispatch/vnd-glapi/liblibglapi.a.p/entry_simple_asm.c.o
+[22/133] Generating src/generate/g_egldispatchstubs.h with a custom command (wrapped by meson to capture output)
+[23/133] Generating src/generate/g_egldispatchstubs.c with a custom command (wrapped by meson to capture output)
+[24/133] Compiling C object src/GLdispatch/vnd-glapi/liblibglapi.a.p/entry_x86_64_tls.c.o
+[25/133] Linking static target src/GLdispatch/vnd-glapi/liblibglapi.a
+[26/133] Linking target src/GLdispatch/libGLdispatch.so.0.0.0
+[27/133] Generating symbol file src/GLdispatch/libGLdispatch.so.0.0.0.p/libGLdispatch.so.0.0.0.symbols
+[28/133] Compiling C object src/GLX/libGLX.so.0.0.0.p/libglxproto.c.o
+[29/133] Compiling C object src/GLX/libGLX.so.0.0.0.p/glvnd_genentry.c.o
+[30/133] Compiling C object src/GLX/libGLX.so.0.0.0.p/libglxmapping.c.o
+[31/133] Generating src/generate/g_libglglxwrapper.c with a custom command (wrapped by meson to capture output)
+[32/133] Compiling C object src/GLX/libGLX.so.0.0.0.p/libglx.c.o
+[33/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_gl.a.p/entry_common.c.o
+[34/133] Compiling C object src/util/libcJSON.a.p/cJSON.c.o
+[35/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_gl.a.p/stub.c.o
+[36/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_gl.a.p/entry_simple_asm.c.o
+[37/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_gl.a.p/entry_x86_64_tls.c.o
+[38/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_opengl.a.p/stub.c.o
+[39/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_opengl.a.p/entry_common.c.o
+[40/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_opengl.a.p/entry_simple_asm.c.o
+[41/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_opengl.a.p/entry_x86_64_tls.c.o
+[42/133] Compiling C object src/OpenGL/libopengl_main.a.p/libopengl.c.o
+[43/133] Compiling C object src/EGL/libegl_dispatch_stubs.a.p/meson-generated_.._.._generate_g_egldispatchstubs.c.o
+[44/133] Linking target src/GLX/libGLX.so.0.0.0
+[45/133] Linking static target src/util/libcJSON.a
+[46/133] Compiling C object src/EGL/libegl_dispatch_stubs.a.p/egldispatchstubs.c.o
+[47/133] Linking static target src/GLdispatch/vnd-glapi/libglapi_gl.a
+[48/133] Linking static target src/GLdispatch/vnd-glapi/libglapi_opengl.a
+[49/133] Linking static target src/OpenGL/libopengl_main.a
+[50/133] Linking static target src/EGL/libegl_dispatch_stubs.a
+[51/133] Generating src/generate/g_glapi_mapi_glesv1_tmp.h with a custom command (wrapped by meson to capture output)
+[52/133] Generating src/generate/g_glapi_mapi_glesv2_tmp.h with a custom command (wrapped by meson to capture output)
+[53/133] Compiling C object src/EGL/libEGL.so.1.1.0.p/libeglcurrent.c.o
+[54/133] Compiling C object src/EGL/libEGL.so.1.1.0.p/libegl.c.o
+[55/133] Compiling C object src/EGL/libEGL.so.1.1.0.p/libeglerror.c.o
+[56/133] Generating symbol file src/GLX/libGLX.so.0.0.0.p/libGLX.so.0.0.0.symbols
+[57/133] Compiling C object src/EGL/libEGL.so.1.1.0.p/libeglvendor.c.o
+[58/133] Compiling C object src/EGL/libEGL.so.1.1.0.p/libeglmapping.c.o
+[59/133] Compiling C object src/GL/libGL.so.1.7.0.p/libgl.c.o
+[60/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv1.a.p/entry_common.c.o
+[61/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv1.a.p/stub.c.o
+[62/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv1.a.p/entry_simple_asm.c.o
+[63/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv1.a.p/entry_x86_64_tls.c.o
+[64/133] Compiling C object src/GL/libGL.so.1.7.0.p/meson-generated_.._.._generate_g_libglglxwrapper.c.o
+[65/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv2.a.p/entry_common.c.o
+[66/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv2.a.p/stub.c.o
+[67/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv2.a.p/entry_simple_asm.c.o
+[68/133] Compiling C object src/GLdispatch/vnd-glapi/libglapi_glesv2.a.p/entry_x86_64_tls.c.o
+[69/133] Linking target src/OpenGL/libOpenGL.so.0.0.0
+[70/133] Linking target src/EGL/libEGL.so.1.1.0
+[71/133] Linking static target src/GLdispatch/vnd-glapi/libglapi_glesv1.a
+[72/133] Linking target src/GL/libGL.so.1.7.0
+[73/133] Linking static target src/GLdispatch/vnd-glapi/libglapi_glesv2.a
+[74/133] Compiling C object tests/dummy/libpatchentrypoints.a.p/patchentrypoints.c.o
+[75/133] Generating symbol file src/OpenGL/libOpenGL.so.0.0.0.p/libOpenGL.so.0.0.0.symbols
+[76/133] Linking static target tests/dummy/libpatchentrypoints.a
+[77/133] Generating symbol file src/EGL/libEGL.so.1.1.0.p/libEGL.so.1.1.0.symbols
+[78/133] Generating symbol file src/GL/libGL.so.1.7.0.p/libGL.so.1.7.0.symbols
+[79/133] Compiling C object tests/dummy/libGLX_dummy.so.0.p/GLX_dummy.c.o
+[80/133] Compiling C object tests/dummy/libEGL_dummy0.so.0.p/EGL_dummy.c.o
+[81/133] Compiling C object tests/dummy/libEGL_dummy1.so.0.p/EGL_dummy.c.o
+[82/133] Compiling C object tests/testgldispatch.p/testgldispatch.c.o
+[83/133] Compiling C object tests/glxcreatecontext.p/testglxcreatecontext.c.o
+[84/133] Compiling C object tests/testgldispatchthread.p/testgldispatchthread.c.o
+[85/133] Compiling C object tests/glxcreatecontext.p/test_utils.c.o
+[86/133] Compiling C object tests/glxmakecurrent.p/test_utils.c.o
+[87/133] Compiling C object tests/glxmakecurrent.p/testglxmakecurrent.c.o
+[88/133] Compiling C object tests/glxmakecurrent_mt.p/testglxmakecurrent.c.o
+[89/133] Compiling C object tests/glxmakecurrent_mt.p/test_utils.c.o
+[90/133] Compiling C object tests/glxmakecurrent_oldlink.p/testglxmakecurrent.c.o
+[91/133] Compiling C object tests/glxmakecurrent_oldlink.p/test_utils.c.o
+[92/133] Compiling C object tests/testglxgetprocaddress_genentry.p/testglxgetprocaddress_genentry.c.o
+[93/133] Compiling C object tests/glxgetprocaddress.p/testglxgetprocaddress.c.o
+[94/133] Compiling C object tests/egldisplay.p/testegldisplay.c.o
+[95/133] Compiling C object tests/glxgetclientstr.p/testglxgetclientstr.c.o
+[96/133] Compiling C object tests/glxqueryversion.p/testglxqueryversion.c.o
+[97/133] Compiling C object tests/egldisplay.p/egl_test_utils.c.o
+[98/133] Compiling C object tests/egldevice.p/testegldevice.c.o
+[99/133] Compiling C object tests/egldevice.p/egl_test_utils.c.o
+[100/133] Compiling C object tests/eglgetprocaddress.p/testeglgetprocaddress.c.o
+[101/133] Compiling C object tests/eglgetprocaddress.p/egl_test_utils.c.o
+[102/133] Compiling C object tests/eglmakecurrent.p/egl_test_utils.c.o
+[103/133] Compiling C object tests/eglerror.p/egl_test_utils.c.o
+[104/133] Compiling C object tests/eglerror.p/testeglerror.c.o
+[105/133] Compiling C object tests/eglmakecurrent.p/testeglmakecurrent.c.o
+[106/133] Compiling C object tests/egldebug.p/testegldebug.c.o
+[107/133] Compiling C object tests/egldebug.p/egl_test_utils.c.o
+[108/133] Compiling C object tests/egldeviceadd.p/egl_test_utils.c.o
+[109/133] Linking target src/GLESv1/libGLESv1_CM.so.1.2.0
+[110/133] Compiling C object tests/egldeviceadd.p/testegldeviceadd.c.o
+[111/133] Linking target src/GLESv2/libGLESv2.so.2.1.0
+[112/133] Compiling C object tests/eglcurrentcleanup.p/testeglcurrentcleanup.c.o
+[113/133] Linking target tests/dummy/libEGL_dummy0.so.0
+[114/133] Linking target tests/dummy/libGLX_dummy.so.0
+[115/133] Linking target tests/dummy/libEGL_dummy1.so.0
+[116/133] Linking target tests/testgldispatch
+[117/133] Linking target tests/testgldispatchthread
+[118/133] Linking target tests/glxcreatecontext
+[119/133] Linking target tests/glxmakecurrent
+[120/133] Linking target tests/glxmakecurrent_mt
+[121/133] Linking target tests/glxmakecurrent_oldlink
+[122/133] Linking target tests/glxgetprocaddress
+[123/133] Linking target tests/testglxgetprocaddress_genentry
+[124/133] Linking target tests/glxgetclientstr
+[125/133] Linking target tests/glxqueryversion
+[126/133] Linking target tests/egldisplay
+[127/133] Linking target tests/eglgetprocaddress
+[128/133] Linking target tests/egldevice
+[129/133] Linking target tests/eglmakecurrent
+[130/133] Linking target tests/eglerror
+[131/133] Linking target tests/egldebug
+[132/133] Linking target tests/egldeviceadd
+[133/133] Linking target tests/eglcurrentcleanup
+[0/1] Installing files
+Installing src/GLdispatch/libGLdispatch.so.0.0.0 to /usr/lib
+Installing src/OpenGL/libOpenGL.so.0.0.0 to /usr/lib
+Installing src/EGL/libEGL.so.1.1.0 to /usr/lib
+Installing src/GLX/libGLX.so.0.0.0 to /usr/lib
+Installing src/GL/libGL.so.1.7.0 to /usr/lib
+Installing src/GLESv1/libGLESv1_CM.so.1.2.0 to /usr/lib
+Installing src/GLESv2/libGLESv2.so.2.1.0 to /usr/lib
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/glvnd/GLdispatchABI.h to /usr/include/glvnd
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/glvnd/libglxabi.h to /usr/include/glvnd
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/glvnd/libeglabi.h to /usr/include/glvnd
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GL/gl.h to /usr/include/GL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GL/glcorearb.h to /usr/include/GL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GL/glext.h to /usr/include/GL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/KHR/khrplatform.h to /usr/include/KHR
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GL/glx.h to /usr/include/GL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GL/glxext.h to /usr/include/GL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES/egl.h to /usr/include/GLES
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES/gl.h to /usr/include/GLES
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES/glext.h to /usr/include/GLES
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES/glplatform.h to /usr/include/GLES
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES2/gl2ext.h to /usr/include/GLES2
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES2/gl2.h to /usr/include/GLES2
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES2/gl2platform.h to /usr/include/GLES2
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES3/gl31.h to /usr/include/GLES3
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES3/gl32.h to /usr/include/GLES3
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES3/gl3.h to /usr/include/GLES3
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES3/gl3ext.h to /usr/include/GLES3
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/GLES3/gl3platform.h to /usr/include/GLES3
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/EGL/egl.h to /usr/include/EGL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/EGL/eglext.h to /usr/include/EGL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/include/EGL/eglplatform.h to /usr/include/EGL
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/meson-private/opengl.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/meson-private/egl.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/meson-private/glx.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/meson-private/gl.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/meson-private/glesv1_cm.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/meson-private/glesv2.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libglvnd/libglvnd-v1.7.1/build/meson-private/libglvnd.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libGLdispatch.so.0.0.0 to /usr/lib/libGLdispatch.so.0
+Installing symlink pointing to libGLdispatch.so.0 to /usr/lib/libGLdispatch.so
+Installing symlink pointing to libOpenGL.so.0.0.0 to /usr/lib/libOpenGL.so.0
+Installing symlink pointing to libOpenGL.so.0 to /usr/lib/libOpenGL.so
+Installing symlink pointing to libEGL.so.1.1.0 to /usr/lib/libEGL.so.1
+Installing symlink pointing to libEGL.so.1 to /usr/lib/libEGL.so
+Installing symlink pointing to libGLX.so.0.0.0 to /usr/lib/libGLX.so.0
+Installing symlink pointing to libGLX.so.0 to /usr/lib/libGLX.so
+Installing symlink pointing to libGL.so.1.7.0 to /usr/lib/libGL.so.1
+Installing symlink pointing to libGL.so.1 to /usr/lib/libGL.so
+Installing symlink pointing to libGLESv1_CM.so.1.2.0 to /usr/lib/libGLESv1_CM.so.1
+Installing symlink pointing to libGLESv1_CM.so.1 to /usr/lib/libGLESv1_CM.so
+Installing symlink pointing to libGLESv2.so.2.1.0 to /usr/lib/libGLESv2.so.2
+Installing symlink pointing to libGLESv2.so.2 to /usr/lib/libGLESv2.so
+1.7.1
+Updated registry for libglvnd to version 1.7.1
+[VERSION] libglvnd: 1.7.1
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package libglvnd in /var/lib/custom-packages/
