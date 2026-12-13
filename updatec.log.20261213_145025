@@ -1,0 +1,46 @@
+===== Update check started: 2026-12-13 14:50:25 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261213_145025
+Packages needing attention: cargo-tauri enchant ketcher-desktop-git
+===== Starting updatec: 2026-12-13 14:50:28 AEST =====
+Checking for packages with missing file inventories...
+name=cargo-tauri
+local_ver=2.2.0
+remote_ver=2.14.0
+name=enchant
+local_ver=2.8.21
+remote_ver=2.8.22
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - cargo-tauri
+  - enchant
+  - ketcher-desktop-git
+
+Building custom package cargo-tauri...
+[14:50:29] Found custom package for cargo-tauri, bypassing BLFS aliases.
+[14:50:29] Custom package detected at /home/fusion809/lfs_packaging/cargo-tauri (package: cargo-tauri)
+[14:50:29] Extracting dependencies for custom package 'cargo-tauri'...
+[VERSION] cargo-tauri: 2.14.0
+[14:50:30] Installing cargo-tauri version: 2.14.0
+[14:50:30] Starting remote custom build for cargo-tauri...
+tauri-v2.14.0.tar.gz is invalid or incomplete; removing it.
+--2026-12-13 14:50:35--  https://github.com/tauri-apps/tauri/archive/tauri-v2.14.0.tar.gz
+Resolving github.com (github.com)... 4.196.32.112
+Connecting to github.com (github.com)|4.196.32.112|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/tauri-apps/tauri/tar.gz/tauri-v2.14.0 [following]
+--2026-12-13 14:50:35--  https://codeload.github.com/tauri-apps/tauri/tar.gz/tauri-v2.14.0
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-13 14:50:36 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for cargo-tauri
+[ERROR] Custom build failed for cargo-tauri
+[14:50:36] ========================================
+[14:50:36] Build completed with 1 failure(s):
+[14:50:36]   - cargo-tauri
+[14:50:36] ========================================
+Error: Build failed for cargo-tauri. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-13 14:50:36 AEST
+Exit status: 1
