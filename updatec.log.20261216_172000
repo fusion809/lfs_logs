@@ -1,0 +1,1390 @@
+===== Update check started: 2026-12-16 17:20:00 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261216_172000
+Packages needing attention: sagemath-git
+===== Starting updatec: 2026-12-16 17:20:06 AEST =====
+Checking for packages with missing file inventories...
+Applying updates in dependency order:
+  - sagemath-git
+
+Building custom package sagemath-git...
+[17:20:08] Found custom package for sagemath-git, bypassing BLFS aliases.
+[17:20:08] Custom package detected at /home/fusion809/lfs_packaging/sagemath-git (package: sagemath-git)
+[17:20:08] Extracting dependencies for custom package 'sagemath-git'...
+[17:20:08] Required deps: blas-lapack-git brotli bzip2 cmake dav1d freetype gcc glibc glpk gmp icu lcms2 libaom libavif libffi libjpeg-turbo libpng libtirpc libunwind libwebp libxau libxcb libxdmcp libyaml make mpc mpfr ncurses openblas openjpeg pcre2 python qhull r readline suitesparse svt-av1 tiff xz zlib zstd 
+[17:20:09] Dependency 'blas-lapack-git' already installed.
+[17:20:09] Dependency 'brotli' already installed.
+[17:20:09] Dependency 'bzip2' already installed.
+[17:20:09] Dependency 'cmake' already installed.
+[17:20:09] Dependency 'dav1d' already installed.
+[17:20:09] Dependency 'freetype' already installed.
+[17:20:09] Dependency 'gcc' already installed.
+[17:20:09] Dependency 'glibc' already installed.
+[17:20:09] Dependency 'glpk' already installed.
+[17:20:09] Dependency 'gmp' already installed.
+[17:20:09] Dependency 'icu' already installed.
+[17:20:09] Dependency 'lcms2' already installed.
+[17:20:09] Dependency 'libaom' already installed.
+[17:20:09] Dependency 'libavif' already installed.
+[17:20:09] Dependency 'libffi' already installed.
+[17:20:09] Dependency 'libjpeg-turbo' already installed.
+[17:20:09] Dependency 'libpng' already installed.
+[17:20:09] Dependency 'libtirpc' already installed.
+[17:20:09] Dependency 'libunwind' already installed.
+[17:20:09] Dependency 'libwebp' already installed.
+[17:20:09] Dependency 'libxau' already installed.
+[17:20:09] Dependency 'libxcb' already installed.
+[17:20:09] Dependency 'libxdmcp' already installed.
+[17:20:09] Dependency 'libyaml' already installed.
+[17:20:09] Dependency 'make' already installed.
+[17:20:09] Dependency 'mpc' already installed.
+[17:20:09] Dependency 'mpfr' already installed.
+[17:20:09] Dependency 'ncurses' already installed.
+[17:20:09] Dependency 'openblas' already installed.
+[17:20:09] Dependency 'openjpeg' already installed.
+[17:20:09] Dependency 'pcre2' already installed.
+[17:20:09] Dependency 'python' already installed.
+[17:20:09] Dependency 'qhull' already installed.
+[17:20:09] Dependency 'r' already installed.
+[17:20:09] Dependency 'readline' already installed.
+[17:20:09] Dependency 'suitesparse' already installed.
+[17:20:09] Dependency 'svt-av1' already installed.
+[17:20:09] Dependency 'tiff' already installed.
+[17:20:09] Dependency 'xz' already installed.
+[17:20:09] Dependency 'zlib' already installed.
+[17:20:09] Dependency 'zstd' already installed.
+[VERSION] sagemath-git: 6a8ccf05caaac271b2da4cbd3f5403535e0292e6
+[17:20:10] Installing sagemath-git version: 6a8ccf05caaac271b2da4cbd3f5403535e0292e6
+[17:20:10] Starting remote custom build for sagemath-git...
+Repository size: 475.61 MiB
+HEAD is now at 6a8ccf05caa Updated SageMath version to 11.0.rc1
+M	build/pkgs/brial/package-version.txt
+BRiAl package version: 1.2.15.p0
+rm -rf config/install-sh config/compile config/config.guess config/config.sub config/missing configure build/make/Makefile-auto.in
+rm -f src/doc/en/installation/*.txt
+find src/doc/en/reference/spkg -maxdepth 1 -name index.rst -prune -o -name "*.rst" -exec rm -f {} \+
+for a in environment environment-optional src/environment src/environment-optional; do rm -f $a.yml $a-3.[89].yml $a-3.1[0-9].yml; done
+rm -f build/pkgs/cypari/version_requirements.txt
+rm -f build/pkgs/cysignals/version_requirements.txt
+rm -f build/pkgs/cython/version_requirements.txt
+rm -f build/pkgs/gmpy2/version_requirements.txt
+rm -f build/pkgs/jupyter_core/version_requirements.txt
+rm -f build/pkgs/memory_allocator/version_requirements.txt
+rm -f build/pkgs/numpy/version_requirements.txt
+rm -f build/pkgs/pkgconfig/version_requirements.txt
+rm -f build/pkgs/pplpy/version_requirements.txt
+rm -f build/pkgs/setuptools/version_requirements.txt
+rm -f build/pkgs/wheel/version_requirements.txt
+bootstrap:40: installing 'build/pkgs/cypari/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/cysignals/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/cython/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/gmpy2/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/jupyter_core/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/memory_allocator/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/meson/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/numpy/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/pkgconfig/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/pplpy/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/setuptools/version_requirements.txt'
+bootstrap:40: installing 'build/pkgs/wheel/version_requirements.txt'
+bootstrap:47: installing 'm4/sage_spkg_configures.m4'
+bootstrap:47: installing 'm4/sage_spkg_versions.m4'
+bootstrap:47: installing 'm4/sage_spkg_versions_toml.m4'
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_categories/src/MANIFEST.in
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_categories/src/pyproject.toml
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_categories/src/requirements-editable.txt
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_categories/src/requirements.txt
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_environment/src/pyproject.toml
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_environment/src/requirements-editable.txt
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_environment/src/requirements.txt
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_objects/src/pyproject.toml
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_objects/src/requirements-editable.txt
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_objects/src/requirements.txt
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_repl/src/pyproject.toml
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_repl/src/requirements-editable.txt
+./bootstrap: installing /home/fusion809/lfs_packaging/sagemath-git/sage/build/pkgs/sagemath_repl/src/requirements.txt
+configure.ac:64: installing 'config/compile'
+configure.ac:64: installing 'config/config.guess'
+configure.ac:64: installing 'config/config.sub'
+configure.ac:50: installing 'config/install-sh'
+configure.ac:50: installing 'config/missing'
+real_configure: WARNING: unrecognized options: --enable-pari
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '1001' is supported by ustar format... yes
+checking whether GID '1001' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking dependency style of gcc... none
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for shared library run path origin... done
+checking for Arch Linux... no
+checking for root user... no
+checking the symbolic links in the source tree... intact (with links to embedded source trees pruned)
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for ar... yes
+checking for patch... yes
+checking for m4... yes
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.29... yes
+checking for ranlib... yes
+checking for strip... yes
+checking for GNU or BSD tar... /usr/bin/tar
+checking for GNU make... /usr/bin/make
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking dependency style of g++... none
+checking for boostlib >= 1.66.0 (106600)... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for bzlib.h... yes
+checking for library containing BZ2_bzCompress... -lbz2
+checking for bzip2... /usr/bin/bzip2
+checking for zlib >= 1.2.11... yes
+checking for inflateEnd in -lz... yes
+checking for inflateValidate in -lz... yes
+checking for zlib.h... yes
+checking for liblzma... yes
+checking for python3 >= 3.13.0, < 3.16.0 with modules sqlite3, ctypes, math, hashlib, socket, ssl, ensurepip, zlib... 
+checking for /usr/bin/python3... /usr/bin/python3
+checking ... whether /usr/bin/python3 is good... yes
+checking for python3 >= 3.13.0, < 3.16.0 with modules sqlite3, ctypes, math, hashlib, socket, ssl, ensurepip, zlib... /usr/bin/python3
+checking for perl... /usr/bin/perl
+checking for Perl version 5.8.0 or later... yes
+checking whether a conda environment is active... no
+checking for gcc... (cached) gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to enable C23 features... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking dependency style of gcc... (cached) none
+checking how to run the C preprocessor... gcc -E
+checking whether the compiler supports GNU C++... (cached) yes
+checking whether g++ accepts -g... (cached) yes
+checking dependency style of g++... (cached) none
+checking for gfortran... gfortran
+checking whether the compiler supports GNU Fortran... yes
+checking whether gfortran accepts -g... yes
+checking for gobjc... no
+checking for gcc... gcc
+checking whether the compiler supports GNU Objective C... no
+checking whether gcc accepts -g... no
+checking dependency style of gcc... none
+checking for g++... g++
+checking whether the compiler supports GNU Objective C++... no
+checking whether g++ accepts -g... no
+checking dependency style of g++... none
+checking for complex.h... yes
+checking for sqrt in -lm... yes
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gcc...
+checking whether gcc is already installed in SAGE_LOCAL... no
+checking for C compiler vendor... gnu
+checking whether g++ supports C++11 features with -std=gnu++11... yes
+checking if gcc accepts -dumpversion option... yes
+checking gcc version... 16.2.0
+checking if g++ accepts -dumpversion option... yes
+checking g++ version... 16.2.0
+checking whether C++ compiler accepts "-march=native"... yes
+checking for OpenMP flag of C compiler... -fopenmp
+checking for OpenMP flag of C++ compiler... -fopenmp
+real_configure: will use system package and not install SPKG gcc
+checking for the location of crti.o... /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib
+checking how to run the C++ preprocessor... g++ -std=gnu++11 -E
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gmp...
+checking for gmp.h... yes
+checking for gmpxx.h... yes
+checking if version of GMP is greater than 6.2.1... yes
+checking for library containing __gmpn_gcd_11... -lgmp
+real_configure: will use system package and not install SPKG gmp
+checking absolute name of <gmp.h>... checking for gmp.h... (cached) yes
+///usr/include/gmp.h
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG glpk...
+checking whether any of gmp is installed as or will be installed as SPKG... no
+checking for glpsol... /usr/bin/glpsol
+checking for glpk.h... yes
+checking for library containing glp_config... -lglpk
+real_configure: will use system package and not install SPKG glpk
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG 4ti2...
+checking whether any of gmp glpk is installed as or will be installed as SPKG... no
+checking for hilbert... no
+checking for 4ti2-hilbert... no
+checking for 4ti2_hilbert... no
+checking for markov... no
+checking for 4ti2-markov... no
+checking for 4ti2_markov... no
+checking for graver... no
+checking for 4ti2-graver... no
+checking for 4ti2_graver... no
+checking for zsolve... no
+checking for 4ti2-zsolve... no
+checking for 4ti2_zsolve... no
+checking for qsolve... no
+checking for 4ti2-qsolve... no
+checking for 4ti2_qsolve... no
+checking for rays... no
+checking for 4ti2-rays... no
+checking for 4ti2_rays... no
+checking for ppi... no
+checking for 4ti2-ppi... no
+checking for 4ti2_ppi... no
+checking for circuits... no
+checking for 4ti2-circuits... no
+checking for 4ti2_circuits... no
+checking for groebner... no
+checking for 4ti2-groebner... no
+checking for 4ti2_groebner... no
+checking for library 4ti2gmp... no
+real_configure: no suitable system package found for SPKG 4ti2
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG _develop...
+real_configure: no suitable system package found for SPKG _develop
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG _prereq...
+real_configure: will use system package and not install SPKG _prereq
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG _recommended...
+real_configure: no suitable system package found for SPKG _recommended
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG tox...
+checking for tox >= 4.2.7... 
+real_configure: no suitable system package found for SPKG tox
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG virtualenv...
+real_configure: no suitable system package found for SPKG virtualenv
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG appdirs...
+real_configure: no suitable system package found for SPKG appdirs
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG bliss...
+checking for bliss/bliss_C.h... no
+real_configure: no suitable system package found for SPKG bliss
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libpng...
+checking for libpng >= 1.2... yes
+real_configure: will use system package and not install SPKG libpng
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG m4ri...
+checking whether any of libpng is installed as or will be installed as SPKG... no
+checking for m4ri >= 20250128... yes
+real_configure: will use system package and not install SPKG m4ri
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG brial...
+checking whether any of gcc m4ri is installed as or will be installed as SPKG... no
+checking if we can link against brial libraries and run... no
+real_configure: no suitable system package found for SPKG brial
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG cachetools...
+real_configure: no suitable system package found for SPKG cachetools
+checking for Fortran flag needed to accept free-form source... -ffree-form
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gfortran...
+checking the version of gfortran... 16.2.0
+real_configure: will use system package and not install SPKG gfortran
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG openblas...
+checking whether any of gfortran is installed as or will be installed as SPKG... no
+checking for openblas >= 0.2.20 openblas < 0.3.99... yes
+checking for cblas_dgemm... yes
+checking for dgeqrf... no
+checking for dgeqrf_... yes
+checking for DGEQRF... no
+checking for DGEQRF_... no
+checking the OpenBLAS version using openblas_get_config... good
+real_configure: will use system package and not install SPKG openblas
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG cbc...
+checking whether any of openblas is installed as or will be installed as SPKG... no
+checking for cbc >= 2.9.4... no
+real_configure: no suitable system package found for SPKG cbc
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG cddlib...
+checking whether any of gmp is installed as or will be installed as SPKG... no
+checking for cddexec... no
+checking for cddexec_gmp... no
+checking for redcheck_gmp... no
+checking for scdd_gmp... no
+checking for scdd... no
+checking for cddlib/cdd.h... no
+checking for library containing dd_abs... no
+real_configure: no suitable system package found for SPKG cddlib
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG chardet...
+real_configure: no suitable system package found for SPKG chardet
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG cliquer...
+checking for library containing clique_unweighted_max_weight... no
+real_configure: no suitable system package found for SPKG cliquer
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG cmake...
+checking for cmake >= 3.22... /usr/bin/cmake
+real_configure: will use system package and not install SPKG cmake
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG colorama...
+real_configure: no suitable system package found for SPKG colorama
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG coxeter3...
+checking for library coxeter3... no
+real_configure: no suitable system package found for SPKG coxeter3
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG curl...
+checking for curl 7.22... /usr/bin/curl
+checking for gawk... (cached) gawk
+checking for curl-config... /usr/bin/curl-config
+checking for the version of libcurl... 8.24.0
+checking for libcurl >= version 7.22... yes
+checking whether libcurl is usable... yes
+checking for curl_free... yes
+checking whether programs linking to libcurl can be executed... yes
+real_configure: will use system package and not install SPKG curl
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG distlib...
+real_configure: no suitable system package found for SPKG distlib
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libatomic_ops...
+checking for atomic_ops >= 7.6.2... no
+real_configure: no suitable system package found for SPKG libatomic_ops
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gc...
+checking whether any of libatomic_ops is installed as or will be installed as SPKG... yes; install gc as well
+real_configure: no suitable system package found for SPKG gc
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG ecl...
+checking whether any of gcc gc gmp is installed as or will be installed as SPKG... yes; install ecl as well
+real_configure: no suitable system package found for SPKG ecl
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG ntl...
+checking whether any of gmp gcc is installed as or will be installed as SPKG... no
+checking for NTL/ZZ.h... yes
+checking whether we can link a program using NTL... yes
+checking NTL version >= 10.3... yes
+real_configure: will use system package and not install SPKG ntl
+checking absolute name of <NTL/ZZ.h>... checking for NTL/ZZ.h... (cached) yes
+///usr/include/NTL/ZZ.h
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG ncurses...
+checking for ncurses >= 6.0... yes
+real_configure: will use system package and not install SPKG ncurses
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG readline...
+checking Installing ncurses? ... No.
+checking for readline >= 6.0... yes
+real_configure: will use system package and not install SPKG readline
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pari...
+checking whether any of gmp readline is installed as or will be installed as SPKG... no
+checking for gp... /usr/bin/gp
+checking for gphelp... /usr/bin/gphelp
+checking whether gphelp has access to the documentation... yes
+checking whether PARI/GP passes the low-precision mateigen test... yes
+checking is pari_elldata installed? ... no; cannot use system pari/GP without elldata package
+real_configure: Install elldata package and reconfigure.
+real_configure: Otherwise Sage will build its own pari/GP.
+checking is pari_galdata installed? ... no; cannot use system pari/GP without galdata package
+real_configure: Install galdata package and reconfigure.
+real_configure: Otherwise Sage will build its own pari/GP.
+checking is pari_galpol installed? ... no; cannot use system pari/GP without galpol package
+real_configure: Install galpol package and reconfigure.
+real_configure: Otherwise Sage will build its own pari/GP.
+checking is pari_seadata installed? ... no; cannot use system pari/GP without seadata package
+real_configure: Install seadata package and reconfigure.
+real_configure: Otherwise Sage will build its own pari/GP.
+real_configure: no suitable system package found for SPKG pari
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG mpfr...
+checking whether any of gmp is installed as or will be installed as SPKG... no
+checking for mpfr.h... yes
+checking for library containing mpfr_cmpabs_ui... -lmpfr
+real_configure: will use system package and not install SPKG mpfr
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG flint...
+checking whether any of mpfr is installed as or will be installed as SPKG... no
+checking for flint/flint.h... no
+checking for flint/padic.h... no
+real_configure: no suitable system package found for SPKG flint
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG eclib...
+checking whether any of ntl pari flint is installed as or will be installed as SPKG... yes; install eclib as well
+real_configure: no suitable system package found for SPKG eclib
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG ecm...
+checking whether any of gmp is installed as or will be installed as SPKG... no
+checking for ecm.h... yes
+checking absolute name of <ecm.h>... checking for ecm.h... (cached) yes
+///usr/include/ecm.h
+checking for library containing ecm_factor... -lecm
+checking for ecm... /usr/bin/ecm
+real_configure: will use system package and not install SPKG ecm
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG givaro...
+checking for givaro >= 4.2.0... no
+real_configure: no suitable system package found for SPKG givaro
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG fflas_ffpack...
+checking whether any of givaro gmp openblas is installed as or will be installed as SPKG... yes; install fflas_ffpack as well
+real_configure: no suitable system package found for SPKG fflas_ffpack
+checking whether C++ compiler accepts -mavx512f -mavx512vl -mavx512dq... yes
+checking whether C++ compiler accepts -mfma... yes
+checking whether C++ compiler accepts -mfma4... yes
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG ffmpeg...
+checking for ffmpeg... /usr/bin/ffmpeg
+real_configure: will use system package and not install SPKG ffmpeg
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG filelock...
+real_configure: no suitable system package found for SPKG filelock
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG fplll...
+checking whether any of gcc mpfr is installed as or will be installed as SPKG... no
+checking for fplll >= 5.5.0... no
+real_configure: no suitable system package found for SPKG fplll
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG free_fonts...
+checking for FreeSerif.ttf... no
+checking for FreeSerif.otf... no
+real_configure: no suitable system package found for SPKG free_fonts
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG freetype...
+checking whether any of gcc libpng is installed as or will be installed as SPKG... no
+checking for freetype2 >= 20.0... yes
+real_configure: will use system package and not install SPKG freetype
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG fricas...
+checking for FriCAS >= 1.3.8... 
+real_configure: no suitable system package found for SPKG fricas
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gap...
+checking whether any of ncurses readline is installed as or will be installed as SPKG... no
+checking for gap... no
+real_configure: no suitable system package found for SPKG gap
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gengetopt...
+checking for gengetopt... no
+real_configure: no suitable system package found for SPKG gengetopt
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gf2x...
+checking for gf2x >= 1.2... yes
+real_configure: will use system package and not install SPKG gf2x
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gfan...
+checking for gfan >= 0.6.2... 
+real_configure: no suitable system package found for SPKG gfan
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG giac...
+checking whether any of pari is installed as or will be installed as SPKG... yes; install giac as well
+real_configure: no suitable system package found for SPKG giac
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG git...
+checking for git... /usr/bin/git
+real_configure: will use system package and not install SPKG git
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gp2c...
+checking whether any of pari is installed as or will be installed as SPKG... yes; install gp2c as well
+real_configure: pari.cfg is $SAGE_LOCAL/lib/pari/pari.cfg
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG graphviz...
+checking for dot... dot
+checking for neato... neato
+checking for twopi... twopi
+real_configure: will use system package and not install SPKG graphviz
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG gsl...
+checking whether any of openblas is installed as or will be installed as SPKG... no
+checking for gsl >= $2.4... yes
+real_configure: will use system package and not install SPKG gsl
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG highs...
+checking for highs >= $1.12.0... no
+real_configure: no suitable system package found for SPKG highs
+checking 32-bit host C ABI... no
+checking for egrep -e... /usr/bin/grep -E
+checking for ELF binary format... yes
+checking for the common suffixes of directories in the library search path... lib,lib,lib64
+checking for iconv... yes
+checking for working iconv... yes
+checking whether iconv is compatible with its POSIX signature... yes
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG iconv...
+real_configure: will use system package and not install SPKG iconv
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG igraph...
+checking whether any of glpk openblas gmp is installed as or will be installed as SPKG... no
+checking for igraph >= 1.0.0... no
+real_configure: no suitable system package found for SPKG igraph
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG imagemagick...
+checking for convert... /usr/bin/convert
+real_configure: will use system package and not install SPKG imagemagick
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG iml...
+checking whether any of gmp openblas is installed as or will be installed as SPKG... no
+checking for iml.h... no
+real_configure: no suitable system package found for SPKG iml
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG info...
+checking for info... /usr/bin/info
+checking for texi2any... /usr/bin/texi2any
+real_configure: will use system package and not install SPKG info
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG isl...
+checking whether any of gmp is installed as or will be installed as SPKG... no
+checking for isl >= 0.20... no
+real_configure: no suitable system package found for SPKG isl
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG lcalc...
+checking whether any of pari is installed as or will be installed as SPKG... yes; install lcalc as well
+real_configure: no suitable system package found for SPKG lcalc
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libbraiding...
+checking for libbraiding >= 1.3.1... no
+couldn't find libbraiding >= 1.3.1. It will be installed
+real_configure: no suitable system package found for SPKG libbraiding
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libffi...
+checking for libffi... yes
+real_configure: will use system package and not install SPKG libffi
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libgd...
+checking whether any of gcc libpng freetype is installed as or will be installed as SPKG... no
+checking for gdlib >= 2.1... no
+real_configure: no suitable system package found for SPKG libgd
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libgraphviz...
+checking for graphviz/cgraph.h... yes
+real_configure: will use system package and not install SPKG libgraphviz
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libhomfly...
+checking whether any of gc is installed as or will be installed as SPKG... yes; install libhomfly as well
+real_configure: no suitable system package found for SPKG libhomfly
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libjpeg...
+checking for libjpeg... yes
+real_configure: will use system package and not install SPKG libjpeg
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG nauty...
+checking for geng... /usr/bin/geng
+checking for directg... /usr/bin/directg
+checking for gentourng... /usr/bin/gentourng
+checking for geng... /usr/bin/geng
+checking for genbg... /usr/bin/genbg
+checking for gentreeg... /usr/bin/gentreeg
+checking for genktreeg... /usr/bin/genktreeg
+checking for genposetg... /usr/bin/genposetg
+real_configure: will use system package and not install SPKG nauty
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libnauty...
+checking whether any of nauty is installed as or will be installed as SPKG... no
+checking for nauty/nauty.h... yes
+checking for library containing densenauty... -lnauty
+real_configure: will use system package and not install SPKG libnauty
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libsemigroups...
+checking for libsemigroups >= 3.5.5... no
+real_configure: no suitable system package found for SPKG libsemigroups
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG libxml2...
+checking for xml2-config... /usr/bin/xml2-config
+real_configure: will use system package and not install SPKG libxml2
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG m4rie...
+checking whether any of m4ri is installed as or will be installed as SPKG... no
+checking for m4rie/m4rie.h... no
+real_configure: no suitable system package found for SPKG m4rie
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG linbox...
+checking whether any of fflas_ffpack flint fplll givaro gmp iml m4ri m4rie mpfr ntl is installed as or will be installed as SPKG... yes; install linbox as well
+real_configure: no suitable system package found for SPKG linbox
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG llvm...
+real_configure: will use system package and not install SPKG llvm
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG lrcalc...
+checking for lrcalc/schublib.h... no
+checking for lrcalc/lrcoef.h... no
+real_configure: no suitable system package found for SPKG lrcalc
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG lrslib...
+checking whether any of gmp flint is installed as or will be installed as SPKG... yes; install lrslib as well
+real_configure: no suitable system package found for SPKG lrslib
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG mathjax...
+checking for MathJax-3.x... no
+real_configure: no suitable system package found for SPKG mathjax
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG maxima...
+checking whether any of ecl is installed as or will be installed as SPKG... yes; install maxima as well
+real_configure: no suitable system package found for SPKG maxima
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG mcqd...
+checking whether any of cmake is installed as or will be installed as SPKG... no
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Error at CMakeLists.txt:3 (find_package):
+  By not providing "FindMcqd.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "Mcqd", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "Mcqd" with any of
+  the following names:
+
+    Mcqd.cps
+    mcqd.cps
+    McqdConfig.cmake
+    mcqd-config.cmake
+
+  Add the installation prefix of "Mcqd" to CMAKE_PREFIX_PATH or set
+  "Mcqd_DIR" to a directory containing one of the above files.  If "Mcqd"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Configuring incomplete, errors occurred!
+real_configure: no suitable system package found for SPKG mcqd
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG meataxe...
+checking for libmtx... no
+real_configure: no suitable system package found for SPKG meataxe
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG meson...
+checking for meson >= 1.11.2... /usr/bin/meson
+real_configure: will use system package and not install SPKG meson
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG mpc...
+checking whether any of mpfr is installed as or will be installed as SPKG... no
+checking for MPC >= 1.2.1... yes
+checking for library containing mpc_sum... -lmpc
+real_configure: will use system package and not install SPKG mpc
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG mpfi...
+checking whether any of mpfr is installed as or will be installed as SPKG... no
+checking for mpfi.h... yes
+checking for library containing mpfi_diam_abs... -lmpfi
+checking MPFI version >= 1.5... yes
+real_configure: will use system package and not install SPKG mpfi
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG msolve...
+checking for msolve >= 0.9.5... no
+checking for msolve... could not find working msolve
+
+real_configure: no suitable system package found for SPKG msolve
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG ninja_build...
+checking for ninja >= 1.8.2... /usr/bin/ninja
+real_configure: will use system package and not install SPKG ninja_build
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG onetbb...
+checking whether oneTBB >= 2018 is available... yes
+real_configure: will use system package and not install SPKG onetbb
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG openssl...
+real_configure: SPKG openssl is not required on this system
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG palp...
+checking for poly.x... no
+checking for poly-4d.x... no
+checking for poly-5d.x... no
+checking for poly-6d.x... no
+checking for poly-11d.x... no
+checking for class.x... no
+checking for class-4d.x... no
+checking for class-5d.x... no
+checking for class-6d.x... no
+checking for class-11d.x... no
+checking for nef.x... no
+checking for nef-4d.x... no
+checking for nef-5d.x... no
+checking for nef-6d.x... no
+checking for nef-11d.x... no
+checking for cws.x... no
+checking for cws-4d.x... no
+checking for cws-5d.x... no
+checking for cws-6d.x... no
+checking for cws-11d.x... no
+real_configure: no suitable system package found for SPKG palp
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pandoc...
+checking for pandoc... no
+real_configure: no suitable system package found for SPKG pandoc
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pari_elldata...
+checking installing pari? ... yes; install pari_elldata as well
+real_configure: no suitable system package found for SPKG pari_elldata
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pari_galdata...
+checking installing pari? ... yes; install pari_galdata as well
+real_configure: no suitable system package found for SPKG pari_galdata
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pari_galpol...
+checking installing pari? ... yes; install pari_galpol as well
+real_configure: no suitable system package found for SPKG pari_galpol
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pari_nftables...
+checking installing pari? ... yes; install pari_nftables as well
+real_configure: no suitable system package found for SPKG pari_nftables
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pari_seadata...
+checking installing pari? ... yes; install pari_seadata as well
+real_configure: no suitable system package found for SPKG pari_seadata
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG pari_seadata_small...
+checking installing pari? ... yes; install pari_seadata_small as well
+real_configure: no suitable system package found for SPKG pari_seadata_small
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG patchelf...
+checking for patchelf... /usr/bin/patchelf
+real_configure: will use system package and not install SPKG patchelf
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG perl_cpan_polymake_prereq...
+checking for perl module XML::Writer... no
+checking for perl module XML::LibXML... no
+checking for perl module XML::LibXSLT... no
+checking for perl module File::Slurp... no
+checking for perl module JSON... no
+checking for perl module SVG... no
+checking for perl module Term::ReadKey... no
+real_configure: no suitable system package found for SPKG perl_cpan_polymake_prereq
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG perl_mongodb...
+checking for perl module MongoDB... no
+real_configure: no suitable system package found for SPKG perl_mongodb
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG perl_term_readline_gnu...
+checking for perl module Term::ReadLine... ok
+checking Term::ReadLine module...... non-GNU
+real_configure: no suitable system package found for SPKG perl_term_readline_gnu
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG planarity...
+checking for gp_InitGraph in -lplanarity... no
+real_configure: no suitable system package found for SPKG planarity
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG polymake...
+checking for polymake-config >= 3.5... 
+real_configure: no suitable system package found for SPKG polymake
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG ppl...
+checking whether any of gcc glpk gmp is installed as or will be installed as SPKG... no
+checking for ppl-config... /usr/bin/ppl-config
+checking for the Parma Polyhedra Library, version >= 1.2... yes
+real_configure: will use system package and not install SPKG ppl
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG primesieve...
+checking for primesieve >= 8.0... yes
+real_configure: will use system package and not install SPKG primesieve
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG primecount...
+checking whether any of primesieve is installed as or will be installed as SPKG... no
+checking for primecount >= 8.0... no
+checking for primecount.h... no
+real_configure: no suitable system package found for SPKG primecount
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG qhull...
+checking for qhull... /usr/bin/qhull
+checking whether qhull's version is good enough... yes
+checking for libqhull_r/libqhull_r.h... yes
+checking for library containing qh_distplane... -lqhull_r
+real_configure: will use system package and not install SPKG qhull
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG rw...
+checking for rw.h... no
+checking for library containing calculate_level... no
+real_configure: no suitable system package found for SPKG rw
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG sbcl...
+checking for sbcl >= 1.4.16... 
+real_configure: no suitable system package found for SPKG sbcl
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG singular...
+checking whether any of gmp ntl flint readline mpfr cddlib is installed as or will be installed as SPKG... yes; install singular as well
+real_configure: no suitable system package found for SPKG singular
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG sirocco...
+checking whether any of mpfr is installed as or will be installed as SPKG... no
+checking for libsirocco >= 2.1.0... no
+couldn't find libsirocco >= 2.1.0. Trying to find an instance without pkg-config
+checking for sirocco.h... no
+real_configure: no suitable system package found for SPKG sirocco
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG suitesparse...
+checking whether any of openblas is installed as or will be installed as SPKG... no
+checking for library containing cholmod_speye... -lcholmod
+checking for library containing umfpack_di_solve... -lumfpack
+checking for library containing SuiteSparse_version... -lsuitesparseconfig
+checking for suitesparse/SuiteSparse_config.h... yes
+checking for suitesparse/amd.h... yes
+real_configure: will use system package and not install SPKG suitesparse
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG symengine...
+checking whether any of gmp ecm flint mpc mpfr is installed as or will be installed as SPKG... yes; install symengine as well
+real_configure: no suitable system package found for SPKG symengine
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG symmetrica...
+checking for symmetrica/def.h... no
+real_configure: no suitable system package found for SPKG symmetrica
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG sympow...
+checking for sympow... no
+real_configure: no suitable system package found for SPKG sympow
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG tachyon...
+checking for tachyon... no
+real_configure: tachyon not found. Installing tachyon
+real_configure: no suitable system package found for SPKG tachyon
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG texlive...
+checking for pdflatex... no
+checking for latexmk... no
+checking for dvipng... no
+checking for latex package fontspec... no
+checking for latex package xunicode... no
+checking for latex package xltxtra... no
+checking for latex package amssymb... no
+checking for latex package amsfonts... no
+checking for latex package graphicx... no
+checking for latex package mathrsfs... no
+checking for latex package textcomp... no
+checking for latex package tikz... no
+checking for latex package tikz-qtree... no
+checking for latex package iftex... no
+checking for latex package tkz-berge... no
+checking for latex package tkz-graph... no
+checking for latex package xy... no
+checking for latex package babel... no
+checking for latex package subfigure... no
+checking for latex package hyperref... no
+checking for latex package hypcap... no
+checking for latex package xr... no
+checking for latex package tgtermes... no
+checking for latex package fncychap... no
+real_configure: no suitable system package found for SPKG texlive
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG texlive_luatex...
+checking for luaotfload-main.lua... no
+real_configure: no suitable system package found for SPKG texlive_luatex
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG xindy...
+checking for xindy... no
+real_configure: no suitable system package found for SPKG xindy
+-----------------------------------------------------------------------------
+Checking whether SageMath should install SPKG zeromq...
+checking whether any of gcc is installed as or will be installed as SPKG... no
+checking for zmq.h... no
+real_configure: WARNING: no valid ZMQ installation was found
+real_configure: no suitable system package found for SPKG zeromq
+## ----------------------------------------------------------------------- ##
+## Build status for each package:                                          ##
+## ----------------------------------------------------------------------- ##
+4ti2:                           no suitable system package; optional, use "./configure --enable-4ti2" to install SPKG version 1.6.10
+accessible_pygments:            standard, SPKG version 0.0.5 will be installed
+admcycles:                      no; optional pip package; use "./sage -i admcycles" to install
+alabaster:                      no; standard, SPKG version 1.0.0 will be installed
+anyio:                          no; standard, SPKG version 4.13.0 will be installed
+appdirs:                        no suitable system package; standard, SPKG version 1.4.4 will be installed
+appnope:                        not required on your platform; SPKG will not be installed
+argon2_cffi:                    no; standard, SPKG version 25.1.0 will be installed
+argon2_cffi_bindings:           no; standard, SPKG version 25.1.0 will be installed
+arrow:                          no; standard, SPKG version 1.4.0 will be installed
+asttokens:                      no; standard, SPKG version 3.0.2 will be installed
+async_lru:                      no; standard, SPKG version 2.3.0 will be installed
+attrs:                          no; standard, SPKG version 26.1.0 will be installed
+auditwheel_or_delocate:         no; optional pip package; use "./sage -i auditwheel_or_delocate" to install
+awali:                          experimental, use "./configure --enable-awali" to install SPKG version 1.0.2-190218
+babel:                          no; standard, SPKG version 2.18.0 will be installed
+barvinok:                       experimental, use "./configure --enable-barvinok" to install SPKG version 0.41.7
+beautifulsoup4:                 no; standard, SPKG version 4.14.3 will be installed
+beniget:                        no; standard, SPKG version 0.5.0 will be installed
+benzene:                        optional, use "./configure --enable-benzene" to install SPKG version 20130630
+biopython:                      no; optional pip package; use "./sage -i biopython" to install
+bleach:                         no; standard, SPKG version 6.4.0 will be installed
+bliss:                          no suitable system package; optional, use "./configure --enable-bliss" to install SPKG version 0.77
+brial:                          no suitable system package; standard, SPKG version 1.2.15.p0 will be installed
+buckygen:                       optional, use "./configure --enable-buckygen" to install SPKG version 1.1
+cachetools:                     no suitable system package; standard, SPKG version 7.0.5 will be installed
+calver:                         no; standard, SPKG version 2025.10.20 will be installed
+cbc:                            no suitable system package; optional, use "./configure --enable-cbc" to install SPKG version 2.9.4.p0
+ccache:                         optional, use "./configure --enable-ccache" to install SPKG version 4.10.2
+cddlib:                         no suitable system package; standard, SPKG version 0.94n will be installed
+certifi:                        no; standard, SPKG version 2026.10.19 will be installed
+cffi:                           no; standard, SPKG version 2.0.0 will be installed
+chardet:                        no suitable system package; standard, SPKG version 7.4.0.post2 will be installed
+charset_normalizer:             no; standard, SPKG version 3.4.6 will be installed
+clarabel:                       optional pip package; use "./sage -i clarabel" to install
+cliquer:                        no suitable system package; standard, SPKG version 1.23 will be installed
+cmake:                          using system package; SPKG will not be installed
+cocoalib:                       experimental, use "./configure --enable-cocoalib" to install SPKG version 0.99564
+colorama:                       no suitable system package; standard, SPKG version 0.4.6 will be installed
+comm:                           no; standard, SPKG version 0.2.3 will be installed
+configure:                      base, use "./configure --enable-configure" to install SPKG version 820bc83db0e67e3348311609e43a562860eeddf9
+contourpy:                      no; standard, SPKG version 1.3.3 will be installed
+conway_polynomials:             no; standard, SPKG version 0.10 will be installed
+coxeter3:                       no suitable system package; optional, use "./configure --enable-coxeter3" to install SPKG version 8ac9c71723c8ca57a836d6381aed125261e44e9e.p0
+cppy:                           no; standard, SPKG version 1.3.1 will be installed
+csdp:                           optional, use "./configure --enable-csdp" to install SPKG version 6.2.p1
+cunningham_tables:              optional, use "./configure --enable-cunningham_tables" to install SPKG version 1.0
+curl:                           using system package; SPKG will not be installed
+cvxopt:                         no; standard, SPKG version 1.3.3 will be installed
+cvxpy:                          no; optional, use "./configure --enable-cvxpy" to install SPKG version 1.8.2
+cycler:                         no; standard, SPKG version 0.12.1 will be installed
+cylp:                           no; optional, use "./configure --enable-cylp" to install SPKG version 0.94.0
+cypari:                         no suitable system package; standard, SPKG version 2.2.9 will be installed
+cysignals:                      no; standard, SPKG version 1.13.1 will be installed
+cython:                         no; standard, SPKG version 3.2.4 will be installed
+d3js:                           optional, use "./configure --enable-d3js" to install SPKG version 3.4.8
+database_cremona_ellcurve:      optional, use "./configure --enable-database_cremona_ellcurve" to install SPKG version 20190911
+database_cubic_hecke:           no; optional, use "./configure --enable-database_cubic_hecke" to install SPKG version 2022.4.4
+database_jones_numfield:        optional, use "./configure --enable-database_jones_numfield" to install SPKG version 4
+database_knotinfo:              no; optional, use "./configure --enable-database_knotinfo" to install SPKG version 2026.3.1
+database_kohel:                 optional, use "./configure --enable-database_kohel" to install SPKG version 20160724
+database_mutation_class:        optional, use "./configure --enable-database_mutation_class" to install SPKG version 1.0
+database_odlyzko_zeta:          optional, use "./configure --enable-database_odlyzko_zeta" to install SPKG version 20061209
+database_stein_watkins:         optional, use "./configure --enable-database_stein_watkins" to install SPKG version 20110713
+database_stein_watkins_mini:    optional, use "./configure --enable-database_stein_watkins_mini" to install SPKG version 20070827
+database_symbolic_data:         optional, use "./configure --enable-database_symbolic_data" to install SPKG version 20070206
+dateutil:                       no; standard, SPKG version 2.9.0.post0 will be installed
+debugpy:                        no; standard, SPKG version 1.8.20 will be installed
+decorator:                      no; standard, SPKG version 5.2.1 will be installed
+deformation:                    experimental, use "./configure --enable-deformation" to install SPKG version 20210503
+defusedxml:                     no; standard, SPKG version 0.7.1 will be installed
+distlib:                        no suitable system package; standard, SPKG version 0.4.4 will be installed
+docutils:                       no; standard, SPKG version 0.22.4 will be installed
+dot2tex:                        no; optional pip package; use "./sage -i dot2tex" to install
+dsdp:                           optional, use "./configure --enable-dsdp" to install SPKG version 5.8
+e_antic:                        optional, use "./configure --enable-e_antic" to install SPKG version 2.1.0
+ecl:                            no suitable system package; standard, SPKG version 26.5.5 will be installed
+eclib:                          no suitable system package; standard, SPKG version 20250627 will be installed
+ecm:                            using system package; SPKG will not be installed
+ecos_python:                    no; optional, use "./configure --enable-ecos_python" to install SPKG version 2.0.14
+elliptic_curves:                standard, SPKG version 0.8.1 will be installed
+execnet:                        no; standard, SPKG version 2.1.2 will be installed
+executing:                      no; standard, SPKG version 2.2.1 will be installed
+fastjsonschema:                 no; standard, SPKG version 2.21.2 will be installed
+fflas_ffpack:                   no suitable system package; standard, SPKG version 2.5.0+sage-2026-10-18 will be installed
+ffmpeg:                         using system package
+filelock:                       no suitable system package; standard, SPKG version 4.2.4 will be installed
+flint:                          no suitable system package; standard, SPKG version 3.4.0 will be installed
+flit_core:                      no; standard, SPKG version 3.12.0 will be installed
+fonttools:                      no; standard, SPKG version 4.62.1 will be installed
+fplll:                          no suitable system package; standard, SPKG version 5.5.0 will be installed
+fpylll:                         no suitable system package; standard, SPKG version 0.6.4 will be installed
+fqdn:                           no; standard, SPKG version 1.5.1 will be installed
+free_fonts:                     no suitable system package; optional
+freetype:                       using system package; SPKG will not be installed
+fricas:                         no suitable system package; optional, use "./configure --enable-fricas" to install SPKG version 1.3.12
+frobby:                         optional, use "./configure --enable-frobby" to install SPKG version 0.9.0.p2
+furo:                           no; standard, SPKG version 2025.12.19 will be installed
+gap:                            no suitable system package; standard, SPKG version 4.16.1 will be installed
+gap3:                           experimental, use "./configure --enable-gap3" to install SPKG version 04jul17
+gap_jupyter:                    no; optional, use "./configure --enable-gap_jupyter" to install SPKG version 0.9
+gap_packages:                   optional, use "./configure --enable-gap_packages" to install SPKG version 4.16.1
+gast:                           no; standard, SPKG version 0.7.0 will be installed
+gc:                             no suitable system package; standard, SPKG version 8.2.12 will be installed
+gcc:                            using system package; SPKG will not be installed
+gdb:                            optional
+gengetopt:                      no suitable system package; standard, SPKG version 2.23 will be installed
+gf2x:                           using system package; SPKG will not be installed
+gfan:                           no suitable system package; standard, SPKG version 0.6.2.p1 will be installed
+gfortran:                       using system package; SPKG will not be installed
+giac:                           no suitable system package; optional, use "./configure --enable-giac" to install SPKG version 1.9.0.15p0
+git:                            using system package
+github_cli:                     optional
+gitpython:                      no; optional pip package; use "./sage -i gitpython" to install
+givaro:                         no suitable system package; standard, SPKG version 4.2.1.p1 will be installed
+glpk:                           using system package; SPKG will not be installed
+glucose:                        optional, use "./configure --enable-glucose" to install SPKG version 4.1
+gmp:                            using system package; SPKG will not be installed
+gmpy2:                          no; standard, SPKG version 2.3.0 will be installed
+gnulib:                         standard, SPKG version f9b39c4e337f1dc0dd07c4f3985c476fb875d799 will be installed
+gnumake_tokenpool:              standard, SPKG version 0.0.9 will be installed
+gp2c:                           no suitable system package; optional, use "./configure --enable-gp2c" to install SPKG version 0.0.14
+graph_genus:                    no; optional pip package; use "./sage -i graph_genus" to install
+graphs:                         standard, SPKG version 20210214.p0 will be installed
+graphviz:                       using system package
+gsl:                            using system package; SPKG will not be installed
+h11:                            no; standard, SPKG version 0.16.0 will be installed
+hatch_readme:                   no; standard, SPKG version 25.1.0 will be installed
+hatch_vcs:                      no; standard, SPKG version 0.5.0 will be installed
+hatchling:                      no; standard, SPKG version 1.29.0 will be installed
+highs:                          no suitable system package; standard, SPKG version 1.14.0 will be installed
+highspy:                        optional, use "./configure --enable-highspy" to install SPKG version 1.13.1
+httpcore:                       no; standard, SPKG version 1.0.9 will be installed
+httpx:                          no; standard, SPKG version 0.28.1 will be installed
+hypothesis:                     no; standard, SPKG version 6.151.10 will be installed
+iconv:                          using system package
+idna:                           no; standard, SPKG version 3.11 will be installed
+igraph:                         no suitable system package; optional, use "./configure --enable-igraph" to install SPKG version 1.0.1
+imagemagick:                    using system package
+imagesize:                      no; standard, SPKG version 2.0.0 will be installed
+iml:                            no suitable system package; standard, SPKG version 1.0.4p2.p2 will be installed
+info:                           using system package; SPKG will not be installed
+iniconfig:                      no; standard, SPKG version 2.3.0 will be installed
+ipykernel:                      no; standard, SPKG version 7.2.0 will be installed
+ipympl:                         no; standard, SPKG version 0.10.0 will be installed
+ipython:                        no; standard, SPKG version 9.16.0 will be installed
+ipython_genutils:               no; standard, SPKG version 0.2.0 will be installed
+ipython_pygments_lexers:        standard, SPKG version 1.1.1 will be installed
+ipywidgets:                     no; standard, SPKG version 8.1.8 will be installed
+isl:                            no suitable system package; optional, use "./configure --enable-isl" to install SPKG version 0.20
+isoduration:                    no; standard, SPKG version 20.11.0 will be installed
+jedi:                           no; standard, SPKG version 0.19.2 will be installed
+jinja2:                         no; standard, SPKG version 3.1.6 will be installed
+jmol:                           optional, use "./configure --enable-jmol" to install SPKG version 14.29.52
+joblib:                         optional, use "./configure --enable-joblib" to install SPKG version 1.5.3
+json5:                          no; standard, SPKG version 0.14.0 will be installed
+jsonpointer:                    no; standard, SPKG version 3.1.1 will be installed
+jsonschema:                     no; standard, SPKG version 4.26.0 will be installed
+jsonschema_specifications:      no; standard, SPKG version 2025.9.1 will be installed
+jupymake:                       no; optional, use "./configure --enable-jupymake" to install SPKG version 0.9
+jupyter_client:                 no; standard, SPKG version 8.8.0 will be installed
+jupyter_core:                   no; standard, SPKG version 5.9.1 will be installed
+jupyter_events:                 no; standard, SPKG version 0.12.0 will be installed
+jupyter_jsmol:                  no; optional, use "./configure --enable-jupyter_jsmol" to install SPKG version 2022.1.0
+jupyter_lsp:                    no; standard, SPKG version 2.3.0 will be installed
+jupyter_server:                 no; standard, SPKG version 2.17.0 will be installed
+jupyter_server_terminals:       no; standard, SPKG version 0.5.4 will be installed
+jupyter_sphinx:                 no; standard, SPKG version 0.5.3.p0 will be installed
+jupyterlab:                     no; standard, SPKG version 4.5.6 will be installed
+jupyterlab_mathjax2:            no; standard, SPKG version 4.0.0 will be installed
+jupyterlab_pygments:            no; standard, SPKG version 0.3.0 will be installed
+jupyterlab_server:              no; standard, SPKG version 2.28.0 will be installed
+jupyterlab_widgets:             no; standard, SPKG version 3.0.16 will be installed
+kenzo:                          optional, use "./configure --enable-kenzo" to install SPKG version 1.1.10
+khoca:                          no; optional pip package; use "./sage -i khoca" to install
+kissat:                         optional, use "./configure --enable-kissat" to install SPKG version 3.1.0
+kiwisolver:                     no; standard, SPKG version 1.5.0 will be installed
+latexcodec:                     no; standard, SPKG version 3.0.1 will be installed
+latte_int:                      optional, use "./configure --enable-latte_int" to install SPKG version 1.7.6
+lcalc:                          no suitable system package; standard, SPKG version 2.2.2 will be installed
+libatomic_ops:                  no suitable system package; standard, SPKG version 7.10.0 will be installed
+libbraiding:                    no suitable system package; standard, SPKG version 1.3.2 will be installed
+libffi:                         using system package; SPKG will not be installed
+libgd:                          no suitable system package; standard, SPKG version 2.3.3 will be installed
+libgraphviz:                    using system package
+libhomfly:                      no suitable system package; standard, SPKG version 1.05 will be installed
+libjpeg:                        using system package
+libnauty:                       using system package; SPKG will not be installed
+libogg:                         optional, use "./configure --enable-libogg" to install SPKG version 1.3.1.p0
+libpng:                         using system package; SPKG will not be installed
+libsemigroups:                  no suitable system package; optional, use "./configure --enable-libsemigroups" to install SPKG version 3.6.1
+libxml2:                        using system package
+lidia:                          optional, use "./configure --enable-lidia" to install SPKG version 2.3.0+latte-patches-2019-05-02
+lie:                            experimental, use "./configure --enable-lie" to install SPKG version 2.2.2
+linbox:                         no suitable system package; standard, SPKG version 1.7.1 will be installed
+llvm:                           not required on your platform
+lrcalc:                         no suitable system package; standard, SPKG version 2.1 will be installed
+lrcalc_python:                  no; standard, SPKG version 2.1 will be installed
+lrslib:                         no suitable system package; optional, use "./configure --enable-lrslib" to install SPKG version 071b+autotools-2021-07-13
+m4ri:                           using system package; SPKG will not be installed
+m4rie:                          no suitable system package; standard, SPKG version 20250128 will be installed
+markupsafe:                     no; standard, SPKG version 3.0.3 will be installed
+mathics:                        no; optional pip package; use "./sage -i mathics" to install
+mathjax:                        no suitable system package; standard, SPKG version 3.2.0 will be installed
+matplotlib:                     no; standard, SPKG version 3.10.9 will be installed
+matplotlib_inline:              no; standard, SPKG version 0.2.1 will be installed
+matroid_database:               optional, use "./configure --enable-matroid_database" to install SPKG version 0.3
+maxima:                         no suitable system package; standard, SPKG version 5.49.0 will be installed
+mcqd:                           no suitable system package; optional, use "./configure --enable-mcqd" to install SPKG version 1.0.p0
+meataxe:                        no suitable system package; optional, use "./configure --enable-meataxe" to install SPKG version 1.0.3
+memory_allocator:               no; standard, SPKG version 0.2.1 will be installed
+meson:                          using system package; SPKG will not be installed
+meson_python:                   no; standard, SPKG version 0.19.0 will be installed
+mistune:                        no; standard, SPKG version 3.2.0 will be installed
+modular_resolution:             optional, use "./configure --enable-modular_resolution" to install SPKG version 1.1
+mpc:                            using system package; SPKG will not be installed
+mpfi:                           using system package; SPKG will not be installed
+mpfr:                           using system package; SPKG will not be installed
+mpfrcx:                         optional, use "./configure --enable-mpfrcx" to install SPKG version 0.6.3
+mpmath:                         no; standard, SPKG version 1.4.1 will be installed
+msolve:                         no suitable system package; optional, use "./configure --enable-msolve" to install SPKG version 0.9.5
+nauty:                          using system package; SPKG will not be installed
+nbclient:                       no; standard, SPKG version 0.10.4 will be installed
+nbconvert:                      no; standard, SPKG version 7.17.2 will be installed
+nbformat:                       no; standard, SPKG version 5.10.4 will be installed
+ncurses:                        using system package; SPKG will not be installed
+nest_asyncio:                   no; standard, SPKG version 1.6.0 will be installed
+networkx:                       no; standard, SPKG version 3.7 will be installed
+nibabel:                        no; optional pip package; use "./sage -i nibabel" to install
+ninja_build:                    using system package; SPKG will not be installed
+normaliz:                       optional, use "./configure --enable-normaliz" to install SPKG version 3.11.1
+notebook:                       no; standard, SPKG version 7.5.5 will be installed
+notebook_shim:                  no; standard, SPKG version 0.2.4 will be installed
+notedown:                       no; optional, use "./configure --enable-notedown" to install SPKG version 1.5.1
+ntl:                            using system package; SPKG will not be installed
+numpy:                          no; standard, SPKG version 2.4.4 will be installed
+onetbb:                         using system package; SPKG will not be installed
+openblas:                       using system package; SPKG will not be installed
+openssl:                        not required on your platform; SPKG will not be installed
+ore_algebra:                    no; optional pip package; use "./sage -i ore_algebra" to install
+osqp_python:                    no; optional, use "./configure --enable-osqp_python" to install SPKG version 1.1.1
+overrides:                      no; standard, SPKG version 7.7.0 will be installed
+p_group_cohomology:             no; optional, use "./configure --enable-p_group_cohomology" to install SPKG version 3.3.3.p1
+packaging:                      no; standard, SPKG version 26.3 will be installed
+palp:                           no suitable system package; standard, SPKG version 2.21 will be installed
+pandoc:                         no suitable system package; optional
+pandoc_attributes:              no; optional, use "./configure --enable-pandoc_attributes" to install SPKG version 8bc82f6d
+pandocfilters:                  no; standard, SPKG version 1.5.1 will be installed
+papilo:                         optional, use "./configure --enable-papilo" to install SPKG version 3.0.2
+pari:                           no suitable system package; standard, SPKG version 2.17.1 will be installed
+pari_elldata:                   no suitable system package; optional, use "./configure --enable-pari_elldata" to install SPKG version 20161017
+pari_galdata:                   no suitable system package; standard, SPKG version 20080411.p0 will be installed
+pari_galpol:                    no suitable system package; optional, use "./configure --enable-pari_galpol" to install SPKG version 20180625
+pari_jupyter:                   no; optional, use "./configure --enable-pari_jupyter" to install SPKG version 1.4.3
+pari_nftables:                  no suitable system package; optional, use "./configure --enable-pari_nftables" to install SPKG version 20080929
+pari_seadata:                   no suitable system package; optional, use "./configure --enable-pari_seadata" to install SPKG version 20090618
+pari_seadata_small:             no suitable system package; standard, SPKG version 20090618.p0 will be installed
+parso:                          no; standard, SPKG version 0.8.6 will be installed
+patchelf:                       using system package; SPKG will not be installed
+pathspec:                       no; standard, SPKG version 1.0.4 will be installed
+perl_cpan_polymake_prereq:      no suitable system package; optional
+perl_mongodb:                   no suitable system package; optional
+perl_term_readline_gnu:         no suitable system package; optional, use "./configure --enable-perl_term_readline_gnu" to install SPKG version 1.35
+pexpect:                        no; standard, SPKG version 4.9.0 will be installed
+phitigra:                       no; optional pip package; use "./sage -i phitigra" to install
+pickleshare:                    no; standard, SPKG version 0.7.5 will be installed
+pillow:                         no; standard, SPKG version 13.0.0 will be installed
+pip:                            no; standard, SPKG version 26.2.2 will be installed
+pkgconfig:                      no; standard, SPKG version 1.6.0 will be installed
+planarity:                      no suitable system package; standard, SPKG version 4.0.0.0 will be installed
+plantri:                        optional, use "./configure --enable-plantri" to install SPKG version 5.8
+platformdirs:                   no; standard, SPKG version 4.9.4 will be installed
+pluggy:                         no; standard, SPKG version 1.6.0 will be installed
+ply:                            no; standard, SPKG version 3.11 will be installed
+polylib:                        experimental, use "./configure --enable-polylib" to install SPKG version 5.22.5
+polymake:                       no suitable system package; optional, use "./configure --enable-polymake" to install SPKG version 4.14
+polytopes_db:                   standard, SPKG version 20170220.p0 will be installed
+polytopes_db_4d:                optional, use "./configure --enable-polytopes_db_4d" to install SPKG version 1.0
+ppl:                            using system package; SPKG will not be installed
+pplpy:                          no suitable system package; standard, SPKG version 0.10.0 will be installed
+pplpy_doc:                      standard, SPKG version 0.10.0 will be installed
+primecount:                     no suitable system package; standard, SPKG version 8.6 will be installed
+primecountpy:                   no suitable system package; standard, SPKG version 0.2.1 will be installed
+primesieve:                     using system package; SPKG will not be installed
+prometheus_client:              no; standard, SPKG version 0.24.1 will be installed
+prompt_toolkit:                 no; standard, SPKG version 3.0.52 will be installed
+psutil:                         no; standard, SPKG version 7.2.2 will be installed
+ptyprocess:                     no; standard, SPKG version 0.7.0 will be installed
+pure_eval:                      no; standard, SPKG version 0.2.3 will be installed
+py:                             no; standard, SPKG version 1.11.0 will be installed
+pybind11:                       no; standard, SPKG version 2.13.6 will be installed
+pybtex:                         no; standard, SPKG version 0.26.1 will be installed
+pybtex_docutils:                no; standard, SPKG version 1.0.3 will be installed
+pycosat:                        no; optional, use "./configure --enable-pycosat" to install SPKG version 0.6.3
+pycparser:                      no; standard, SPKG version 3.0 will be installed
+pycryptosat:                    no; optional pip package; use "./sage -i pycryptosat" to install
+pygments:                       no; standard, SPKG version 2.20.0 will be installed
+pygraphviz:                     no; optional pip package; use "./sage -i pygraphviz" to install
+pynormaliz:                     no; optional, use "./configure --enable-pynormaliz" to install SPKG version 2.24
+pyparsing:                      no; standard, SPKG version 3.3.2 will be installed
+pyppeteer:                      no; optional pip package; use "./sage -i pyppeteer" to install
+pyproject_api:                  no; standard, SPKG version 1.10.0 will be installed
+pyproject_hooks:                no; standard, SPKG version 1.2.0 will be installed
+pyproject_metadata:             no; standard, SPKG version 0.11.0 will be installed
+pyscipopt:                      no; optional, use "./configure --enable-pyscipopt" to install SPKG version 6.1.0
+pysingular:                     no; optional, use "./configure --enable-pysingular" to install SPKG version 0.9.7
+pytest:                         no; standard, SPKG version 9.0.2 will be installed
+pytest_mock:                    no; standard, SPKG version 3.15.1 will be installed
+pytest_xdist:                   no; standard, SPKG version 3.8.0 will be installed
+python_build:                   no; standard, SPKG version 1.4.2 will be installed
+python_discovery:               standard, SPKG version 1.6.4 will be installed
+python_flint:                   optional, use "./configure --enable-python_flint" to install SPKG version 0.9.0
+python_igraph:                  no; optional, use "./configure --enable-python_igraph" to install SPKG version 1.0.0
+python_json_logger:             no; standard, SPKG version 4.1.0 will be installed
+pythran:                        no; standard, SPKG version 0.18.1 will be installed
+pytz:                           no; standard, SPKG version 2026.1.post1 will be installed
+pytz_deprecation_shim:          no; standard, SPKG version 0.1.0.post0 will be installed
+pyx:                            no; optional pip package; use "./sage -i pyx" to install
+pyyaml:                         no; standard, SPKG version 6.0.3 will be installed
+pyzmq:                          no suitable system package; standard, SPKG version 27.1.0 will be installed
+qdldl_python:                   no; optional, use "./configure --enable-qdldl_python" to install SPKG version 0.1.9.post1
+qepcad:                         optional, use "./configure --enable-qepcad" to install SPKG version 1.74
+qhull:                          using system package; SPKG will not be installed
+r:                              optional
+r_jupyter:                      experimental, use "./configure --enable-r_jupyter" to install SPKG version none
+readline:                       using system package; SPKG will not be installed
+referencing:                    no; standard, SPKG version 0.37.0 will be installed
+regina:                         no; optional pip package; use "./sage -i regina" to install
+requests:                       no; standard, SPKG version 2.33.0 will be installed
+rfc3339_validator:              no; standard, SPKG version 0.1.4 will be installed
+rfc3986_validator:              no; standard, SPKG version 0.1.1 will be installed
+roman_numerals:                 no; standard, SPKG version 4.1.0 will be installed
+rpds_py:                        standard, SPKG version 2026.9.1 will be installed
+rpy2:                           no; standard, SPKG version 3.6.7 will be installed
+rpy2_rinterface:                optional, use "./configure --enable-rpy2_rinterface" to install SPKG version 3.6.6
+rpy2_robjects:                  optional, use "./configure --enable-rpy2_robjects" to install SPKG version 3.6.5
+rst2ipynb:                      no; optional, use "./configure --enable-rst2ipynb" to install SPKG version 0.2.3
+rubiks:                         optional, use "./configure --enable-rubiks" to install SPKG version 20070912.p21
+rw:                             no suitable system package; standard, SPKG version 0.10 will be installed
+saclib:                         optional, use "./configure --enable-saclib" to install SPKG version 2.2.8
+sage_docbuild:                  standard, SPKG version 11.0.rc1 will be installed
+sage_flatsurf:                  optional pip package; use "./sage -i sage_flatsurf" to install
+sage_numerical_backends_coin:   optional, use "./configure --enable-sage_numerical_backends_coin" to install SPKG version 10.4
+sage_numerical_backends_cplex:  optional, use "./configure --enable-sage_numerical_backends_cplex" to install SPKG version 10.4
+sage_numerical_backends_gurobi: optional, use "./configure --enable-sage_numerical_backends_gurobi" to install SPKG version 10.4
+sage_setup:                     standard, SPKG version 11.0.rc1 will be installed
+sagelib:                        no; standard, SPKG version 11.0.rc1 will be installed
+sagemath_categories:            optional, use "./configure --enable-sagemath_categories" to install SPKG version 11.0.rc1
+sagemath_doc_html:              optional, use "./configure --enable-sagemath_doc_html" to install SPKG version none
+sagemath_doc_pdf:               optional, use "./configure --enable-sagemath_doc_pdf" to install SPKG version none
+sagemath_environment:           optional, use "./configure --enable-sagemath_environment" to install SPKG version 11.0.rc1
+sagemath_giac:                  no; optional, use "./configure --enable-sagemath_giac" to install SPKG version 0.1.3
+sagemath_objects:               optional, use "./configure --enable-sagemath_objects" to install SPKG version 11.0.rc1
+sagemath_repl:                  optional, use "./configure --enable-sagemath_repl" to install SPKG version 11.0.rc1
+sagetex:                        no; standard, SPKG version 3.6.1 will be installed
+sbcl:                           no suitable system package; optional
+scikit_build_core:              standard, SPKG version 0.12.2 will be installed
+scip:                           optional, use "./configure --enable-scip" to install SPKG version 9.0.1
+scip_sdp:                       optional, use "./configure --enable-scip_sdp" to install SPKG version 4.3.0
+scipy:                          no; standard, SPKG version 1.17.1 will be installed
+scs:                            no; optional, use "./configure --enable-scs" to install SPKG version 3.2.11
+semigroups:                     optional, use "./configure --enable-semigroups" to install SPKG version 5.7.0
+send2trash:                     no; standard, SPKG version 2.1.0 will be installed
+setuptools:                     no; standard, SPKG version 84.2.1 will be installed
+setuptools_scm:                 no; standard, SPKG version 10.0.5 will be installed
+singular:                       no suitable system package; standard, SPKG version 4.4.1 will be installed
+singular_jupyter:               no; optional, use "./configure --enable-singular_jupyter" to install SPKG version 0.9.7
+sirocco:                        no suitable system package; optional, use "./configure --enable-sirocco" to install SPKG version 2.1.1
+six:                            no; standard, SPKG version 1.17.0 will be installed
+slabbe:                         no; optional pip package; use "./sage -i slabbe" to install
+snappy:                         no; optional pip package; use "./sage -i snappy" to install
+sniffio:                        no; standard, SPKG version 1.3.1 will be installed
+snowballstemmer:                no; standard, SPKG version 3.0.1 will be installed
+soplex:                         optional, use "./configure --enable-soplex" to install SPKG version 7.0.1
+sortedcontainers:               no; standard, SPKG version 2.4.0 will be installed
+soupsieve:                      no; standard, SPKG version 2.8.3 will be installed
+sphinx:                         no; standard, SPKG version 9.2.0 will be installed
+sphinx_basic_ng:                no; standard, SPKG version 1.0.0b2 will be installed
+sphinx_copybutton:              no; standard, SPKG version 0.5.2 will be installed
+sphinx_inline_tabs:             no; standard, SPKG version 2025.12.21.14 will be installed
+sphinxcontrib_applehelp:        no; standard, SPKG version 2.0.0 will be installed
+sphinxcontrib_bibtex:           no; standard, SPKG version 2.7.0 will be installed
+sphinxcontrib_devhelp:          no; standard, SPKG version 2.0.0 will be installed
+sphinxcontrib_htmlhelp:         no; standard, SPKG version 2.1.0 will be installed
+sphinxcontrib_jsmath:           no; standard, SPKG version 1.0.1 will be installed
+sphinxcontrib_qthelp:           no; standard, SPKG version 2.0.0 will be installed
+sphinxcontrib_serializinghtml:  no; standard, SPKG version 2.0.0 will be installed
+sphinxcontrib_websupport:       no; standard, SPKG version 2.0.0 will be installed
+sqlalchemy:                     no; optional pip package; use "./sage -i sqlalchemy" to install
+stack_data:                     no; standard, SPKG version 0.6.3 will be installed
+suitesparse:                    using system package; SPKG will not be installed
+surface_dynamics:               no; optional pip package; use "./sage -i surface_dynamics" to install
+symengine:                      no; optional, use "./configure --enable-symengine" to install SPKG version 0.14.0
+symengine_py:                   using system package; SPKG will not be installed
+symmetrica:                     no suitable system package; standard, SPKG version 3.1.0 will be installed
+sympow:                         no suitable system package; standard, SPKG version 2.023.6 will be installed
+sympy:                          no; standard, SPKG version 1.14.0 will be installed
+tachyon:                        no suitable system package; standard, SPKG version 0.99.5.p0 will be installed
+tdlib:                          optional, use "./configure --enable-tdlib" to install SPKG version 0.9.3.p0
+terminado:                      no; standard, SPKG version 0.18.1 will be installed
+texlive:                        no suitable system package; optional, use "./configure --enable-texlive" to install SPKG version none
+texlive_luatex:                 no suitable system package; optional
+texttable:                      no; optional, use "./configure --enable-texttable" to install SPKG version 1.7.0
+threejs:                        standard, SPKG version r122.p0 will be installed
+tides:                          optional, use "./configure --enable-tides" to install SPKG version 2.0.p0
+tinycss2:                       no; standard, SPKG version 1.5.1 will be installed
+tomli_w:                        standard, SPKG version 1.2.0 will be installed
+topcom:                         optional, use "./configure --enable-topcom" to install SPKG version 1.1.2
+tornado:                        no; standard, SPKG version 6.6 will be installed
+tox:                            no suitable system package; standard, SPKG version 4.51.0 will be installed
+traitlets:                      no; standard, SPKG version 5.14.3 will be installed
+trove_classifiers:              no; standard, SPKG version 2026.1.14.14 will be installed
+types_python_dateutil:          no; standard, SPKG version 2.9.0.20260323 will be installed
+typing_extensions:              standard, SPKG version 4.15.0 will be installed
+tzdata:                         standard, SPKG version 2025.3 will be installed
+tzlocal:                        no; standard, SPKG version 5.3.1 will be installed
+uri_template:                   no; standard, SPKG version 1.3.0 will be installed
+urllib3:                        no; standard, SPKG version 2.8.0 will be installed
+valgrind:                       optional
+vcs_versioning:                 standard, SPKG version 1.1.1 will be installed
+virtualenv:                     no suitable system package; standard, SPKG version 21.14.13 will be installed
+wcwidth:                        no; standard, SPKG version 0.6.0 will be installed
+webcolors:                      no; standard, SPKG version 25.10.0 will be installed
+webencodings:                   no; standard, SPKG version 0.5.1 will be installed
+websocket_client:               no; standard, SPKG version 1.9.0 will be installed
+wheel:                          no; standard, SPKG version 0.46.3 will be installed
+widgetsnbextension:             no; standard, SPKG version 4.0.15 will be installed
+xindy:                          no suitable system package; optional
+zeromq:                         no suitable system package; standard, SPKG version 4.3.5 will be installed
+zipp:                           no; standard, SPKG version 3.23.0 will be installed
+checking that generated files are newer than configure... done
+real_configure: creating ./config.status
+config.status: creating build/make/Makefile-auto
+config.status: creating build/make/Makefile
+config.status: creating src/bin/sage-env-config
+config.status: creating src/bin/sage-src-env-config
+config.status: creating build/bin/sage-build-env-config
+config.status: creating build/platform/meson/sage-configure-native-file.ini
+config.status: executing depfiles commands
+config.status: executing mkdirs commands
+config.status: creating directory /home/fusion809/lfs_packaging/sagemath-git/sage/logs/pkgs
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/bin
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/etc
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/include
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/lib
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/lib/pkgconfig
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/share
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/var/lib/sage/installed
+config.status: creating symbolic link lib64 -> lib
+config.status: creating directory /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/var/tmp/sage/build
+config.status: executing links commands
+config.status: creating convenience symlink prefix -> /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6
+config.status: creating convenience symlink venv -> /opt/sagemath-git-6a8ccf05caaac271b2da4cbd3f5403535e0292e6/var/lib/sage/venv-python3.15
+real_configure: WARNING: unrecognized options: --enable-pari
+real_configure:
+
+    notice: the following SPKGs did not find equivalent system packages:
+
+        appdirs brial cachetools cddlib chardet cliquer colorama cypari distlib ecl eclib fflas_ffpack filelock flint fplll fpylll gap gc gengetopt gfan givaro highs iml lcalc libatomic_ops libbraiding libgd libhomfly linbox lrcalc m4rie mathjax maxima palp pari pari_galdata pari_seadata_small planarity pplpy primecount primecountpy pyzmq rw singular symmetrica sympow tachyon tox virtualenv zeromq   4ti2 _develop _recommended bliss cbc coxeter3 free_fonts fricas giac gp2c igraph isl libsemigroups lrslib mcqd meataxe msolve pandoc pari_elldata pari_galpol pari_nftables pari_seadata perl_cpan_polymake_prereq perl_mongodb perl_term_readline_gnu polymake sbcl sirocco texlive texlive_luatex xindy
+        
+checking for the package system in use... unknown
+bash: -c: line 27: syntax error near unexpected token `newline'
+bash: -c: line 27: `    patch --batch -p1 -d  < '
+[ERROR] build.sh exited with code 2 for sagemath-git
+[ERROR] Custom build failed for sagemath-git
+[17:23:24] ========================================
+[17:23:24] Build completed with 1 failure(s):
+[17:23:24]   - sagemath-git
+[17:23:24] ========================================
+Error: Build failed for sagemath-git. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-16 17:23:24 AEST
+Exit status: 1

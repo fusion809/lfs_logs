@@ -1,0 +1,1402 @@
+[14:10:59] Found custom package for libsoup, bypassing BLFS aliases.
+[14:10:59] Custom package detected at /home/fusion809/lfs_packaging/libsoup (package: libsoup)
+[14:10:59] Extracting dependencies for custom package 'libsoup'...
+[14:10:59] Required deps: brotli e2fsprogs glib2 glibc keyutils libffi libidn2 libpsl libunistring mitkrb nghttp2 pcre2 sqlite systemd util-linux zlib zstd 
+[14:10:59] Dependency 'brotli' already installed.
+[14:10:59] Dependency 'e2fsprogs' already installed.
+[14:10:59] Dependency 'glib2' already installed.
+[14:10:59] Dependency 'glibc' already installed.
+[14:10:59] Dependency 'keyutils' already installed.
+[14:10:59] Dependency 'libffi' already installed.
+[14:10:59] Dependency 'libidn2' already installed.
+[14:10:59] Dependency 'libpsl' already installed.
+[14:10:59] Dependency 'libunistring' already installed.
+[14:10:59] Dependency 'mitkrb' already installed.
+[14:10:59] Dependency 'nghttp2' already installed.
+[14:10:59] Dependency 'pcre2' already installed.
+[14:10:59] Dependency 'sqlite' already installed.
+[14:10:59] Dependency 'systemd' already installed.
+[14:10:59] Dependency 'util-linux' already installed.
+[14:10:59] Dependency 'zlib' already installed.
+[14:10:59] Dependency 'zstd' already installed.
+[VERSION] libsoup: 3.8.2
+[14:11:00] Installing libsoup version: 3.8.2
+[14:11:00] Starting remote custom build for libsoup...
+--2026-12-14 14:11:04--  https://github.com/GNOME/libsoup/archive/3.8.2.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/GNOME/libsoup/tar.gz/refs/tags/3.8.2 [following]
+--2026-12-14 14:11:05--  https://codeload.github.com/GNOME/libsoup/tar.gz/refs/tags/3.8.2
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘libsoup-3.8.2.tar.gz’
+
+libsoup-3.8.2.tar.g     [<=>                 ]       0  --.-KB/s               libsoup-3.8.2.tar.g     [ <=>                ] 911.99K  4.45MB/s               libsoup-3.8.2.tar.g     [  <=>               ]   1.90M  6.48MB/s    in 0.3s    
+
+2026-12-14 14:11:06 (6.48 MB/s) - ‘libsoup-3.8.2.tar.gz’ saved [1997448]
+
+No patches found.
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <--wrap-mode=nofallback>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <--wrap-mode=nofallback> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2
+Build dir: /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build
+Build type: native build
+DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update zlib`
+Project name: libsoup
+Project version: 3.8.2
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wmissing-include-dirs: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Werror=missing-prototypes: YES 
+Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+Compiler for C supports arguments -Werror=aggregate-return: YES 
+Compiler for C supports arguments -Werror=format=2: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Wincompatible-pointer-types: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wno-format-zero-length: YES 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-typedef-redefinition: NO 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wno-sign-compare: YES 
+Compiler for C supports arguments -Wno-cast-function-type: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.91.0
+Run-time dependency gmodule-no-export-2.0 found: YES 2.91.0
+Run-time dependency gobject-2.0 found: YES 2.91.0
+Run-time dependency gio-2.0 found: YES 2.91.0
+Run-time dependency libnghttp2 found: YES 1.71.0
+Run-time dependency sqlite3 found: YES 3.55.0
+Run-time dependency libbrotlidec found: YES 1.2.1
+Run-time dependency libbrotlienc found: YES 1.2.1
+Run-time dependency libzstd found: YES 1.6.0
+Run-time dependency gio-unix-2.0 found: YES 2.91.0
+Library dl found: YES
+Run-time dependency libpsl found: YES 0.23.3
+Has header "dlfcn.h" : YES 
+Checking for function "gmtime_r" : YES 
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency sysprof-capture-4 found: NO  (tried pkg-config and cmake)
+Not looking for a fallback subproject for the dependency sysprof-capture-4 because:
+Use of fallback dependencies is disabled.
+Checking if "GIO has real TLS support" with dependencies glib-2.0, gmodule-no-export-2.0, gobject-2.0, gio-2.0 runs: YES
+Run-time dependency zlib found: YES 1.4
+Program apachectl /sbin/apachectl /usr/sbin/apachectl found: NO
+Program httpd2 httpd apache2 apache /sbin/httpd2 /sbin/httpd /sbin/apache2 /sbin/apache /usr/sbin/httpd2 /usr/sbin/httpd /usr/sbin/apache2 /usr/sbin/apache found: NO
+Program wstest found: NO
+Run-time dependency gnutls found: YES 3.8.14
+../meson.build:318: WARNING: Some regression tests will not be compiled due to missing libraries or modules. Please check the logs for more details.
+Run-time dependency krb5-gssapi found: YES 1.22.3
+Program ntlm_auth found: YES (/usr/bin/ntlm_auth)
+Program g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Vala compiler for the host machine: valac (valac 0.56.19)
+Configuring config.h using configuration
+Program generate-version-header.py found: YES (/home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/generate-version-header.py)
+Configuring soup-version.h with command
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Program vapigen found: YES (/usr/bin/vapigen)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Compiler for C supports arguments -fsanitize=fuzzer: NO 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gio-2.0 for host machine found: YES 2.91.0 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Run-time dependency gi-docgen found: YES 2026.1
+Configuring libsoup.toml using configuration
+Program gi-docgen found: YES (/usr/bin/gi-docgen)
+Build targets in project: 134
+
+libsoup 3.8.2
+
+  Directories
+    prefix                : /usr
+    libdir                : lib
+    datadir               : share
+
+  Features
+    GSSAPI                : true
+    NTLM                  : true
+    Brotli                : true
+    zstd                  : true
+    Translations          : true
+    GIR                   : true
+    VAPI                  : true
+    Documentation         : true
+
+  Testing
+    All tests             : true
+    Tests requiring Apache: false
+    Documentation tests   : false
+    Fuzzing tests         : false
+    Autobahn tests        : false
+    PKCS #11 tests        : true
+    Install tests         : false
+    Unix sockets          : true
+
+  User defined options
+    buildtype             : release
+    prefix                : /usr
+    wrap_mode             : nofallback
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/347] Generating GObject enum file libsoup/soup-private-enum-types.h (wrapped by meson because command contains newlines, to capture output)
+[2/347] Generating tests/soup-tests_gresource with a custom command
+[3/347] Generating GObject enum file libsoup/soup-private-enum-types.c (wrapped by meson because command contains newlines, to capture output)
+[4/347] Generating GObject enum file libsoup/soup-enum-types.h (wrapped by meson to capture output)
+[5/347] Building translation po/ab/LC_MESSAGES/libsoup-3.0-ab.mo
+[6/347] Generating GObject enum file libsoup/soup-enum-types.c (wrapped by meson to capture output)
+[7/347] Compiling C object libsoup/libsoup-3.0-static.a.p/meson-generated_.._soup-private-enum-types.c.o
+[8/347] Compiling C object libsoup/libsoup-3.0-static.a.p/meson-generated_.._soup-enum-types.c.o
+[9/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-auth.c.o
+[10/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-auth-basic.c.o
+[11/347] Compiling C object tests/mock-pkcs11.so.p/mock-pkcs11.c.o
+[12/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-auth-digest.c.o
+[13/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-auth-negotiate.c.o
+[14/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-auth-manager.c.o
+[15/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-connection-auth.c.o
+[16/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-auth-ntlm.c.o
+[17/347] Compiling C object libsoup/libsoup-3.0-static.a.p/auth_soup-tls-interaction.c.o
+[18/347] Compiling C object libsoup/libsoup-3.0-static.a.p/cache_soup-cache-input-stream.c.o
+[19/347] Compiling C object libsoup/libsoup-3.0-static.a.p/cache_soup-cache-client-input-stream.c.o
+[20/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-compression-dictionary-decoder.c.o
+[21/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-compression-dictionary-request.c.o
+[22/347] Compiling C object libsoup/libsoup-3.0-static.a.p/cache_soup-cache.c.o
+[23/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-content-processor.c.o
+[24/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-content-decoder.c.o
+[25/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-converter-wrapper.c.o
+[26/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-dictionary-header-private.c.o
+[27/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-sniffer_soup-content-sniffer.c.o
+[28/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-sniffer_soup-content-sniffer-stream.c.o
+[29/347] Compiling C object libsoup/libsoup-3.0-static.a.p/cookies_soup-cookie.c.o
+[30/347] Compiling C object libsoup/libsoup-3.0-static.a.p/cookies_soup-cookie-jar.c.o
+[31/347] Compiling C object libsoup/libsoup-3.0-static.a.p/cookies_soup-cookie-jar-db.c.o
+[32/347] Compiling C object libsoup/libsoup-3.0-static.a.p/cookies_soup-cookie-jar-text.c.o
+[33/347] Compiling C object libsoup/libsoup-3.0-static.a.p/hsts_soup-hsts-policy.c.o
+[34/347] Compiling C object libsoup/libsoup-3.0-static.a.p/hsts_soup-hsts-enforcer-db.c.o
+[35/347] Compiling C object libsoup/libsoup-3.0-static.a.p/hsts_soup-hsts-enforcer.c.o
+[36/347] Compiling C object libsoup/libsoup-3.0-static.a.p/http1_soup-body-input-stream.c.o
+[37/347] Compiling C object libsoup/libsoup-3.0-static.a.p/http1_soup-body-output-stream.c.o
+[38/347] Compiling C object libsoup/libsoup-3.0-static.a.p/http1_soup-client-message-io-http1.c.o
+[39/347] Compiling C object libsoup/libsoup-3.0-static.a.p/http1_soup-message-io-source.c.o
+[40/347] Compiling C object libsoup/libsoup-3.0-static.a.p/http1_soup-message-io-data.c.o
+[41/347] Compiling C object libsoup/libsoup-3.0-static.a.p/http2_soup-body-input-stream-http2.c.o
+[42/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_http1_soup-server-message-io-http1.c.o
+[43/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_http2_soup-server-message-io-http2.c.o
+[44/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-auth-domain.c.o
+[45/347] Compiling C object libsoup/libsoup-3.0-static.a.p/http2_soup-client-message-io-http2.c.o
+[46/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-auth-domain-digest.c.o
+[47/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-listener.c.o
+[48/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-auth-domain-basic.c.o
+[49/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-path-map.c.o
+[50/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-message-body.c.o
+[51/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-server-connection.c.o
+[52/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-server.c.o
+[53/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-server-message-io.c.o
+[54/347] Compiling C object libsoup/libsoup-3.0-static.a.p/server_soup-server-message.c.o
+[55/347] Compiling C object libsoup/libsoup-3.0-static.a.p/websocket_soup-websocket-extension.c.o
+[56/347] Compiling C object libsoup/libsoup-3.0-static.a.p/websocket_soup-websocket.c.o
+[57/347] Compiling C object libsoup/libsoup-3.0-static.a.p/websocket_soup-websocket-extension-deflate.c.o
+[58/347] Compiling C object libsoup/libsoup-3.0-static.a.p/websocket_soup-websocket-extension-manager.c.o
+[59/347] Compiling C object libsoup/libsoup-3.0-static.a.p/websocket_soup-websocket-connection.c.o
+[60/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-client-message-io.c.o
+[61/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-client-input-stream.c.o
+[62/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-connection-manager.c.o
+[63/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-date-utils.c.o
+[64/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-connection.c.o
+[65/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-filter-input-stream.c.o
+[66/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-form.c.o
+[67/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-header-names.c.o
+[68/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-init.c.o
+[69/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-http2-utils.c.o
+[70/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-io-stream.c.o
+[71/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-headers.c.o
+[72/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-logger.c.o
+[73/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-logger-input-stream.c.o
+[74/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-message-metrics.c.o
+[75/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-message-queue-item.c.o
+[76/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-message.c.o
+[77/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-message-headers.c.o
+[78/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-method.c.o
+[79/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-misc.c.o
+[80/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-multipart-input-stream.c.o
+[81/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-multipart.c.o
+[82/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-session-feature.c.o
+[83/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-socket-properties.c.o
+[84/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-status.c.o
+[85/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-tld.c.o
+[86/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-version.c.o
+[87/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-uri-utils.c.o
+[88/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-brotli-decompressor.c.o
+[89/347] Compiling C object libsoup/libsoup-3.0-static.a.p/soup-session.c.o
+[90/347] Compiling C object libsoup/libsoup-3.0-static.a.p/content-decoder_soup-zstd-decompressor.c.o
+[91/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/meson-generated_.._soup-private-enum-types.c.o
+[92/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/meson-generated_.._soup-enum-types.c.o
+[93/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-auth-basic.c.o
+[94/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-auth.c.o
+[95/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-auth-digest.c.o
+[96/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-auth-negotiate.c.o
+[97/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-connection-auth.c.o
+[98/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-auth-ntlm.c.o
+[99/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-auth-manager.c.o
+[100/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/auth_soup-tls-interaction.c.o
+[101/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/cache_soup-cache-client-input-stream.c.o
+[102/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/cache_soup-cache-input-stream.c.o
+[103/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-compression-dictionary-decoder.c.o
+[104/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/cache_soup-cache.c.o
+[105/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-compression-dictionary-request.c.o
+[106/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-content-processor.c.o
+[107/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-content-decoder.c.o
+[108/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-converter-wrapper.c.o
+[109/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-dictionary-header-private.c.o
+[110/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-sniffer_soup-content-sniffer-stream.c.o
+[111/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-sniffer_soup-content-sniffer.c.o
+[112/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/cookies_soup-cookie.c.o
+[113/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/cookies_soup-cookie-jar-db.c.o
+[114/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/cookies_soup-cookie-jar.c.o
+[115/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/cookies_soup-cookie-jar-text.c.o
+[116/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/hsts_soup-hsts-enforcer.c.o
+[117/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/hsts_soup-hsts-enforcer-db.c.o
+[118/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/hsts_soup-hsts-policy.c.o
+[119/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/http1_soup-body-output-stream.c.o
+[120/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/http1_soup-body-input-stream.c.o
+[121/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/http1_soup-message-io-source.c.o
+[122/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/http1_soup-message-io-data.c.o
+[123/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/http1_soup-client-message-io-http1.c.o
+[124/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/http2_soup-body-input-stream-http2.c.o
+[125/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_http1_soup-server-message-io-http1.c.o
+[126/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-auth-domain.c.o
+[127/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/http2_soup-client-message-io-http2.c.o
+[128/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_http2_soup-server-message-io-http2.c.o
+[129/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-auth-domain-basic.c.o
+[130/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-auth-domain-digest.c.o
+[131/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-path-map.c.o
+[132/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-listener.c.o
+[133/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-message-body.c.o
+[134/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-server-message.c.o
+[135/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-server-connection.c.o
+[136/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-server.c.o
+[137/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/server_soup-server-message-io.c.o
+[138/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/websocket_soup-websocket-extension.c.o
+[139/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/websocket_soup-websocket.c.o
+[140/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/websocket_soup-websocket-extension-manager.c.o
+[141/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/websocket_soup-websocket-extension-deflate.c.o
+[142/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-client-message-io.c.o
+[143/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/websocket_soup-websocket-connection.c.o
+[144/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-client-input-stream.c.o
+[145/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-date-utils.c.o
+[146/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-connection-manager.c.o
+[147/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-filter-input-stream.c.o
+[148/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-form.c.o
+[149/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-connection.c.o
+[150/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-http2-utils.c.o
+[151/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-header-names.c.o
+[152/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-init.c.o
+[153/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-io-stream.c.o
+[154/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-headers.c.o
+[155/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-logger.c.o
+[156/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-logger-input-stream.c.o
+[157/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-message-metrics.c.o
+[158/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-message-queue-item.c.o
+[159/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-method.c.o
+[160/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-misc.c.o
+[161/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-message-headers.c.o
+[162/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-message.c.o
+[163/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-multipart-input-stream.c.o
+[164/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-multipart.c.o
+[165/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-socket-properties.c.o
+[166/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-session-feature.c.o
+[167/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-tld.c.o
+[168/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-status.c.o
+[169/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-version.c.o
+[170/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-uri-utils.c.o
+[171/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-brotli-decompressor.c.o
+[172/347] Linking static target libsoup/libsoup-3.0-static.a
+[173/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/content-decoder_soup-zstd-decompressor.c.o
+[174/347] Compiling C object libsoup/libsoup-3.0.so.0.8.2.p/soup-session.c.o
+[175/347] Compiling C object examples/get.p/get.c.o
+[176/347] Linking target libsoup/libsoup-3.0.so.0.8.2
+[177/347] Generating symbol file libsoup/libsoup-3.0.so.0.8.2.p/libsoup-3.0.so.0.8.2.symbols
+[178/347] Compiling C object tests/libtest-utils.so.p/test-utils.c.o
+[179/347] Linking target tests/libtest-utils.so
+[180/347] Compiling C object examples/simple-httpd.p/simple-httpd.c.o
+[181/347] Compiling C object examples/unix-socket-client.p/unix-socket-client.c.o
+[182/347] Compiling C object examples/simple-proxy.p/simple-proxy.c.o
+[183/347] Generating symbol file tests/libtest-utils.so.p/libtest-utils.so.symbols
+[184/347] Compiling C object examples/unix-socket-server.p/unix-socket-server.c.o
+[185/347] Compiling C object tests/chunk-io-test.p/chunk-io-test.c.o
+[186/347] Compiling C object tests/cache-test.p/cache-test.c.o
+[187/347] Generating libsoup/Soup-3.0.gir with a custom command (wrapped by meson to set env)
+[188/347] Compiling C object tests/context-test.p/context-test.c.o
+[189/347] Compiling C object tests/coding-test.p/coding-test.c.o
+[190/347] Compiling C object tests/continue-test.p/continue-test.c.o
+[191/347] Compiling C object tests/date-test.p/date-test.c.o
+[192/347] Compiling C object tests/cookies-test.p/cookies-test.c.o
+[193/347] Compiling C object tests/digest-algorithms-test.p/digest-algorithms-test.c.o
+[194/347] Compiling C object tests/digest-nonce-replay-test.p/digest-nonce-replay-test.c.o
+[195/347] Compiling C object tests/forms-test.p/forms-test.c.o
+[196/347] Compiling C object tests/header-parsing-test.p/header-parsing-test.c.o
+[197/347] Compiling C object tests/http2-body-stream-test.p/http2-body-stream-test.c.o
+[198/347] Compiling C object tests/hsts-test.p/hsts-test.c.o
+[199/347] Compiling C object tests/hsts-db-test.p/hsts-db-test.c.o
+[200/347] Compiling C object tests/http2-test.p/http2-test.c.o
+[201/347] Compiling C object tests/logger-test.p/logger-test.c.o
+[202/347] Compiling C object tests/misc-test.p/misc-test.c.o
+[203/347] Compiling C object tests/multipart-test.p/multipart-test.c.o
+[204/347] Compiling C object tests/proxy-auth-cache-test.p/proxy-auth-cache-test.c.o
+[205/347] Compiling C object tests/multithread-test.p/multithread-test.c.o
+[206/347] Compiling C object tests/no-ssl-test.p/no-ssl-test.c.o
+[207/347] Compiling C object tests/redirect-test.p/redirect-test.c.o
+[208/347] Compiling C object tests/ntlm-test.p/ntlm-test.c.o
+[209/347] Compiling C object tests/range-test.p/range-test.c.o
+[210/347] Compiling C object tests/request-body-test.p/request-body-test.c.o
+[211/347] Compiling C object tests/samesite-test.p/samesite-test.c.o
+In file included from /usr/include/glib-2.0/glib.h:89,
+                 from /usr/include/glib-2.0/gobject/gbinding.h:30,
+                 from /usr/include/glib-2.0/glib-object.h:24,
+                 from /usr/include/glib-2.0/gio/gioenums.h:30,
+                 from /usr/include/glib-2.0/gio/giotypes.h:30,
+                 from /usr/include/glib-2.0/gio/gio.h:28,
+                 from ../libsoup/soup-types.h:9,
+                 from ../libsoup/auth/soup-auth.h:8,
+                 from ../libsoup/soup.h:11,
+                 from ../tests/test-utils.h:10,
+                 from ../tests/samesite-test.c:3:
+In function ‘assert_highest_policy_visible’,
+    inlined from ‘same_site_test’ at ../tests/samesite-test.c:98:2:
+/usr/include/glib-2.0/glib/gtestutils.h:80:49: warning: ‘expected_count’ may be used uninitialized [-Wmaybe-uninitialized]
+   80 |                                              if (_n1 cmp _n2) ; else \
+      |                                                 ^
+../tests/samesite-test.c:75:9: note: in expansion of macro ‘g_assert_cmpuint’
+   75 |         g_assert_cmpuint (size, ==, expected_count);
+      |         ^~~~~~~~~~~~~~~~
+../tests/samesite-test.c: In function ‘same_site_test’:
+../tests/samesite-test.c:54:26: note: ‘expected_count’ was declared here
+   54 |         size_t size = 0, expected_count;
+      |                          ^~~~~~~~~~~~~~
+[212/347] Compiling C object tests/server-mem-limit-test.p/server-mem-limit-test.c.o
+[213/347] Compiling C object tests/session-test.p/session-test.c.o
+[214/347] Compiling C object tests/server-auth-test.p/server-auth-test.c.o
+[215/347] Compiling C object tests/ssl-test.p/ssl-test.c.o
+[216/347] Compiling C object tests/sniffing-test.p/sniffing-test.c.o
+[217/347] Compiling C object tests/streaming-test.p/streaming-test.c.o
+[218/347] Compiling C object tests/server-test.p/server-test.c.o
+[219/347] Compiling C object tests/timeout-test.p/timeout-test.c.o
+[220/347] Compiling C object tests/tld-test.p/tld-test.c.o
+[221/347] Compiling C object tests/uri-parsing-test.p/uri-parsing-test.c.o
+[222/347] Compiling C object tests/decompressor-test.p/decompressor-test.c.o
+[223/347] Compiling C object tests/unix-socket-test.p/unix-socket-test.c.o
+[224/347] Compiling C object tests/ntlm-test-helper.p/ntlm-test-helper.c.o
+[225/347] Compiling C object tests/ws-test-helper.p/ws-test-helper.c.o
+[226/347] Generating libsoup/libsoup-3.0.vapi with a custom command
+[227/347] Building translation po/an/LC_MESSAGES/libsoup-3.0-an.mo
+[228/347] Building translation po/as/LC_MESSAGES/libsoup-3.0-as.mo
+[229/347] Generating libsoup/Soup-3.0.typelib with a custom command
+[230/347] Building translation po/be/LC_MESSAGES/libsoup-3.0-be.mo
+[231/347] Building translation po/bg/LC_MESSAGES/libsoup-3.0-bg.mo
+[232/347] Building translation po/bn_IN/LC_MESSAGES/libsoup-3.0-bn_IN.mo
+[233/347] Building translation po/bs/LC_MESSAGES/libsoup-3.0-bs.mo
+[234/347] Building translation po/ca/LC_MESSAGES/libsoup-3.0-ca.mo
+[235/347] Building translation po/ca@valencia/LC_MESSAGES/libsoup-3.0-ca@valencia.mo
+[236/347] Building translation po/cs/LC_MESSAGES/libsoup-3.0-cs.mo
+[237/347] Building translation po/da/LC_MESSAGES/libsoup-3.0-da.mo
+[238/347] Building translation po/el/LC_MESSAGES/libsoup-3.0-el.mo
+[239/347] Building translation po/de/LC_MESSAGES/libsoup-3.0-de.mo
+[240/347] Building translation po/en_GB/LC_MESSAGES/libsoup-3.0-en_GB.mo
+[241/347] Building translation po/eo/LC_MESSAGES/libsoup-3.0-eo.mo
+[242/347] Building translation po/es/LC_MESSAGES/libsoup-3.0-es.mo
+[243/347] Building translation po/et/LC_MESSAGES/libsoup-3.0-et.mo
+[244/347] Building translation po/eu/LC_MESSAGES/libsoup-3.0-eu.mo
+[245/347] Building translation po/fa/LC_MESSAGES/libsoup-3.0-fa.mo
+[246/347] Building translation po/fi/LC_MESSAGES/libsoup-3.0-fi.mo
+[247/347] Building translation po/fr/LC_MESSAGES/libsoup-3.0-fr.mo
+[248/347] Building translation po/gd/LC_MESSAGES/libsoup-3.0-gd.mo
+[249/347] Building translation po/fur/LC_MESSAGES/libsoup-3.0-fur.mo
+[250/347] Building translation po/gl/LC_MESSAGES/libsoup-3.0-gl.mo
+[251/347] Building translation po/he/LC_MESSAGES/libsoup-3.0-he.mo
+[252/347] Building translation po/gu/LC_MESSAGES/libsoup-3.0-gu.mo
+[253/347] Building translation po/hi/LC_MESSAGES/libsoup-3.0-hi.mo
+[254/347] Building translation po/hu/LC_MESSAGES/libsoup-3.0-hu.mo
+[255/347] Building translation po/hr/LC_MESSAGES/libsoup-3.0-hr.mo
+[256/347] Building translation po/id/LC_MESSAGES/libsoup-3.0-id.mo
+[257/347] Building translation po/it/LC_MESSAGES/libsoup-3.0-it.mo
+[258/347] Building translation po/ja/LC_MESSAGES/libsoup-3.0-ja.mo
+[259/347] Building translation po/ka/LC_MESSAGES/libsoup-3.0-ka.mo
+[260/347] Building translation po/kab/LC_MESSAGES/libsoup-3.0-kab.mo
+[261/347] Building translation po/kk/LC_MESSAGES/libsoup-3.0-kk.mo
+[262/347] Building translation po/kn/LC_MESSAGES/libsoup-3.0-kn.mo
+[263/347] Building translation po/ko/LC_MESSAGES/libsoup-3.0-ko.mo
+[264/347] Building translation po/kw/LC_MESSAGES/libsoup-3.0-kw.mo
+[265/347] Building translation po/lt/LC_MESSAGES/libsoup-3.0-lt.mo
+[266/347] Building translation po/lv/LC_MESSAGES/libsoup-3.0-lv.mo
+[267/347] Building translation po/ml/LC_MESSAGES/libsoup-3.0-ml.mo
+[268/347] Building translation po/mr/LC_MESSAGES/libsoup-3.0-mr.mo
+[269/347] Building translation po/ms/LC_MESSAGES/libsoup-3.0-ms.mo
+[270/347] Building translation po/nb/LC_MESSAGES/libsoup-3.0-nb.mo
+[271/347] Building translation po/nl/LC_MESSAGES/libsoup-3.0-nl.mo
+[272/347] Building translation po/ne/LC_MESSAGES/libsoup-3.0-ne.mo
+[273/347] Compiling C object tests/websocket-test.p/websocket-test.c.o
+../tests/websocket-test.c: In function ‘test_ping_flood’:
+../tests/websocket-test.c:1625:15: warning: variable ‘idle’ set but not used [-Wunused-but-set-variable=]
+ 1625 |         guint idle = 0;
+      |               ^~~~
+[274/347] Building translation po/oc/LC_MESSAGES/libsoup-3.0-oc.mo
+[275/347] Building translation po/or/LC_MESSAGES/libsoup-3.0-or.mo
+[276/347] Building translation po/pa/LC_MESSAGES/libsoup-3.0-pa.mo
+[277/347] Building translation po/pl/LC_MESSAGES/libsoup-3.0-pl.mo
+[278/347] Building translation po/pt/LC_MESSAGES/libsoup-3.0-pt.mo
+[279/347] Building translation po/pt_BR/LC_MESSAGES/libsoup-3.0-pt_BR.mo
+[280/347] Building translation po/ru/LC_MESSAGES/libsoup-3.0-ru.mo
+[281/347] Building translation po/ro/LC_MESSAGES/libsoup-3.0-ro.mo
+[282/347] Building translation po/sk/LC_MESSAGES/libsoup-3.0-sk.mo
+[283/347] Building translation po/sr@latin/LC_MESSAGES/libsoup-3.0-sr@latin.mo
+[284/347] Building translation po/sl/LC_MESSAGES/libsoup-3.0-sl.mo
+[285/347] Building translation po/sr/LC_MESSAGES/libsoup-3.0-sr.mo
+[286/347] Building translation po/sv/LC_MESSAGES/libsoup-3.0-sv.mo
+[287/347] Building translation po/ta/LC_MESSAGES/libsoup-3.0-ta.mo
+[288/347] Building translation po/te/LC_MESSAGES/libsoup-3.0-te.mo
+[289/347] Building translation po/tg/LC_MESSAGES/libsoup-3.0-tg.mo
+[290/347] Building translation po/th/LC_MESSAGES/libsoup-3.0-th.mo
+[291/347] Building translation po/tr/LC_MESSAGES/libsoup-3.0-tr.mo
+[292/347] Building translation po/ug/LC_MESSAGES/libsoup-3.0-ug.mo
+[293/347] Building translation po/uk/LC_MESSAGES/libsoup-3.0-uk.mo
+[294/347] Building translation po/uz/LC_MESSAGES/libsoup-3.0-uz.mo
+[295/347] Building translation po/uz@cyrillic/LC_MESSAGES/libsoup-3.0-uz@cyrillic.mo
+[296/347] Building translation po/zh_CN/LC_MESSAGES/libsoup-3.0-zh_CN.mo
+[297/347] Building translation po/vi/LC_MESSAGES/libsoup-3.0-vi.mo
+[298/347] Building translation po/zh_HK/LC_MESSAGES/libsoup-3.0-zh_HK.mo
+[299/347] Building translation po/zh_TW/LC_MESSAGES/libsoup-3.0-zh_TW.mo
+[300/347] Linking target examples/get
+[301/347] Linking target examples/simple-httpd
+[302/347] Linking target examples/simple-proxy
+[303/347] Linking target tests/mock-pkcs11.so
+[304/347] Linking target examples/unix-socket-client
+[305/347] Linking target examples/unix-socket-server
+[306/347] Linking target tests/chunk-io-test
+[307/347] Linking target tests/cache-test
+[308/347] Linking target tests/coding-test
+[309/347] Linking target tests/context-test
+[310/347] Linking target tests/continue-test
+[311/347] Linking target tests/date-test
+[312/347] Linking target tests/digest-algorithms-test
+[313/347] Linking target tests/cookies-test
+[314/347] Linking target tests/digest-nonce-replay-test
+[315/347] Linking target tests/header-parsing-test
+[316/347] Linking target tests/forms-test
+[317/347] Linking target tests/http2-test
+[318/347] Linking target tests/http2-body-stream-test
+[319/347] Linking target tests/hsts-test
+[320/347] Linking target tests/hsts-db-test
+[321/347] Linking target tests/misc-test
+[322/347] Linking target tests/multipart-test
+[323/347] Linking target tests/multithread-test
+[324/347] Linking target tests/logger-test
+[325/347] Linking target tests/proxy-auth-cache-test
+[326/347] Linking target tests/ntlm-test
+[327/347] Linking target tests/range-test
+[328/347] Linking target tests/no-ssl-test
+[329/347] Linking target tests/redirect-test
+[330/347] Linking target tests/request-body-test
+[331/347] Linking target tests/samesite-test
+[332/347] Linking target tests/session-test
+[333/347] Linking target tests/server-auth-test
+[334/347] Linking target tests/server-mem-limit-test
+[335/347] Linking target tests/server-test
+[336/347] Linking target tests/sniffing-test
+[337/347] Linking target tests/ssl-test
+[338/347] Linking target tests/streaming-test
+[339/347] Linking target tests/tld-test
+[340/347] Linking target tests/uri-parsing-test
+[341/347] Linking target tests/timeout-test
+[342/347] Linking target tests/websocket-test
+[343/347] Linking target tests/unix-socket-test
+[344/347] Linking target tests/decompressor-test
+[345/347] Linking target tests/ntlm-test-helper
+[346/347] Linking target tests/ws-test-helper
+[347/347] Generating docs/reference/libsoup-doc with a custom command
+WARNING: Unknown namespace WebsocketCloseCode
+[enum@WebsocketCloseCode.TOO_BIG] instead of producing output larger than @max_output_size. Extensions
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+WARNING: Unknown namespace WebsocketCloseCode
+[enum@WebsocketCloseCode.TOO_BIG] instead of producing output larger than @max_output_size. Extensions
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[1/14] Linking target libsoup/libsoup-3.0.so.0.8.2
+[2/14] Generating symbol file libsoup/libsoup-3.0.so.0.8.2.p/libsoup-3.0.so.0.8.2.symbols
+[3/7] Generating libsoup/Soup-3.0.gir with a custom command (wrapped by meson to set env)
+[4/7] Generating libsoup/libsoup-3.0.vapi with a custom command
+[5/7] Generating libsoup/Soup-3.0.typelib with a custom command
+[6/7] Generating docs/reference/libsoup-doc with a custom command
+WARNING: Unknown namespace WebsocketCloseCode
+[enum@WebsocketCloseCode.TOO_BIG] instead of producing output larger than @max_output_size. Extensions
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+WARNING: Unknown namespace WebsocketCloseCode
+[enum@WebsocketCloseCode.TOO_BIG] instead of producing output larger than @max_output_size. Extensions
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[6/7] Installing files
+Installing libsoup/soup-enum-types.h to /usr/include/libsoup-3.0/libsoup
+Installing libsoup/libsoup-3.0.so.0.8.2 to /usr/lib
+Installing libsoup/Soup-3.0.gir to /usr/share/gir-1.0
+Installing libsoup/Soup-3.0.typelib to /usr/lib/girepository-1.0
+Installing libsoup/libsoup-3.0.vapi to /usr/share/vala/vapi
+Installing po/ab/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ab/LC_MESSAGES
+Installing po/an/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/an/LC_MESSAGES
+Installing po/as/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/as/LC_MESSAGES
+Installing po/be/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/be/LC_MESSAGES
+Installing po/bg/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/bg/LC_MESSAGES
+Installing po/bn_IN/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/bn_IN/LC_MESSAGES
+Installing po/bs/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/bs/LC_MESSAGES
+Installing po/ca/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ca/LC_MESSAGES
+Installing po/ca@valencia/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ca@valencia/LC_MESSAGES
+Installing po/cs/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/cs/LC_MESSAGES
+Installing po/da/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/da/LC_MESSAGES
+Installing po/de/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/de/LC_MESSAGES
+Installing po/el/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/el/LC_MESSAGES
+Installing po/en_GB/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/en_GB/LC_MESSAGES
+Installing po/eo/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/eo/LC_MESSAGES
+Installing po/es/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/es/LC_MESSAGES
+Installing po/et/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/et/LC_MESSAGES
+Installing po/eu/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/eu/LC_MESSAGES
+Installing po/fa/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/fa/LC_MESSAGES
+Installing po/fi/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/fi/LC_MESSAGES
+Installing po/fr/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/fr/LC_MESSAGES
+Installing po/fur/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/fur/LC_MESSAGES
+Installing po/gd/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/gd/LC_MESSAGES
+Installing po/gl/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/gl/LC_MESSAGES
+Installing po/gu/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/gu/LC_MESSAGES
+Installing po/he/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/he/LC_MESSAGES
+Installing po/hi/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/hi/LC_MESSAGES
+Installing po/hr/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/hr/LC_MESSAGES
+Installing po/hu/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/hu/LC_MESSAGES
+Installing po/id/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/id/LC_MESSAGES
+Installing po/it/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/it/LC_MESSAGES
+Installing po/ja/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ja/LC_MESSAGES
+Installing po/ka/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ka/LC_MESSAGES
+Installing po/kab/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/kab/LC_MESSAGES
+Installing po/kk/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/kk/LC_MESSAGES
+Installing po/kn/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/kn/LC_MESSAGES
+Installing po/ko/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ko/LC_MESSAGES
+Installing po/kw/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/kw/LC_MESSAGES
+Installing po/lt/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/lt/LC_MESSAGES
+Installing po/lv/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/lv/LC_MESSAGES
+Installing po/ml/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ml/LC_MESSAGES
+Installing po/mr/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/mr/LC_MESSAGES
+Installing po/ms/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ms/LC_MESSAGES
+Installing po/nb/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/nb/LC_MESSAGES
+Installing po/ne/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ne/LC_MESSAGES
+Installing po/nl/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/nl/LC_MESSAGES
+Installing po/oc/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/oc/LC_MESSAGES
+Installing po/or/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/or/LC_MESSAGES
+Installing po/pa/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/pa/LC_MESSAGES
+Installing po/pl/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/pl/LC_MESSAGES
+Installing po/pt/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/pt/LC_MESSAGES
+Installing po/pt_BR/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/pt_BR/LC_MESSAGES
+Installing po/ro/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ro/LC_MESSAGES
+Installing po/ru/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ru/LC_MESSAGES
+Installing po/sk/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/sk/LC_MESSAGES
+Installing po/sl/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/sl/LC_MESSAGES
+Installing po/sr/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/sr/LC_MESSAGES
+Installing po/sr@latin/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/sr@latin/LC_MESSAGES
+Installing po/sv/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/sv/LC_MESSAGES
+Installing po/ta/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ta/LC_MESSAGES
+Installing po/te/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/te/LC_MESSAGES
+Installing po/tg/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/tg/LC_MESSAGES
+Installing po/th/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/th/LC_MESSAGES
+Installing po/tr/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/tr/LC_MESSAGES
+Installing po/ug/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/ug/LC_MESSAGES
+Installing po/uk/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/uk/LC_MESSAGES
+Installing po/uz/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/uz/LC_MESSAGES
+Installing po/uz@cyrillic/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/uz@cyrillic/LC_MESSAGES
+Installing po/vi/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/vi/LC_MESSAGES
+Installing po/zh_CN/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/zh_CN/LC_MESSAGES
+Installing po/zh_HK/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/zh_HK/LC_MESSAGES
+Installing po/zh_TW/LC_MESSAGES/libsoup-3.0.mo to /usr/share/locale/zh_TW/LC_MESSAGES
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.priority.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_force_http1.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.WebsocketExtension.get_request_params.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.get_uris.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_free_param_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.listen_socket.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.Encoding.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_connect_start.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthManager.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_domain.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_response_body.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.DEPRECATED_FOR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.listen.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.FORM_MIME_TYPE_URLENCODED.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/favicon.ico to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.remove_websocket_extension.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.WebsocketConnection.pong.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_content_length.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Auth.get_protection_space.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.ContentSniffer.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.get_domain.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/go-up-symbolic.png to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.is_for_proxy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Message.new_from_encoded_form.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-BoldItalic.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.SameSitePolicy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.headers_parse_request.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_metrics.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_name.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_tls_start.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.CookieJar.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_expires.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.ServerCallback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Logger.set_response_filter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthNegotiate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.authenticate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_tls_client_certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.websocket_server_process_handshake.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Logger.set_printer.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.MessageHeadersType.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_tls_protocol_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_and_read_finish.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.Status.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_request_body_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/client-thread-safety.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.WebsocketExtension.process_incoming_message_with_limit.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.get_listeners.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_response_header_bytes_received.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.add_header_handler.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.WebsocketExtension.process_outgoing_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.request-compression-dictionary.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/migrating-from-libsoup-2.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.request-headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.accept-language-auto.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.MessageBody.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.is_session_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_encoding.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_name.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.get_protection_space.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Server.request_started.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.websocket_connect_finish.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.max-incoming-payload-size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_user_agent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.free_ranges.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.URIComponent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthNTLM.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/favicon-180x180.png to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-MediumItalic.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.ServerMessage.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/iface.SessionFeature.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Server.request-started.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Multipart.append_form_string.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.hsts-enforced.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_tls_peer_certificate_errors.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthDomain.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.Cache.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_http_only.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Auth.scheme-name.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Italic.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.MessageHeadersIter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-MediumItalic.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Multipart.append_form_file.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_ranges.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_parse_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.form_decode.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.is_feature_disabled.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.got-body.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.get_micro_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.tld_domain_is_public_suffix.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.CookieJarText.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/server-howto.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_expectations.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_parse_semi_param_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.add_cookie_full.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Server.server-header.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.get_realm.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.equal.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_tls_database.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_accept_language_auto.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Multipart.get_length.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.DEPRECATED_IN_3_0_FOR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_response_headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.cookies_from_response.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_remote_address.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.domain_matches.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MultipartInputStream.next_part.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.websocket_client_prepare_handshake.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_method.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/error.TLDError.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Medium.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.set_tls_certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.add_websocket_handler.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Auth.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.got_chunk.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_keepalive_pong_timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.is_authenticated.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.WebsocketConnection.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/flags.Expectation.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.remove_path.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.is-top-level-navigation.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cache.get_max_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.request-certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_io_stream.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.free.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.MessageBody.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.CookieJarDB.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketExtension.get_request_params.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_parse_semi_param_list_strict.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.set_response.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_tls_peer_certificate_errors.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.MessageHeaders.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_content_disposition.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.WebsocketConnection.message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.WebsocketExtension.configure.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_value.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.accept_iostream.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_request_start.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.CompressionDictionaryRequest.dictionary.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Server.request-finished.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Auth.can_authenticate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_g_string_append_param_quoted.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.form_decode_multipart.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_site_for_cookies.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_content_disposition.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/fonts.css to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.remove_auth_domain.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_is_options_ping.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomainDigest.auth-data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.is_https.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Multipart.to_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Medium.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.tls-interaction.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.starting.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.HSTSEnforcer.changed.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/solarized-light.css to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_compression_dictionary_hash.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Server.request_aborted.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.HSTSEnforcer.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_max_total_message_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.got-informational.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.WebsocketConnection.error.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.check_password.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Cache.get_cacheability.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.HSTSEnforcer.changed.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.ServerMessage.tls-peer-certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_and_read.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/SourceCodePro-It.ttf.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.MultipartInputStream.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.listen_local.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.form_encode_hash.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_max_incoming_payload_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.cancel.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.get_info.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.AuthDomainDigest.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.ref.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.close.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_connection_type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_async_result_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/favicon-32x32.png to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJarDB.get_max_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.get_tls_certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Medium.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_parse_param_list_strict.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.add_feature_by_type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.get_authorization.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_fetch_start.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.headers_parse.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.finished.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.set_cookie_with_first_party.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_request_body_from_bytes.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/libsoup-3.0.devhelp2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_socket.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_response_headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.UNAVAILABLE.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.set_tls_auth_mode.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/SourceCodePro-Semibold.ttf.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.accept-language.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSEnforcer.get_policies.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.Cookie.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.update.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomainDigest.set_auth_callback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_request_headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.set_redirect.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.DEPRECATED_IN_3_6_FOR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.includes_subdomains.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.add_websocket_extension.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_extensions.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.AuthDomain.accepts.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.clear.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.is_cancelled.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.add_auth_domain.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.MICRO_VERSION.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Regular.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Session.request_unqueued.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/flags.MessageFlags.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.DateFormat.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Logger.level.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.connection-type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.get_realm.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.unpause.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_request_body_bytes_sent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Message.new_from_multipart.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.truncate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.accept-certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cache.set_max_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_priority.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.is_options_ping.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.reason-phrase.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.check_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_async.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Auth.authenticate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.MultipartInputStream.message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_same_site_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.ServerWebsocketCallback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/favicon-192x192.png to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.cookies_free.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_proxy_resolver.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.challenge.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.copy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.form_encode_datalist.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.wrote-body-data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.remove_feature_by_type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.Message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_value.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.uri_decode_data_uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_remote_address.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.wrote-body.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.got-body-data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.unpause_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.set_max_total_message_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_content_type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cache.clear.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CompressionDictionaryRequest.set_dictionary.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Multipart.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Message.new_options_ping.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.wrote-informational.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.CookieJarText.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.COOKIE_MAX_AGE_ONE_DAY.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.LoggerFilter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Session.request-queued.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthDomainBasic.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Auth.realm.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_accept_language_auto.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ContentSniffer.sniff.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.uri_equal.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_connection_id.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSEnforcer.set_session_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.preconnect_async.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.HSTSPolicy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.got-chunk.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.cookies_from_request.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.disconnected.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_expectations.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.cookies_to_cookie_header.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-BoldItalic.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Session.new_with_options.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cache.dump.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.unref.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Regular.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.set_accept_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.can_authenticate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.accept-certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.Server.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.MINOR_VERSION.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_max_conns.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.to_set_cookie_header.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Regular.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Auth.update.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_and_read_async.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.MessageHeadersIter.init.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/error.CookieJarError.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketExtension.get_response_params.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.CookieJar.save.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.get_tls_auth_mode.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.CookieJar.read-only.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.origin.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_expires.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomainBasic.auth-callback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-MediumItalic.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Server.request_finished.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Multipart.new_from_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.CookieJar.changed.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.HSTSEnforcerDB.filename.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_free_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.headers_parse_response.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-MediumItalic.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.max-total-message-size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.WebsocketDataType.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_g_string_append_param.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_status.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Auth.is-for-proxy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.applies_to_uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Italic.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_site_for_cookies.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomain.generic-auth-callback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomain.proxy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_tls_interaction.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.Logger.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.AuthDomainDigest.encode_password.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_tls_ciphersuite_name.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.tls-protocol-version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Server.request-read.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.response-headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/flags.ServerListenOptions.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_idle_timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.HSTSPolicy.new_from_response.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_content_range.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.HSTSPolicy.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.HTTP_URI_FLAGS.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.state.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_and_splice_async.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthDigest.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.remote-address.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/client-basic.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Auth.is-cancelled.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_connect_end.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomainBasic.set_auth_callback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.wrote-headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.AuthDomainBasicAuthCallback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.MessagePriority.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.WebsocketConnection.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Black.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.AuthNegotiate.supported.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.CookieJar.changed.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_keepalive_interval.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_close_data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.equal.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.set_filter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSEnforcer.has_valid_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.pause_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.complete.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_ranges.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Auth.is_ready.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.WebsocketExtension.process_incoming_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cache.load.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Logger.get_max_body_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.HSTSEnforcerDB.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Message.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Server.request-aborted.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.keepalive-pong-timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.COOKIE_MAX_AGE_ONE_YEAR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_dns_end.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Italic.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Black.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_headers_type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Bold.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.websocket_server_check_handshake.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.MultipartInputStream.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.HSTSEnforcerDB.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.all_cookies.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/error.WebsocketError.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.content-sniffed.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Server.tls-auth-mode.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/style.css to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_accept_language.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_user_agent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.Session.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_close_code.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_compression_dictionary_id.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.network-event.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_same_site_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.keepalive-interval.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthManager.clear_cached_credentials.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.WebsocketExtension.get_response_params.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.WebsocketState.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.websocket_connect_async.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_max_conns_per_host.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.MessageHeadersForeachFunc.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.set_keepalive_pong_timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.wrote-body.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_http_only.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.websocket_client_verify_handshake.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Auth.is-authenticated.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.CookieJarDB.max-size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Logger.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.idle-timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_dns_start.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-BlackItalic.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/opensearch.xml to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Cache.cache-dir.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.get_tls_database.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Auth.is_authenticated.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_request_header_bytes_sent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.free.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_local_address.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.is-options-ping.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_is_top_level_navigation.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/fzy.js to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.io-stream.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_first_party.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.proxy-resolver.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_parse_param_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_parse_quality_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.copy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/flags.Cacheability.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_compression_dictionary_id.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.CookieJarText.filename.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.get_minor_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Logger.set_request_filter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.replace.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomainBasic.auth-data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.covers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.COOKIE_MAX_AGE_ONE_HOUR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.DEPRECATED_IN_3_2_FOR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.tls-ciphersuite-name.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.CompressionDictionaryRequest.cancelled.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_flags.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthDomainDigest.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.WebsocketCloseCode.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.HTTPVersion.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_local_address.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.protocol.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSEnforcer.get_domains.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.FORM_MIME_TYPE_MULTIPART.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.AuthDomain.challenge.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Server.raw-paths.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.date_time_to_string.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Cache.cache-type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.DEPRECATED_IN_3_8_FOR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.Status.get_phrase.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.CookieJar.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.got-headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.HSTSPolicy.new_session_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/index.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.send_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.tls_client_certificate_password_request_complete.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Logger.max-body-size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.max-conns-per-host.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.set_tls_database.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.cookies_to_request.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.get_accept_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.set_generic_auth_callback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.clean_connection_headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_http_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.Multipart.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.send_binary.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Bold.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/client-tls.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.AuthDomainBasic.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Auth.get_authorization.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/build-howto.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_path.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.get_max_age.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_is_options_ping.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/search.js to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_accept_language.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.headers_parse_status_line.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Bold.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.status-code.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.WebsocketExtension.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_tls_interaction.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/main.js to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Session.request-unqueued.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.header_contains.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Regular.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.set_http_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Bold.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketExtension.process_incoming_message_with_limit.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.MessageMetrics.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/error.SessionError.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.http-version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSEnforcer.is_persistent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.add_status_code_handler.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_finish.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_protocol.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomain.realm.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.CookieJarAcceptPolicy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.HSTS_POLICY_MAX_AGE_PAST.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_origin.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.get_major_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-BoldItalic.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.date_time_new_from_http_string.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MultipartInputStream.next_part_async.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.CookieJarDB.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Server.tls-database.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.CookieJarDB.filename.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_method.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.WebsocketError.quark.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-BoldItalic.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_feature.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Server.tls-certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.site-for-cookies.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.restarted.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.HSTSPolicy.new_full.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.HSTSEnforcer.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.get_cookies.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_remote_connectable.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.CookieJarDB.new_with_error.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_path.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_domain.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.CHECK_VERSION.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_tls_database.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJarDB.set_max_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_response_body_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.unref.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketExtension.process_outgoing_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/classes_hierarchy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.AuthDomain.check_password.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Server.request_read.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CompressionDictionaryRequest.cancel.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.Cookie.parse.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.is_expired.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.ServerMessage.tls-peer-certificate-errors.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.wrote_chunk.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.set_keepalive_interval.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_request_body.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.pause.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.cookies_to_response.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.set_status.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_http_version.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthManager.use_auth.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.request-certificate-password.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.disable_feature.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.Auth.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Multipart.free.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cache.flush.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_reason_phrase.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.AuthBasic.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.MessageHeaders.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.CookieJar.accept-policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.is_ready.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_content_range.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.set_cookie.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketExtension.configure.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_feature_for_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Cookie.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.HSTSEnforcer.is_persistent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.LoggerLogLevel.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.add_cookie.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketExtension.process_incoming_message.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.tld_get_base_domain.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_flags.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.SessionError.quark.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.max-conns.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.tls-peer-certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.form_encode.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.add_early_handler.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Auth.authority.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.foreach.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.remote-connectable.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.is_keepalive.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.VERSION_MIN_REQUIRED.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.authenticate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.append_take.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.to_cookie_header.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.add_feature.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.is_persistent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.tls-peer-certificate-errors.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_secure.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.accepts.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.Message.wrote-body-data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.first-party.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.get_chunk.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.WebsocketConnectionType.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.WebsocketExtensionDeflate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.remove_handler.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.LoggerPrinter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_request_body.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.WebsocketConnection.extensions.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Logger.set_max_body_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_contains_case_sensitive.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.get_cookie_list.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.WebsocketConnection.closing.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/struct.Range.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.WebsocketExtensionManager.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.listen_all.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.preconnect_finish.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_first_party.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.get_state.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/urlmap.js to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.AuthDomainGenericAuthCallback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.wrote-headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.CompressionDictionaryRequest.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_tls_peer_certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.flatten.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.user-agent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomain.generic-auth-data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.delete_cookie.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.finished.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_response_body_bytes_received.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.abort.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.got-body.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.header_contains.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Multipart.get_part.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_force_http1.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.AuthDomainDigestAuthCallback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_request_headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.append_bytes.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.get_cookie_list_with_same_site_info.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/solarized-dark.css to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.flags.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.get_authority.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_status.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.remove_feature.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.form_encode_valist.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.HSTSEnforcer.has_valid_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_response_end.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Cache.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_remote_host.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.set_max_age.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.CookieJarError.quark.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_one.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/SourceCodePro-Regular.ttf.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.COOKIE_MAX_AGE_ONE_WEEK.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.append.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.set_idle_timeout.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/client-advanced.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_reason_phrase.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_content_length.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.ContentSniffer.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.CookieJar.add_cookie_with_first_party.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.get_secure.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.wrote-chunk.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_tls_peer_certificate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.add_handler.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.tls-database.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/callback.AuthDomainFilter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.has_feature.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Message.new_from_uri.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomainDigest.auth-callback.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.Session.request_queued.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.MessageHeadersIter.next.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.set_range.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/const.MAJOR_VERSION.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_encoding.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Message.method.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.MemoryUse.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Server.disconnect.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MultipartInputStream.next_part_finish.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/vfunc.CookieJar.is_persistent.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.AuthDomain.add_path.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.Session.local-address.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.DEPRECATED_IN_3_4_FOR.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/enum.CacheType.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.send_text.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.get_content_type.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.WebsocketConnection.set_max_incoming_payload_size.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.add_flags.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.got-headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-BlackItalic.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.free_protection_space.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MultipartInputStream.get_headers.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.ServerMessage.connected.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/type_func.TLDError.quark.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/favicon-16x16.png to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/signal.WebsocketConnection.closed.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.header_equals.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.get_response_start.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.steal_connection.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatText-Italic.woff2 to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.ServerMessage.get_method.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_and_splice_finish.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSEnforcer.set_policy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomain.filter-data.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.remove_flags.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageMetrics.copy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.append.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/func.uri_copy.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.send_and_splice.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_is_top_level_navigation.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/property.AuthDomain.filter.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Session.get_proxy_resolver.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.ref.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.set_accumulate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/index.json to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Multipart.append_part.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.get_compression_dictionary_hash.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.HSTSPolicy.get_expires.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Server.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.set_priority.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Cookie.free.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/class.ContentDecoder.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageBody.get_accumulate.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/ctor.Session.new.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Message.query_flags.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/RedHatDisplay-Medium.woff to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.Auth.get_scheme_name.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/docs/reference/libsoup-3.0/method.MessageHeaders.remove.html to /usr/share/doc/libsoup-3.0
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/auth/soup-auth.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/auth/soup-auth-manager.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/cache/soup-cache.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/content-decoder/soup-compression-dictionary-request.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/content-decoder/soup-content-decoder.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/content-sniffer/soup-content-sniffer.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/cookies/soup-cookie.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/cookies/soup-cookie-jar.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/cookies/soup-cookie-jar-db.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/cookies/soup-cookie-jar-text.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/hsts/soup-hsts-enforcer.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/hsts/soup-hsts-enforcer-db.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/hsts/soup-hsts-policy.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/server/soup-auth-domain.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/server/soup-auth-domain-basic.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/server/soup-auth-domain-digest.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/server/soup-message-body.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/server/soup-server.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/server/soup-server-message.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/websocket/soup-websocket.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/websocket/soup-websocket-connection.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/websocket/soup-websocket-extension.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/websocket/soup-websocket-extension-deflate.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/websocket/soup-websocket-extension-manager.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-date-utils.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-form.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-headers.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-logger.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-message.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-message-headers.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-message-metrics.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-method.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-multipart.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-multipart-input-stream.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-session.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-session-feature.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-status.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-tld.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-types.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/libsoup/soup-uri-utils.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/libsoup/include/soup.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/libsoup/soup-version.h to /usr/include/libsoup-3.0/libsoup
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/meson-private/libsoup-3.0.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libsoup/libsoup-3.8.2/build/meson-private/libsoup-3.0.deps to /usr/share/vala/vapi
+Installing symlink pointing to libsoup-3.0.so.0.8.2 to /usr/lib/libsoup-3.0.so.0
+Installing symlink pointing to libsoup-3.0.so.0 to /usr/lib/libsoup-3.0.so
+3.8.2
+Updated registry for libsoup to version 3.8.2
+[VERSION] libsoup: 3.8.2
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package libsoup in /var/lib/custom-packages/

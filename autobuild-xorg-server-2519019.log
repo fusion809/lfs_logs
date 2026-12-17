@@ -1,0 +1,132 @@
+[04:33:23] Found custom package for xorg-server, bypassing BLFS aliases.
+[04:33:23] Custom package detected at /home/fusion809/lfs_packaging/xorg-server (package: xorg-server)
+[04:33:23] Extracting dependencies for custom package 'xorg-server'...
+[04:33:24] Required deps: brotli bzip2 dbus elfutils expat freetype gcc glibc icu libdrm libepoxy libffi libfontenc libglvnd libpciaccess libpng libtirpc libx11 libxau libxcb libxcvt libxdmcp libxext libxfont2 libxml2 libxshmfence libxxf86vm llvm lm-sensors mesa nettle pixman spirv-tools systemd xz zlib zstd 
+[04:33:25] Dependency 'brotli' already installed.
+[04:33:25] Dependency 'bzip2' already installed.
+[04:33:25] Dependency 'dbus' already installed.
+[04:33:25] Dependency 'elfutils' already installed.
+[04:33:25] Dependency 'expat' already installed.
+[04:33:25] Dependency 'freetype' already installed.
+[04:33:25] Dependency 'gcc' already installed.
+[04:33:25] Dependency 'glibc' already installed.
+[04:33:25] Dependency 'icu' already installed.
+[04:33:25] Dependency 'libdrm' already installed.
+[04:33:25] Dependency 'libepoxy' already installed.
+[04:33:25] Dependency 'libffi' already installed.
+[04:33:25] Dependency 'libfontenc' already installed.
+[04:33:25] Dependency 'libglvnd' already installed.
+[04:33:25] Dependency 'libpciaccess' already installed.
+[04:33:25] Dependency 'libpng' already installed.
+[04:33:25] Dependency 'libtirpc' already installed.
+[04:33:25] Dependency 'libx11' already installed.
+[04:33:25] Dependency 'libxau' already installed.
+[04:33:25] Dependency 'libxcb' already installed.
+[04:33:26] Dependency 'libxcvt' already installed.
+[04:33:26] Dependency 'libxdmcp' already installed.
+[04:33:26] Dependency 'libxext' already installed.
+[04:33:26] Dependency 'libxfont2' already installed.
+[04:33:26] Dependency 'libxml2' already installed.
+[04:33:26] Dependency 'libxshmfence' already installed.
+[04:33:26] Dependency 'libxxf86vm' already installed.
+[04:33:26] Dependency 'llvm' already installed.
+[04:33:26] Dependency 'lm-sensors' already installed.
+[04:33:26] Dependency 'mesa' already installed.
+[04:33:26] Dependency 'nettle' already installed.
+[04:33:26] Dependency 'pixman' already installed.
+[04:33:26] Dependency 'spirv-tools' already installed.
+[04:33:26] Dependency 'systemd' already installed.
+[04:33:26] Dependency 'xz' already installed.
+[04:33:26] Dependency 'zlib' already installed.
+[04:33:26] Dependency 'zstd' already installed.
+[VERSION] xorg-server: 26.1.0
+[04:33:30] Installing xorg-server version: 26.1.0
+[04:33:30] Starting remote custom build for xorg-server...
+--2026-12-17 04:34:11--  https://www.x.org/pub/individual/xserver/xorg-server-26.1.0.tar.xz
+Resolving www.x.org (www.x.org)... 151.101.195.52, 151.101.67.52, 151.101.131.52, ...
+Connecting to www.x.org (www.x.org)|151.101.195.52|:443... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: http://www.x.org/archive/individual/xserver/xorg-server-26.1.0.tar.xz [following]
+URL transformed to HTTPS due to an HSTS policy
+--2026-12-17 04:34:12--  https://www.x.org/archive/individual/xserver/xorg-server-26.1.0.tar.xz
+Reusing existing connection to www.x.org:443.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://xorg.freedesktop.org/archive/individual/xserver/xorg-server-26.1.0.tar.xz [following]
+--2026-12-17 04:34:13--  https://xorg.freedesktop.org/archive/individual/xserver/xorg-server-26.1.0.tar.xz
+Resolving xorg.freedesktop.org (xorg.freedesktop.org)... 131.252.210.176
+Connecting to xorg.freedesktop.org (xorg.freedesktop.org)|131.252.210.176|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2890148 (2.8M) [application/x-xz]
+Saving to: ‘xorg-server-26.1.0.tar.xz’
+
+          xorg-serv   0%[                    ]       0  --.-KB/s                        xorg-serve   1%[                    ]  46.79K   129KB/s                       xorg-server   6%[>                   ] 171.79K   292KB/s                      xorg-server-  13%[=>                  ] 367.10K   402KB/s                     xorg-server-2  30%[=====>              ] 874.91K   785KB/s                    xorg-server-26  67%[============>       ]   1.86M  1.42MB/s               xorg-server-26.1.0. 100%[===================>]   2.76M  1.98MB/s    in 1.4s    
+
+2026-12-17 04:34:15 (1.98 MB/s) - ‘xorg-server-26.1.0.tar.xz’ saved [2890148/2890148]
+
+Getting and applying xorg-server-21.1.26-dri.patch
+--2026-12-17 04:34:20--  https://www.linuxfromscratch.org/patches/lfs/development/xorg-server-21.1.26-dri.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-17 04:34:22 ERROR 404: Not Found.
+
+--2026-12-17 04:34:22--  https://www.linuxfromscratch.org/patches/blfs/svn/xorg-server-21.1.26-dri.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-17 04:34:23 ERROR 404: Not Found.
+
+--2026-12-17 04:34:23--  https://www.linuxfromscratch.org/glfs/view/dev/download/xorg-server/xorg-server-21.1.26-dri.patch
+Resolving www.linuxfromscratch.org (www.linuxfromscratch.org)... 208.118.68.85
+Connecting to www.linuxfromscratch.org (www.linuxfromscratch.org)|208.118.68.85|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 134234 (131K)
+Saving to: ‘xorg-server-21.1.26-dri.patch’
+
+          xorg-serv   0%[                    ]       0  --.-KB/s                        xorg-serve  11%[=>                  ]  15.39K  74.6KB/s                       xorg-server  35%[======>             ]  46.64K   110KB/s                      xorg-server-  83%[===============>    ] 109.14K   170KB/s               xorg-server-21.1.26 100%[===================>] 131.09K   204KB/s    in 0.6s    
+
+2026-12-17 04:34:25 (204 KB/s) - ‘xorg-server-21.1.26-dri.patch’ saved [134234/134234]
+
+The next patch would create the file glx/glx_dri/glxdri2.c,
+which already exists!  Skipping patch.
+1 out of 1 hunk ignored
+The next patch would create the file glx/glx_dri/glxdricommon.c,
+which already exists!  Skipping patch.
+1 out of 1 hunk ignored
+The next patch would create the file glx/glx_dri/glxdricommon.h,
+which already exists!  Skipping patch.
+1 out of 1 hunk ignored
+The next patch would create the file glx/glx_dri/glxdriswrast.c,
+which already exists!  Skipping patch.
+1 out of 1 hunk ignored
+The next patch would delete the file glx/glxdri2.c,
+which does not exist!  Skipping patch.
+1 out of 1 hunk ignored
+The next patch would delete the file glx/glxdricommon.c,
+which does not exist!  Skipping patch.
+1 out of 1 hunk ignored
+The next patch would delete the file glx/glxdricommon.h,
+which does not exist!  Skipping patch.
+1 out of 1 hunk ignored
+The next patch would delete the file glx/glxdriswrast.c,
+which does not exist!  Skipping patch.
+1 out of 1 hunk ignored
+patching file glx/glxext.c
+Hunk #1 FAILED at 272.
+1 out of 1 hunk FAILED -- saving rejects to file glx/glxext.c.rej
+patching file glx/meson.build
+Reversed (or previously applied) patch detected!  Skipping patch.
+3 out of 3 hunks ignored -- saving rejects to file glx/meson.build.rej
+patching file include/meson.build
+Reversed (or previously applied) patch detected!  Skipping patch.
+2 out of 2 hunks ignored -- saving rejects to file include/meson.build.rej
+patching file meson.build
+Hunk #1 succeeded at 459 with fuzz 1 (offset 50 lines).
+patching file meson_options.txt
+Hunk #1 succeeded at 30 with fuzz 1 (offset 7 lines).
+[ERROR] build.sh exited with code 1 for xorg-server
+[ERROR] Custom build failed for xorg-server
+[04:34:25] ========================================
+[04:34:25] Build completed with 1 failure(s):
+[04:34:25]   - xorg-server
+[04:34:25] ========================================

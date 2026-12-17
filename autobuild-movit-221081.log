@@ -1,0 +1,45 @@
+[09:34:06] Found custom package for movit, bypassing BLFS aliases.
+[09:34:07] Custom package detected at /home/fusion809/lfs_packaging/movit (package: movit)
+[09:34:07] Extracting dependencies for custom package 'movit'...
+[09:34:07] Required deps: eigen fftw gcc glibc gtest sdl2-compat 
+[09:34:07] Dependency 'eigen' already installed.
+[09:34:07] Dependency 'fftw' already installed.
+[09:34:07] Dependency 'gcc' already installed.
+[09:34:07] Dependency 'glibc' already installed.
+[09:34:07] Dependency 'gtest' already installed.
+[09:34:07] Dependency 'sdl2-compat' already installed.
+[VERSION] movit: 1.7.3
+[09:34:11] Installing movit version: 1.7.3
+[09:34:11] Starting remote custom build for movit...
+--2026-12-16 09:34:33--  https://movit.sesse.net//movit-1.7.3.tar.gz
+Resolving movit.sesse.net (movit.sesse.net)... 193.35.52.50, 2001:67c:29f4::50
+Connecting to movit.sesse.net (movit.sesse.net)|193.35.52.50|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 624745 (610K) [application/x-gzip]
+Saving to: ‘movit-1.7.3.tar.gz’
+
+movit-1.7.3.tar.gz    0%[                    ]       0  --.-KB/s               movit-1.7.3.tar.gz    5%[>                   ]  32.00K  79.6KB/s               movit-1.7.3.tar.gz   10%[=>                  ]  64.00K  97.7KB/s               movit-1.7.3.tar.gz   18%[==>                 ] 112.00K   126KB/s               movit-1.7.3.tar.gz   28%[====>               ] 176.00K   157KB/s               movit-1.7.3.tar.gz   45%[========>           ] 280.00K   211KB/s               movit-1.7.3.tar.gz   70%[=============>      ] 428.00K   278KB/s               movit-1.7.3.tar.gz  100%[===================>] 610.10K   358KB/s    in 1.7s    
+
+2026-12-16 09:34:37 (358 KB/s) - ‘movit-1.7.3.tar.gz’ saved [624745/624745]
+
+Upstream version and arch ver differ, so patch may fail.
+--2026-12-16 09:34:42--  https://gitlab.archlinux.org/archlinux/packaging/packages/movit/-/raw/main/movit-use-system-gtest.patch?ref_type=heads&inline=false
+Resolving gitlab.archlinux.org (gitlab.archlinux.org)... 213.133.111.15, 2a01:4f8:222:174c::1
+Connecting to gitlab.archlinux.org (gitlab.archlinux.org)|213.133.111.15|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1464 (1.4K) [application/octet-stream]
+Saving to: ‘movit-use-system-gtest.patch’
+
+          movit-use   0%[                    ]       0  --.-KB/s               movit-use-system-gt 100%[===================>]   1.43K  --.-KB/s    in 0s      
+
+2026-12-16 09:34:44 (380 MB/s) - ‘movit-use-system-gtest.patch’ saved [1464/1464]
+
+patching file Makefile.in
+Hunk #1 FAILED at 21.
+1 out of 2 hunks FAILED -- saving rejects to file Makefile.in.rej
+[ERROR] build.sh exited with code 1 for movit
+[ERROR] Custom build failed for movit
+[09:34:44] ========================================
+[09:34:44] Build completed with 1 failure(s):
+[09:34:44]   - movit
+[09:34:44] ========================================

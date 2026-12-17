@@ -1,0 +1,127 @@
+[08:05:30] Build order resolved: gh vim
+[08:05:30] Found custom package for gh, bypassing BLFS aliases.
+[08:05:31] Custom package detected at /home/fusion809/lfs_packaging/gh (package: gh)
+[08:05:31] Checking conflicting package(s) for 'gh': gh-bin 
+[08:05:31] Extracting dependencies for custom package 'gh'...
+[08:05:31] Required deps: glibc 
+[08:05:31] Dependency 'glibc' already installed.
+[VERSION] gh: 2.108.0
+[08:05:33] Installing gh version: 2.108.0
+[08:05:33] Starting remote custom build for gh...
+--2026-12-17 08:05:55--  https://github.com/cli/cli/archive/v2.108.0.tar.gz
+Resolving github.com (github.com)... 4.196.32.112
+Connecting to github.com (github.com)|4.196.32.112|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/cli/cli/tar.gz/refs/tags/v2.108.0 [following]
+--2026-12-17 08:05:55--  https://codeload.github.com/cli/cli/tar.gz/refs/tags/v2.108.0
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘cli-2.108.0.tar.gz’
+
+cli-2.108.0.tar.gz      [<=>                 ]       0  --.-KB/s               cli-2.108.0.tar.gz      [ <=>                ] 527.99K  2.56MB/s               cli-2.108.0.tar.gz      [  <=>               ]   1.42M  3.54MB/s               cli-2.108.0.tar.gz      [   <=>              ]   2.68M  4.44MB/s               cli-2.108.0.tar.gz      [    <=>             ]   4.00M  4.97MB/s               cli-2.108.0.tar.gz      [     <=>            ]   5.36M  5.33MB/s               cli-2.108.0.tar.gz      [      <=>           ]   6.79M  5.64MB/s               cli-2.108.0.tar.gz      [       <=>          ]   7.69M  5.47MB/s               cli-2.108.0.tar.gz      [        <=>         ]  10.00M  6.22MB/s               cli-2.108.0.tar.gz      [         <=>        ]  11.63M  6.43MB/s               cli-2.108.0.tar.gz      [          <=>       ]  13.23M  6.59MB/s               cli-2.108.0.tar.gz      [           <=>      ]  14.84M  6.71MB/s               cli-2.108.0.tar.gz      [            <=>     ]  15.17M  6.74MB/s    in 2.2s    
+
+2026-12-17 08:05:57 (6.74 MB/s) - ‘cli-2.108.0.tar.gz’ saved [15910173]
+
+GOOS= GOARCH= GOARM= GOFLAGS= CGO_ENABLED= go build -o script/build script/build.go
+go build -trimpath -ldflags "-X github.com/cli/cli/v2/internal/build.Date=2026-12-17 -X github.com/cli/cli/v2/internal/build.Version=833445a5 " -o bin/gh ./cmd/gh
+go: downloading golang.org/x/text v0.45.0
+go: downloading golang.org/x/term v0.49.0
+go: downloading github.com/zalando/go-keyring v0.2.9
+go: downloading charm.land/bubbletea/v2 v2.3.0
+go: downloading github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94
+go: downloading github.com/sigstore/sigstore-go v1.4.2
+go: downloading google.golang.org/grpc v1.86.0
+go: downloading golang.org/x/crypto v0.61.0
+go: downloading github.com/bits-and-blooms/bitset v1.24.6
+go: downloading github.com/sigstore/rekor-tiles/v2 v2.4.11
+go: downloading golang.org/x/mod v0.44.0
+go: downloading go.yaml.in/yaml/v3 v3.0.6
+go: downloading golang.org/x/net v0.64.0
+go: downloading github.com/sigstore/timestamp-authority/v2 v2.2.2
+go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261118221215-c8830f628b3f
+go: downloading github.com/go-openapi/runtime v0.33.6
+go: downloading github.com/go-openapi/strfmt v0.27.5
+go: downloading github.com/sigstore/rekor v1.6.6
+go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
+go: downloading github.com/go-openapi/swag/jsonutils v0.29.3
+go: downloading github.com/go-openapi/swag/fileutils v0.29.3
+go: downloading github.com/go-openapi/swag/stringutils v0.29.3
+go: downloading github.com/go-openapi/swag/typeutils v0.29.3
+go: downloading github.com/go-openapi/validate v1.0.3
+go: downloading github.com/go-openapi/swag/conv v0.29.3
+go: downloading github.com/go-openapi/runtime/server-middleware v0.33.5
+go: downloading go.opentelemetry.io/otel v1.48.0
+go: downloading go.opentelemetry.io/otel/trace v1.48.0
+go: downloading github.com/go-openapi/swag/pools v0.29.3
+go: downloading github.com/go-openapi/analysis v1.0.2
+go: downloading github.com/go-openapi/loads v0.25.4
+go: downloading github.com/go-openapi/spec v1.0.2
+go: downloading github.com/go-openapi/jsonpointer v1.0.3
+go: downloading go.opentelemetry.io/otel/log v1.48.0
+go: downloading go.opentelemetry.io/otel/metric v1.48.0
+go: downloading go.opentelemetry.io/auto/sdk v1.2.2
+build.go: `bin/gh` is up to date.
+go run ./cmd/gen-docs --man-page --doc-path ./share/man/man1/
+go: downloading golang.org/x/text v0.45.0
+go: downloading github.com/zalando/go-keyring v0.2.9
+go: downloading go.yaml.in/yaml/v3 v3.0.6
+go: downloading charm.land/bubbletea/v2 v2.3.0
+go: downloading golang.org/x/term v0.49.0
+go: downloading github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94
+go: downloading github.com/sigstore/sigstore-go v1.4.2
+go: downloading google.golang.org/grpc v1.86.0
+go: downloading golang.org/x/crypto v0.61.0
+go: downloading github.com/bits-and-blooms/bitset v1.24.6
+go: downloading golang.org/x/mod v0.44.0
+go: downloading github.com/sigstore/rekor-tiles/v2 v2.4.11
+go: downloading golang.org/x/net v0.64.0
+go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20261118221215-c8830f628b3f
+go: downloading github.com/sigstore/timestamp-authority/v2 v2.2.2
+go: downloading github.com/go-openapi/runtime v0.33.6
+go: downloading github.com/go-openapi/strfmt v0.27.5
+go: downloading github.com/sigstore/rekor v1.6.6
+go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
+go: downloading github.com/go-openapi/swag/fileutils v0.29.3
+go: downloading github.com/go-openapi/swag/jsonutils v0.29.3
+go: downloading github.com/go-openapi/swag/stringutils v0.29.3
+go: downloading github.com/go-openapi/swag/typeutils v0.29.3
+go: downloading github.com/go-openapi/validate v1.0.3
+go: downloading github.com/go-openapi/swag/conv v0.29.3
+go: downloading github.com/go-openapi/runtime/server-middleware v0.33.5
+go: downloading go.opentelemetry.io/otel v1.48.0
+go: downloading github.com/go-openapi/swag/pools v0.29.3
+go: downloading github.com/go-openapi/analysis v1.0.2
+go: downloading go.opentelemetry.io/otel/trace v1.48.0
+go: downloading github.com/go-openapi/loads v0.25.4
+go: downloading github.com/go-openapi/spec v1.0.2
+go: downloading github.com/go-openapi/jsonpointer v1.0.3
+go: downloading go.opentelemetry.io/otel/log v1.48.0
+go: downloading go.opentelemetry.io/otel/metric v1.48.0
+go: downloading go.opentelemetry.io/auto/sdk v1.2.2
+mkdir -p ./share/bash-completion/completions ./share/fish/vendor_completions.d ./share/zsh/site-functions ./share/zsh/vendor-completions
+bin/gh completion -s bash > ./share/bash-completion/completions/gh
+bin/gh completion -s fish > ./share/fish/vendor_completions.d/gh.fish
+bin/gh completion -s zsh > ./share/zsh/site-functions/_gh
+# On Debian/Ubuntu the default zsh fpath does not include /usr/share/zsh/site-functions
+# but does include /usr/share/zsh/vendor-completions, so we ship both paths in our
+# .deb and .rpm packages. See https://github.com/cli/cli/issues/13166
+cp ./share/zsh/site-functions/_gh ./share/zsh/vendor-completions/_gh
+install -d /usr/bin
+install -m755 bin/gh /usr/bin/
+install -d /usr/share/man/man1
+install -m644 ./share/man/man1/* /usr/share/man/man1/
+install -d /usr/share/bash-completion/completions
+install -m644 ./share/bash-completion/completions/gh /usr/share/bash-completion/completions/gh
+install -d /usr/share/fish/vendor_completions.d
+install -m644 ./share/fish/vendor_completions.d/gh.fish /usr/share/fish/vendor_completions.d/gh.fish
+install -d /usr/share/zsh/site-functions
+install -m644 ./share/zsh/site-functions/_gh /usr/share/zsh/site-functions/_gh
+2.108.0
+Updated registry for gh to version 2.108.0
+[VERSION] gh: 2.108.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package gh in /var/lib/custom-packages/

@@ -1,0 +1,745 @@
+[02:55:19] Found custom package for xwayland, bypassing BLFS aliases.
+[02:55:19] Custom package detected at /home/fusion809/lfs_packaging/xwayland (package: xwayland)
+[02:55:19] Extracting dependencies for custom package 'xwayland'...
+[02:55:19] Required deps: brotli bzip2 expat freetype gcc glibc libdrm libei libepoxy libffi libfontenc libglvnd libpng libtirpc libx11 libxau libxcb libxcvt libxdmcp libxfont2 libxshmfence mesa nettle pixman systemd wayland zlib 
+[02:55:19] Dependency 'brotli' already installed.
+[02:55:19] Dependency 'bzip2' already installed.
+[02:55:19] Dependency 'expat' already installed.
+[02:55:19] Dependency 'freetype' already installed.
+[02:55:19] Dependency 'gcc' already installed.
+[02:55:19] Dependency 'glibc' already installed.
+[02:55:19] Dependency 'libdrm' already installed.
+[02:55:19] Dependency 'libei' already installed.
+[02:55:19] Dependency 'libepoxy' already installed.
+[02:55:19] Dependency 'libffi' already installed.
+[02:55:19] Dependency 'libfontenc' already installed.
+[02:55:19] Dependency 'libglvnd' already installed.
+[02:55:19] Dependency 'libpng' already installed.
+[02:55:19] Dependency 'libtirpc' already installed.
+[02:55:19] Dependency 'libx11' already installed.
+[02:55:19] Dependency 'libxau' already installed.
+[02:55:19] Dependency 'libxcb' already installed.
+[02:55:19] Dependency 'libxcvt' already installed.
+[02:55:19] Dependency 'libxdmcp' already installed.
+[02:55:19] Dependency 'libxfont2' already installed.
+[02:55:19] Dependency 'libxshmfence' already installed.
+[02:55:19] Dependency 'mesa' already installed.
+[02:55:19] Dependency 'nettle' already installed.
+[02:55:19] Dependency 'pixman' already installed.
+[02:55:19] Dependency 'systemd' already installed.
+[02:55:19] Dependency 'wayland' already installed.
+[02:55:19] Dependency 'zlib' already installed.
+[VERSION] xwayland: 26.1.0
+[02:55:21] Installing xwayland version: 26.1.0
+[02:55:21] Starting remote custom build for xwayland...
+--2026-12-17 02:55:25--  https://www.x.org/pub/individual/xserver/xwayland-26.1.0.tar.xz
+Resolving www.x.org (www.x.org)... 151.101.3.52, 151.101.67.52, 151.101.195.52, ...
+Connecting to www.x.org (www.x.org)|151.101.3.52|:443... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: http://www.x.org/archive/individual/xserver/xwayland-26.1.0.tar.xz [following]
+URL transformed to HTTPS due to an HSTS policy
+--2026-12-17 02:55:26--  https://www.x.org/archive/individual/xserver/xwayland-26.1.0.tar.xz
+Reusing existing connection to www.x.org:443.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://xorg.freedesktop.org/archive/individual/xserver/xwayland-26.1.0.tar.xz [following]
+--2026-12-17 02:55:26--  https://xorg.freedesktop.org/archive/individual/xserver/xwayland-26.1.0.tar.xz
+Resolving xorg.freedesktop.org (xorg.freedesktop.org)... 131.252.210.176
+Connecting to xorg.freedesktop.org (xorg.freedesktop.org)|131.252.210.176|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1391712 (1.3M) [application/x-xz]
+Saving to: ‘xwayland-26.1.0.tar.xz’
+
+xwayland-26.1.0.tar   0%[                    ]       0  --.-KB/s               xwayland-26.1.0.tar   3%[                    ]  46.79K   130KB/s               xwayland-26.1.0.tar  15%[==>                 ] 210.85K   362KB/s               xwayland-26.1.0.tar  35%[======>             ] 484.29K   534KB/s               xwayland-26.1.0.tar  88%[================>   ]   1.17M  1.06MB/s               xwayland-26.1.0.tar 100%[===================>]   1.33M  1.18MB/s    in 1.1s    
+
+2026-12-17 02:55:28 (1.18 MB/s) - ‘xwayland-26.1.0.tar.xz’ saved [1391712/1391712]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <xkb_output_dir=/var/lib/xkb>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <xkb_output_dir=/var/lib/xkb> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0
+Build dir: /home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/build
+Build type: native build
+Project name: xwayland
+Project version: 26.1.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wall: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wbad-function-cast: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Werror=implicit: YES 
+Compiler for C supports arguments -Werror=nonnull: YES 
+Compiler for C supports arguments -Werror=init-self: YES 
+Compiler for C supports arguments -Werror=main: YES 
+Compiler for C supports arguments -Werror=missing-braces: YES 
+Compiler for C supports arguments -Werror=sequence-point: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=trigraphs: YES 
+Compiler for C supports arguments -Werror=array-bounds: YES 
+Compiler for C supports arguments -Werror=write-strings: YES 
+Compiler for C supports arguments -Werror=address: YES 
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES 
+Compiler for C supports arguments -Werror=pointer-to-int-cast: YES 
+Compiler for C supports arguments -Wvla: YES 
+../meson.build:63: WARNING: Consider using the built-in warning_level option instead of using "-Wall".
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency x11 found: YES 1.8.13
+Run-time dependency xproto found: YES 7.0.34
+Run-time dependency randrproto found: YES 1.6.0
+Run-time dependency renderproto found: YES 0.11.1
+Run-time dependency xextproto found: YES 7.3.0
+Run-time dependency inputproto found: YES 2.3.99.2
+Run-time dependency kbproto found: YES 1.0.7
+Run-time dependency fontsproto found: YES 2.1.3
+Run-time dependency fixesproto found: YES 6.1
+Run-time dependency damageproto found: YES 1.2.1
+Run-time dependency xcmiscproto found: YES 1.2.2
+Run-time dependency bigreqsproto found: YES 1.1.2
+Run-time dependency presentproto found: YES 1.4
+Run-time dependency xtrans found: YES 1.6.0
+Run-time dependency videoproto found: YES 2.3.3
+Run-time dependency compositeproto found: YES 0.4.2
+Run-time dependency recordproto found: YES 1.14.2
+Run-time dependency scrnsaverproto found: YES 1.2.3
+Run-time dependency resourceproto found: YES 1.2.0
+Run-time dependency dri3proto found: YES 1.4
+Run-time dependency xineramaproto found: YES 1.2.1
+Run-time dependency xf86bigfontproto found: YES 1.2.0
+Run-time dependency xf86vidmodeproto found: YES 2.3.1
+Run-time dependency xshmfence found: YES 1.3.3
+Run-time dependency xwaylandproto found: YES 1.0
+Run-time dependency dpmsproto found: YES 1.2
+Run-time dependency pixman-1 found: YES 0.46.4
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency libbsd-overlay found: NO  (tried pkg-config and cmake)
+Run-time dependency xkbcomp found: YES 1.5.0
+Run-time dependency xkbfile found: YES 1.2.0
+Run-time dependency xfont2 found: YES 2.0.10
+Run-time dependency gbm found: YES 26.3
+Run-time dependency epoxy found: YES 1.5.10
+Run-time dependency libsystemd found: YES 262
+Run-time dependency fontutil found: YES 1.4.2
+Run-time dependency libxcvt found: YES 0.1.3
+Run-time dependency wayland-client found: YES 1.26.0
+Run-time dependency wayland-protocols found: YES 1.50
+Dependency libxcvt for host machine found: YES 0.1.3 (cached)
+Dependency xshmfence for host machine found: YES 1.3.3 (cached)
+Run-time dependency libdrm found: YES 2.4.134
+Dependency epoxy for host machine found: YES 1.5.10 (cached)
+Checking for function "getaddrinfo" : YES 
+Message: IPv6 support: YES
+Run-time dependency libdecor-0 found: NO  (tried pkg-config and cmake)
+Run-time dependency libei-1.0 found: YES 1.6.0
+Run-time dependency liboeffis-1.0 found: YES 1.6.0
+Checking for function "SHA1Init" : NO 
+Checking for function "CC_SHA1_Init" : NO 
+Has header "wincrypt.h" : NO 
+Library md found: NO
+Run-time dependency libsha1 found: NO  (tried pkg-config and cmake)
+Run-time dependency nettle found: YES 4.0
+Message: Using libnettle SHA1 functions
+Run-time dependency xdmcp found: YES 1.1.5
+Run-time dependency dri found: YES 26.3.1
+Dependency libdrm for host machine found: YES 2.4.134 (cached)
+Has header "sys/eventfd.h" : YES 
+Has header "sys/shm.h" : YES 
+Library m found: YES
+Library dl found: YES
+Run-time dependency libselinux found: YES 3.12.1
+Run-time dependency audit found: NO  (tried pkg-config and cmake)
+Configuring Xserver.1 using configuration
+Run-time dependency xorg-sgml-doctools found: NO  (tried pkg-config and cmake)
+Program xmlto found: YES (/usr/bin/xmlto)
+Program xsltproc found: YES (/usr/bin/xsltproc)
+Program fop found: NO
+Checking for function "clock_gettime" : YES 
+Checking if "CLOCK_MONOTONIC" compiles: YES 
+Checking for size of "unsigned long" : 8 
+Header "pthread.h" has symbol "PTHREAD_MUTEX_RECURSIVE" : YES 
+Checking if "pthread_setname_np(tid, name)" compiles: YES 
+Has header "dlfcn.h" : YES 
+Has header "execinfo.h" : YES 
+Has header "fnmatch.h" : YES 
+Has header "stdlib.h" : YES 
+Has header "string.h" : YES 
+Has header "strings.h" : YES 
+Has header "sys/ucred.h" : NO 
+Has header "sys/utsname.h" : YES 
+Has header "sys/sysmacros.h" : YES 
+Checking for function "arc4random_buf" with dependency libbsd-overlay: YES 
+Checking for function "getrandom" : YES 
+Checking for function "backtrace" : YES 
+Checking for function "cbrt" : YES 
+Checking for function "epoll_create1" : YES 
+Checking for function "getuid" : YES 
+Checking for function "geteuid" : YES 
+Checking for function "isastream" : NO 
+Checking for function "issetugid" : NO 
+Checking for function "getaddrinfo" : YES (cached)
+Checking for function "getifaddrs" : YES 
+Checking for function "getpeereid" : NO 
+Checking for function "getpeerucred" : NO 
+Checking for function "getprogname" : NO 
+Checking for function "getzoneid" : NO 
+Checking for function "inet_ntop" : YES 
+Checking for function "memfd_create" : YES 
+Checking for function "mkostemp" : YES 
+Checking for function "mmap" : YES 
+Checking for function "open_device" : NO 
+Checking for function "poll" : YES 
+Checking for function "pollset_create" : NO 
+Checking for function "posix_fallocate" : YES 
+Checking for function "port_create" : NO 
+Checking for function "reallocarray" with dependency libbsd-overlay: YES 
+Checking for function "seteuid" : YES 
+Checking for function "setitimer" : YES 
+Checking for function "shmctl64" : NO 
+Checking for function "sigaction" : YES 
+Checking for function "sigprocmask" : YES 
+Checking for type "socklen_t" : YES 
+Checking for function "strcasecmp" : YES 
+Checking for function "strcasestr" : YES 
+Checking for function "strlcat" with dependency libbsd-overlay: YES 
+Checking for function "strlcpy" with dependency libbsd-overlay: YES 
+Checking for function "strncasecmp" : YES 
+Checking for function "strndup" : YES 
+Header "string.h" has symbol "strndup" : YES 
+Checking for type "struct sockaddr_storage" : YES 
+Checking for function "timingsafe_memcmp" : NO 
+Checking for function "vasprintf" : YES 
+Checking for function "vsnprintf" : YES 
+Checking for function "walkcontext" : NO 
+Checking whether type "struct xucred" has member "cr_pid" : NO 
+Header "sys/socket.h" has symbol "SCM_RIGHTS" : YES 
+Header "sys/socket.h" has symbol "SO_PEERCRED" : YES 
+Checking whether type "struct sockaddr_in" has member "sin_len" : NO 
+Configuring dix-config.h using configuration
+Configuring version-config.h using configuration
+Configuring xkb-config.h using configuration
+Configuring xwayland-config.h using configuration
+Run-time dependency glproto found: YES 1.4.17
+Run-time dependency gl found: YES 1.2
+Dependency glproto for host machine found: YES 1.4.17 (cached)
+Dependency gl for host machine found: YES 1.2 (cached)
+Library pthread found: YES
+Run-time dependency xau found: YES 1.0.12
+Dependency presentproto for host machine found: YES 1.4 (cached)
+Dependency epoxy for host machine found: YES 1.5.10 (cached)
+Run-time dependency wayland-scanner found: YES 1.26.0
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Dependency wayland-protocols for host machine found: YES 1.50 (cached)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Configuring Xwayland.1 using configuration
+Configuring org.freedesktop.Xwayland.desktop using configuration
+Program rendercheck found: NO
+Program scripts/xvfb-piglit.sh found: YES (/home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/test/scripts/xvfb-piglit.sh)
+Program scripts/xwayland-piglit.sh found: YES (/home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/test/scripts/xwayland-piglit.sh)
+Run-time dependency xcb found: YES 1.17.0
+Run-time dependency xcb-xinput found: YES 1.17.0
+Dependency xcb for host machine found: YES 1.17.0 (cached)
+Run-time dependency xcb-damage found: YES 1.17.0
+Dependency xcb for host machine found: YES 1.17.0 (cached)
+Run-time dependency xcb-sync found: YES 1.17.0
+Program pytest found: YES (/opt/sage/var/lib/sage/venv-python3.14/bin/pytest)
+Program python3 (xdist) found: NO
+Program python3 (pytest_timeout) found: NO
+Configuring ensure-meson-tests.sh using configuration
+Build targets in project: 34
+
+xwayland 26.1.0
+
+  User defined options
+    buildtype     : release
+    prefix        : /usr
+    xkb_output_dir: /var/lib/xkb
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/453] Compiling C object dix/liblibxserver_dix.a.p/atom.c.o
+[2/453] Compiling C object dix/liblibxserver_dix.a.p/cursor.c.o
+[3/453] Compiling C object dix/liblibxserver_dix.a.p/devices.c.o
+[4/453] Compiling C object dix/liblibxserver_dix.a.p/colormap.c.o
+[5/453] Compiling C object dix/liblibxserver_dix.a.p/main.c.o
+[6/453] Compiling C object dix/liblibxserver_dix.a.p/dixutils.c.o
+[7/453] Compiling C object dix/liblibxserver_dix.a.p/dispatch.c.o
+[8/453] Compiling C object dix/liblibxserver_dix.a.p/dixfonts.c.o
+[9/453] Compiling C object dix/liblibxserver_dix.a.p/eventconvert.c.o
+[10/453] Compiling C object dix/liblibxserver_dix.a.p/enterleave.c.o
+[11/453] Compiling C object dix/liblibxserver_dix.a.p/extension.c.o
+[12/453] Compiling C object dix/liblibxserver_dix.a.p/gestures.c.o
+[13/453] Compiling C object dix/liblibxserver_dix.a.p/gc.c.o
+[14/453] Compiling C object dix/liblibxserver_dix.a.p/globals.c.o
+[15/453] Compiling C object dix/liblibxserver_dix.a.p/glyphcurs.c.o
+[16/453] Compiling C object dix/liblibxserver_dix.a.p/getevents.c.o
+[17/453] Compiling C object dix/liblibxserver_dix.a.p/grabs.c.o
+[18/453] Compiling C object dix/liblibxserver_dix.a.p/initatoms.c.o
+[19/453] Compiling C object dix/liblibxserver_dix.a.p/events.c.o
+[20/453] Compiling C object dix/liblibxserver_dix.a.p/pixmap.c.o
+[21/453] Compiling C object dix/liblibxserver_dix.a.p/inpututils.c.o
+[22/453] Compiling C object dix/liblibxserver_dix.a.p/privates.c.o
+[23/453] Compiling C object dix/liblibxserver_dix.a.p/property.c.o
+[24/453] Compiling C object dix/liblibxserver_dix.a.p/registry.c.o
+[25/453] Compiling C object dix/liblibxserver_dix.a.p/ptrveloc.c.o
+[26/453] Compiling C object dix/liblibxserver_dix.a.p/selection.c.o
+[27/453] Compiling C object dix/liblibxserver_dix.a.p/region.c.o
+[28/453] Compiling C object dix/liblibxserver_dix.a.p/resource.c.o
+[29/453] Compiling C object dix/liblibxserver_dix.a.p/tables.c.o
+[30/453] Compiling C object dix/liblibxserver_dix.a.p/swaprep.c.o
+[31/453] Compiling C object dix/liblibxserver_dix.a.p/touch.c.o
+[32/453] Compiling C object dix/liblibxserver_dix.a.p/swapreq.c.o
+[33/453] Compiling C object dix/liblibxserver_main.a.p/stubmain.c.o
+[34/453] Compiling C object dri3/liblibxserver_dri3.a.p/dri3.c.o
+[35/453] Compiling C object dri3/liblibxserver_dri3.a.p/dri3_screen.c.o
+[36/453] Compiling C object dri3/liblibxserver_dri3.a.p/dri3_request.c.o
+[37/453] Compiling C object dix/liblibxserver_dix.a.p/window.c.o
+[38/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_reqsize.c.o
+[39/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_dispatch.c.o
+[40/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_table.c.o
+[41/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_size_get.c.o
+[42/453] Compiling C object glx/liblibxserver_glx.a.p/clientinfo.c.o
+[43/453] Compiling C object glx/liblibxserver_glx.a.p/extension_string.c.o
+[44/453] Compiling C object glx/liblibxserver_glx.a.p/createcontext.c.o
+[45/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_util.c.o
+[46/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_program.c.o
+[47/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_texture_compression.c.o
+[48/453] Compiling C object glx/liblibxserver_glx.a.p/indirect_dispatch_swap.c.o
+[49/453] Compiling C object glx/liblibxserver_glx.a.p/glxcmdsswap.c.o
+[50/453] Compiling C object glx/liblibxserver_glx.a.p/glxext.c.o
+[51/453] Compiling C object glx/liblibxserver_glx.a.p/glxscreens.c.o
+[52/453] Compiling C object glx/liblibxserver_glx.a.p/glxcmds.c.o
+[53/453] Compiling C object glx/liblibxserver_glx.a.p/render2.c.o
+[54/453] Compiling C object glx/liblibxserver_glx.a.p/renderpix.c.o
+[55/453] Compiling C object glx/liblibxserver_glx.a.p/renderpixswap.c.o
+[56/453] Compiling C object glx/liblibxserver_glx.a.p/render2swap.c.o
+[57/453] Compiling C object glx/liblibxserver_glx.a.p/rensize.c.o
+[58/453] Compiling C object glx/liblibxserver_glx.a.p/single2.c.o
+[59/453] Compiling C object glx/liblibxserver_glx.a.p/single2swap.c.o
+[60/453] Compiling C object glx/liblibxserver_glx.a.p/singlepix.c.o
+[61/453] Compiling C object glx/liblibxserver_glx.a.p/singlepixswap.c.o
+[62/453] Compiling C object glx/liblibxserver_glx.a.p/swap_interval.c.o
+[63/453] Compiling C object glx/liblibxserver_glx.a.p/singlesize.c.o
+[64/453] Compiling C object glx/liblibxserver_glx.a.p/xfont.c.o
+[65/453] Compiling C object glx/liblibxserver_glx.a.p/glx_dri_glxdriswrast.c.o
+[66/453] Compiling C object glx/liblibxserver_glx.a.p/glx_dri_glxdricommon.c.o
+[67/453] Compiling C object glx/liblibglxvnd.a.p/vndext.c.o
+[68/453] Compiling C object glx/liblibglxvnd.a.p/vndservermapping.c.o
+[69/453] Compiling C object glx/liblibglxvnd.a.p/vndservervendor.c.o
+[70/453] Compiling C object glx/liblibglxvnd.a.p/vndcmds.c.o
+[71/453] Compiling C object fb/liblibxserver_fb.a.p/fballpriv.c.o
+[72/453] Compiling C object fb/liblibxserver_fb.a.p/fbarc.c.o
+[73/453] Compiling C object fb/liblibxserver_fb.a.p/fbblt.c.o
+[74/453] Compiling C object fb/liblibxserver_fb.a.p/fbbltone.c.o
+[75/453] Compiling C object fb/liblibxserver_fb.a.p/fbcmap_mi.c.o
+[76/453] Compiling C object fb/liblibxserver_fb.a.p/fbcopy.c.o
+[77/453] Compiling C object fb/liblibxserver_fb.a.p/fbfill.c.o
+[78/453] Compiling C object fb/liblibxserver_fb.a.p/fbfillrect.c.o
+[79/453] Compiling C object fb/liblibxserver_fb.a.p/fbfillsp.c.o
+[80/453] Compiling C object fb/liblibxserver_fb.a.p/fbgc.c.o
+[81/453] Compiling C object fb/liblibxserver_fb.a.p/fbgetsp.c.o
+[82/453] Compiling C object fb/liblibxserver_fb.a.p/fbglyph.c.o
+[83/453] Compiling C object fb/liblibxserver_fb.a.p/fbimage.c.o
+[84/453] Compiling C object fb/liblibxserver_fb.a.p/fbline.c.o
+[85/453] Compiling C object fb/liblibxserver_fb.a.p/fbbits.c.o
+[86/453] Compiling C object fb/liblibxserver_fb.a.p/fboverlay.c.o
+[87/453] Compiling C object fb/liblibxserver_fb.a.p/fbpict.c.o
+[88/453] Compiling C object fb/liblibxserver_fb.a.p/fbpoint.c.o
+[89/453] Compiling C object fb/liblibxserver_fb.a.p/fbpixmap.c.o
+[90/453] Compiling C object fb/liblibxserver_fb.a.p/fbscreen.c.o
+[91/453] Compiling C object fb/liblibxserver_fb.a.p/fbpush.c.o
+[92/453] Compiling C object fb/liblibxserver_fb.a.p/fbsetsp.c.o
+[93/453] Compiling C object fb/liblibxserver_fb.a.p/fbsolid.c.o
+[94/453] Compiling C object fb/liblibxserver_fb.a.p/fbseg.c.o
+[95/453] Compiling C object fb/liblibxserver_fb.a.p/fbtrap.c.o
+[96/453] Compiling C object fb/liblibxserver_fb.a.p/fbtile.c.o
+[97/453] Compiling C object fb/liblibxserver_fb.a.p/fbutil.c.o
+[98/453] Compiling C object fb/liblibxserver_fb.a.p/fbwindow.c.o
+[99/453] Compiling C object mi/liblibxserver_mi.a.p/micopy.c.o
+[100/453] Compiling C object mi/liblibxserver_mi.a.p/micmap.c.o
+[101/453] Compiling C object mi/liblibxserver_mi.a.p/midash.c.o
+[102/453] Compiling C object mi/liblibxserver_mi.a.p/mieq.c.o
+[103/453] Compiling C object mi/liblibxserver_mi.a.p/midispcur.c.o
+[104/453] Compiling C object mi/liblibxserver_mi.a.p/miexpose.c.o
+[105/453] Compiling C object mi/liblibxserver_mi.a.p/migc.c.o
+[106/453] Compiling C object mi/liblibxserver_mi.a.p/miglblt.c.o
+[107/453] Compiling C object mi/liblibxserver_mi.a.p/mifillarc.c.o
+[108/453] Compiling C object mi/liblibxserver_mi.a.p/miarc.c.o
+[109/453] Compiling C object mi/liblibxserver_mi.a.p/mipointer.c.o
+[110/453] Compiling C object mi/liblibxserver_mi.a.p/mipolypnt.c.o
+[111/453] Compiling C object mi/liblibxserver_mi.a.p/mipolyrect.c.o
+[112/453] Compiling C object mi/liblibxserver_mi.a.p/mipoly.c.o
+[113/453] Compiling C object mi/liblibxserver_mi.a.p/mipolyseg.c.o
+[114/453] Compiling C object mi/liblibxserver_mi.a.p/mipolytext.c.o
+[115/453] Compiling C object mi/liblibxserver_mi.a.p/mioverlay.c.o
+[116/453] Compiling C object mi/liblibxserver_mi.a.p/mipushpxl.c.o
+[117/453] Compiling C object mi/liblibxserver_mi.a.p/miscrinit.c.o
+[118/453] Compiling C object mi/liblibxserver_mi.a.p/misprite.c.o
+[119/453] Compiling C object mi/liblibxserver_mi.a.p/mivaltree.c.o
+[120/453] Compiling C object mi/liblibxserver_mi.a.p/miwindow.c.o
+[121/453] Compiling C object mi/liblibxserver_mi.a.p/mizerarc.c.o
+[122/453] Compiling C object mi/liblibxserver_mi.a.p/mizerclip.c.o
+[123/453] Compiling C object os/liblibxlibc.a.p/timingsafe_memcmp.c.o
+[124/453] Compiling C object mi/liblibxserver_mi.a.p/mizerline.c.o
+[125/453] Compiling C object mi/liblibxserver_mi.a.p/miwideline.c.o
+[126/453] Compiling C object os/liblibxserver_os.a.p/WaitFor.c.o
+[127/453] Compiling C object os/liblibxserver_os.a.p/backtrace.c.o
+[128/453] Compiling C object os/liblibxserver_os.a.p/auth.c.o
+[129/453] Compiling C object os/liblibxserver_os.a.p/client.c.o
+[130/453] Compiling C object os/liblibxserver_os.a.p/access.c.o
+[131/453] Compiling C object os/liblibxserver_os.a.p/inputthread.c.o
+[132/453] Compiling C object os/liblibxserver_os.a.p/connection.c.o
+[133/453] Compiling C object os/liblibxserver_os.a.p/mitauth.c.o
+[134/453] Compiling C object os/liblibxserver_os.a.p/oscolor.c.o
+[135/453] Compiling C object os/liblibxserver_os.a.p/ospoll.c.o
+[136/453] Compiling C object os/liblibxserver_os.a.p/io.c.o
+[137/453] Compiling C object os/liblibxserver_os.a.p/osinit.c.o
+[138/453] Compiling C object os/liblibxserver_os.a.p/xsha1.c.o
+[139/453] Compiling C object os/liblibxserver_os.a.p/xdmauth.c.o
+[140/453] Compiling C object os/liblibxserver_os.a.p/xprintf.c.o
+[141/453] Compiling C object os/liblibxserver_os.a.p/utils.c.o
+[142/453] Compiling C object os/liblibxserver_os.a.p/busfault.c.o
+[143/453] Compiling C object os/liblibxserver_os.a.p/log.c.o
+[144/453] Compiling C object os/liblibxserver_os.a.p/xstrans.c.o
+[145/453] Compiling C object composite/liblibxserver_composite.a.p/compalloc.c.o
+[146/453] Compiling C object os/liblibxserver_os.a.p/xdmcp.c.o
+[147/453] Compiling C object composite/liblibxserver_composite.a.p/compinit.c.o
+[148/453] Compiling C object composite/liblibxserver_composite.a.p/compext.c.o
+[149/453] Compiling C object composite/liblibxserver_composite.a.p/compoverlay.c.o
+[150/453] Compiling C object composite/liblibxserver_composite.a.p/compwindow.c.o
+[151/453] Compiling C object damageext/liblibxserver_damageext.a.p/damageext.c.o
+[152/453] Compiling C object dbe/liblibxserver_dbe.a.p/midbe.c.o
+[153/453] Compiling C object dbe/liblibxserver_dbe.a.p/dbe.c.o
+[154/453] Compiling C object miext/sync/liblibxserver_miext_sync.a.p/misync.c.o
+[155/453] Compiling C object miext/sync/liblibxserver_miext_sync.a.p/misyncfd.c.o
+[156/453] Compiling C object miext/sync/liblibxserver_miext_sync.a.p/misyncshm.c.o
+[157/453] Compiling C object present/liblibxserver_present.a.p/present.c.o
+[158/453] Compiling C object present/liblibxserver_present.a.p/present_event.c.o
+[159/453] Compiling C object present/liblibxserver_present.a.p/present_execute.c.o
+[160/453] Compiling C object present/liblibxserver_present.a.p/present_fake.c.o
+[161/453] Compiling C object present/liblibxserver_present.a.p/present_fence.c.o
+[162/453] Compiling C object present/liblibxserver_present.a.p/present_notify.c.o
+[163/453] Compiling C object present/liblibxserver_present.a.p/present_request.c.o
+[164/453] Compiling C object miext/damage/liblibxserver_miext_damage.a.p/damage.c.o
+[165/453] Compiling C object present/liblibxserver_present.a.p/present_screen.c.o
+[166/453] Compiling C object present/liblibxserver_present.a.p/present_scmd.c.o
+[167/453] Compiling C object present/liblibxserver_present.a.p/present_vblank.c.o
+[168/453] Compiling C object randr/liblibxserver_randr.a.p/rrdispatch.c.o
+[169/453] Compiling C object randr/liblibxserver_randr.a.p/randr.c.o
+[170/453] Compiling C object randr/liblibxserver_randr.a.p/rrinfo.c.o
+[171/453] Compiling C object randr/liblibxserver_randr.a.p/rrlease.c.o
+[172/453] Compiling C object randr/liblibxserver_randr.a.p/rrmode.c.o
+[173/453] Compiling C object randr/liblibxserver_randr.a.p/rrcrtc.c.o
+[174/453] Compiling C object randr/liblibxserver_randr.a.p/rrmonitor.c.o
+[175/453] Compiling C object randr/liblibxserver_randr.a.p/rrpointer.c.o
+[176/453] Compiling C object randr/liblibxserver_randr.a.p/rroutput.c.o
+[177/453] Compiling C object randr/liblibxserver_randr.a.p/rrproperty.c.o
+[178/453] Compiling C object randr/liblibxserver_randr.a.p/rrprovider.c.o
+[179/453] Compiling C object randr/liblibxserver_randr.a.p/rrproviderproperty.c.o
+[180/453] Compiling C object randr/liblibxserver_randr.a.p/rrtransform.c.o
+[181/453] Compiling C object randr/liblibxserver_randr.a.p/rrsdispatch.c.o
+[182/453] Compiling C object randr/liblibxserver_randr.a.p/rrscreen.c.o
+[183/453] Compiling C object randr/liblibxserver_randr.a.p/rrxinerama.c.o
+[184/453] Compiling C object record/liblibxserver_record.a.p/set.c.o
+[185/453] Compiling C object render/liblibxserver_render.a.p/animcur.c.o
+[186/453] Compiling C object render/liblibxserver_render.a.p/filter.c.o
+[187/453] Compiling C object render/liblibxserver_render.a.p/matrix.c.o
+[188/453] Compiling C object render/liblibxserver_render.a.p/glyph.c.o
+[189/453] Compiling C object render/liblibxserver_render.a.p/miindex.c.o
+[190/453] Compiling C object record/liblibxserver_record.a.p/record.c.o
+[191/453] Compiling C object render/liblibxserver_render.a.p/mitrap.c.o
+[192/453] Compiling C object render/liblibxserver_render.a.p/mirect.c.o
+[193/453] Compiling C object render/liblibxserver_render.a.p/mipict.c.o
+[194/453] Compiling C object render/liblibxserver_render.a.p/mitri.c.o
+[195/453] Compiling C object xfixes/liblibxserver_xfixes.a.p/cursor.c.o
+[196/453] Compiling C object xfixes/liblibxserver_xfixes.a.p/disconnect.c.o
+[197/453] Compiling C object render/liblibxserver_render.a.p/picture.c.o
+[198/453] Compiling C object xfixes/liblibxserver_xfixes.a.p/saveset.c.o
+[199/453] Compiling C object xfixes/liblibxserver_xfixes.a.p/select.c.o
+[200/453] Compiling C object xfixes/liblibxserver_xfixes.a.p/region.c.o
+[201/453] Compiling C object xfixes/liblibxserver_xfixes.a.p/xfixes.c.o
+[202/453] Compiling C object xkb/liblibxserver_xkb.a.p/ddxBeep.c.o
+[203/453] Compiling C object xkb/liblibxserver_xkb.a.p/ddxCtrls.c.o
+[204/453] Compiling C object xkb/liblibxserver_xkb.a.p/ddxLEDs.c.o
+[205/453] Compiling C object render/liblibxserver_render.a.p/render.c.o
+[206/453] Compiling C object xkb/liblibxserver_xkb.a.p/ddxLoad.c.o
+[207/453] Compiling C object xkb/liblibxserver_xkb.a.p/maprules.c.o
+[208/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkmread.c.o
+[209/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbtext.c.o
+[210/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbfmisc.c.o
+[211/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbout.c.o
+[212/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbEvents.c.o
+[213/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbUtils.c.o
+[214/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbSwap.c.o
+[215/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbAccessX.c.o
+[216/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbInit.c.o
+[217/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbLEDs.c.o
+[218/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbPrKeyEv.c.o
+[219/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkbActions.c.o
+[220/453] Compiling C object xkb/liblibxserver_xkb.a.p/XKBAlloc.c.o
+[221/453] Compiling C object xkb/liblibxserver_xkb.a.p/XKBMisc.c.o
+[222/453] Compiling C object xkb/liblibxserver_xkb.a.p/XKBGAlloc.c.o
+[223/453] Compiling C object xkb/liblibxserver_xkb.a.p/XKBMAlloc.c.o
+[224/453] Compiling C object xkb/liblibxserver_xkb_stubs.a.p/ddxKillSrv.c.o
+[225/453] Compiling C object xkb/liblibxserver_xkb_stubs.a.p/ddxVT.c.o
+[226/453] Compiling C object xkb/liblibxserver_xkb_stubs.a.p/ddxPrivate.c.o
+[227/453] Compiling C object Xext/liblibxserver_xext.a.p/bigreq.c.o
+[228/453] Compiling C object xkb/liblibxserver_xkb.a.p/xkb.c.o
+[229/453] Compiling C object Xext/liblibxserver_xext.a.p/geext.c.o
+[230/453] Compiling C object Xext/liblibxserver_xext.a.p/sleepuntil.c.o
+[231/453] Compiling C object Xext/liblibxserver_xext.a.p/shape.c.o
+[232/453] Compiling C object Xext/liblibxserver_xext.a.p/xcmisc.c.o
+[233/453] Compiling C object Xext/liblibxserver_xext.a.p/dpms.c.o
+[234/453] Compiling C object Xext/liblibxserver_xext.a.p/xtest.c.o
+[235/453] Compiling C object Xext/liblibxserver_xext.a.p/sync.c.o
+[236/453] Compiling C object Xext/liblibxserver_xext.a.p/hashtable.c.o
+[237/453] Compiling C object Xext/liblibxserver_xext.a.p/shm.c.o
+[238/453] Compiling C object Xext/liblibxserver_xext.a.p/xres.c.o
+[239/453] Compiling C object Xext/liblibxserver_xext.a.p/saver.c.o
+[240/453] Compiling C object Xext/liblibxserver_xext.a.p/xace.c.o
+[241/453] Compiling C object Xext/liblibxserver_xext.a.p/panoramiXSwap.c.o
+[242/453] Compiling C object Xext/liblibxserver_xext.a.p/panoramiX.c.o
+[243/453] Compiling C object Xext/liblibxserver_xext.a.p/xvmain.c.o
+[244/453] Compiling C object Xext/liblibxserver_xext.a.p/xvmc.c.o
+[245/453] Compiling C object Xext/liblibxserver_xext.a.p/panoramiXprocs.c.o
+[246/453] Compiling C object Xext/liblibxserver_xext.a.p/xvdisp.c.o
+[247/453] Compiling C object Xi/liblibxserver_xi.a.p/allowev.c.o
+[248/453] Compiling C object Xi/liblibxserver_xi.a.p/chgdctl.c.o
+[249/453] Compiling C object Xext/liblibxserver_xext_vidmode.a.p/vidmode.c.o
+[250/453] Compiling C object Xi/liblibxserver_xi.a.p/chgfctl.c.o
+[251/453] Compiling C object Xi/liblibxserver_xi.a.p/chgkbd.c.o
+[252/453] Compiling C object Xi/liblibxserver_xi.a.p/chgkmap.c.o
+[253/453] Compiling C object Xi/liblibxserver_xi.a.p/chgprop.c.o
+[254/453] Compiling C object Xi/liblibxserver_xi.a.p/chgptr.c.o
+[255/453] Compiling C object Xi/liblibxserver_xi.a.p/devbell.c.o
+[256/453] Compiling C object Xi/liblibxserver_xi.a.p/closedev.c.o
+[257/453] Compiling C object Xi/liblibxserver_xi.a.p/getbmap.c.o
+[258/453] Compiling C object Xi/liblibxserver_xi.a.p/getdctl.c.o
+[259/453] Compiling C object Xi/liblibxserver_xi.a.p/extinit.c.o
+[260/453] Compiling C object Xi/liblibxserver_xi.a.p/getfocus.c.o
+[261/453] Compiling C object Xi/liblibxserver_xi.a.p/getfctl.c.o
+[262/453] Compiling C object Xi/liblibxserver_xi.a.p/getmmap.c.o
+[263/453] Compiling C object Xi/liblibxserver_xi.a.p/getkmap.c.o
+[264/453] Compiling C object Xi/liblibxserver_xi.a.p/getprop.c.o
+[265/453] Compiling C object Xi/liblibxserver_xi.a.p/getvers.c.o
+[266/453] Compiling C object Xi/liblibxserver_xi.a.p/getselev.c.o
+[267/453] Compiling C object Xi/liblibxserver_xi.a.p/grabdev.c.o
+[268/453] Compiling C object Xi/liblibxserver_xi.a.p/grabdevb.c.o
+[269/453] Compiling C object Xi/liblibxserver_xi.a.p/exevents.c.o
+[270/453] Compiling C object Xi/liblibxserver_xi.a.p/grabdevk.c.o
+[271/453] Compiling C object Xi/liblibxserver_xi.a.p/gtmotion.c.o
+[272/453] Compiling C object Xi/liblibxserver_xi.a.p/listdev.c.o
+[273/453] Compiling C object Xi/liblibxserver_xi.a.p/opendev.c.o
+[274/453] Compiling C object Xi/liblibxserver_xi.a.p/queryst.c.o
+[275/453] Compiling C object Xi/liblibxserver_xi.a.p/selectev.c.o
+[276/453] Compiling C object Xi/liblibxserver_xi.a.p/sendexev.c.o
+[277/453] Compiling C object Xi/liblibxserver_xi.a.p/setbmap.c.o
+[278/453] Compiling C object Xi/liblibxserver_xi.a.p/setdval.c.o
+[279/453] Compiling C object Xi/liblibxserver_xi.a.p/setfocus.c.o
+[280/453] Compiling C object Xi/liblibxserver_xi.a.p/setmmap.c.o
+[281/453] Compiling C object Xi/liblibxserver_xi.a.p/setmode.c.o
+[282/453] Compiling C object Xi/liblibxserver_xi.a.p/ungrdevb.c.o
+[283/453] Compiling C object Xi/liblibxserver_xi.a.p/ungrdev.c.o
+[284/453] Compiling C object Xi/liblibxserver_xi.a.p/ungrdevk.c.o
+[285/453] Compiling C object Xi/liblibxserver_xi.a.p/xiallowev.c.o
+[286/453] Compiling C object Xi/liblibxserver_xi.a.p/xichangecursor.c.o
+[287/453] Compiling C object Xi/liblibxserver_xi.a.p/xigetclientpointer.c.o
+[288/453] Compiling C object Xi/liblibxserver_xi.a.p/xibarriers.c.o
+[289/453] Compiling C object Xi/liblibxserver_xi.a.p/xichangehierarchy.c.o
+[290/453] Compiling C object Xi/liblibxserver_xi.a.p/xigrabdev.c.o
+[291/453] Compiling C object Xi/liblibxserver_xi.a.p/xipassivegrab.c.o
+[292/453] Compiling C object Xi/liblibxserver_xi.a.p/xiquerypointer.c.o
+[293/453] Compiling C object Xi/liblibxserver_xi.a.p/xiquerydevice.c.o
+[294/453] Compiling C object Xi/liblibxserver_xi.a.p/xiproperty.c.o
+[295/453] Compiling C object Xi/liblibxserver_xi.a.p/xiqueryversion.c.o
+[296/453] Compiling C object Xi/liblibxserver_xi.a.p/xisetclientpointer.c.o
+[297/453] Compiling C object Xi/liblibxserver_xi.a.p/xiselectev.c.o
+[298/453] Compiling C object Xi/liblibxserver_xi.a.p/xisetdevfocus.c.o
+[299/453] Compiling C object Xi/liblibxserver_xi.a.p/xiwarppointer.c.o
+[300/453] Compiling C object Xi/liblibxserver_xi_stubs.a.p/stubs.c.o
+[301/453] Compiling C object glamor/libglamor.a.p/glamor_core.c.o
+[302/453] Compiling C object glamor/libglamor.a.p/glamor.c.o
+[303/453] Compiling C object glamor/libglamor.a.p/glamor_copy.c.o
+[304/453] Compiling C object glamor/libglamor.a.p/glamor_dash.c.o
+[305/453] Compiling C object glamor/libglamor.a.p/glamor_font.c.o
+[306/453] Compiling C object glamor/libglamor.a.p/glamor_composite_glyphs.c.o
+[307/453] Compiling C object glamor/libglamor.a.p/glamor_image.c.o
+[308/453] Compiling C object glamor/libglamor.a.p/glamor_lines.c.o
+[309/453] Compiling C object glamor/libglamor.a.p/glamor_segs.c.o
+[310/453] Compiling C object glamor/libglamor.a.p/glamor_prepare.c.o
+[311/453] Compiling C object glamor/libglamor.a.p/glamor_gradient.c.o
+[312/453] Compiling C object glamor/libglamor.a.p/glamor_program.c.o
+[313/453] Compiling C object glamor/libglamor.a.p/glamor_rects.c.o
+[314/453] Compiling C object glamor/libglamor.a.p/glamor_spans.c.o
+[315/453] Compiling C object glamor/libglamor.a.p/glamor_text.c.o
+[316/453] Compiling C object glamor/libglamor.a.p/glamor_render.c.o
+[317/453] Compiling C object glamor/libglamor.a.p/glamor_transfer.c.o
+[318/453] Compiling C object glamor/libglamor.a.p/glamor_transform.c.o
+[319/453] Compiling C object glamor/libglamor.a.p/glamor_trapezoid.c.o
+[320/453] Compiling C object glamor/libglamor.a.p/glamor_triangles.c.o
+[321/453] Compiling C object glamor/libglamor.a.p/glamor_addtraps.c.o
+[322/453] Compiling C object glamor/libglamor.a.p/glamor_pixmap.c.o
+[323/453] Compiling C object glamor/libglamor.a.p/glamor_points.c.o
+[324/453] Compiling C object glamor/libglamor.a.p/glamor_glyphblt.c.o
+[325/453] Compiling C object glamor/libglamor.a.p/glamor_picture.c.o
+[326/453] Compiling C object glamor/libglamor.a.p/glamor_vbo.c.o
+[327/453] Compiling C object glamor/libglamor.a.p/glamor_window.c.o
+[328/453] Compiling C object glamor/libglamor.a.p/glamor_fbo.c.o
+[329/453] Compiling C object glamor/libglamor.a.p/glamor_utils.c.o
+[330/453] Compiling C object glamor/libglamor.a.p/glamor_compositerects.c.o
+[331/453] Compiling C object glamor/libglamor.a.p/glamor_largepixmap.c.o
+[332/453] Compiling C object glamor/libglamor.a.p/glamor_sync.c.o
+[333/453] Generating 'hw/xwayland/Xwayland.p/relative-pointer-unstable-v1-client-protocol.h'
+[334/453] Generating 'hw/xwayland/Xwayland.p/relative-pointer-unstable-v1-protocol.c'
+[335/453] Generating 'hw/xwayland/Xwayland.p/pointer-constraints-unstable-v1-client-protocol.h'
+[336/453] Generating 'hw/xwayland/Xwayland.p/pointer-constraints-unstable-v1-protocol.c'
+[337/453] Generating 'hw/xwayland/Xwayland.p/pointer-gestures-unstable-v1-client-protocol.h'
+[338/453] Generating 'hw/xwayland/Xwayland.p/pointer-gestures-unstable-v1-protocol.c'
+[339/453] Generating 'hw/xwayland/Xwayland.p/tablet-unstable-v2-client-protocol.h'
+[340/453] Generating 'hw/xwayland/Xwayland.p/tablet-unstable-v2-protocol.c'
+[341/453] Generating 'hw/xwayland/Xwayland.p/xwayland-keyboard-grab-unstable-v1-client-protocol.h'
+[342/453] Compiling C object glamor/libglamor.a.p/glamor_glx_provider.c.o
+[343/453] Generating 'hw/xwayland/Xwayland.p/xwayland-keyboard-grab-unstable-v1-protocol.c'
+[344/453] Generating 'hw/xwayland/Xwayland.p/xdg-output-unstable-v1-client-protocol.h'
+[345/453] Generating 'hw/xwayland/Xwayland.p/xdg-output-unstable-v1-protocol.c'
+[346/453] Generating 'hw/xwayland/Xwayland.p/linux-dmabuf-unstable-v1-protocol.c'
+[347/453] Generating 'hw/xwayland/Xwayland.p/linux-dmabuf-unstable-v1-client-protocol.h'
+[348/453] Generating 'hw/xwayland/Xwayland.p/viewporter-protocol.c'
+[349/453] Generating 'hw/xwayland/Xwayland.p/viewporter-client-protocol.h'
+[350/453] Generating 'hw/xwayland/Xwayland.p/xdg-shell-protocol.c'
+[351/453] Generating 'hw/xwayland/Xwayland.p/xdg-shell-client-protocol.h'
+[352/453] Generating 'hw/xwayland/Xwayland.p/drm-lease-v1-client-protocol.h'
+[353/453] Generating 'hw/xwayland/Xwayland.p/drm-lease-v1-protocol.c'
+[354/453] Generating 'hw/xwayland/Xwayland.p/keyboard-shortcuts-inhibit-unstable-v1-client-protocol.h'
+[355/453] Generating 'hw/xwayland/Xwayland.p/keyboard-shortcuts-inhibit-unstable-v1-protocol.c'
+[356/453] Generating 'hw/xwayland/Xwayland.p/xwayland-shell-v1-client-protocol.h'
+[357/453] Generating 'hw/xwayland/Xwayland.p/xwayland-shell-v1-protocol.c'
+[358/453] Compiling C object glamor/libglamor.a.p/glamor_xv.c.o
+[359/453] Generating 'hw/xwayland/Xwayland.p/tearing-control-v1-protocol.c'
+[360/453] Generating 'hw/xwayland/Xwayland.p/tearing-control-v1-client-protocol.h'
+[361/453] Generating 'hw/xwayland/Xwayland.p/fractional-scale-v1-protocol.c'
+[362/453] Generating 'hw/xwayland/Xwayland.p/fractional-scale-v1-client-protocol.h'
+[363/453] Generating 'hw/xwayland/Xwayland.p/linux-drm-syncobj-v1-client-protocol.h'
+[364/453] Generating 'hw/xwayland/Xwayland.p/linux-drm-syncobj-v1-protocol.c'
+[365/453] Generating 'hw/xwayland/Xwayland.p/xdg-system-bell-v1-client-protocol.h'
+[366/453] Generating 'hw/xwayland/Xwayland.p/primary-selection-unstable-v1-client-protocol.h'
+[367/453] Generating 'hw/xwayland/Xwayland.p/xdg-system-bell-v1-protocol.c'
+[368/453] Generating 'hw/xwayland/Xwayland.p/primary-selection-unstable-v1-protocol.c'
+[369/453] Generating 'hw/xwayland/Xwayland.p/drm-client-protocol.h'
+[370/453] Linking static target dix/liblibxserver_main.a
+[371/453] Generating 'hw/xwayland/Xwayland.p/drm-protocol.c'
+[372/453] Linking static target dix/liblibxserver_dix.a
+[373/453] Linking static target dri3/liblibxserver_dri3.a
+[374/453] Linking static target glx/liblibxserver_glx.a
+[375/453] Linking static target glx/liblibglxvnd.a
+[376/453] Linking static target mi/liblibxserver_mi.a
+[377/453] Linking static target fb/liblibxserver_fb.a
+[378/453] Linking static target os/liblibxlibc.a
+[379/453] Linking static target composite/liblibxserver_composite.a
+[380/453] Linking static target damageext/liblibxserver_damageext.a
+[381/453] Linking static target os/liblibxserver_os.a
+[382/453] Linking static target miext/damage/liblibxserver_miext_damage.a
+[383/453] Linking static target dbe/liblibxserver_dbe.a
+[384/453] Linking static target miext/sync/liblibxserver_miext_sync.a
+[385/453] Linking static target present/liblibxserver_present.a
+[386/453] Linking static target randr/liblibxserver_randr.a
+[387/453] Linking static target record/liblibxserver_record.a
+[388/453] Linking static target xfixes/liblibxserver_xfixes.a
+[389/453] Linking static target render/liblibxserver_render.a
+[390/453] Linking static target xkb/liblibxserver_xkb_stubs.a
+[391/453] Linking static target xkb/liblibxserver_xkb.a
+[392/453] Linking static target Xext/liblibxserver_xext.a
+[393/453] Linking static target Xext/liblibxserver_xext_vidmode.a
+[394/453] Linking static target Xi/liblibxserver_xi.a
+[395/453] Linking static target glamor/libglamor.a
+[396/453] Linking static target Xi/liblibxserver_xi_stubs.a
+[397/453] Compiling C object hw/vfb/Xvfb.p/.._.._mi_miinitext.c.o
+[398/453] Compiling C object hw/vfb/Xvfb.p/InitInput.c.o
+[399/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_pointer-constraints-unstable-v1-protocol.c.o
+[400/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_relative-pointer-unstable-v1-protocol.c.o
+[401/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_pointer-gestures-unstable-v1-protocol.c.o
+[402/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_tablet-unstable-v2-protocol.c.o
+[403/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_xwayland-keyboard-grab-unstable-v1-protocol.c.o
+[404/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_xdg-output-unstable-v1-protocol.c.o
+[405/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_linux-dmabuf-unstable-v1-protocol.c.o
+[406/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_viewporter-protocol.c.o
+[407/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_xdg-shell-protocol.c.o
+[408/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_drm-lease-v1-protocol.c.o
+[409/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_keyboard-shortcuts-inhibit-unstable-v1-protocol.c.o
+[410/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_xwayland-shell-v1-protocol.c.o
+[411/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_tearing-control-v1-protocol.c.o
+[412/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_fractional-scale-v1-protocol.c.o
+[413/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_linux-drm-syncobj-v1-protocol.c.o
+[414/453] Compiling C object hw/vfb/Xvfb.p/InitOutput.c.o
+[415/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_primary-selection-unstable-v1-protocol.c.o
+[416/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_xdg-system-bell-v1-protocol.c.o
+[417/453] Compiling C object hw/xwayland/Xwayland.p/meson-generated_drm-protocol.c.o
+[418/453] Compiling C object hw/xwayland/Xwayland.p/xwayland.c.o
+[419/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-cursor.c.o
+[420/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-selection.c.o
+[421/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-pixmap.c.o
+[422/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-drm-lease.c.o
+[423/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-picture.c.o
+[424/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-present.c.o
+[425/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-input.c.o
+[426/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-shm.c.o
+[427/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-screen.c.o
+[428/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-cvt.c.o
+[429/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-vidmode.c.o
+[430/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-output.c.o
+[431/453] Compiling C object hw/xwayland/Xwayland.p/.._.._mi_miinitext.c.o
+[432/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-window-buffers.c.o
+[433/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-glamor.c.o
+[434/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-window.c.o
+[435/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-xtest.c.o
+[436/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-dmabuf.c.o
+[437/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-glamor-xv.c.o
+[438/453] Compiling C object test/bigreq/request-length.p/request-length.c.o
+[439/453] Compiling C object test/simple-xinit.p/simple-xinit.c.o
+[440/453] Compiling C object test/sync/sync.p/sync.c.o
+[441/453] Compiling C object test/damage/damage-primitives.p/primitives.c.o
+[442/453] Compiling C object hw/xwayland/Xwayland.p/xwayland-glamor-gbm.c.o
+[443/453] Compiling C object test/checked-math.p/tests-common.c.o
+[444/453] Compiling C object test/checked-math.p/tests.c.o
+[445/453] Linking target hw/vfb/Xvfb
+[446/453] Linking target hw/xwayland/Xwayland
+[447/453] Linking target test/simple-xinit
+[448/453] Linking target test/bigreq/request-length
+[449/453] Linking target test/damage/damage-primitives
+[450/453] Linking target test/sync/sync
+[451/453] Compiling C object test/checked-math.p/checked-math-builtins.c.o
+[452/453] Compiling C object test/checked-math.p/checked-math-fallbacks.c.o
+[453/453] Linking target test/checked-math
+[0/1] Installing files
+Installing hw/xwayland/Xwayland to /usr/bin
+Installing /home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/build/man/Xserver.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/build/hw/xwayland/Xwayland.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/dix/protocol.txt to /usr/lib/xorg
+Installing /home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/build/meson-private/xwayland.pc to /usr/share/pkgconfig
+Installing /home/fusion809/lfs_packaging/xwayland/xwayland-26.1.0/build/hw/xwayland/org.freedesktop.Xwayland.desktop to /usr/share/applications
+26.1.0
+Updated registry for xwayland to version 26.1.0
+[VERSION] xwayland: 26.1.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package xwayland in /var/lib/custom-packages/
+[03:00:30] ========================================
+[03:00:30] Build completed with 1 failure(s):
+[03:00:30]   - jmol
+[03:00:30] ========================================

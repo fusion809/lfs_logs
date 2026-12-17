@@ -1,0 +1,44 @@
+===== Update check started: 2026-12-14 18:45:01 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261214_184501
+Packages needing attention: jchempaint-git sagemath-git upower zsh
+===== Starting updatec: 2026-12-14 18:45:03 AEST =====
+Checking for packages with missing file inventories...
+name=jchempaint-git
+local_ver=3e01654
+remote_ver=093bb59
+name=sagemath-git
+local_ver=8c9249a
+remote_ver=6a8ccf0
+name=upower
+local_ver=1.91.5
+remote_ver=1.91.6
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - jchempaint-git
+  - sagemath-git
+  - upower
+  - zsh
+
+Building custom package jchempaint-git...
+[18:45:05] Found custom package for jchempaint-git, bypassing BLFS aliases.
+[18:45:05] Custom package detected at /home/fusion809/lfs_packaging/jchempaint-git (package: jchempaint-git)
+[18:45:05] Extracting dependencies for custom package 'jchempaint-git'...
+[18:45:05] Required deps: maven-bin 
+[18:45:05] Dependency 'maven-bin' already installed.
+[VERSION] jchempaint-git: 093bb599def9b60caede74d1a3e721f07028d94f
+[18:45:06] Installing jchempaint-git version: 093bb599def9b60caede74d1a3e721f07028d94f
+[18:45:06] Starting remote custom build for jchempaint-git...
+jchempaint-093bb599def9b60caede74d1a3e721f07028d94f.tar.gz already present and appears valid.
+Patched null-panel file opening in core/src/main/java/org/openscience/jchempaint/application/JChemPaint.java
+Error: Could not find or load main class org.codehaus.plexus.classworlds.launcher.Launcher
+Caused by: java.lang.ClassNotFoundException: org.codehaus.plexus.classworlds.launcher.Launcher
+[ERROR] build.sh exited with code 1 for jchempaint-git
+[ERROR] Custom build failed for jchempaint-git
+[18:45:11] ========================================
+[18:45:11] Build completed with 1 failure(s):
+[18:45:11]   - jchempaint-git
+[18:45:11] ========================================
+Error: Build failed for jchempaint-git. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-14 18:45:11 AEST
+Exit status: 1

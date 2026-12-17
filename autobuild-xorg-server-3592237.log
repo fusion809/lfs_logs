@@ -1,0 +1,1147 @@
+[06:05:43] Found custom package for xorg-server, bypassing BLFS aliases.
+[06:05:43] Custom package detected at /home/fusion809/lfs_packaging/xorg-server (package: xorg-server)
+[06:05:43] Extracting dependencies for custom package 'xorg-server'...
+[06:05:43] Required deps: brotli bzip2 dbus elfutils expat freetype gcc glibc icu libdrm libepoxy libffi libfontenc libglvnd libpciaccess libpng libtirpc libx11 libxau libxcb libxcvt libxdmcp libxext libxfont2 libxml2 libxshmfence libxxf86vm llvm lm-sensors mesa nettle pixman spirv-tools systemd xz zlib zstd 
+[06:05:44] Dependency 'brotli' already installed.
+[06:05:44] Dependency 'bzip2' already installed.
+[06:05:44] Dependency 'dbus' already installed.
+[06:05:44] Dependency 'elfutils' already installed.
+[06:05:44] Dependency 'expat' already installed.
+[06:05:44] Dependency 'freetype' already installed.
+[06:05:44] Dependency 'gcc' already installed.
+[06:05:44] Dependency 'glibc' already installed.
+[06:05:44] Dependency 'icu' already installed.
+[06:05:44] Dependency 'libdrm' already installed.
+[06:05:44] Dependency 'libepoxy' already installed.
+[06:05:44] Dependency 'libffi' already installed.
+[06:05:44] Dependency 'libfontenc' already installed.
+[06:05:44] Dependency 'libglvnd' already installed.
+[06:05:44] Dependency 'libpciaccess' already installed.
+[06:05:44] Dependency 'libpng' already installed.
+[06:05:44] Dependency 'libtirpc' already installed.
+[06:05:44] Dependency 'libx11' already installed.
+[06:05:44] Dependency 'libxau' already installed.
+[06:05:44] Dependency 'libxcb' already installed.
+[06:05:45] Dependency 'libxcvt' already installed.
+[06:05:45] Dependency 'libxdmcp' already installed.
+[06:05:45] Dependency 'libxext' already installed.
+[06:05:45] Dependency 'libxfont2' already installed.
+[06:05:45] Dependency 'libxml2' already installed.
+[06:05:45] Dependency 'libxshmfence' already installed.
+[06:05:45] Dependency 'libxxf86vm' already installed.
+[06:05:45] Dependency 'llvm' already installed.
+[06:05:45] Dependency 'lm-sensors' already installed.
+[06:05:45] Dependency 'mesa' already installed.
+[06:05:45] Dependency 'nettle' already installed.
+[06:05:45] Dependency 'pixman' already installed.
+[06:05:45] Dependency 'spirv-tools' already installed.
+[06:05:45] Dependency 'systemd' already installed.
+[06:05:45] Dependency 'xz' already installed.
+[06:05:45] Dependency 'zlib' already installed.
+[06:05:45] Dependency 'zstd' already installed.
+[VERSION] xorg-server: 26.1.0
+[06:05:47] Installing xorg-server version: 26.1.0
+[06:05:47] Starting remote custom build for xorg-server...
+xorg-server-26.1.0.tar.xz already present and appears valid.
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--localstatedir=/var>
+meson_args: <-D>
+meson_args: <glamor=true>
+meson_args: <-D>
+meson_args: <xkb_output_dir=/var/lib/xkb>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--localstatedir=/var> <-D> <glamor=true> <-D> <xkb_output_dir=/var/lib/xkb> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0
+Build dir: /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build
+Build type: native build
+Project name: xorg-server
+Project version: 26.1.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -Wall: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wbad-function-cast: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Werror=implicit: YES 
+Compiler for C supports arguments -Werror=nonnull: YES 
+Compiler for C supports arguments -Werror=init-self: YES 
+Compiler for C supports arguments -Werror=main: YES 
+Compiler for C supports arguments -Werror=missing-braces: YES 
+Compiler for C supports arguments -Werror=sequence-point: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=trigraphs: YES 
+Compiler for C supports arguments -Werror=array-bounds: YES 
+Compiler for C supports arguments -Werror=write-strings: YES 
+Compiler for C supports arguments -Werror=address: YES 
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES 
+Compiler for C supports arguments -Werror=pointer-to-int-cast: YES 
+Compiler for C supports arguments -Wvla: YES 
+../meson.build:63: WARNING: Consider using the built-in warning_level option instead of using "-Wall".
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency x11 found: YES 1.8.13
+Run-time dependency xproto found: YES 7.0.34
+Run-time dependency randrproto found: YES 1.6.0
+Run-time dependency renderproto found: YES 0.11.1
+Run-time dependency xextproto found: YES 7.3.0
+Run-time dependency inputproto found: YES 2.3.99.2
+Run-time dependency kbproto found: YES 1.0.7
+Run-time dependency fontsproto found: YES 2.1.3
+Run-time dependency fixesproto found: YES 6.1
+Run-time dependency damageproto found: YES 1.2.1
+Run-time dependency xcmiscproto found: YES 1.2.2
+Run-time dependency bigreqsproto found: YES 1.1.2
+Run-time dependency presentproto found: YES 1.4
+Run-time dependency xtrans found: YES 1.6.0
+Run-time dependency videoproto found: YES 2.3.3
+Run-time dependency compositeproto found: YES 0.4.2
+Run-time dependency recordproto found: YES 1.14.2
+Run-time dependency scrnsaverproto found: YES 1.2.3
+Run-time dependency resourceproto found: YES 1.2.0
+Run-time dependency xf86driproto found: YES 2.1.1
+Run-time dependency dri2proto found: YES 2.8
+Run-time dependency dri3proto found: YES 1.4
+Run-time dependency xineramaproto found: YES 1.2.1
+Run-time dependency xf86bigfontproto found: YES 1.2.0
+Run-time dependency xf86vidmodeproto found: YES 2.3.1
+Dependency applewmproto for host machine found: NO. Found 1.4.2 but need: '>= 1.5.0'
+Found CMake: /usr/bin/cmake (4.5.1)
+Run-time dependency applewmproto found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency applewmproto
+Attempted to resolve subproject without subprojects directory present.
+Subproject xorgproto is buildable: NO (disabling)
+Dependency applewmproto for host machine from subproject xorgproto found: NO (subproject failed to configure)
+Run-time dependency xshmfence found: YES 1.3.3
+Run-time dependency dpmsproto found: YES 1.2
+Run-time dependency pixman-1 found: YES 0.46.4
+Run-time dependency libbsd-overlay found: NO  (tried pkg-config and cmake)
+Run-time dependency xkbcomp found: YES 1.5.0
+Run-time dependency xkbfile found: YES 1.2.0
+Run-time dependency xfont2 found: YES 2.0.10
+Run-time dependency gbm found: YES 26.3
+Run-time dependency epoxy found: YES 1.5.10
+Run-time dependency dbus-1 found: YES 1.16.6
+Run-time dependency libsystemd found: YES 262
+Run-time dependency fontutil found: YES 1.4.2
+Run-time dependency libxcvt found: YES 0.1.3
+Run-time dependency xext found: YES 1.3.7
+Dependency x11 for host machine found: YES 1.8.13 (cached)
+Run-time dependency xau found: YES 1.0.12
+Checking for function "getaddrinfo" : YES 
+Message: IPv6 support: YES
+Run-time dependency libudev found: YES 262
+Checking for function "SHA1Init" : NO 
+Checking for function "CC_SHA1_Init" : NO 
+Has header "wincrypt.h" : NO 
+Library md found: NO
+Run-time dependency libsha1 found: NO  (tried pkg-config and cmake)
+Run-time dependency nettle found: YES 4.0
+Message: Using libnettle SHA1 functions
+Run-time dependency xdmcp found: YES 1.1.5
+Run-time dependency dri found: YES 26.3.1
+Run-time dependency libdrm found: YES 2.4.134
+Has header "sys/eventfd.h" : YES 
+Run-time dependency xf86dgaproto found: YES 2.1
+Has header "linux/apm_bios.h" : YES 
+Has header "sys/shm.h" : YES 
+Library m found: YES
+Library dl found: YES
+Run-time dependency libselinux found: YES 3.12.1
+Run-time dependency audit found: NO  (tried pkg-config and cmake)
+Configuring Xserver.1 using configuration
+Run-time dependency xorg-sgml-doctools found: NO  (tried pkg-config and cmake)
+Program xmlto found: YES (/usr/bin/xmlto)
+Program xsltproc found: YES (/usr/bin/xsltproc)
+Program fop found: NO
+Checking for function "clock_gettime" : YES 
+Checking if "CLOCK_MONOTONIC" compiles: YES 
+Checking for size of "unsigned long" : 8 
+Header "pthread.h" has symbol "PTHREAD_MUTEX_RECURSIVE" : YES 
+Checking if "pthread_setname_np(tid, name)" compiles: YES 
+Has header "dlfcn.h" : YES 
+Has header "execinfo.h" : YES 
+Has header "fnmatch.h" : YES 
+Has header "linux/agpgart.h" : YES 
+Has header "strings.h" : YES 
+Has header "sys/agpgart.h" : NO 
+Has header "sys/ucred.h" : NO 
+Has header "sys/un.h" : YES 
+Has header "sys/utsname.h" : YES 
+Has header "sys/sysmacros.h" : YES 
+Checking for function "arc4random_buf" with dependency libbsd-overlay: YES 
+Checking for function "getrandom" : YES 
+Checking for function "backtrace" : YES 
+Checking for function "cbrt" : YES 
+Checking for function "epoll_create1" : YES 
+Checking for function "getuid" : YES 
+Checking for function "geteuid" : YES 
+Checking for function "isastream" : NO 
+Checking for function "issetugid" : NO 
+Checking for function "getaddrinfo" : YES (cached)
+Checking for function "getifaddrs" : YES 
+Checking for function "getpeereid" : NO 
+Checking for function "getpeerucred" : NO 
+Checking for function "getprogname" : NO 
+Checking for function "getzoneid" : NO 
+Checking for function "inet_ntop" : YES 
+Checking for function "memfd_create" : YES 
+Checking for function "mkostemp" : YES 
+Checking for function "mmap" : YES 
+Checking for function "open_device" : NO 
+Checking for function "poll" : YES 
+Checking for function "pollset_create" : NO 
+Checking for function "posix_fallocate" : YES 
+Checking for function "port_create" : NO 
+Checking for function "reallocarray" with dependency libbsd-overlay: YES 
+Checking for function "seteuid" : YES 
+Checking for function "setitimer" : YES 
+Checking for function "shmctl64" : NO 
+Checking for function "sigaction" : YES 
+Checking for function "sigprocmask" : YES 
+Checking for type "socklen_t" : YES 
+Checking for function "strcasecmp" : YES 
+Checking for function "strcasestr" : YES 
+Checking for function "strlcat" with dependency libbsd-overlay: YES 
+Checking for function "strlcpy" with dependency libbsd-overlay: YES 
+Checking for function "strncasecmp" : YES 
+Checking for function "strndup" : YES 
+Header "string.h" has symbol "strndup" : YES 
+Checking for type "struct sockaddr_storage" : YES 
+Checking for function "timingsafe_memcmp" : NO 
+Checking for function "vasprintf" : YES 
+Checking for function "vsnprintf" : YES 
+Checking for function "walkcontext" : NO 
+Checking whether type "struct xucred" has member "cr_pid" : NO 
+Header "sys/socket.h" has symbol "SCM_RIGHTS" : YES 
+Header "sys/socket.h" has symbol "SO_PEERCRED" : YES 
+Checking whether type "struct sockaddr_in" has member "sin_len" : NO 
+Configuring dix-config.h using configuration
+Configuring xorg-server.h using configuration
+Configuring version-config.h using configuration
+Configuring xkb-config.h using configuration
+Run-time dependency pciaccess found: YES 0.19.1
+Checking for function "pci_device_is_boot_display" with dependency pciaccess: YES 
+Has header "stropts.h" : NO 
+Has header "sys/kd.h" : YES 
+Has header "sys/vt.h" : YES 
+Configuring xorg-config.h using configuration
+Configuring xwin-config.h using configuration
+Run-time dependency glproto found: YES 1.4.17
+Run-time dependency gl found: YES 1.2
+Dependency glproto for host machine found: YES 1.4.17 (cached)
+Dependency gl for host machine found: YES 1.2 (cached)
+Library pthread found: YES
+Dependency xau for host machine found: YES 1.0.12 (cached)
+Dependency presentproto for host machine found: YES 1.4 (cached)
+Dependency epoxy for host machine found: YES 1.5.10 (cached)
+Configuring Xvfb.1 using configuration
+Configuring Xnest.1 using configuration
+Dependency pciaccess for host machine found: YES 0.19.1 (cached)
+Program awk found: YES (/usr/bin/awk)
+Has header "sys/agpio.h" : NO 
+Has header "sys/agpgart.h" : NO (cached)
+Has header "linux/agpgart.h" : YES (cached)
+Dependency xau for host machine found: YES 1.0.12 (cached)
+Configuring exa.4 using configuration
+Configuring fbdevhw.4 using configuration
+Dependency libdrm for host machine found: YES 2.4.134 (cached)
+Compiler for C supports arguments -Wno-format-nonliteral: YES 
+Configuring modesetting.4 using configuration
+Configuring inputtestdrv.4 using configuration
+Configuring Xorg.1 using configuration
+Configuring xorg.conf.5 using configuration
+Configuring xorg.conf.d.5 using configuration
+Configuring gtf.1 using configuration
+Program rendercheck found: NO
+Program scripts/xvfb-piglit.sh found: YES (/home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/test/scripts/xvfb-piglit.sh)
+Run-time dependency xcb found: YES 1.17.0
+Run-time dependency xcb-xinput found: YES 1.17.0
+Dependency xcb for host machine found: YES 1.17.0 (cached)
+Run-time dependency xcb-damage found: YES 1.17.0
+Dependency xcb for host machine found: YES 1.17.0 (cached)
+Run-time dependency xcb-sync found: YES 1.17.0
+Dependency xcb for host machine found: YES 1.17.0 (cached)
+Run-time dependency xcb-image found: YES 0.4.1
+Run-time dependency xcb-util found: YES 0.4.1
+Program pytest pytest-3 found: NO
+Compiler for C supports link arguments -Wl,-wrap: YES 
+Program awk found: YES (/usr/bin/awk)
+Configuring xorg-server.pc using configuration
+Build targets in project: 65
+NOTICE: Future-deprecated features used:
+ * 1.10.0: {'"executable" keyword argument "implib" of type bool'}
+ * 1.12.0: {'"shared_module" keyword argument "name_suffix" of type list'}
+
+xorg-server 26.1.0
+
+  DDX
+    Xorg          : YES
+    Xephyr        : NO
+    Xnest         : YES
+    Xvfb          : YES
+    Xwin          : NO
+    Xquartz       : NO
+
+  Subprojects (for host machine)
+    xorgproto     : NO
+                    Attempted to resolve subproject without subprojects directory present.
+
+  User defined options
+    glamor        : true
+    localstatedir : /var
+    prefix        : /usr
+    xkb_output_dir: /var/lib/xkb
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/650] Generating hw/xfree86/common/xf86DefModeSet.c with a custom command (wrapped by meson to capture output)
+[2/650] Compiling C object config/liblibxserver_config.a.p/config.c.o
+[3/650] Compiling C object config/liblibxserver_config.a.p/dbus-core.c.o
+[4/650] Compiling C object dix/liblibxserver_dix.a.p/atom.c.o
+[5/650] Compiling C object config/liblibxserver_config.a.p/udev.c.o
+[6/650] Compiling C object dix/liblibxserver_dix.a.p/cursor.c.o
+[7/650] Compiling C object dix/liblibxserver_dix.a.p/devices.c.o
+[8/650] Compiling C object dix/liblibxserver_dix.a.p/colormap.c.o
+[9/650] Compiling C object dix/liblibxserver_dix.a.p/main.c.o
+[10/650] Compiling C object dix/liblibxserver_dix.a.p/dixfonts.c.o
+[11/650] Compiling C object dix/liblibxserver_dix.a.p/dixutils.c.o
+[12/650] Compiling C object dix/liblibxserver_dix.a.p/dispatch.c.o
+[13/650] Compiling C object dix/liblibxserver_dix.a.p/eventconvert.c.o
+[14/650] Compiling C object dix/liblibxserver_dix.a.p/enterleave.c.o
+[15/650] Compiling C object dix/liblibxserver_dix.a.p/extension.c.o
+[16/650] Compiling C object dix/liblibxserver_dix.a.p/gestures.c.o
+[17/650] Compiling C object dix/liblibxserver_dix.a.p/gc.c.o
+[18/650] Compiling C object dix/liblibxserver_dix.a.p/globals.c.o
+[19/650] Compiling C object dix/liblibxserver_dix.a.p/glyphcurs.c.o
+[20/650] Compiling C object dix/liblibxserver_dix.a.p/grabs.c.o
+[21/650] Compiling C object dix/liblibxserver_dix.a.p/initatoms.c.o
+[22/650] Compiling C object dix/liblibxserver_dix.a.p/getevents.c.o
+[23/650] Compiling C object dix/liblibxserver_dix.a.p/events.c.o
+[24/650] Compiling C object dix/liblibxserver_dix.a.p/pixmap.c.o
+[25/650] Compiling C object dix/liblibxserver_dix.a.p/privates.c.o
+[26/650] Compiling C object dix/liblibxserver_dix.a.p/property.c.o
+[27/650] Compiling C object dix/liblibxserver_dix.a.p/inpututils.c.o
+[28/650] Compiling C object dix/liblibxserver_dix.a.p/registry.c.o
+[29/650] Compiling C object dix/liblibxserver_dix.a.p/ptrveloc.c.o
+[30/650] Compiling C object dix/liblibxserver_dix.a.p/selection.c.o
+[31/650] Compiling C object dix/liblibxserver_dix.a.p/region.c.o
+[32/650] Compiling C object dix/liblibxserver_dix.a.p/resource.c.o
+[33/650] Compiling C object dix/liblibxserver_dix.a.p/tables.c.o
+[34/650] Compiling C object dix/liblibxserver_dix.a.p/swapreq.c.o
+[35/650] Compiling C object dix/liblibxserver_dix.a.p/swaprep.c.o
+[36/650] Compiling C object dix/liblibxserver_main.a.p/stubmain.c.o
+[37/650] Compiling C object dix/liblibxserver_dix.a.p/touch.c.o
+[38/650] Compiling C object dri3/liblibxserver_dri3.a.p/dri3.c.o
+[39/650] Compiling C object dri3/liblibxserver_dri3.a.p/dri3_screen.c.o
+[40/650] Compiling C object dri3/liblibxserver_dri3.a.p/dri3_request.c.o
+[41/650] Compiling C object glx/liblibglxvnd.a.p/vndext.c.o
+[42/650] Compiling C object glx/liblibglxvnd.a.p/vndservermapping.c.o
+[43/650] Compiling C object glx/liblibglxvnd.a.p/vndcmds.c.o
+[44/650] Compiling C object glx/liblibglxvnd.a.p/vndservervendor.c.o
+[45/650] Compiling C object fb/liblibxserver_fb.a.p/fballpriv.c.o
+[46/650] Compiling C object fb/liblibxserver_fb.a.p/fbarc.c.o
+[47/650] Compiling C object dix/liblibxserver_dix.a.p/window.c.o
+[48/650] Compiling C object fb/liblibxserver_fb.a.p/fbblt.c.o
+[49/650] Compiling C object fb/liblibxserver_fb.a.p/fbbltone.c.o
+[50/650] Compiling C object fb/liblibxserver_fb.a.p/fbcmap_mi.c.o
+[51/650] Compiling C object fb/liblibxserver_fb.a.p/fbcopy.c.o
+[52/650] Compiling C object fb/liblibxserver_fb.a.p/fbfill.c.o
+[53/650] Compiling C object fb/liblibxserver_fb.a.p/fbfillrect.c.o
+[54/650] Compiling C object fb/liblibxserver_fb.a.p/fbfillsp.c.o
+[55/650] Compiling C object fb/liblibxserver_fb.a.p/fbgetsp.c.o
+[56/650] Compiling C object fb/liblibxserver_fb.a.p/fbgc.c.o
+[57/650] Compiling C object fb/liblibxserver_fb.a.p/fbglyph.c.o
+[58/650] Compiling C object fb/liblibxserver_fb.a.p/fbimage.c.o
+[59/650] Compiling C object fb/liblibxserver_fb.a.p/fbline.c.o
+[60/650] Compiling C object fb/liblibxserver_fb.a.p/fbbits.c.o
+[61/650] Compiling C object fb/liblibxserver_fb.a.p/fboverlay.c.o
+[62/650] Compiling C object fb/liblibxserver_fb.a.p/fbpict.c.o
+[63/650] Compiling C object fb/liblibxserver_fb.a.p/fbpoint.c.o
+[64/650] Compiling C object fb/liblibxserver_fb.a.p/fbpixmap.c.o
+[65/650] Compiling C object fb/liblibxserver_fb.a.p/fbpush.c.o
+[66/650] Compiling C object fb/liblibxserver_fb.a.p/fbscreen.c.o
+[67/650] Compiling C object fb/liblibxserver_fb.a.p/fbsetsp.c.o
+[68/650] Compiling C object fb/liblibxserver_fb.a.p/fbsolid.c.o
+[69/650] Compiling C object fb/liblibxserver_fb.a.p/fbseg.c.o
+[70/650] Compiling C object fb/liblibxserver_fb.a.p/fbtile.c.o
+[71/650] Compiling C object fb/liblibxserver_fb.a.p/fbutil.c.o
+[72/650] Compiling C object fb/liblibxserver_fb.a.p/fbtrap.c.o
+[73/650] Compiling C object fb/liblibxserver_fb.a.p/fbwindow.c.o
+[74/650] Compiling C object mi/liblibxserver_mi.a.p/micopy.c.o
+[75/650] Compiling C object mi/liblibxserver_mi.a.p/micmap.c.o
+[76/650] Compiling C object mi/liblibxserver_mi.a.p/midash.c.o
+[77/650] Compiling C object mi/liblibxserver_mi.a.p/midispcur.c.o
+[78/650] Compiling C object mi/liblibxserver_mi.a.p/mieq.c.o
+[79/650] Compiling C object mi/liblibxserver_mi.a.p/miexpose.c.o
+[80/650] Compiling C object mi/liblibxserver_mi.a.p/migc.c.o
+[81/650] Compiling C object mi/liblibxserver_mi.a.p/miglblt.c.o
+[82/650] Compiling C object mi/liblibxserver_mi.a.p/mifillarc.c.o
+[83/650] Compiling C object mi/liblibxserver_mi.a.p/mipointer.c.o
+[84/650] Compiling C object mi/liblibxserver_mi.a.p/miarc.c.o
+[85/650] Compiling C object mi/liblibxserver_mi.a.p/mipolypnt.c.o
+[86/650] Compiling C object mi/liblibxserver_mi.a.p/mipoly.c.o
+[87/650] Compiling C object mi/liblibxserver_mi.a.p/mipolyrect.c.o
+[88/650] Compiling C object mi/liblibxserver_mi.a.p/mipolyseg.c.o
+[89/650] Compiling C object mi/liblibxserver_mi.a.p/mioverlay.c.o
+[90/650] Compiling C object mi/liblibxserver_mi.a.p/mipolytext.c.o
+[91/650] Compiling C object mi/liblibxserver_mi.a.p/mipushpxl.c.o
+[92/650] Compiling C object mi/liblibxserver_mi.a.p/miscrinit.c.o
+[93/650] Compiling C object mi/liblibxserver_mi.a.p/misprite.c.o
+[94/650] Compiling C object mi/liblibxserver_mi.a.p/mivaltree.c.o
+[95/650] Compiling C object mi/liblibxserver_mi.a.p/miwindow.c.o
+[96/650] Compiling C object mi/liblibxserver_mi.a.p/mizerclip.c.o
+[97/650] Compiling C object mi/liblibxserver_mi.a.p/mizerarc.c.o
+[98/650] Compiling C object os/liblibxlibc.a.p/timingsafe_memcmp.c.o
+[99/650] Compiling C object mi/liblibxserver_mi.a.p/miwideline.c.o
+[100/650] Compiling C object mi/liblibxserver_mi.a.p/mizerline.c.o
+[101/650] Compiling C object os/liblibxserver_os.a.p/WaitFor.c.o
+[102/650] Compiling C object os/liblibxserver_os.a.p/auth.c.o
+[103/650] Compiling C object os/liblibxserver_os.a.p/backtrace.c.o
+[104/650] Compiling C object os/liblibxserver_os.a.p/client.c.o
+[105/650] Compiling C object os/liblibxserver_os.a.p/access.c.o
+[106/650] Compiling C object os/liblibxserver_os.a.p/inputthread.c.o
+[107/650] Compiling C object os/liblibxserver_os.a.p/connection.c.o
+[108/650] Compiling C object os/liblibxserver_os.a.p/oscolor.c.o
+[109/650] Compiling C object os/liblibxserver_os.a.p/mitauth.c.o
+[110/650] Compiling C object os/liblibxserver_os.a.p/osinit.c.o
+[111/650] Compiling C object os/liblibxserver_os.a.p/io.c.o
+[112/650] Compiling C object os/liblibxserver_os.a.p/ospoll.c.o
+[113/650] Compiling C object os/liblibxserver_os.a.p/xsha1.c.o
+[114/650] Compiling C object os/liblibxserver_os.a.p/xdmauth.c.o
+[115/650] Compiling C object os/liblibxserver_os.a.p/xprintf.c.o
+[116/650] Compiling C object os/liblibxserver_os.a.p/utils.c.o
+[117/650] Compiling C object os/liblibxserver_os.a.p/log.c.o
+[118/650] Compiling C object os/liblibxserver_os.a.p/xstrans.c.o
+[119/650] Compiling C object os/liblibxserver_os.a.p/busfault.c.o
+[120/650] Compiling C object composite/liblibxserver_composite.a.p/compalloc.c.o
+[121/650] Compiling C object composite/liblibxserver_composite.a.p/compext.c.o
+[122/650] Compiling C object os/liblibxserver_os.a.p/xdmcp.c.o
+[123/650] Compiling C object composite/liblibxserver_composite.a.p/compoverlay.c.o
+[124/650] Compiling C object composite/liblibxserver_composite.a.p/compinit.c.o
+[125/650] Compiling C object composite/liblibxserver_composite.a.p/compwindow.c.o
+[126/650] Compiling C object damageext/liblibxserver_damageext.a.p/damageext.c.o
+[127/650] Compiling C object dbe/liblibxserver_dbe.a.p/dbe.c.o
+[128/650] Compiling C object dbe/liblibxserver_dbe.a.p/midbe.c.o
+[129/650] Compiling C object miext/sync/liblibxserver_miext_sync.a.p/misync.c.o
+[130/650] Compiling C object miext/sync/liblibxserver_miext_sync.a.p/misyncfd.c.o
+[131/650] Compiling C object miext/sync/liblibxserver_miext_sync.a.p/misyncshm.c.o
+[132/650] Compiling C object present/liblibxserver_present.a.p/present.c.o
+[133/650] Compiling C object present/liblibxserver_present.a.p/present_event.c.o
+[134/650] Compiling C object present/liblibxserver_present.a.p/present_execute.c.o
+[135/650] Compiling C object present/liblibxserver_present.a.p/present_fake.c.o
+[136/650] Compiling C object present/liblibxserver_present.a.p/present_fence.c.o
+[137/650] Compiling C object present/liblibxserver_present.a.p/present_notify.c.o
+[138/650] Compiling C object miext/damage/liblibxserver_miext_damage.a.p/damage.c.o
+[139/650] Compiling C object present/liblibxserver_present.a.p/present_request.c.o
+[140/650] Compiling C object present/liblibxserver_present.a.p/present_vblank.c.o
+[141/650] Compiling C object present/liblibxserver_present.a.p/present_screen.c.o
+[142/650] Compiling C object present/liblibxserver_present.a.p/present_scmd.c.o
+[143/650] Compiling C object randr/liblibxserver_randr.a.p/rrdispatch.c.o
+[144/650] Compiling C object randr/liblibxserver_randr.a.p/randr.c.o
+[145/650] Compiling C object randr/liblibxserver_randr.a.p/rrinfo.c.o
+[146/650] Compiling C object randr/liblibxserver_randr.a.p/rrlease.c.o
+[147/650] Compiling C object randr/liblibxserver_randr.a.p/rrmode.c.o
+[148/650] Compiling C object randr/liblibxserver_randr.a.p/rrcrtc.c.o
+[149/650] Compiling C object randr/liblibxserver_randr.a.p/rrmonitor.c.o
+[150/650] Compiling C object randr/liblibxserver_randr.a.p/rrpointer.c.o
+[151/650] Compiling C object randr/liblibxserver_randr.a.p/rroutput.c.o
+[152/650] Compiling C object randr/liblibxserver_randr.a.p/rrproperty.c.o
+[153/650] Compiling C object randr/liblibxserver_randr.a.p/rrproviderproperty.c.o
+[154/650] Compiling C object randr/liblibxserver_randr.a.p/rrprovider.c.o
+[155/650] Compiling C object randr/liblibxserver_randr.a.p/rrtransform.c.o
+[156/650] Compiling C object randr/liblibxserver_randr.a.p/rrxinerama.c.o
+[157/650] Compiling C object randr/liblibxserver_randr.a.p/rrsdispatch.c.o
+[158/650] Compiling C object randr/liblibxserver_randr.a.p/rrscreen.c.o
+[159/650] Compiling C object record/liblibxserver_record.a.p/set.c.o
+[160/650] Compiling C object render/liblibxserver_render.a.p/animcur.c.o
+[161/650] Compiling C object render/liblibxserver_render.a.p/filter.c.o
+[162/650] Compiling C object render/liblibxserver_render.a.p/matrix.c.o
+[163/650] Compiling C object render/liblibxserver_render.a.p/miindex.c.o
+[164/650] Compiling C object render/liblibxserver_render.a.p/glyph.c.o
+[165/650] Compiling C object record/liblibxserver_record.a.p/record.c.o
+[166/650] Compiling C object render/liblibxserver_render.a.p/mirect.c.o
+[167/650] Compiling C object render/liblibxserver_render.a.p/mitrap.c.o
+[168/650] Compiling C object render/liblibxserver_render.a.p/mitri.c.o
+[169/650] Compiling C object render/liblibxserver_render.a.p/mipict.c.o
+[170/650] Compiling C object xfixes/liblibxserver_xfixes.a.p/cursor.c.o
+[171/650] Compiling C object xfixes/liblibxserver_xfixes.a.p/disconnect.c.o
+[172/650] Compiling C object render/liblibxserver_render.a.p/picture.c.o
+[173/650] Compiling C object xfixes/liblibxserver_xfixes.a.p/saveset.c.o
+[174/650] Compiling C object xfixes/liblibxserver_xfixes.a.p/select.c.o
+[175/650] Compiling C object xfixes/liblibxserver_xfixes.a.p/region.c.o
+[176/650] Compiling C object xfixes/liblibxserver_xfixes.a.p/xfixes.c.o
+[177/650] Compiling C object xkb/liblibxserver_xkb.a.p/ddxCtrls.c.o
+[178/650] Compiling C object xkb/liblibxserver_xkb.a.p/ddxBeep.c.o
+[179/650] Compiling C object xkb/liblibxserver_xkb.a.p/ddxLEDs.c.o
+[180/650] Compiling C object xkb/liblibxserver_xkb.a.p/ddxLoad.c.o
+[181/650] Compiling C object render/liblibxserver_render.a.p/render.c.o
+[182/650] Compiling C object xkb/liblibxserver_xkb.a.p/maprules.c.o
+[183/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbfmisc.c.o
+[184/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkmread.c.o
+[185/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbtext.c.o
+[186/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbout.c.o
+[187/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbEvents.c.o
+[188/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbUtils.c.o
+[189/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbAccessX.c.o
+[190/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbSwap.c.o
+[191/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbLEDs.c.o
+[192/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbInit.c.o
+[193/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbPrKeyEv.c.o
+[194/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkbActions.c.o
+[195/650] Compiling C object xkb/liblibxserver_xkb.a.p/XKBMisc.c.o
+[196/650] Compiling C object xkb/liblibxserver_xkb.a.p/XKBAlloc.c.o
+[197/650] Compiling C object xkb/liblibxserver_xkb.a.p/XKBGAlloc.c.o
+[198/650] Compiling C object xkb/liblibxserver_xkb.a.p/XKBMAlloc.c.o
+[199/650] Compiling C object Xext/liblibxserver_xext.a.p/bigreq.c.o
+[200/650] Compiling C object xkb/liblibxserver_xkb.a.p/xkb.c.o
+[201/650] Compiling C object Xext/liblibxserver_xext.a.p/geext.c.o
+[202/650] Compiling C object Xext/liblibxserver_xext.a.p/sleepuntil.c.o
+[203/650] Compiling C object Xext/liblibxserver_xext.a.p/xcmisc.c.o
+[204/650] Compiling C object Xext/liblibxserver_xext.a.p/shape.c.o
+[205/650] Compiling C object Xext/liblibxserver_xext.a.p/dpms.c.o
+[206/650] Compiling C object Xext/liblibxserver_xext.a.p/xtest.c.o
+[207/650] Compiling C object Xext/liblibxserver_xext.a.p/hashtable.c.o
+[208/650] Compiling C object Xext/liblibxserver_xext.a.p/sync.c.o
+[209/650] Compiling C object Xext/liblibxserver_xext.a.p/shm.c.o
+[210/650] Compiling C object Xext/liblibxserver_xext.a.p/xres.c.o
+[211/650] Compiling C object Xext/liblibxserver_xext.a.p/xace.c.o
+[212/650] Compiling C object Xext/liblibxserver_xext.a.p/saver.c.o
+[213/650] Compiling C object Xext/liblibxserver_xext.a.p/panoramiXSwap.c.o
+[214/650] Compiling C object Xext/liblibxserver_xext.a.p/panoramiX.c.o
+[215/650] Compiling C object Xext/liblibxserver_xext.a.p/xvmain.c.o
+[216/650] Compiling C object Xext/liblibxserver_xext.a.p/xvmc.c.o
+[217/650] Compiling C object Xext/liblibxserver_xext.a.p/xvdisp.c.o
+[218/650] Compiling C object Xi/liblibxserver_xi.a.p/allowev.c.o
+[219/650] Compiling C object Xext/liblibxserver_xext.a.p/panoramiXprocs.c.o
+[220/650] Compiling C object Xi/liblibxserver_xi.a.p/chgdctl.c.o
+[221/650] Compiling C object Xi/liblibxserver_xi.a.p/chgkbd.c.o
+[222/650] Compiling C object Xi/liblibxserver_xi.a.p/chgfctl.c.o
+[223/650] Compiling C object Xi/liblibxserver_xi.a.p/chgprop.c.o
+[224/650] Compiling C object Xi/liblibxserver_xi.a.p/chgkmap.c.o
+[225/650] Compiling C object Xi/liblibxserver_xi.a.p/chgptr.c.o
+[226/650] Compiling C object Xext/liblibxserver_xext_vidmode.a.p/vidmode.c.o
+[227/650] Compiling C object Xi/liblibxserver_xi.a.p/closedev.c.o
+[228/650] Compiling C object Xi/liblibxserver_xi.a.p/devbell.c.o
+[229/650] Compiling C object Xi/liblibxserver_xi.a.p/getbmap.c.o
+[230/650] Compiling C object Xi/liblibxserver_xi.a.p/extinit.c.o
+[231/650] Compiling C object Xi/liblibxserver_xi.a.p/getdctl.c.o
+[232/650] Compiling C object Xi/liblibxserver_xi.a.p/getfocus.c.o
+[233/650] Compiling C object Xi/liblibxserver_xi.a.p/getfctl.c.o
+[234/650] Compiling C object Xi/liblibxserver_xi.a.p/getmmap.c.o
+[235/650] Compiling C object Xi/liblibxserver_xi.a.p/getkmap.c.o
+[236/650] Compiling C object Xi/liblibxserver_xi.a.p/getselev.c.o
+[237/650] Compiling C object Xi/liblibxserver_xi.a.p/getprop.c.o
+[238/650] Compiling C object Xi/liblibxserver_xi.a.p/getvers.c.o
+[239/650] Compiling C object Xi/liblibxserver_xi.a.p/grabdev.c.o
+[240/650] Compiling C object Xi/liblibxserver_xi.a.p/exevents.c.o
+[241/650] Compiling C object Xi/liblibxserver_xi.a.p/grabdevb.c.o
+[242/650] Compiling C object Xi/liblibxserver_xi.a.p/grabdevk.c.o
+[243/650] Compiling C object Xi/liblibxserver_xi.a.p/gtmotion.c.o
+[244/650] Compiling C object Xi/liblibxserver_xi.a.p/opendev.c.o
+[245/650] Compiling C object Xi/liblibxserver_xi.a.p/listdev.c.o
+[246/650] Compiling C object Xi/liblibxserver_xi.a.p/queryst.c.o
+[247/650] Compiling C object Xi/liblibxserver_xi.a.p/setbmap.c.o
+[248/650] Compiling C object Xi/liblibxserver_xi.a.p/sendexev.c.o
+[249/650] Compiling C object Xi/liblibxserver_xi.a.p/selectev.c.o
+[250/650] Compiling C object Xi/liblibxserver_xi.a.p/setmmap.c.o
+[251/650] Compiling C object Xi/liblibxserver_xi.a.p/setdval.c.o
+[252/650] Compiling C object Xi/liblibxserver_xi.a.p/setfocus.c.o
+[253/650] Compiling C object Xi/liblibxserver_xi.a.p/setmode.c.o
+[254/650] Compiling C object Xi/liblibxserver_xi.a.p/ungrdev.c.o
+[255/650] Compiling C object Xi/liblibxserver_xi.a.p/ungrdevb.c.o
+[256/650] Compiling C object Xi/liblibxserver_xi.a.p/xiallowev.c.o
+[257/650] Compiling C object Xi/liblibxserver_xi.a.p/ungrdevk.c.o
+[258/650] Compiling C object Xi/liblibxserver_xi.a.p/xichangecursor.c.o
+[259/650] Compiling C object Xi/liblibxserver_xi.a.p/xichangehierarchy.c.o
+[260/650] Compiling C object Xi/liblibxserver_xi.a.p/xigetclientpointer.c.o
+[261/650] Compiling C object Xi/liblibxserver_xi.a.p/xibarriers.c.o
+[262/650] Compiling C object Xi/liblibxserver_xi.a.p/xigrabdev.c.o
+[263/650] Compiling C object Xi/liblibxserver_xi.a.p/xipassivegrab.c.o
+[264/650] Compiling C object Xi/liblibxserver_xi.a.p/xiquerypointer.c.o
+[265/650] Compiling C object Xi/liblibxserver_xi.a.p/xiquerydevice.c.o
+[266/650] Compiling C object Xi/liblibxserver_xi.a.p/xiproperty.c.o
+[267/650] Compiling C object Xi/liblibxserver_xi.a.p/xiqueryversion.c.o
+[268/650] Compiling C object Xi/liblibxserver_xi.a.p/xisetclientpointer.c.o
+[269/650] Compiling C object Xi/liblibxserver_xi.a.p/xiselectev.c.o
+[270/650] Compiling C object Xi/liblibxserver_xi.a.p/xisetdevfocus.c.o
+[271/650] Compiling C object Xi/liblibxserver_xi.a.p/xiwarppointer.c.o
+[272/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86fbBus.c.o
+[273/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/meson-generated_.._xf86DefModeSet.c.o
+[274/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86noBus.c.o
+[275/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Configure.c.o
+[276/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Bus.c.o
+[277/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86DPMS.c.o
+[278/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Cursor.c.o
+[279/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Events.c.o
+[280/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Config.c.o
+[281/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Globals.c.o
+[282/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86AutoConfig.c.o
+[283/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Option.c.o
+[284/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86VidMode.c.o
+[285/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Init.c.o
+[286/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86fbman.c.o
+[287/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86cmap.c.o
+[288/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86PM.c.o
+[289/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Helper.c.o
+[290/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86RandR.c.o
+[291/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xisb.c.o
+[292/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xorgHelper.c.o
+[293/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Xinput.c.o
+[294/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Extensions.c.o
+[295/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86Mode.c.o
+[296/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86xvmc.c.o
+[297/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86xv.c.o
+[298/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86DGA.c.o
+[299/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86platformBus.c.o
+[300/650] Compiling C object hw/xfree86/ddc/libxorg_ddc.a.p/ddc.c.o
+[301/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86pciBus.c.o
+[302/650] Compiling C object hw/xfree86/common/libxorg_common.a.p/xf86VGAarbiter.c.o
+[303/650] Compiling C object hw/xfree86/ddc/libxorg_ddc.a.p/print_edid.c.o
+[304/650] Compiling C object hw/xfree86/ddc/libxorg_ddc.a.p/interpret_edid.c.o
+[305/650] Compiling C object hw/xfree86/ddc/libxorg_ddc.a.p/ddcProperty.c.o
+[306/650] Compiling C object hw/xfree86/dri/libxorg_dri.a.p/xf86dri.c.o
+[307/650] Compiling C object hw/xfree86/dri2/libxorg_dri2.a.p/dri2ext.c.o
+[308/650] Compiling C object hw/xfree86/dri2/libxorg_dri2.a.p/dri2.c.o
+[309/650] Compiling C object hw/xfree86/loader/libxorg_loader.a.p/loader.c.o
+[310/650] Compiling C object hw/xfree86/dri/libxorg_dri.a.p/dri.c.o
+[311/650] Compiling C object hw/xfree86/i2c/libxorg_i2c.a.p/xf86i2c.c.o
+[312/650] Compiling C object hw/xfree86/loader/libxorg_loader.a.p/loadmod.c.o
+[313/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86gtf.c.o
+[314/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86Cursors.c.o
+[315/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86EdidModes.c.o
+[316/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86Modes.c.o
+[317/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86Rotate.c.o
+[318/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86DiDGA.c.o
+[319/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86Crtc.c.o
+[320/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/bus_nobus.c.o
+[321/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/shared_sigio.c.o
+[322/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/shared_posix_tty.c.o
+[323/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/shared_vidmem.c.o
+[324/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/bus_Pci.c.o
+[325/650] Compiling C object hw/xfree86/modes/libxorg_modes.a.p/xf86RandR12.c.o
+[326/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_lnx_bell.c.o
+[327/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_lnx_video.c.o
+[328/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_lnx_kmod.c.o
+[329/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_lnx_init.c.o
+[330/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/shared_VTsw_usl.c.o
+[331/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/misc_SlowBcopy.c.o
+[332/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/shared_drm_platform.c.o
+[333/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_lnx_agp.c.o
+[334/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_lnx_apm.c.o
+[335/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_systemd-logind.c.o
+[336/650] Compiling C object hw/xfree86/os-support/libxorg_os_support.a.p/linux_lnx_acpi.c.o
+[337/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Files.c.o
+[338/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Device.c.o
+[339/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Flags.c.o
+[340/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Input.c.o
+[341/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/OutputClass.c.o
+[342/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Module.c.o
+[343/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Layout.c.o
+[344/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/InputClass.c.o
+[345/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Video.c.o
+[346/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Pointer.c.o
+[347/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Vendor.c.o
+[348/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Screen.c.o
+[349/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Monitor.c.o
+[350/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/read.c.o
+[351/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/write.c.o
+[352/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/DRI.c.o
+[353/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/Extensions.c.o
+[354/650] Compiling C object hw/xfree86/parser/libxorg_parser.a.p/scan.c.o
+[355/650] Compiling C object hw/xfree86/ramdac/libxorg_ramdac.a.p/xf86CursorRD.c.o
+[356/650] Compiling C object hw/xfree86/xkb/libxorg_xkb.a.p/xkbVT.c.o
+[357/650] Compiling C object hw/xfree86/xkb/libxorg_xkb.a.p/xkbPrivate.c.o
+[358/650] Linking static target config/liblibxserver_config.a
+[359/650] Linking static target dix/liblibxserver_dix.a
+[360/650] Compiling C object hw/xfree86/xkb/libxorg_xkb.a.p/xkbKillSrv.c.o
+[361/650] Linking static target dix/liblibxserver_main.a
+[362/650] Linking static target dri3/liblibxserver_dri3.a
+[363/650] Compiling C object hw/xfree86/ramdac/libxorg_ramdac.a.p/xf86HWCurs.c.o
+[364/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_reqsize.c.o
+[365/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_size_get.c.o
+[366/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_table.c.o
+[367/650] Compiling C object glx/liblibxserver_glx.a.p/clientinfo.c.o
+[368/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_dispatch.c.o
+[369/650] Compiling C object glx/liblibxserver_glx.a.p/extension_string.c.o
+[370/650] Compiling C object glx/liblibxserver_glx.a.p/createcontext.c.o
+[371/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_program.c.o
+[372/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_util.c.o
+[373/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_texture_compression.c.o
+[374/650] Compiling C object glx/liblibxserver_glx.a.p/indirect_dispatch_swap.c.o
+[375/650] Compiling C object glx/liblibxserver_glx.a.p/glxcmdsswap.c.o
+[376/650] Compiling C object glx/liblibxserver_glx.a.p/glxext.c.o
+[377/650] Compiling C object glx/liblibxserver_glx.a.p/glxscreens.c.o
+[378/650] Compiling C object glx/liblibxserver_glx.a.p/render2.c.o
+[379/650] Compiling C object glx/liblibxserver_glx.a.p/glxcmds.c.o
+[380/650] Compiling C object glx/liblibxserver_glx.a.p/renderpix.c.o
+[381/650] Compiling C object glx/liblibxserver_glx.a.p/render2swap.c.o
+[382/650] Compiling C object glx/liblibxserver_glx.a.p/renderpixswap.c.o
+[383/650] Compiling C object glx/liblibxserver_glx.a.p/rensize.c.o
+[384/650] Compiling C object glx/liblibxserver_glx.a.p/single2.c.o
+[385/650] Compiling C object glx/liblibxserver_glx.a.p/single2swap.c.o
+[386/650] Compiling C object glx/liblibxserver_glx.a.p/singlepix.c.o
+[387/650] Compiling C object glx/liblibxserver_glx.a.p/singlesize.c.o
+[388/650] Compiling C object glx/liblibxserver_glx.a.p/singlepixswap.c.o
+[389/650] Compiling C object glx/liblibxserver_glx.a.p/swap_interval.c.o
+[390/650] Compiling C object glx/liblibxserver_glx.a.p/xfont.c.o
+[391/650] Linking static target glx/liblibglxvnd.a
+[392/650] Linking static target fb/liblibxserver_fb.a
+[393/650] Compiling C object glx/liblibxserver_glx.a.p/glx_dri_glxdriswrast.c.o
+[394/650] Compiling C object fb/liblibxserver_wfb.a.p/fballpriv.c.o
+[395/650] Compiling C object glx/liblibxserver_glx.a.p/glx_dri_glxdricommon.c.o
+[396/650] Compiling C object fb/liblibxserver_wfb.a.p/fbarc.c.o
+[397/650] Compiling C object fb/liblibxserver_wfb.a.p/fbbltone.c.o
+[398/650] Compiling C object fb/liblibxserver_wfb.a.p/fbblt.c.o
+[399/650] Compiling C object fb/liblibxserver_wfb.a.p/fbcmap_mi.c.o
+[400/650] Compiling C object fb/liblibxserver_wfb.a.p/fbcopy.c.o
+[401/650] Compiling C object fb/liblibxserver_wfb.a.p/fbfill.c.o
+[402/650] Compiling C object fb/liblibxserver_wfb.a.p/fbfillrect.c.o
+[403/650] Compiling C object fb/liblibxserver_wfb.a.p/fbfillsp.c.o
+[404/650] Compiling C object fb/liblibxserver_wfb.a.p/fbgetsp.c.o
+[405/650] Compiling C object fb/liblibxserver_wfb.a.p/fbgc.c.o
+[406/650] Compiling C object fb/liblibxserver_wfb.a.p/fbglyph.c.o
+[407/650] Compiling C object fb/liblibxserver_wfb.a.p/fbimage.c.o
+[408/650] Compiling C object fb/liblibxserver_wfb.a.p/fbline.c.o
+[409/650] Compiling C object fb/liblibxserver_wfb.a.p/fboverlay.c.o
+[410/650] Compiling C object fb/liblibxserver_wfb.a.p/fbpict.c.o
+[411/650] Compiling C object fb/liblibxserver_wfb.a.p/fbbits.c.o
+[412/650] Compiling C object fb/liblibxserver_wfb.a.p/fbpoint.c.o
+[413/650] Compiling C object fb/liblibxserver_wfb.a.p/fbpush.c.o
+[414/650] Compiling C object fb/liblibxserver_wfb.a.p/fbpixmap.c.o
+[415/650] Compiling C object fb/liblibxserver_wfb.a.p/fbscreen.c.o
+[416/650] Compiling C object fb/liblibxserver_wfb.a.p/fbsetsp.c.o
+[417/650] Compiling C object fb/liblibxserver_wfb.a.p/fbsolid.c.o
+[418/650] Compiling C object fb/liblibxserver_wfb.a.p/fbseg.c.o
+[419/650] Compiling C object fb/liblibxserver_wfb.a.p/fbtrap.c.o
+[420/650] Compiling C object fb/liblibxserver_wfb.a.p/fbtile.c.o
+[421/650] Linking static target mi/liblibxserver_mi.a
+[422/650] Linking static target os/liblibxlibc.a
+[423/650] Linking static target os/liblibxserver_os.a
+[424/650] Linking static target composite/liblibxserver_composite.a
+[425/650] Linking static target damageext/liblibxserver_damageext.a
+[426/650] Linking static target dbe/liblibxserver_dbe.a
+[427/650] Compiling C object fb/liblibxserver_wfb.a.p/fbutil.c.o
+[428/650] Linking static target miext/damage/liblibxserver_miext_damage.a
+[429/650] Compiling C object fb/liblibxserver_wfb.a.p/fbwindow.c.o
+[430/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/sh3224.c.o
+[431/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shadow.c.o
+[432/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shafb4.c.o
+[433/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shiplan2p4.c.o
+[434/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shafb8.c.o
+[435/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shiplan2p8.c.o
+[436/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shpacked.c.o
+[437/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shplanar8.c.o
+[438/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shplanar.c.o
+[439/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot16pack_180.c.o
+[440/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot16pack_270.c.o
+[441/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot16pack_270YX.c.o
+[442/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot16pack_90.c.o
+[443/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot16pack_90YX.c.o
+[444/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot16pack.c.o
+[445/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot32pack_180.c.o
+[446/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot32pack_270.c.o
+[447/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot32pack_90.c.o
+[448/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot32pack.c.o
+[449/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot8pack_180.c.o
+[450/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot8pack.c.o
+[451/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot8pack_270.c.o
+[452/650] Linking static target miext/sync/liblibxserver_miext_sync.a
+[453/650] Linking static target present/liblibxserver_present.a
+[454/650] Linking static target randr/liblibxserver_randr.a
+[455/650] Linking static target record/liblibxserver_record.a
+[456/650] Linking static target render/liblibxserver_render.a
+[457/650] Linking static target xfixes/liblibxserver_xfixes.a
+[458/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrot8pack_90.c.o
+[459/650] Linking static target xkb/liblibxserver_xkb.a
+[460/650] Compiling C object xkb/liblibxserver_xkb_stubs.a.p/ddxKillSrv.c.o
+[461/650] Compiling C object xkb/liblibxserver_xkb_stubs.a.p/ddxPrivate.c.o
+[462/650] Linking static target Xext/liblibxserver_xext.a
+[463/650] Compiling C object miext/shadow/liblibxserver_miext_shadow.a.p/shrotate.c.o
+[464/650] Linking static target Xext/liblibxserver_xext_vidmode.a
+[465/650] Linking static target Xi/liblibxserver_xi.a
+[466/650] Compiling C object xkb/liblibxserver_xkb_stubs.a.p/ddxVT.c.o
+[467/650] Compiling C object Xi/liblibxserver_xi_stubs.a.p/stubs.c.o
+[468/650] Compiling C object glamor/libglamor.a.p/glamor_core.c.o
+[469/650] Compiling C object glamor/libglamor.a.p/glamor.c.o
+[470/650] Compiling C object glamor/libglamor.a.p/glamor_copy.c.o
+[471/650] Compiling C object glamor/libglamor.a.p/glamor_font.c.o
+[472/650] Compiling C object glamor/libglamor.a.p/glamor_dash.c.o
+[473/650] Compiling C object glamor/libglamor.a.p/glamor_image.c.o
+[474/650] Compiling C object glamor/libglamor.a.p/glamor_lines.c.o
+[475/650] Compiling C object glamor/libglamor.a.p/glamor_composite_glyphs.c.o
+[476/650] Compiling C object glamor/libglamor.a.p/glamor_segs.c.o
+[477/650] Compiling C object glamor/libglamor.a.p/glamor_gradient.c.o
+[478/650] Compiling C object glamor/libglamor.a.p/glamor_prepare.c.o
+[479/650] Compiling C object glamor/libglamor.a.p/glamor_rects.c.o
+[480/650] Compiling C object glamor/libglamor.a.p/glamor_program.c.o
+[481/650] Compiling C object glamor/libglamor.a.p/glamor_text.c.o
+[482/650] Compiling C object glamor/libglamor.a.p/glamor_spans.c.o
+[483/650] Compiling C object glamor/libglamor.a.p/glamor_render.c.o
+[484/650] Compiling C object glamor/libglamor.a.p/glamor_transfer.c.o
+[485/650] Compiling C object glamor/libglamor.a.p/glamor_transform.c.o
+[486/650] Compiling C object glamor/libglamor.a.p/glamor_trapezoid.c.o
+[487/650] Compiling C object glamor/libglamor.a.p/glamor_triangles.c.o
+[488/650] Compiling C object glamor/libglamor.a.p/glamor_addtraps.c.o
+[489/650] Compiling C object glamor/libglamor.a.p/glamor_glyphblt.c.o
+[490/650] Compiling C object glamor/libglamor.a.p/glamor_points.c.o
+[491/650] Compiling C object glamor/libglamor.a.p/glamor_pixmap.c.o
+[492/650] Compiling C object glamor/libglamor.a.p/glamor_picture.c.o
+[493/650] Compiling C object glamor/libglamor.a.p/glamor_vbo.c.o
+[494/650] Compiling C object glamor/libglamor.a.p/glamor_window.c.o
+[495/650] Compiling C object glamor/libglamor.a.p/glamor_fbo.c.o
+[496/650] Compiling C object glamor/libglamor.a.p/glamor_compositerects.c.o
+[497/650] Compiling C object glamor/libglamor.a.p/glamor_largepixmap.c.o
+[498/650] Compiling C object glamor/libglamor.a.p/glamor_utils.c.o
+[499/650] Compiling C object glamor/libglamor.a.p/glamor_sync.c.o
+[500/650] Compiling C object glamor/libglamor.a.p/glamor_glx_provider.c.o
+[501/650] Compiling C object exa/liblibxserver_exa.a.p/exa_classic.c.o
+[502/650] Compiling C object glamor/libglamor.a.p/glamor_xv.c.o
+[503/650] Compiling C object exa/liblibxserver_exa.a.p/exa_driver.c.o
+[504/650] Compiling C object exa/liblibxserver_exa.a.p/exa.c.o
+[505/650] Compiling C object exa/liblibxserver_exa.a.p/exa_migration_classic.c.o
+[506/650] Compiling C object exa/liblibxserver_exa.a.p/exa_mixed.c.o
+[507/650] Compiling C object exa/liblibxserver_exa.a.p/exa_migration_mixed.c.o
+[508/650] Compiling C object exa/liblibxserver_exa.a.p/exa_offscreen.c.o
+[509/650] Compiling C object exa/liblibxserver_exa.a.p/exa_glyphs.c.o
+[510/650] Compiling C object exa/liblibxserver_exa.a.p/exa_accel.c.o
+[511/650] Linking static target hw/xfree86/common/libxorg_common.a
+[512/650] Linking static target hw/xfree86/ddc/libxorg_ddc.a
+[513/650] Linking static target hw/xfree86/dri/libxorg_dri.a
+[514/650] Linking static target hw/xfree86/dri2/libxorg_dri2.a
+[515/650] Linking static target hw/xfree86/i2c/libxorg_i2c.a
+[516/650] Linking static target hw/xfree86/loader/libxorg_loader.a
+[517/650] Linking static target hw/xfree86/modes/libxorg_modes.a
+[518/650] Linking static target hw/xfree86/os-support/libxorg_os_support.a
+[519/650] Linking static target hw/xfree86/parser/libxorg_parser.a
+[520/650] Linking static target hw/xfree86/ramdac/libxorg_ramdac.a
+[521/650] Linking static target hw/xfree86/xkb/libxorg_xkb.a
+[522/650] Compiling C object hw/xfree86/Xorg.p/.._.._mi_miinitext.c.o
+[523/650] Compiling C object exa/liblibxserver_exa.a.p/exa_unaccel.c.o
+[524/650] Compiling C object hw/xfree86/x86emu/libx86emu.a.p/debug.c.o
+[525/650] Compiling C object exa/liblibxserver_exa.a.p/exa_render.c.o
+[526/650] Compiling C object hw/xfree86/x86emu/libx86emu.a.p/fpu.c.o
+[527/650] Compiling C object hw/xfree86/x86emu/libx86emu.a.p/decode.c.o
+[528/650] Compiling C object hw/xfree86/x86emu/libx86emu.a.p/ops2.c.o
+[529/650] Compiling C object hw/xfree86/x86emu/libx86emu.a.p/sys.c.o
+[530/650] Linking static target glx/liblibxserver_glx.a
+[531/650] Linking static target fb/liblibxserver_wfb.a
+[532/650] Linking static target miext/shadow/liblibxserver_miext_shadow.a
+[533/650] Linking static target xkb/liblibxserver_xkb_stubs.a
+[534/650] Linking static target Xi/liblibxserver_xi_stubs.a
+[535/650] Linking static target glamor/libglamor.a
+[536/650] Linking static target exa/liblibxserver_exa.a
+[537/650] Compiling C object hw/vfb/Xvfb.p/InitInput.c.o
+[538/650] Compiling C object hw/xfree86/x86emu/libx86emu.a.p/prim_ops.c.o
+[539/650] Compiling C object hw/vfb/Xvfb.p/InitOutput.c.o
+[540/650] Compiling C object hw/vfb/Xvfb.p/.._.._mi_miinitext.c.o
+[541/650] Compiling C object hw/xnest/Xnest.p/Args.c.o
+[542/650] Compiling C object hw/xnest/Xnest.p/Color.c.o
+[543/650] Compiling C object hw/xnest/Xnest.p/Cursor.c.o
+[544/650] Compiling C object hw/xfree86/x86emu/libx86emu.a.p/ops.c.o
+[545/650] Compiling C object hw/xnest/Xnest.p/Display.c.o
+[546/650] Compiling C object hw/xnest/Xnest.p/Events.c.o
+[547/650] Compiling C object hw/xnest/Xnest.p/Font.c.o
+[548/650] Compiling C object hw/xnest/Xnest.p/Handlers.c.o
+[549/650] Compiling C object hw/xnest/Xnest.p/GC.c.o
+[550/650] Compiling C object hw/xnest/Xnest.p/Init.c.o
+[551/650] Compiling C object hw/xnest/Xnest.p/GCOps.c.o
+[552/650] Compiling C object hw/xnest/Xnest.p/Keyboard.c.o
+[553/650] Compiling C object hw/xnest/Xnest.p/Pixmap.c.o
+[554/650] Compiling C object hw/xnest/Xnest.p/Pointer.c.o
+[555/650] Compiling C object hw/xnest/Xnest.p/Visual.c.o
+[556/650] Compiling C object hw/xnest/Xnest.p/.._.._mi_miinitext.c.o
+[557/650] Compiling C object hw/xnest/Xnest.p/Screen.c.o
+[558/650] Compiling C object hw/xfree86/loader/xorg_symbol_test.p/symbol-test.c.o
+[559/650] Compiling C object hw/xfree86/dixmods/libwfb.so.p/fbmodule.c.o
+[560/650] Compiling C object hw/xfree86/dixmods/libshadow.so.p/shmodule.c.o
+[561/650] Linking target hw/xfree86/Xorg
+[562/650] Compiling C object hw/xnest/Xnest.p/Window.c.o
+[563/650] Compiling C object hw/xfree86/dixmods/libglx.so.p/glxmodule.c.o
+[564/650] Compiling C object hw/xfree86/exa/libexa.so.p/examodule.c.o
+[565/650] Compiling C object hw/xfree86/dixmods/libglx.so.p/.._.._.._glx_glx_dri_glxdri2.c.o
+[566/650] Compiling C object hw/xfree86/glamor_egl/libglamoregl.so.p/.._.._.._glamor_glamor_eglmodule.c.o
+[567/650] Compiling C object hw/xfree86/fbdevhw/libfbdevhw.so.p/fbdevhw.c.o
+[568/650] Linking static target hw/xfree86/x86emu/libx86emu.a
+[569/650] Compiling C object hw/xfree86/glamor_egl/libglamoregl.so.p/glamor_xf86_xv.c.o
+[570/650] Compiling C object hw/xfree86/glamor_egl/libglamoregl.so.p/.._.._.._glamor_glamor_egl.c.o
+[571/650] Compiling C object hw/xfree86/int10/libint10.so.p/xf86int10module.c.o
+[572/650] Compiling C object hw/xfree86/int10/libint10.so.p/vbe.c.o
+[573/650] Compiling C object hw/xfree86/int10/libint10.so.p/vbeModes.c.o
+[574/650] Compiling C object hw/xfree86/int10/libint10.so.p/helper_exec.c.o
+[575/650] Compiling C object hw/xfree86/int10/libint10.so.p/helper_mem.c.o
+[576/650] Compiling C object hw/xfree86/int10/libint10.so.p/xf86int10.c.o
+[577/650] Compiling C object hw/xfree86/int10/libint10.so.p/xf86x86emu.c.o
+[578/650] Compiling C object hw/xfree86/int10/libint10.so.p/generic.c.o
+[579/650] Compiling C object hw/xfree86/shadowfb/libshadowfb.so.p/sfbmodule.c.o
+[580/650] Compiling C object hw/xfree86/shadowfb/libshadowfb.so.p/shadowfb.c.o
+[581/650] Compiling C object hw/xfree86/vgahw/libvgahw.so.p/vgaHWmodule.c.o
+[582/650] Compiling C object hw/xfree86/libxorgserver.so.p/.._.._mi_miinitext.c.o
+[583/650] Compiling C object hw/xfree86/vgahw/libvgahw.so.p/vgaHW.c.o
+[584/650] Compiling C object hw/xfree86/drivers/modesetting/modesetting_drv.so.p/dri2.c.o
+[585/650] Compiling C object hw/xfree86/drivers/modesetting/modesetting_drv.so.p/driver.c.o
+[586/650] Compiling C object hw/xfree86/drivers/modesetting/modesetting_drv.so.p/dumb_bo.c.o
+[587/650] Compiling C object hw/xfree86/drivers/modesetting/modesetting_drv.so.p/pageflip.c.o
+[588/650] Compiling C object hw/xfree86/drivers/modesetting/modesetting_drv.so.p/present.c.o
+[589/650] Compiling C object hw/xfree86/drivers/modesetting/modesetting_drv.so.p/drmmode_display.c.o
+[590/650] Compiling C object hw/xfree86/drivers/modesetting/modesetting_drv.so.p/vblank.c.o
+[591/650] Compiling C object hw/xfree86/drivers/inputtest/inputtest_drv.so.p/xf86-input-inputtest.c.o
+[592/650] Compiling C object hw/xfree86/gtf.p/utils_gtf_gtf.c.o
+[593/650] Compiling C object test/simple-xinit.p/simple-xinit.c.o
+[594/650] Compiling C object test/bigreq/request-length.p/request-length.c.o
+[595/650] Compiling C object test/damage/damage-primitives.p/primitives.c.o
+[596/650] Compiling C object test/sync/sync.p/sync.c.o
+[597/650] Compiling C object test/tests.p/.._mi_miinitext.c.o
+[598/650] Compiling C object test/tests.p/fixes.c.o
+[599/650] Compiling C object test/tests.p/.._mi_micmap.c.o
+[600/650] Compiling C object test/tests.p/list.c.o
+[601/650] Compiling C object test/tests.p/misc.c.o
+[602/650] Compiling C object test/tests.p/input.c.o
+[603/650] Compiling C object hw/xfree86/int10/libint10.so.p/x86emu.c.o
+[604/650] Compiling C object test/tests.p/sha1.c.o
+[605/650] Compiling C object test/tests.p/signal-logging.c.o
+[606/650] Compiling C object test/tests.p/string.c.o
+[607/650] Compiling C object test/tests.p/test_xkb.c.o
+[608/650] Compiling C object test/tests.p/tests-common.c.o
+[609/650] Compiling C object test/tests.p/tests.c.o
+[610/650] Compiling C object test/tests.p/touch.c.o
+[611/650] Compiling C object test/tests.p/xfree86.c.o
+[612/650] Compiling C object test/tests.p/xtest.c.o
+[613/650] Compiling C object test/tests.p/hashtabletest.c.o
+[614/650] Compiling C object test/tests.p/xi1_protocol-xchangedevicecontrol.c.o
+[615/650] Compiling C object test/tests.p/xi2_protocol-common.c.o
+[616/650] Compiling C object test/tests.p/xi2_protocol-xiqueryversion.c.o
+[617/650] Compiling C object test/tests.p/checked-math-builtins.c.o
+[618/650] Compiling C object test/tests.p/xi2_protocol-xiquerydevice.c.o
+[619/650] Compiling C object test/tests.p/xi2_protocol-xiselectevents.c.o
+[620/650] Compiling C object test/tests.p/xi2_protocol-xigetselectedevents.c.o
+[621/650] Compiling C object test/tests.p/xi2_protocol-xisetclientpointer.c.o
+[622/650] Compiling C object test/tests.p/xi2_protocol-xigetclientpointer.c.o
+[623/650] Compiling C object test/tests.p/xi2_protocol-xiquerypointer.c.o
+[624/650] Compiling C object test/tests.p/xi2_protocol-xipassivegrabdevice.c.o
+[625/650] Compiling C object test/tests.p/xi2_protocol-xiwarppointer.c.o
+[626/650] Compiling C object test/tests.p/xi2_xi2.c.o
+[627/650] Compiling C object test/tests.p/xkb_protocol-xkbgetkbdbyname.c.o
+[628/650] Compiling C object test/tests.p/checked-math-fallbacks.c.o
+[629/650] Linking target hw/vfb/Xvfb
+[630/650] Compiling C object test/tests.p/xi2_protocol-eventconvert.c.o
+[631/650] Linking target hw/xfree86/loader/xorg_symbol_test
+[632/650] Linking target hw/xfree86/dixmods/libshadow.so
+[633/650] Linking target hw/xfree86/dixmods/libwfb.so
+[634/650] Linking target hw/xnest/Xnest
+[635/650] Linking target hw/xfree86/fbdevhw/libfbdevhw.so
+[636/650] Linking target hw/xfree86/exa/libexa.so
+[637/650] Linking target hw/xfree86/dixmods/libglx.so
+[638/650] Linking target hw/xfree86/int10/libint10.so
+[639/650] Linking target hw/xfree86/glamor_egl/libglamoregl.so
+[640/650] Linking target hw/xfree86/shadowfb/libshadowfb.so
+[641/650] Linking target hw/xfree86/vgahw/libvgahw.so
+[642/650] Linking target hw/xfree86/drivers/modesetting/modesetting_drv.so
+[643/650] Linking target hw/xfree86/drivers/inputtest/inputtest_drv.so
+[644/650] Linking target test/simple-xinit
+[645/650] Linking target hw/xfree86/gtf
+[646/650] Linking target test/bigreq/request-length
+[647/650] Linking target test/damage/damage-primitives
+[648/650] Linking target test/sync/sync
+[649/650] Linking target hw/xfree86/libxorgserver.so
+[650/650] Linking target test/tests
+[0/1] Installing files
+Installing hw/vfb/Xvfb to /usr/bin
+Installing hw/xnest/Xnest to /usr/bin
+Installing hw/xfree86/Xorg to /usr/bin
+Installing hw/xfree86/dixmods/libwfb.so to /usr/lib/xorg/modules
+Installing hw/xfree86/dixmods/libshadow.so to /usr/lib/xorg/modules
+Installing hw/xfree86/dixmods/libglx.so to /usr/lib/xorg/modules/extensions
+Installing hw/xfree86/exa/libexa.so to /usr/lib/xorg/modules
+Installing hw/xfree86/fbdevhw/libfbdevhw.so to /usr/lib/xorg/modules
+Installing hw/xfree86/glamor_egl/libglamoregl.so to /usr/lib/xorg/modules
+Installing hw/xfree86/int10/libint10.so to /usr/lib/xorg/modules
+Installing hw/xfree86/shadowfb/libshadowfb.so to /usr/lib/xorg/modules
+Installing hw/xfree86/vgahw/libvgahw.so to /usr/lib/xorg/modules
+Installing hw/xfree86/drivers/modesetting/modesetting_drv.so to /usr/lib/xorg/modules/drivers
+Installing hw/xfree86/drivers/inputtest/inputtest_drv.so to /usr/lib/xorg/modules/input
+Installing hw/xfree86/gtf to /usr/bin
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/man/Xserver.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/vfb/Xvfb.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xnest/Xnest.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/exa/exa.4 to /usr/share/man/man4
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/fbdevhw/fbdevhw.4 to /usr/share/man/man4
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/drivers/modesetting/modesetting.4 to /usr/share/man/man4
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/drivers/inputtest/inputtestdrv.4 to /usr/share/man/man4
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/Xorg.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/xorg.conf.5 to /usr/share/man/man5
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/xorg.conf.d.5 to /usr/share/man/man5
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/hw/xfree86/gtf.1 to /usr/share/man/man1
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/include/xorg-server.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/Xprintf.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/callback.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/client.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/closure.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/colormap.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/colormapst.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/hotplug.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/cursor.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/cursorstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/dix.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/dixaccess.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/dixevents.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/dixfont.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/dixfontstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/dixgrabs.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/dixstruct.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/events.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/exevents.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/extension.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/extinit.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/extnsionst.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/fourcc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/gc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/gcstruct.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/globals.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/glxvndabi.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/input.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/inputstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/list.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/misc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/miscstruct.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/opaque.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/nonsdk_extinit.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/optionstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/os.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/pixmap.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/pixmapstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/privates.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/property.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/propertyst.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/ptrveloc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/region.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/regionstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/resource.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/rgb.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/screenint.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/scrnintstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/selection.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/servermd.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/validate.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/displaymode.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/window.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/windowstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/xkbfile.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/xkbsrv.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/xkbstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/xkbrules.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/Xprintf.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/include/xserver-properties.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/config/10-quirks.conf to /usr/share/X11/xorg.conf.d
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/dix/protocol.txt to /usr/lib/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/dri3/dri3.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/glx/vndserver.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/fb/fb.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/fb/fboverlay.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/fb/fbpict.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/fb/fbrop.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/fb/wfbrename.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/micmap.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/micoord.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/migc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/mi.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/miline.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/mioverlay.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/mipointer.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/mipointrst.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/mistruct.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/mi/mizerarc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/composite/compositeext.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/miext/damage/damage.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/miext/damage/damagestr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/miext/shadow/shadow.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/miext/sync/misync.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/miext/sync/misyncfd.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/miext/sync/misyncshm.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/miext/sync/misyncstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/present/present.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/present/presentext.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/randr/randrstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/randr/rrtransform.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/render/glyphstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/render/mipict.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/render/picture.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/render/picturestr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/geext.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/geint.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/syncsdk.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/shmint.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/panoramiX.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/panoramiXsrv.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/xvdix.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/Xext/xvmcext.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/glamor/glamor.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/exa/exa.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/compiler.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86Module.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86Opt.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86PciInfo.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86Priv.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86Privstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86cmap.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86fbman.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86str.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86Xinput.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xisb.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xorgVersion.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86sbusBus.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86VGAarbiter.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86Optionstr.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86platformBus.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xaarop.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/dgaproc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86xv.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86xvmc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/common/xf86xvpriv.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/ddc/edid.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/ddc/xf86DDC.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/dri/dri.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/dri/sarea.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/dri/dristruct.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/dri2/dri2.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/i2c/xf86i2c.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/i2c/i2c_def.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/modes/xf86Crtc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/modes/xf86Modes.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/modes/xf86RandR12.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/os-support/bus/xf86Pci.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/os-support/xf86_OSlib.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/os-support/xf86_OSproc.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/parser/xf86Parser.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/parser/xf86Optrec.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/ramdac/xf86Cursor.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/fbdevhw/fbdevhw.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/int10/xf86int10.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/int10/vbe.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/int10/vbeModes.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/shadowfb/shadowfb.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/vgahw/vgaHW.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/hw/xfree86/drivers/inputtest/xf86-input-inputtest-protocol.h to /usr/include/xorg
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/build/xorg-server.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/xorg-server/xorg-server-26.1.0/xorg-server.m4 to /usr/share/aclocal
+Running custom install script '/usr/bin/sh -c ln -fs Xorg ${DESTDIR}/usr/bin/X'
+26.1.0
+Updated registry for xorg-server to version 26.1.0
+[VERSION] xorg-server: 26.1.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package xorg-server in /var/lib/custom-packages/

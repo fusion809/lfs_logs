@@ -1,0 +1,353 @@
+[09:54:46] Found custom package for movit, bypassing BLFS aliases.
+[09:54:47] Custom package detected at /home/fusion809/lfs_packaging/movit (package: movit)
+[09:54:47] Extracting dependencies for custom package 'movit'...
+[09:54:47] Required deps: eigen fftw gcc glibc gtest sdl2-compat 
+[09:54:47] Dependency 'eigen' already installed.
+[09:54:47] Dependency 'fftw' already installed.
+[09:54:47] Dependency 'gcc' already installed.
+[09:54:47] Dependency 'glibc' already installed.
+[09:54:47] Dependency 'gtest' already installed.
+[09:54:47] Dependency 'sdl2-compat' already installed.
+[VERSION] movit: 1.7.3
+[09:54:51] Installing movit version: 1.7.3
+[09:54:51] Starting remote custom build for movit...
+movit-1.7.3.tar.gz already present and appears valid.
+Upstream version and arch ver differ, so patch may fail.
+--2026-12-16 09:55:18--  https://gitlab.archlinux.org/archlinux/packaging/packages/movit/-/raw/main/movit-use-system-gtest.patch?ref_type=heads&inline=false
+Resolving gitlab.archlinux.org (gitlab.archlinux.org)... 213.133.111.15, 2a01:4f8:222:174c::1
+Connecting to gitlab.archlinux.org (gitlab.archlinux.org)|213.133.111.15|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1464 (1.4K) [application/octet-stream]
+Saving to: ‘movit-use-system-gtest.patch’
+
+          movit-use   0%[                    ]       0  --.-KB/s               movit-use-system-gt 100%[===================>]   1.43K  --.-KB/s    in 0s      
+
+2026-12-16 09:55:19 (409 MB/s) - ‘movit-use-system-gtest.patch’ saved [1464/1464]
+
+patching file Makefile.in
+Hunk #1 FAILED at 21.
+1 out of 2 hunks FAILED -- saving rejects to file Makefile.in.rej
+Arch patch failed... Continuing.
+configure found
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... none needed
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for gawk... gawk
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... mt
+checking if mt is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking which variant of shared library versioning to provide... (default) aix
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for gcc... (cached) gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to enable C23 features... (cached) none needed
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking how to run the C++ preprocessor... g++ -E
+checking for ld used by g++... /usr/bin/ld -m elf_x86_64
+checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking for g++ option to produce PIC... -fPIC -DPIC
+checking if g++ PIC flag -fPIC -DPIC works... yes
+checking if g++ static flag -static works... yes
+checking if g++ supports -c -o file.o... yes
+checking if g++ supports -c -o file.o... (cached) yes
+checking whether the g++ linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for eigen3... yes
+checking for epoxy... yes
+checking for fftw3... yes
+checking for sdl3... yes
+checking for sdl3-image... no
+configure: WARNING: SDL3_image not found, demo program will not be built
+checking for libpng... yes
+checking for benchmark... no
+configure: WARNING: Google microbenchmark framework not found, microbenchmarks will not be built
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating movit.pc
+config.status: executing libtool commands
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o effect_util.lo -c effect_util.cpp
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o util.lo -c util.cpp
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o effect.lo -c effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c effect_util.cpp  -fPIC -DPIC -o .libs/effect_util.o
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c effect.cpp  -fPIC -DPIC -o .libs/effect.o
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c util.cpp  -fPIC -DPIC -o .libs/util.o
+[ ! -r effect_util.d ] || sed 's/\.o:/\.lo:/' < effect_util.d > effect_util.ld
+[ ! -r .libs/effect_util.d ] || sed 's/\.o:/\.lo:/' < .libs/effect_util.d > .libs/effect_util.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o effect_chain.lo -c effect_chain.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c effect_chain.cpp  -fPIC -DPIC -o .libs/effect_chain.o
+[ ! -r effect.d ] || sed 's/\.o:/\.lo:/' < effect.d > effect.ld
+[ ! -r .libs/effect.d ] || sed 's/\.o:/\.lo:/' < .libs/effect.d > .libs/effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o init.lo -c init.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c init.cpp  -fPIC -DPIC -o .libs/init.o
+[ ! -r util.d ] || sed 's/\.o:/\.lo:/' < util.d > util.ld
+[ ! -r .libs/util.d ] || sed 's/\.o:/\.lo:/' < .libs/util.d > .libs/util.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o resource_pool.lo -c resource_pool.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c resource_pool.cpp  -fPIC -DPIC -o .libs/resource_pool.o
+[ ! -r init.d ] || sed 's/\.o:/\.lo:/' < init.d > init.ld
+[ ! -r .libs/init.d ] || sed 's/\.o:/\.lo:/' < .libs/init.d > .libs/init.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o ycbcr.lo -c ycbcr.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c ycbcr.cpp  -fPIC -DPIC -o .libs/ycbcr.o
+[ ! -r effect_chain.d ] || sed 's/\.o:/\.lo:/' < effect_chain.d > effect_chain.ld
+[ ! -r .libs/effect_chain.d ] || sed 's/\.o:/\.lo:/' < .libs/effect_chain.d > .libs/effect_chain.ld
+g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o make_bundled_shaders.o -c make_bundled_shaders.cpp
+[ ! -r resource_pool.d ] || sed 's/\.o:/\.lo:/' < resource_pool.d > resource_pool.ld
+[ ! -r .libs/resource_pool.d ] || sed 's/\.o:/\.lo:/' < .libs/resource_pool.d > .libs/resource_pool.ld
+g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o util.o -c util.cpp
+[ ! -r ycbcr.d ] || sed 's/\.o:/\.lo:/' < ycbcr.d > ycbcr.ld
+[ ! -r .libs/ycbcr.d ] || sed 's/\.o:/\.lo:/' < .libs/ycbcr.d > .libs/ycbcr.ld
+g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o init.o -c init.cpp
+g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o resource_pool.o -c resource_pool.cpp
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o flat_input.lo -c flat_input.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c flat_input.cpp  -fPIC -DPIC -o .libs/flat_input.o
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o ycbcr_input.lo -c ycbcr_input.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c ycbcr_input.cpp  -fPIC -DPIC -o .libs/ycbcr_input.o
+[ ! -r flat_input.d ] || sed 's/\.o:/\.lo:/' < flat_input.d > flat_input.ld
+[ ! -r .libs/flat_input.d ] || sed 's/\.o:/\.lo:/' < .libs/flat_input.d > .libs/flat_input.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o ycbcr_422interleaved_input.lo -c ycbcr_422interleaved_input.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c ycbcr_422interleaved_input.cpp  -fPIC -DPIC -o .libs/ycbcr_422interleaved_input.o
+[ ! -r ycbcr_input.d ] || sed 's/\.o:/\.lo:/' < ycbcr_input.d > ycbcr_input.ld
+[ ! -r .libs/ycbcr_input.d ] || sed 's/\.o:/\.lo:/' < .libs/ycbcr_input.d > .libs/ycbcr_input.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o lift_gamma_gain_effect.lo -c lift_gamma_gain_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c lift_gamma_gain_effect.cpp  -fPIC -DPIC -o .libs/lift_gamma_gain_effect.o
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o white_balance_effect.lo -c white_balance_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c white_balance_effect.cpp  -fPIC -DPIC -o .libs/white_balance_effect.o
+[ ! -r ycbcr_422interleaved_input.d ] || sed 's/\.o:/\.lo:/' < ycbcr_422interleaved_input.d > ycbcr_422interleaved_input.ld
+[ ! -r .libs/ycbcr_422interleaved_input.d ] || sed 's/\.o:/\.lo:/' < .libs/ycbcr_422interleaved_input.d > .libs/ycbcr_422interleaved_input.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o gamma_expansion_effect.lo -c gamma_expansion_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c gamma_expansion_effect.cpp  -fPIC -DPIC -o .libs/gamma_expansion_effect.o
+[ ! -r lift_gamma_gain_effect.d ] || sed 's/\.o:/\.lo:/' < lift_gamma_gain_effect.d > lift_gamma_gain_effect.ld
+[ ! -r .libs/lift_gamma_gain_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/lift_gamma_gain_effect.d > .libs/lift_gamma_gain_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o gamma_compression_effect.lo -c gamma_compression_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c gamma_compression_effect.cpp  -fPIC -DPIC -o .libs/gamma_compression_effect.o
+[ ! -r gamma_expansion_effect.d ] || sed 's/\.o:/\.lo:/' < gamma_expansion_effect.d > gamma_expansion_effect.ld
+[ ! -r .libs/gamma_expansion_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/gamma_expansion_effect.d > .libs/gamma_expansion_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o colorspace_conversion_effect.lo -c colorspace_conversion_effect.cpp
+[ ! -r gamma_compression_effect.d ] || sed 's/\.o:/\.lo:/' < gamma_compression_effect.d > gamma_compression_effect.ld
+[ ! -r .libs/gamma_compression_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/gamma_compression_effect.d > .libs/gamma_compression_effect.ld
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c colorspace_conversion_effect.cpp  -fPIC -DPIC -o .libs/colorspace_conversion_effect.o
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o alpha_multiplication_effect.lo -c alpha_multiplication_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c alpha_multiplication_effect.cpp  -fPIC -DPIC -o .libs/alpha_multiplication_effect.o
+[ ! -r white_balance_effect.d ] || sed 's/\.o:/\.lo:/' < white_balance_effect.d > white_balance_effect.ld
+[ ! -r .libs/white_balance_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/white_balance_effect.d > .libs/white_balance_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o alpha_division_effect.lo -c alpha_division_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c alpha_division_effect.cpp  -fPIC -DPIC -o .libs/alpha_division_effect.o
+[ ! -r alpha_multiplication_effect.d ] || sed 's/\.o:/\.lo:/' < alpha_multiplication_effect.d > alpha_multiplication_effect.ld
+[ ! -r .libs/alpha_multiplication_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/alpha_multiplication_effect.d > .libs/alpha_multiplication_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o saturation_effect.lo -c saturation_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c saturation_effect.cpp  -fPIC -DPIC -o .libs/saturation_effect.o
+[ ! -r colorspace_conversion_effect.d ] || sed 's/\.o:/\.lo:/' < colorspace_conversion_effect.d > colorspace_conversion_effect.ld
+[ ! -r .libs/colorspace_conversion_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/colorspace_conversion_effect.d > .libs/colorspace_conversion_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o blur_effect.lo -c blur_effect.cpp
+[ ! -r alpha_division_effect.d ] || sed 's/\.o:/\.lo:/' < alpha_division_effect.d > alpha_division_effect.ld
+[ ! -r .libs/alpha_division_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/alpha_division_effect.d > .libs/alpha_division_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o diffusion_effect.lo -c diffusion_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c blur_effect.cpp  -fPIC -DPIC -o .libs/blur_effect.o
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c diffusion_effect.cpp  -fPIC -DPIC -o .libs/diffusion_effect.o
+[ ! -r saturation_effect.d ] || sed 's/\.o:/\.lo:/' < saturation_effect.d > saturation_effect.ld
+[ ! -r .libs/saturation_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/saturation_effect.d > .libs/saturation_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o glow_effect.lo -c glow_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c glow_effect.cpp  -fPIC -DPIC -o .libs/glow_effect.o
+[ ! -r diffusion_effect.d ] || sed 's/\.o:/\.lo:/' < diffusion_effect.d > diffusion_effect.ld
+[ ! -r .libs/diffusion_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/diffusion_effect.d > .libs/diffusion_effect.ld
+[ ! -r blur_effect.d ] || sed 's/\.o:/\.lo:/' < blur_effect.d > blur_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o unsharp_mask_effect.lo -c unsharp_mask_effect.cpp
+[ ! -r .libs/blur_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/blur_effect.d > .libs/blur_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o mix_effect.lo -c mix_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c mix_effect.cpp  -fPIC -DPIC -o .libs/mix_effect.o
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c unsharp_mask_effect.cpp  -fPIC -DPIC -o .libs/unsharp_mask_effect.o
+[ ! -r glow_effect.d ] || sed 's/\.o:/\.lo:/' < glow_effect.d > glow_effect.ld
+[ ! -r .libs/glow_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/glow_effect.d > .libs/glow_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o overlay_effect.lo -c overlay_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c overlay_effect.cpp  -fPIC -DPIC -o .libs/overlay_effect.o
+[ ! -r unsharp_mask_effect.d ] || sed 's/\.o:/\.lo:/' < unsharp_mask_effect.d > unsharp_mask_effect.ld
+[ ! -r .libs/unsharp_mask_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/unsharp_mask_effect.d > .libs/unsharp_mask_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o padding_effect.lo -c padding_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c padding_effect.cpp  -fPIC -DPIC -o .libs/padding_effect.o
+[ ! -r mix_effect.d ] || sed 's/\.o:/\.lo:/' < mix_effect.d > mix_effect.ld
+[ ! -r .libs/mix_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/mix_effect.d > .libs/mix_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o resample_effect.lo -c resample_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c resample_effect.cpp  -fPIC -DPIC -o .libs/resample_effect.o
+[ ! -r overlay_effect.d ] || sed 's/\.o:/\.lo:/' < overlay_effect.d > overlay_effect.ld
+[ ! -r .libs/overlay_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/overlay_effect.d > .libs/overlay_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o dither_effect.lo -c dither_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c dither_effect.cpp  -fPIC -DPIC -o .libs/dither_effect.o
+[ ! -r padding_effect.d ] || sed 's/\.o:/\.lo:/' < padding_effect.d > padding_effect.ld
+[ ! -r .libs/padding_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/padding_effect.d > .libs/padding_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o deconvolution_sharpen_effect.lo -c deconvolution_sharpen_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c deconvolution_sharpen_effect.cpp  -fPIC -DPIC -o .libs/deconvolution_sharpen_effect.o
+[ ! -r resample_effect.d ] || sed 's/\.o:/\.lo:/' < resample_effect.d > resample_effect.ld
+[ ! -r .libs/resample_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/resample_effect.d > .libs/resample_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o fft_pass_effect.lo -c fft_pass_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c fft_pass_effect.cpp  -fPIC -DPIC -o .libs/fft_pass_effect.o
+[ ! -r dither_effect.d ] || sed 's/\.o:/\.lo:/' < dither_effect.d > dither_effect.ld
+[ ! -r .libs/dither_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/dither_effect.d > .libs/dither_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o vignette_effect.lo -c vignette_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c vignette_effect.cpp  -fPIC -DPIC -o .libs/vignette_effect.o
+[ ! -r fft_pass_effect.d ] || sed 's/\.o:/\.lo:/' < fft_pass_effect.d > fft_pass_effect.ld
+[ ! -r .libs/fft_pass_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/fft_pass_effect.d > .libs/fft_pass_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o slice_effect.lo -c slice_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c slice_effect.cpp  -fPIC -DPIC -o .libs/slice_effect.o
+[ ! -r vignette_effect.d ] || sed 's/\.o:/\.lo:/' < vignette_effect.d > vignette_effect.ld
+[ ! -r .libs/vignette_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/vignette_effect.d > .libs/vignette_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o complex_modulate_effect.lo -c complex_modulate_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c complex_modulate_effect.cpp  -fPIC -DPIC -o .libs/complex_modulate_effect.o
+[ ! -r deconvolution_sharpen_effect.d ] || sed 's/\.o:/\.lo:/' < deconvolution_sharpen_effect.d > deconvolution_sharpen_effect.ld
+[ ! -r .libs/deconvolution_sharpen_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/deconvolution_sharpen_effect.d > .libs/deconvolution_sharpen_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o luma_mix_effect.lo -c luma_mix_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c luma_mix_effect.cpp  -fPIC -DPIC -o .libs/luma_mix_effect.o
+[ ! -r slice_effect.d ] || sed 's/\.o:/\.lo:/' < slice_effect.d > slice_effect.ld
+[ ! -r .libs/slice_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/slice_effect.d > .libs/slice_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o fft_convolution_effect.lo -c fft_convolution_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c fft_convolution_effect.cpp  -fPIC -DPIC -o .libs/fft_convolution_effect.o
+[ ! -r complex_modulate_effect.d ] || sed 's/\.o:/\.lo:/' < complex_modulate_effect.d > complex_modulate_effect.ld
+[ ! -r .libs/complex_modulate_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/complex_modulate_effect.d > .libs/complex_modulate_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o ycbcr_conversion_effect.lo -c ycbcr_conversion_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c ycbcr_conversion_effect.cpp  -fPIC -DPIC -o .libs/ycbcr_conversion_effect.o
+[ ! -r luma_mix_effect.d ] || sed 's/\.o:/\.lo:/' < luma_mix_effect.d > luma_mix_effect.ld
+[ ! -r .libs/luma_mix_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/luma_mix_effect.d > .libs/luma_mix_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o deinterlace_effect.lo -c deinterlace_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c deinterlace_effect.cpp  -fPIC -DPIC -o .libs/deinterlace_effect.o
+[ ! -r fft_convolution_effect.d ] || sed 's/\.o:/\.lo:/' < fft_convolution_effect.d > fft_convolution_effect.ld
+[ ! -r .libs/fft_convolution_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/fft_convolution_effect.d > .libs/fft_convolution_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o sandbox_effect.lo -c sandbox_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c sandbox_effect.cpp  -fPIC -DPIC -o .libs/sandbox_effect.o
+[ ! -r ycbcr_conversion_effect.d ] || sed 's/\.o:/\.lo:/' < ycbcr_conversion_effect.d > ycbcr_conversion_effect.ld
+[ ! -r .libs/ycbcr_conversion_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/ycbcr_conversion_effect.d > .libs/ycbcr_conversion_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o mirror_effect.lo -c mirror_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c mirror_effect.cpp  -fPIC -DPIC -o .libs/mirror_effect.o
+[ ! -r deinterlace_effect.d ] || sed 's/\.o:/\.lo:/' < deinterlace_effect.d > deinterlace_effect.ld
+[ ! -r .libs/deinterlace_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/deinterlace_effect.d > .libs/deinterlace_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o resize_effect.lo -c resize_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c resize_effect.cpp  -fPIC -DPIC -o .libs/resize_effect.o
+[ ! -r sandbox_effect.d ] || sed 's/\.o:/\.lo:/' < sandbox_effect.d > sandbox_effect.ld
+[ ! -r .libs/sandbox_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/sandbox_effect.d > .libs/sandbox_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o multiply_effect.lo -c multiply_effect.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c multiply_effect.cpp  -fPIC -DPIC -o .libs/multiply_effect.o
+[ ! -r mirror_effect.d ] || sed 's/\.o:/\.lo:/' < mirror_effect.d > mirror_effect.ld
+[ ! -r .libs/mirror_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/mirror_effect.d > .libs/mirror_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o fft_input.lo -c fft_input.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c fft_input.cpp  -fPIC -DPIC -o .libs/fft_input.o
+[ ! -r resize_effect.d ] || sed 's/\.o:/\.lo:/' < resize_effect.d > resize_effect.ld
+[ ! -r .libs/resize_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/resize_effect.d > .libs/resize_effect.ld
+/bin/sh ./libtool --tag=CXX --mode=link g++  -o make_bundled_shaders make_bundled_shaders.o util.o init.o resource_pool.o -lepoxy 
+libtool: link: g++ -o make_bundled_shaders make_bundled_shaders.o util.o init.o resource_pool.o  -lepoxy
+./make_bundled_shaders vs.vert vs.130.vert vs.150.vert vs.300es.vert header.130.frag header.150.frag header.300es.frag header.comp footer.frag identity.frag footer.comp texture1d.130.frag texture1d.150.frag texture1d.300es.frag flat_input.frag ycbcr_input.frag ycbcr_422interleaved_input.frag lift_gamma_gain_effect.frag white_balance_effect.frag gamma_expansion_effect.frag gamma_compression_effect.frag colorspace_conversion_effect.frag alpha_multiplication_effect.frag alpha_division_effect.frag saturation_effect.frag blur_effect.frag mix_effect.frag overlay_effect.frag padding_effect.frag resample_effect.frag dither_effect.frag deconvolution_sharpen_effect.frag fft_pass_effect.frag vignette_effect.frag slice_effect.frag complex_modulate_effect.frag luma_mix_effect.frag ycbcr_conversion_effect.frag deinterlace_effect.frag sandbox_effect.frag mirror_effect.frag multiply_effect.frag deinterlace_effect.comp highlight_cutoff_effect.frag overlay_matte_effect.frag > bundled_shaders.cpp
+/bin/sh ./libtool --tag=CXX --mode=compile g++ -MMD -MP  -Wall  --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include  -I/usr/include/eigen3    -o bundled_shaders.lo -c bundled_shaders.cpp
+libtool: compile:  g++ -MMD -MP -Wall --std=c++17 -fvisibility-inlines-hidden -I/usr/src/gtest/include -I/usr/include/eigen3 -c bundled_shaders.cpp  -fPIC -DPIC -o .libs/bundled_shaders.o
+[ ! -r multiply_effect.d ] || sed 's/\.o:/\.lo:/' < multiply_effect.d > multiply_effect.ld
+[ ! -r bundled_shaders.d ] || sed 's/\.o:/\.lo:/' < bundled_shaders.d > bundled_shaders.ld
+[ ! -r .libs/multiply_effect.d ] || sed 's/\.o:/\.lo:/' < .libs/multiply_effect.d > .libs/multiply_effect.ld
+[ ! -r .libs/bundled_shaders.d ] || sed 's/\.o:/\.lo:/' < .libs/bundled_shaders.d > .libs/bundled_shaders.ld
+[ ! -r fft_input.d ] || sed 's/\.o:/\.lo:/' < fft_input.d > fft_input.ld
+[ ! -r .libs/fft_input.d ] || sed 's/\.o:/\.lo:/' < .libs/fft_input.d > .libs/fft_input.ld
+/bin/sh ./libtool --tag=CXX --mode=link g++  -rpath /usr/lib -version-info 8:7:0 -o libmovit.la effect_util.lo util.lo effect.lo effect_chain.lo init.lo resource_pool.lo ycbcr.lo bundled_shaders.lo flat_input.lo ycbcr_input.lo ycbcr_422interleaved_input.lo lift_gamma_gain_effect.lo white_balance_effect.lo gamma_expansion_effect.lo gamma_compression_effect.lo colorspace_conversion_effect.lo alpha_multiplication_effect.lo alpha_division_effect.lo saturation_effect.lo blur_effect.lo diffusion_effect.lo glow_effect.lo unsharp_mask_effect.lo mix_effect.lo overlay_effect.lo padding_effect.lo resample_effect.lo dither_effect.lo deconvolution_sharpen_effect.lo fft_pass_effect.lo vignette_effect.lo slice_effect.lo complex_modulate_effect.lo luma_mix_effect.lo fft_convolution_effect.lo ycbcr_conversion_effect.lo deinterlace_effect.lo sandbox_effect.lo mirror_effect.lo resize_effect.lo multiply_effect.lo fft_input.lo -lepoxy -lfftw3 -lpthread
+libtool: link: g++  -fPIC -DPIC -shared -nostdlib /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtbeginS.o  .libs/effect_util.o .libs/util.o .libs/effect.o .libs/effect_chain.o .libs/init.o .libs/resource_pool.o .libs/ycbcr.o .libs/bundled_shaders.o .libs/flat_input.o .libs/ycbcr_input.o .libs/ycbcr_422interleaved_input.o .libs/lift_gamma_gain_effect.o .libs/white_balance_effect.o .libs/gamma_expansion_effect.o .libs/gamma_compression_effect.o .libs/colorspace_conversion_effect.o .libs/alpha_multiplication_effect.o .libs/alpha_division_effect.o .libs/saturation_effect.o .libs/blur_effect.o .libs/diffusion_effect.o .libs/glow_effect.o .libs/unsharp_mask_effect.o .libs/mix_effect.o .libs/overlay_effect.o .libs/padding_effect.o .libs/resample_effect.o .libs/dither_effect.o .libs/deconvolution_sharpen_effect.o .libs/fft_pass_effect.o .libs/vignette_effect.o .libs/slice_effect.o .libs/complex_modulate_effect.o .libs/luma_mix_effect.o .libs/fft_convolution_effect.o .libs/ycbcr_conversion_effect.o .libs/deinterlace_effect.o .libs/sandbox_effect.o .libs/mirror_effect.o .libs/resize_effect.o .libs/multiply_effect.o .libs/fft_input.o   -lepoxy -lfftw3 -lpthread -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../.. -L/lib -L/usr/lib -lstdc++ -lm -lgcc_s -latomic_asneeded -lc -lgcc_s /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crtn.o    -Wl,-soname -Wl,libmovit.so.8 -o .libs/libmovit.so.8.0.7
+libtool: link: (cd ".libs" && rm -f "libmovit.so.8" && ln -s "libmovit.so.8.0.7" "libmovit.so.8")
+libtool: link: (cd ".libs" && rm -f "libmovit.so" && ln -s "libmovit.so.8.0.7" "libmovit.so")
+libtool: link: ( cd ".libs" && rm -f "libmovit.la" && ln -s "../libmovit.la" "libmovit.la" )
+mkdir -p /usr/lib/
+/bin/sh ./libtool --tag=CXX --mode=install install -m 0644 libmovit.la /usr/lib/
+libtool: install: install -m 0644 .libs/libmovit.so.8.0.7 /usr/lib/libmovit.so.8.0.7
+libtool: install: (cd /usr/lib && { ln -s -f libmovit.so.8.0.7 libmovit.so.8 || { rm -f libmovit.so.8 && ln -s libmovit.so.8.0.7 libmovit.so.8; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libmovit.so.8.0.7 libmovit.so || { rm -f libmovit.so && ln -s libmovit.so.8.0.7 libmovit.so; }; })
+libtool: install: install -m 0644 .libs/libmovit.lai /usr/lib/libmovit.la
+libtool: finish: PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+After a 'make install' for many GNU/Linux systems, 'ldconfig LIBDIR'
+may need to be executed to help locate newly installed libraries,
+but you should consult with a system administrator before updating
+the shared library cache as this should be done with great care
+and consideration. (See the 'Platform-specific configuration notes'
+section of the documentation for more information.)
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+mkdir -p /usr/include/movit/
+install -m 0644 effect_chain.h effect_util.h effect.h input.h image_format.h init.h util.h defs.h resource_pool.h fp16.h ycbcr.h version.h flat_input.h ycbcr_input.h ycbcr_422interleaved_input.h lift_gamma_gain_effect.h white_balance_effect.h gamma_expansion_effect.h gamma_compression_effect.h colorspace_conversion_effect.h alpha_multiplication_effect.h alpha_division_effect.h saturation_effect.h blur_effect.h diffusion_effect.h glow_effect.h unsharp_mask_effect.h mix_effect.h overlay_effect.h padding_effect.h resample_effect.h dither_effect.h deconvolution_sharpen_effect.h fft_pass_effect.h vignette_effect.h slice_effect.h complex_modulate_effect.h luma_mix_effect.h fft_convolution_effect.h ycbcr_conversion_effect.h deinterlace_effect.h sandbox_effect.h mirror_effect.h resize_effect.h multiply_effect.h fft_input.h /usr/include/movit/
+mkdir -p /usr/lib/pkgconfig/
+install -m 644 movit.pc /usr/lib/pkgconfig/
+1.7.3
+Updated registry for movit to version 1.7.3
+[VERSION] movit: 1.7.3
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package movit in /var/lib/custom-packages/

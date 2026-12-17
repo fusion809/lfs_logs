@@ -1,0 +1,1102 @@
+[15:16:03] Found custom package for librsvg, bypassing BLFS aliases.
+[15:16:03] Custom package detected at /home/fusion809/lfs_packaging/librsvg (package: librsvg)
+[15:16:04] Extracting dependencies for custom package 'librsvg'...
+[15:16:04] Required deps: brotli bzip2 cairo cargo-c dav1d expat fontconfig freetype fribidi gcc gdk-pixbuf glib2 glibc glycin graphite2 harfbuzz icu libffi libpng libseccomp libx11 libxau libxcb libxdmcp libxext libxml2 libxrender pango pcre2 pixman systemd util-linux vala zlib 
+[15:16:04] Dependency 'brotli' already installed.
+[15:16:04] Dependency 'bzip2' already installed.
+[15:16:04] Dependency 'cairo' already installed.
+[15:16:04] Dependency 'cargo-c' already installed.
+[15:16:04] Dependency 'dav1d' already installed.
+[15:16:04] Dependency 'expat' already installed.
+[15:16:04] Dependency 'fontconfig' already installed.
+[15:16:04] Dependency 'freetype' already installed.
+[15:16:04] Dependency 'fribidi' already installed.
+[15:16:04] Dependency 'gcc' already installed.
+[15:16:04] Dependency 'gdk-pixbuf' already installed.
+[15:16:04] Dependency 'glib2' already installed.
+[15:16:04] Dependency 'glibc' already installed.
+[15:16:04] Dependency 'glycin' already installed.
+[15:16:04] Dependency 'graphite2' already installed.
+[15:16:04] Dependency 'harfbuzz' already installed.
+[15:16:04] Dependency 'icu' already installed.
+[15:16:04] Dependency 'libffi' already installed.
+[15:16:04] Dependency 'libpng' already installed.
+[15:16:04] Dependency 'libseccomp' already installed.
+[15:16:04] Dependency 'libx11' already installed.
+[15:16:04] Dependency 'libxau' already installed.
+[15:16:04] Dependency 'libxcb' already installed.
+[15:16:04] Dependency 'libxdmcp' already installed.
+[15:16:04] Dependency 'libxext' already installed.
+[15:16:04] Dependency 'libxml2' already installed.
+[15:16:04] Dependency 'libxrender' already installed.
+[15:16:04] Dependency 'pango' already installed.
+[15:16:04] Dependency 'pcre2' already installed.
+[15:16:04] Dependency 'pixman' already installed.
+[15:16:04] Dependency 'systemd' already installed.
+[15:16:04] Dependency 'util-linux' already installed.
+[15:16:04] Dependency 'vala' already installed.
+[15:16:04] Dependency 'zlib' already installed.
+[VERSION] librsvg: 2.63.5
+[15:16:05] Installing librsvg version: 2.63.5
+[15:16:05] Starting remote custom build for librsvg...
+--2026-12-16 15:16:12--  https://download.gnome.org/sources/librsvg/2.63/librsvg-2.63.5.tar.xz
+Resolving download.gnome.org (download.gnome.org)... 143.244.62.6, 143.244.62.9, 2a02:6ea0:db00::1, ...
+Connecting to download.gnome.org (download.gnome.org)|143.244.62.6|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 6767508 (6.5M) [application/x-xz]
+Saving to: ‘librsvg-2.63.5.tar.xz’
+
+librsvg-2.63.5.tar.   0%[                    ]       0  --.-KB/s               librsvg-2.63.5.tar.   9%[>                   ] 623.45K  3.00MB/s               librsvg-2.63.5.tar.  31%[=====>              ]   2.03M  5.03MB/s               librsvg-2.63.5.tar.  61%[===========>        ]   3.98M  5.85MB/s               librsvg-2.63.5.tar.  99%[==================> ]   6.44M  7.01MB/s               librsvg-2.63.5.tar. 100%[===================>]   6.45M  7.02MB/s    in 0.9s    
+
+2026-12-16 15:16:13 (7.02 MB/s) - ‘librsvg-2.63.5.tar.xz’ saved [6767508/6767508]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-Dpixbuf-loader=enabled>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-Dpixbuf-loader=enabled> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5
+Build dir: /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build
+Build type: native build
+Project name: librsvg
+Project version: 2.63.5
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Program cargo found: YES 1.100.1 1.100.1 (/opt/rustc/bin/cargo)
+Program meson/cargo_wrapper.py found: YES (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/meson/cargo_wrapper.py)
+Program cargo-cbuild found: YES 0.10.28 0.10.28 (/usr/bin/cargo-cbuild)
+Program rustc found: YES 1.100.1 1.100.1 (/opt/rustc/bin/rustc)
+Program meson/makedef.py found: YES (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/meson/makedef.py)
+Program python3 found: YES (/usr/bin/python3.15)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency cairo found: YES 1.18.6
+Run-time dependency cairo-gobject found: YES 1.18.6
+Run-time dependency cairo-png found: YES 1.18.6
+Run-time dependency dav1d found: YES 1.5.5
+Run-time dependency freetype2 found: YES 26.7.20
+Run-time dependency gdk-pixbuf-2.0 found: YES 2.44.8
+Run-time dependency gio-2.0 found: YES 2.91.0
+Run-time dependency glib-2.0 found: YES 2.91.0
+Run-time dependency harfbuzz found: YES 15.2.0
+Run-time dependency libxml-2.0 found: YES 2.15.4
+Run-time dependency pango found: YES 1.59.0
+Run-time dependency pangocairo found: YES 1.59.0
+Run-time dependency pangoft2 found: YES 1.59.0
+Run-time dependency gmodule-2.0 found: YES 2.91.0
+Program rst2man found: YES (/usr/bin/rst2man)
+Program gi-docgen found: YES 2026.1 2026.1 (/usr/bin/gi-docgen)
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Run-time dependency vapigen found: YES 0.56.19
+Run-time dependency appleframeworks found: NO  (tried framework)
+Library m found: YES
+Fetching value of define "_MSC_VER" : (undefined) 
+Program meson/query-rustc.py found: YES (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/meson/query-rustc.py)
+Library gcc_s found: YES
+Library util found: YES
+Library rt found: YES
+Library pthread found: YES
+Library m found: YES
+Library dl found: YES
+Library c found: YES
+Program pkg-config found: YES (/usr/bin/pkg-config)
+Checking if define "__MINGW32__" exists: NO 
+Configuring rsvg-features.h using configuration
+Configuring rsvg-version.h using configuration
+Program llvm-nm found: YES (/usr/bin/llvm-nm)
+Configuring librsvg-2.0.def with command
+Compiler for C supports link arguments -Wl,-dead_strip: NO 
+Compiler for C supports link arguments -Wl,--gc-sections: YES 
+Compiler for C supports link arguments -Wl,-Bsymbolic-functions: YES 
+Compiler for C supports function attribute unused: YES 
+Configuring _rsvg_dummy.c with command
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Configuring librsvg.thumbnailer using configuration
+Program /usr/bin/gdk-pixbuf-query-loaders found: YES (/usr/bin/gdk-pixbuf-query-loaders)
+Program meson_install.py found: YES (/usr/bin/python3.15 /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/gdk-pixbuf-loader/meson_install.py)
+Program vapigen found: YES (/usr/bin/vapigen)
+Build targets in project: 11
+
+librsvg 2.63.5
+
+  User defined options
+    buildtype    : release
+    pixbuf-loader: enabled
+    prefix       : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[0/15] Generating rsvg/librsvg-2 with a custom command (wrapped by meson to set env)
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/fuzz/Cargo.toml
+workspace: /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/Cargo.toml
+warning: unused workspace dependency `afl`
+  --> Cargo.toml:38:1
+   |
+38 | afl = "*"
+   | ^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `afl`
+warning: unused field `categories` in `workspace.package`
+  --> Cargo.toml:12:1
+   |
+12 | categories = ["graphics", "multimedia::images", "rendering::data-formats"]
+   | ^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.categories`
+warning: unused field `keywords` in `workspace.package`
+  --> Cargo.toml:13:1
+   |
+13 | keywords = ["svg", "cairo"]
+   | ^^^^^^^^
+   |
+help: consider removing the field `workspace.package.keywords`
+warning: workspace (manifest) generated 3 warnings
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/Cargo.toml:5:12
+  |
+5 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/sys/Cargo.toml:6:12
+  |
+6 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7 | license = "MIT"
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind-sys` (manifest) generated 1 warning
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded byteorder v1.5.1
+  Downloaded autocfg v1.5.2
+  Downloaded ahash v0.8.17
+  Downloaded indexmap v2.15.0
+  Downloaded image-webp v0.2.5
+  Downloaded memchr v2.8.4
+  Downloaded moxcms v0.8.2
+  Downloaded pxfm v0.2.2
+  Downloaded rustc-hash v2.1.4
+  Downloaded serde v1.0.230
+  Downloaded serde_core v1.0.230
+  Downloaded siphasher v1.0.5
+  Downloaded toml v1.2.3+spec-1.1.0
+  Downloaded toml_parser v1.1.7+spec-1.1.0
+  Downloaded wide v1.8.0
+  Downloaded zerocopy v0.8.66
+  Downloaded zune-core v0.5.4
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling target-lexicon v0.13.5
+   Compiling winnow v1.0.5
+   Compiling toml_parser v1.1.7+spec-1.1.0
+   Compiling serde_spanned v1.1.3
+   Compiling toml_datetime v1.1.3+spec-1.1.0
+   Compiling smallvec v1.16.6
+   Compiling heck v0.5.0
+   Compiling cfg-expr v0.20.11
+   Compiling toml v1.2.3+spec-1.1.0
+   Compiling pkg-config v0.3.34
+   Compiling version-compare v0.2.1
+   Compiling syn v3.0.10
+   Compiling system-deps v9.0.1
+   Compiling libc v0.2.191
+   Compiling autocfg v1.5.2
+   Compiling cfg-if v1.0.5
+   Compiling syn v2.0.119
+   Compiling siphasher v1.0.5
+   Compiling phf_shared v0.13.1
+   Compiling num-traits v0.2.19
+   Compiling fastrand v2.5.0
+   Compiling stable_deref_trait v1.2.1
+   Compiling phf_generator v0.13.1
+   Compiling glib-sys v0.22.11
+   Compiling synstructure v0.14.0
+   Compiling gobject-sys v0.22.9
+   Compiling bitflags v2.13.2
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling zerovec-derive v0.11.7
+   Compiling displaydoc v0.2.7
+   Compiling zerofrom v0.1.8
+   Compiling yoke v0.8.4
+   Compiling memchr v2.8.4
+   Compiling gio-sys v0.22.11
+   Compiling futures-core v0.3.34
+   Compiling futures-macro v0.3.34
+   Compiling zerovec v0.11.9
+   Compiling phf_codegen v0.13.1
+   Compiling parking_lot_core v0.9.12
+   Compiling futures-task v0.3.34
+   Compiling pin-project-lite v0.2.19
+   Compiling scopeguard v1.2.0
+   Compiling slab v0.4.12
+   Compiling tinystr v0.8.5
+   Compiling futures-util v0.3.34
+   Compiling phf_macros v0.13.1
+   Compiling writeable v0.6.4
+   Compiling version_check v0.9.5
+   Compiling new_debug_unreachable v1.0.6
+   Compiling zerocopy v0.8.66
+   Compiling utf_types v1.0.0
+   Compiling litemap v0.8.3
+   Compiling icu_locale_core v2.4.0
+   Compiling futures-executor v0.3.34
+   Compiling utf8_iter v1.1.0
+   Compiling ahash v0.8.17
+   Compiling phf v0.13.1
+   Compiling lock_api v0.4.14
+   Compiling potential_utf v0.1.6
+   Compiling futures-channel v0.3.34
+   Compiling zerotrie v0.2.5
+   Compiling glib-macros v0.22.11
+   Compiling num-integer v0.1.47
+   Compiling icu_normalizer_data v2.4.0
+   Compiling precomputed-hash v0.1.1
+   Compiling icu_properties_data v2.4.0
+   Compiling crossbeam-utils v0.8.23
+   Compiling simd-adler32 v0.3.10
+   Compiling num-bigint v0.4.8
+   Compiling icu_provider v2.4.0
+   Compiling icu_collections v2.4.0
+   Compiling parking_lot v0.12.5
+   Compiling glib v0.22.11
+   Compiling string_cache_codegen v0.6.1
+   Compiling cairo-sys-rs v0.22.9
+   Compiling pango-sys v0.22.11
+   Compiling system-deps v7.0.8
+   Compiling once_cell v1.21.4
+   Compiling adler2 v2.0.1
+   Compiling log v0.4.35
+   Compiling bytemuck v1.25.2
+   Compiling crc32fast v1.5.6
+   Compiling crossbeam-epoch v0.9.21
+   Compiling rustversion v1.0.23
+   Compiling dav1d-sys v0.8.3
+   Compiling web_atoms v0.2.6
+   Compiling num-rational v0.4.2
+   Compiling serde_core v1.0.230
+   Compiling dtoa v1.0.11
+   Compiling futures-io v0.3.34
+   Compiling crossbeam-deque v0.8.8
+   Compiling dtoa-short v0.3.5
+   Compiling aho-corasick v1.1.5
+   Compiling icu_properties v2.4.0
+   Compiling gio v0.22.11
+   Compiling icu_normalizer v2.4.0
+   Compiling hashbrown v0.13.2
+   Compiling miniz_oxide v0.9.1
+   Compiling string_cache v0.9.0
+   Compiling num-derive v0.4.2
+   Compiling cssparser-macros v0.7.1
+   Compiling matrixmultiply v0.3.11
+   Compiling pangocairo-sys v0.22.9
+   Compiling bytes v1.12.2
+   Compiling serde v1.0.230
+   Compiling regex-syntax v0.8.12
+   Compiling itoa v1.0.19
+   Compiling rayon-core v1.13.0
+   Compiling byte-slice-cast v1.2.3
+   Compiling static_assertions v1.1.0
+   Compiling av-data v0.4.4
+   Compiling cssparser v0.37.0
+   Compiling regex-automata v0.4.19
+   Compiling flate2 v1.1.11
+   Compiling encoding_rs v0.8.44
+   Compiling fallible_collections v0.4.9
+   Compiling idna_adapter v1.2.2
+   Compiling wide v1.8.0
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling tendril v0.5.1
+   Compiling selectors v0.40.0
+   Compiling derive_more-impl v2.1.1
+   Compiling num-complex v0.4.6
+   Compiling approx v0.5.1
+   Compiling bitreader v0.3.11
+   Compiling gdk-pixbuf-sys v0.22.9
+   Compiling quick-error v2.0.1
+   Compiling color_quant v1.1.0
+   Compiling pxfm v0.2.2
+   Compiling byteorder v1.5.1
+   Compiling weezl v0.1.12
+   Compiling zune-core v0.5.4
+   Compiling rawpointer v0.2.1
+   Compiling percent-encoding v2.3.2
+   Compiling either v1.19.0
+   Compiling byteorder-lite v0.1.0
+   Compiling simba v0.10.2
+   Compiling form_urlencoded v1.2.3
+   Compiling image-webp v0.2.5
+   Compiling zune-jpeg v0.5.15
+   Compiling gif v0.14.2
+   Compiling moxcms v0.8.2
+   Compiling mp4parse v0.17.0
+   Compiling derive_more v2.1.1
+   Compiling markup5ever v0.39.0
+   Compiling png v0.18.1
+   Compiling idna v1.1.0
+   Compiling dav1d v0.11.1
+   Compiling regex v1.13.2
+   Compiling pango v0.22.9
+   Compiling cairo-rs v0.22.11
+   Compiling nalgebra-macros v0.3.0
+   Compiling phf_shared v0.14.0
+   Compiling servo_arc v0.4.3
+   Compiling librsvg v2.63.5 (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/rsvg)
+   Compiling simdutf8 v0.1.5
+   Compiling lazy_static v1.5.1
+   Compiling rustc-hash v2.1.4
+   Compiling core_detect v1.0.0
+   Compiling multiversion_no_op v1.0.0
+   Compiling typenum v1.20.1
+   Compiling nalgebra v0.35.0
+   Compiling pangocairo v0.22.9
+   Compiling locale_config v0.3.0
+   Compiling string_cache v0.10.0
+   Compiling librsvg-c v2.63.5 (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/librsvg-c)
+   Compiling rayon v1.12.0
+   Compiling image v0.25.10
+   Compiling url v2.5.9
+   Compiling xml5ever v0.39.0
+   Compiling itertools v0.15.0
+   Compiling cssparser-color v0.5.0
+   Compiling rgb v0.8.53
+   Compiling float-cmp v0.10.0
+   Compiling rctree v0.6.0
+   Compiling cast v0.3.0
+   Compiling language-tags v0.3.2
+   Compiling tinyvec v1.13.3
+   Compiling mutants v0.0.4
+   Compiling data-url v0.3.2
+   Compiling gdk-pixbuf v0.22.11
+note: link against the following native artifacts when linking against this static library. The order and any duplication can be significant on some platforms
+
+    Finished `release` profile [optimized] target(s) in 10m 31s
+    Building pkg-config files
+command: ['/opt/rustc/bin/cargo', 'cbuild', '--locked', '--prefix', '/usr', '--libdir', '/usr/lib', '--library-type', 'staticlib', '--manifest-path', '/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/Cargo.toml', '--target-dir', '/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/target', '--release', '--features', 'avif,pixbuf', '-p', 'librsvg-c'], env: {'CARGO_PROFILE_RELEASE_OPT_LEVEL': '3'}
+[4/15] Compiling C object librsvg-c/tests-c/api.p/api.c.o
+[6/15] Generating rsvg/librsvg-2.0.ver with a custom command (wrapped by meson to capture output)
+[7/15] Linking target rsvg/librsvg-2.so.2.63.5
+[7/15] Generating rsvg_convert/rsvg-convert with a custom command (wrapped by meson to set env)
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/fuzz/Cargo.toml
+workspace: /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/Cargo.toml
+warning: unused workspace dependency `afl`
+  --> Cargo.toml:38:1
+   |
+38 | afl = "*"
+   | ^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `afl`
+warning: unused field `categories` in `workspace.package`
+  --> Cargo.toml:12:1
+   |
+12 | categories = ["graphics", "multimedia::images", "rendering::data-formats"]
+   | ^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.categories`
+warning: unused field `keywords` in `workspace.package`
+  --> Cargo.toml:13:1
+   |
+13 | keywords = ["svg", "cairo"]
+   | ^^^^^^^^
+   |
+help: consider removing the field `workspace.package.keywords`
+warning: workspace (manifest) generated 3 warnings
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/Cargo.toml:5:12
+  |
+5 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/sys/Cargo.toml:6:12
+  |
+6 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7 | license = "MIT"
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind-sys` (manifest) generated 1 warning
+ Downloading crates ...
+  Downloaded anstyle-query v1.1.6
+  Downloaded colorchoice v1.0.6
+  Downloaded anstyle v1.0.15
+  Downloaded gio-unix-sys v0.22.11
+  Downloaded anstyle-parse v1.0.1
+  Downloaded gio-unix v0.22.11
+  Downloaded anstream v1.0.1
+  Downloaded clap v4.6.10
+  Downloaded clap_builder v4.6.10
+  Downloaded chrono v0.4.46
+  Downloaded yeslogic-fontconfig-sys v6.0.2
+   Compiling smallvec v1.16.6
+   Compiling libc v0.2.191
+   Compiling cfg-if v1.0.5
+   Compiling num-traits v0.2.19
+   Compiling stable_deref_trait v1.2.1
+   Compiling glib-sys v0.22.11
+   Compiling zerofrom v0.1.8
+   Compiling yoke v0.8.4
+   Compiling gobject-sys v0.22.9
+   Compiling siphasher v1.0.5
+   Compiling zerovec v0.11.9
+   Compiling memchr v2.8.4
+   Compiling bitflags v2.13.2
+   Compiling futures-core v0.3.34
+   Compiling gio-sys v0.22.11
+   Compiling phf_shared v0.13.1
+   Compiling scopeguard v1.2.0
+   Compiling slab v0.4.12
+   Compiling futures-task v0.3.34
+   Compiling pin-project-lite v0.2.19
+   Compiling parking_lot_core v0.9.12
+   Compiling futures-util v0.3.34
+   Compiling tinystr v0.8.5
+   Compiling litemap v0.8.3
+   Compiling writeable v0.6.4
+   Compiling utf_types v1.0.0
+   Compiling new_debug_unreachable v1.0.6
+   Compiling utf8_iter v1.1.0
+   Compiling zerocopy v0.8.66
+   Compiling icu_locale_core v2.4.0
+   Compiling futures-executor v0.3.34
+   Compiling phf v0.13.1
+   Compiling lock_api v0.4.14
+   Compiling futures-channel v0.3.34
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling num-integer v0.1.47
+   Compiling precomputed-hash v0.1.1
+   Compiling simd-adler32 v0.3.10
+   Compiling icu_normalizer_data v2.4.0
+   Compiling num-bigint v0.4.8
+   Compiling crossbeam-utils v0.8.23
+   Compiling icu_properties_data v2.4.0
+   Compiling glib v0.22.11
+   Compiling icu_provider v2.4.0
+   Compiling icu_collections v2.4.0
+   Compiling parking_lot v0.12.5
+   Compiling ahash v0.8.17
+   Compiling cairo-sys-rs v0.22.9
+   Compiling bytemuck v1.25.2
+   Compiling adler2 v2.0.1
+   Compiling once_cell v1.21.4
+   Compiling log v0.4.35
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crc32fast v1.5.6
+   Compiling pango-sys v0.22.11
+   Compiling num-rational v0.4.2
+   Compiling dtoa v1.0.11
+   Compiling futures-io v0.3.34
+   Compiling serde_core v1.0.230
+   Compiling crossbeam-deque v0.8.8
+   Compiling hashbrown v0.13.2
+   Compiling dtoa-short v0.3.5
+   Compiling icu_normalizer v2.4.0
+   Compiling gio v0.22.11
+   Compiling icu_properties v2.4.0
+   Compiling web_atoms v0.2.6
+   Compiling dav1d-sys v0.8.3
+   Compiling miniz_oxide v0.9.1
+   Compiling string_cache v0.9.0
+   Compiling aho-corasick v1.1.5
+   Compiling static_assertions v1.1.0
+   Compiling byte-slice-cast v1.2.3
+   Compiling bytes v1.12.2
+   Compiling utf8parse v0.2.2
+   Compiling itoa v1.0.19
+   Compiling regex-syntax v0.8.12
+   Compiling regex-automata v0.4.19
+   Compiling rayon-core v1.13.0
+   Compiling cssparser v0.37.0
+   Compiling anstyle-parse v1.0.1
+   Compiling serde v1.0.230
+   Compiling av-data v0.4.4
+   Compiling pangocairo-sys v0.22.9
+   Compiling matrixmultiply v0.3.11
+   Compiling flate2 v1.1.11
+   Compiling idna_adapter v1.2.2
+   Compiling fallible_collections v0.4.9
+   Compiling miniz_oxide v0.8.9
+   Compiling wide v1.8.0
+   Compiling fdeflate v0.3.7
+   Compiling tendril v0.5.1
+   Compiling approx v0.5.1
+   Compiling num-complex v0.4.6
+   Compiling bitreader v0.3.11
+   Compiling anstyle-query v1.1.6
+   Compiling byteorder v1.5.1
+   Compiling quick-error v2.0.1
+   Compiling byteorder-lite v0.1.0
+   Compiling pxfm v0.2.2
+   Compiling color_quant v1.1.0
+   Compiling colorchoice v1.0.6
+   Compiling percent-encoding v2.3.2
+   Compiling weezl v0.1.12
+   Compiling zune-core v0.5.4
+   Compiling anstyle v1.0.15
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling either v1.19.0
+   Compiling rawpointer v0.2.1
+   Compiling anstream v1.0.1
+   Compiling zune-jpeg v0.5.15
+   Compiling moxcms v0.8.2
+   Compiling simba v0.10.2
+   Compiling gif v0.14.2
+   Compiling form_urlencoded v1.2.3
+   Compiling image-webp v0.2.5
+   Compiling mp4parse v0.17.0
+   Compiling derive_more v2.1.1
+   Compiling selectors v0.40.0
+   Compiling markup5ever v0.39.0
+   Compiling png v0.18.1
+   Compiling idna v1.1.0
+   Compiling dav1d v0.11.1
+   Compiling encoding_rs v0.8.44
+   Compiling pango v0.22.9
+   Compiling regex v1.13.2
+   Compiling cairo-rs v0.22.11
+   Compiling phf_shared v0.14.0
+   Compiling servo_arc v0.4.3
+   Compiling gio-unix-sys v0.22.11
+   Compiling lazy_static v1.5.1
+   Compiling simdutf8 v0.1.5
+   Compiling clap_lex v1.1.2
+   Compiling strsim v0.11.1
+   Compiling typenum v1.20.1
+   Compiling core_detect v1.0.0
+   Compiling rustc-hash v2.1.4
+   Compiling nalgebra v0.35.0
+   Compiling clap_builder v4.6.10
+   Compiling locale_config v0.3.0
+   Compiling librsvg v2.63.5 (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/rsvg)
+   Compiling string_cache v0.10.0
+   Compiling pangocairo v0.22.9
+   Compiling librsvg-c v2.63.5 (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/librsvg-c)
+   Compiling image v0.25.10
+   Compiling url v2.5.9
+   Compiling rayon v1.12.0
+   Compiling xml5ever v0.39.0
+   Compiling itertools v0.15.0
+   Compiling cssparser-color v0.5.0
+   Compiling rgb v0.8.53
+   Compiling float-cmp v0.10.0
+   Compiling clap_derive v4.6.9
+   Compiling tinyvec v1.13.3
+   Compiling data-url v0.3.2
+   Compiling cast v0.3.0
+   Compiling rctree v0.6.0
+   Compiling language-tags v0.3.2
+   Compiling clap v4.6.10
+   Compiling rsvg_convert v2.63.5 (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/rsvg_convert)
+   Compiling iana-time-zone v0.1.65
+   Compiling chrono v0.4.46
+   Compiling gio-unix v0.22.11
+   Compiling clap_complete v4.6.12
+    Finished `release` profile [optimized] target(s) in 10m 22s
+command: ['/opt/rustc/bin/cargo', 'build', '--locked', '--bin', 'rsvg-convert', '--manifest-path', '/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/Cargo.toml', '--target-dir', '/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/target', '--release', '--features', 'avif', '-p', 'rsvg_convert'], env: {'CARGO_PROFILE_RELEASE_OPT_LEVEL': '3'}
+[13/15] Generating doc/doc_build_stamp with a custom command
+INFO: Loading config file: ../doc/librsvg.toml
+INFO: Theme name: Basic
+INFO: Output directory: doc/librsvg-2.62.3
+INFO: Parsing GIR file
+INFO: Elapsed time 6.946 seconds
+INFO: Generating content file overview.md: doc/librsvg-2.62.3/overview.html
+INFO: Generating content file recommendations.md: doc/librsvg-2.62.3/recommendations.html
+INFO: Generating content file migrating.md: doc/librsvg-2.62.3/migrating.html
+INFO: Generating type hierarchy file: doc/librsvg-2.62.3/classes_hierarchy.html
+INFO: Generating references for: ['aliases', 'bitfields', 'callbacks', 'classes', 'constants', 'domains', 'enums', 'functions', 'function_macros', 'interfaces', 'structs', 'unions']
+INFO: Creating constant file for Rsvg.HAVE_CSS: doc/librsvg-2.62.3/const.HAVE_CSS.html
+INFO: Creating constant file for Rsvg.HAVE_PIXBUF: doc/librsvg-2.62.3/const.HAVE_PIXBUF.html
+INFO: Creating constant file for Rsvg.HAVE_SVGZ: doc/librsvg-2.62.3/const.HAVE_SVGZ.html
+INFO: Creating constant file for Rsvg.MAJOR_VERSION: doc/librsvg-2.62.3/const.MAJOR_VERSION.html
+INFO: Creating constant file for Rsvg.MICRO_VERSION: doc/librsvg-2.62.3/const.MICRO_VERSION.html
+INFO: Creating constant file for Rsvg.MINOR_VERSION: doc/librsvg-2.62.3/const.MINOR_VERSION.html
+INFO: Creating constant file for Rsvg.VERSION: doc/librsvg-2.62.3/const.VERSION.html
+INFO: Creating callback file for Rsvg.SizeFunc: doc/librsvg-2.62.3/callback.SizeFunc.html
+INFO: Creating enum file for Rsvg.HandleFlags: doc/librsvg-2.62.3/flags.HandleFlags.html
+INFO: Creating function macro file for Rsvg.CHECK_FEATURE: doc/librsvg-2.62.3/func.CHECK_FEATURE.html
+INFO: Creating function macro file for Rsvg.CHECK_VERSION: doc/librsvg-2.62.3/func.CHECK_VERSION.html
+INFO: Creating enum file for Rsvg.Error: doc/librsvg-2.62.3/error.Error.html
+INFO: Creating function macro file for Rsvg.DEPRECATED_FOR: doc/librsvg-2.62.3/func.DEPRECATED_FOR.html
+INFO: Creating function file for Rsvg.cleanup: doc/librsvg-2.62.3/func.cleanup.html
+INFO: Creating function file for Rsvg.init: doc/librsvg-2.62.3/func.init.html
+INFO: Creating enum file for Rsvg.Unit: doc/librsvg-2.62.3/enum.Unit.html
+INFO: Creating function file for Rsvg.pixbuf_from_file: doc/librsvg-2.62.3/func.pixbuf_from_file.html
+INFO: Creating record file for Rsvg.DimensionData: doc/librsvg-2.62.3/struct.DimensionData.html
+INFO: Creating function file for Rsvg.pixbuf_from_file_at_max_size: doc/librsvg-2.62.3/func.pixbuf_from_file_at_max_size.html
+INFO: Creating record file for Rsvg.Length: doc/librsvg-2.62.3/struct.Length.html
+INFO: Creating record file for Rsvg.PositionData: doc/librsvg-2.62.3/struct.PositionData.html
+INFO: Creating function file for Rsvg.pixbuf_from_file_at_size: doc/librsvg-2.62.3/func.pixbuf_from_file_at_size.html
+INFO: Creating record file for Rsvg.Rectangle: doc/librsvg-2.62.3/struct.Rectangle.html
+INFO: Creating function file for Rsvg.pixbuf_from_file_at_zoom: doc/librsvg-2.62.3/func.pixbuf_from_file_at_zoom.html
+INFO: Creating function file for Rsvg.pixbuf_from_file_at_zoom_with_max: doc/librsvg-2.62.3/func.pixbuf_from_file_at_zoom_with_max.html
+INFO: Creating function file for Rsvg.set_default_dpi: doc/librsvg-2.62.3/func.set_default_dpi.html
+INFO: Creating function file for Rsvg.set_default_dpi_x_y: doc/librsvg-2.62.3/func.set_default_dpi_x_y.html
+INFO: Creating function file for Rsvg.term: doc/librsvg-2.62.3/func.term.html
+INFO: Creating class file for Rsvg.Handle: doc/librsvg-2.62.3/class.Handle.html
+INFO: Creating namespace index file for Rsvg-2.0: doc/librsvg-2.62.3/index.html
+INFO: Creating DevHelp file for Rsvg-2.0: doc/librsvg-2.62.3/librsvg-2.62.3.devhelp2
+INFO: Creating index file for Rsvg-2.0: doc/librsvg-2.62.3/index.json
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/style.css: doc/librsvg-2.62.3/style.css
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/fonts.css: doc/librsvg-2.62.3/fonts.css
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/fzy.js: doc/librsvg-2.62.3/fzy.js
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/go-up-symbolic.png: doc/librsvg-2.62.3/go-up-symbolic.png
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/main.js: doc/librsvg-2.62.3/main.js
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/solarized-light.css: doc/librsvg-2.62.3/solarized-light.css
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/solarized-dark.css: doc/librsvg-2.62.3/solarized-dark.css
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/search.js: doc/librsvg-2.62.3/search.js
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Black.woff: doc/librsvg-2.62.3/RedHatDisplay-Black.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Black.woff2: doc/librsvg-2.62.3/RedHatDisplay-Black.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-BlackItalic.woff: doc/librsvg-2.62.3/RedHatDisplay-BlackItalic.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-BlackItalic.woff2: doc/librsvg-2.62.3/RedHatDisplay-BlackItalic.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Bold.woff: doc/librsvg-2.62.3/RedHatDisplay-Bold.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Bold.woff2: doc/librsvg-2.62.3/RedHatDisplay-Bold.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-BoldItalic.woff: doc/librsvg-2.62.3/RedHatDisplay-BoldItalic.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-BoldItalic.woff2: doc/librsvg-2.62.3/RedHatDisplay-BoldItalic.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Italic.woff: doc/librsvg-2.62.3/RedHatDisplay-Italic.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Italic.woff2: doc/librsvg-2.62.3/RedHatDisplay-Italic.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Medium.woff: doc/librsvg-2.62.3/RedHatDisplay-Medium.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Medium.woff2: doc/librsvg-2.62.3/RedHatDisplay-Medium.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-MediumItalic.woff: doc/librsvg-2.62.3/RedHatDisplay-MediumItalic.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-MediumItalic.woff2: doc/librsvg-2.62.3/RedHatDisplay-MediumItalic.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Regular.woff: doc/librsvg-2.62.3/RedHatDisplay-Regular.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatDisplay-Regular.woff2: doc/librsvg-2.62.3/RedHatDisplay-Regular.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Bold.woff: doc/librsvg-2.62.3/RedHatText-Bold.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Bold.woff2: doc/librsvg-2.62.3/RedHatText-Bold.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-BoldItalic.woff: doc/librsvg-2.62.3/RedHatText-BoldItalic.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-BoldItalic.woff2: doc/librsvg-2.62.3/RedHatText-BoldItalic.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Italic.woff: doc/librsvg-2.62.3/RedHatText-Italic.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Italic.woff2: doc/librsvg-2.62.3/RedHatText-Italic.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Medium.woff: doc/librsvg-2.62.3/RedHatText-Medium.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Medium.woff2: doc/librsvg-2.62.3/RedHatText-Medium.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-MediumItalic.woff: doc/librsvg-2.62.3/RedHatText-MediumItalic.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-MediumItalic.woff2: doc/librsvg-2.62.3/RedHatText-MediumItalic.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Regular.woff: doc/librsvg-2.62.3/RedHatText-Regular.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/RedHatText-Regular.woff2: doc/librsvg-2.62.3/RedHatText-Regular.woff2
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/SourceCodePro-It.ttf.woff: doc/librsvg-2.62.3/SourceCodePro-It.ttf.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/SourceCodePro-Regular.ttf.woff: doc/librsvg-2.62.3/SourceCodePro-Regular.ttf.woff
+INFO: Copying file /usr/lib/python3.15/site-packages/gidocgen/templates/basic/SourceCodePro-Semibold.ttf.woff: doc/librsvg-2.62.3/SourceCodePro-Semibold.ttf.woff
+INFO: Copying file /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/doc/urlmap.js: doc/librsvg-2.62.3/urlmap.js
+INFO: Copying file /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/doc/librsvg-r.svg: doc/librsvg-2.62.3/librsvg-r.svg
+[14/15] Generating gdk-pixbuf-loader/pixbufloader-svg with a custom command (wrapped by meson to set env)
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/fuzz/Cargo.toml
+workspace: /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/Cargo.toml
+warning: unused workspace dependency `afl`
+  --> Cargo.toml:38:1
+   |
+38 | afl = "*"
+   | ^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `afl`
+warning: unused field `categories` in `workspace.package`
+  --> Cargo.toml:12:1
+   |
+12 | categories = ["graphics", "multimedia::images", "rendering::data-formats"]
+   | ^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.categories`
+warning: unused field `keywords` in `workspace.package`
+  --> Cargo.toml:13:1
+   |
+13 | keywords = ["svg", "cairo"]
+   | ^^^^^^^^
+   |
+help: consider removing the field `workspace.package.keywords`
+warning: workspace (manifest) generated 3 warnings
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/Cargo.toml:5:12
+  |
+5 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/sys/Cargo.toml:6:12
+  |
+6 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7 | license = "MIT"
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind-sys` (manifest) generated 1 warning
+   Compiling syn v3.0.10
+   Compiling gdk-pixbuf-sys v0.22.9
+   Compiling pixbufloader-svg v0.0.1 (/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/gdk-pixbuf-loader)
+   Compiling futures-macro v0.3.34
+   Compiling glib-macros v0.22.11
+   Compiling futures-util v0.3.34
+   Compiling futures-executor v0.3.34
+   Compiling glib v0.22.11
+   Compiling gio v0.22.11
+   Compiling gdk-pixbuf v0.22.11
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+  --> gdk-pixbuf-loader/src/lib.rs:67:9
+   |
+67 |         *error = null_mut();
+   |         ^^^^^^ dereference of raw pointer
+   |
+   = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+  --> gdk-pixbuf-loader/src/lib.rs:59:1
+   |
+59 | / unsafe extern "C" fn begin_load(
+60 | |     size_func: GdkPixbufModuleSizeFunc,
+61 | |     prep_func: GdkPixbufModulePreparedFunc,
+62 | |     update_func: GdkPixbufModuleUpdatedFunc,
+63 | |     user_data: gpointer,
+64 | |     error: *mut *mut GError,
+65 | | ) -> gpointer {
+   | |_____________^
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+   = note: `#[warn(unsafe_op_in_unsafe_fn)]` (part of `#[warn(rust_2024_compatibility)]`) on by default
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+  --> gdk-pixbuf-loader/src/lib.rs:89:9
+   |
+89 |         *error = null_mut();
+   |         ^^^^^^ dereference of raw pointer
+   |
+   = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+  --> gdk-pixbuf-loader/src/lib.rs:82:1
+   |
+82 | / unsafe extern "C" fn load_increment(
+83 | |     user_data: gpointer,
+84 | |     buffer: *const u8,
+85 | |     size: c_uint,
+86 | |     error: *mut *mut GError,
+87 | | ) -> gboolean {
+   | |_____________^
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `std::slice::from_raw_parts` is unsafe and requires unsafe block
+  --> gdk-pixbuf-loader/src/lib.rs:94:16
+   |
+94 |     let data = std::slice::from_raw_parts(buffer, size as usize);
+   |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+   |
+   = note: consult the function's documentation for information on how to avoid undefined behavior
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+  --> gdk-pixbuf-loader/src/lib.rs:95:5
+   |
+95 |     (*ctx).stream.add_bytes(&Bytes::from(data));
+   |     ^^^^^^ dereference of raw pointer
+   |
+   = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `std::boxed::Box::<T>::from_raw` is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:100:15
+    |
+100 |     let ctx = Box::from_raw(user_data as *mut SvgContext);
+    |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+   --> gdk-pixbuf-loader/src/lib.rs:99:1
+    |
+ 99 | unsafe extern "C" fn stop_load(user_data: gpointer, error: *mut *mut GError) -> gboolean {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:102:9
+    |
+102 |         *error = null_mut();
+    |         ^^^^^^ dereference of raw pointer
+    |
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `rsvg_handle_new_from_stream_sync` is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:108:26
+    |
+108 |           let raw_handle = rsvg_handle_new_from_stream_sync(
+    |  __________________________^
+109 | |             ctx.stream.upcast_ref::<gio::InputStream>().to_glib_none().0,
+110 | |             null_mut(), // base_file
+111 | |             0,
+112 | |             null_mut(), // cancellable
+113 | |             &mut local_error,
+114 | |         );
+    | |_________^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:117:17
+    |
+117 |                 *error = local_error;
+    |                 ^^^^^^ dereference of raw pointer
+    |
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `glib::translate::FromGlibPtrFull::from_glib_full` is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:122:9
+    |
+122 |         glib::Object::from_glib_full(raw_handle)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `rsvg_handle_set_size_callback` is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:125:5
+    |
+125 |     rsvg_handle_set_size_callback(handle.as_ptr(), ctx.size_func, ctx.user_data, None);
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `rsvg_handle_get_pixbuf_and_error` is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:128:17
+    |
+128 |         let p = rsvg_handle_get_pixbuf_and_error(handle.as_ptr(), &mut local_error);
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:131:17
+    |
+131 |                 *error = local_error;
+    |                 ^^^^^^ dereference of raw pointer
+    |
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `glib::translate::FromGlibPtrFull::from_glib_full` is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:136:9
+    |
+136 |         gdk_pixbuf::Pixbuf::from_glib_full(p)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:143:9
+    |
+143 |         prep_func(pixbuf.to_glib_none().0, null_mut(), ctx.user_data);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function is unsafe and requires unsafe block
+   --> gdk-pixbuf-loader/src/lib.rs:146:9
+    |
+146 |         update_func(pixbuf.to_glib_none().0, 0, 0, w, h, ctx.user_data);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+For more information about this error, try `rustc --explain E0133`.
+warning: `pixbufloader-svg` (lib) generated 15 warnings (run `cargo fix --lib -p pixbufloader-svg` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 2m 08s
+command: ['/opt/rustc/bin/cargo', 'build', '--locked', '--manifest-path', '/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/Cargo.toml', '--target-dir', '/home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/target', '--release', '-p', 'pixbufloader-svg'], env: {'CARGO_PROFILE_RELEASE_OPT_LEVEL': '3'}
+[0/1] Installing files
+Installing rsvg/librsvg-2.so.2.63.5 to /usr/lib
+Installing rsvg/Rsvg-2.0.gir to /usr/share/gir-1.0
+Installing rsvg/Rsvg-2.0.typelib to /usr/lib/girepository-1.0
+Installing rsvg_convert/rsvg-convert to /usr/bin
+Installing gdk-pixbuf-loader/libpixbufloader_svg.so to /usr/lib/gdk-pixbuf-2.0/2.10.0/loaders
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.desc.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.DEPRECATED_FOR.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/struct.DimensionData.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/ctor.Handle.new.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/go-up-symbolic.png to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-BoldItalic.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_title.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.render_cairo.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.flags.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.set_dpi_x_y.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-MediumItalic.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_pixbuf.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Italic.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-MediumItalic.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/ctor.Handle.new_with_flags.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.set_dpi.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Medium.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_intrinsic_dimensions.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.internal_set_testing.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/fonts.css to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/librsvg-r.svg to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Medium.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/solarized-light.css to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/SourceCodePro-It.ttf.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/ctor.Handle.new_from_file.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.pixbuf_from_file_at_zoom_with_max.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.metadata.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Medium.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/class.Handle.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_pixbuf_and_error.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/SourceCodePro-Semibold.ttf.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/const.VERSION.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/const.MICRO_VERSION.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Regular.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.pixbuf_from_file.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_pixbuf_sub.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/callback.SizeFunc.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.set_base_uri.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/struct.Rectangle.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_geometry_for_element.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/enum.Unit.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.set_size_callback.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.set_stylesheet.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/overview.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.set_base_gfile.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/ctor.Handle.new_from_stream_sync.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_geometry_for_layer.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/recommendations.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.dpi-y.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-BoldItalic.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Regular.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/const.MINOR_VERSION.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Regular.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.term.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_base_uri.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-MediumItalic.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.set_cancellable_for_rendering.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-MediumItalic.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_metadata.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Italic.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/const.HAVE_SVGZ.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/const.HAVE_PIXBUF.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.render_layer.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.free.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.pixbuf_from_file_at_max_size.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_desc.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Black.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/flags.HandleFlags.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/error.Error.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Italic.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Black.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Bold.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.cleanup.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/style.css to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.init.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.dpi-x.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-BlackItalic.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_intrinsic_size_in_pixels.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/fzy.js to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.render_cairo_sub.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/const.HAVE_CSS.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/index.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.render_document.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Bold.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/type_func.Error.quark.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.pixbuf_from_file_at_zoom.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/search.js to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/ctor.Handle.new_from_data.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Bold.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/main.js to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Regular.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Bold.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.close.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/librsvg-2.62.3.devhelp2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-BoldItalic.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/ctor.Handle.new_from_gfile_sync.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-BoldItalic.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.base-uri.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.CHECK_VERSION.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/classes_hierarchy.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.set_default_dpi.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.ex.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.pixbuf_from_file_at_size.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.read_stream_sync.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_dimensions.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.height.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.has_sub.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_dimensions_sub.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/urlmap.js to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.set_default_dpi_x_y.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/struct.Length.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/solarized-dark.css to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/SourceCodePro-Regular.ttf.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.render_element.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.write.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/method.Handle.get_position_sub.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/const.MAJOR_VERSION.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/migrating.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.width.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-BlackItalic.woff to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/struct.PositionData.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.title.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatText-Italic.woff2 to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/property.Handle.em.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/index.json to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/func.CHECK_FEATURE.html to /usr/share/doc/librsvg-2.62.3
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/doc/librsvg-2.62.3/RedHatDisplay-Medium.woff to /usr/share/doc/librsvg-2.62.3
+Installing doc/rsvg-convert.1 to /usr/share/man/man1
+Installing librsvg-2.0.vapi to /usr/share/vala/vapi
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/include/librsvg/rsvg.h to /usr/include/librsvg-2.0/librsvg
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/include/librsvg/rsvg-cairo.h to /usr/include/librsvg-2.0/librsvg
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/include/librsvg/rsvg-pixbuf.h to /usr/include/librsvg-2.0/librsvg
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/include/librsvg/rsvg-features.h to /usr/include/librsvg-2.0/librsvg
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/include/librsvg/rsvg-version.h to /usr/include/librsvg-2.0/librsvg
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/meson-private/librsvg-2.0.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/gdk-pixbuf-loader/librsvg.thumbnailer to /usr/share/thumbnailers
+Installing /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/build/meson-private/librsvg-2.0.deps to /usr/share/vala/vapi
+Installing symlink pointing to librsvg-2.so.2.63.5 to /usr/lib/librsvg-2.so.2
+Installing symlink pointing to librsvg-2.so.2 to /usr/lib/librsvg-2.so
+Running custom install script '/usr/bin/python3.15 /home/fusion809/lfs_packaging/librsvg/librsvg-2.63.5/gdk-pixbuf-loader/meson_install.py --moduledir /usr/lib/gdk-pixbuf-2.0/2.10.0/loaders --queryloaders /usr/bin/gdk-pixbuf-query-loaders --cache-file /usr/lib/gdk-pixbuf-2.0/2.10.0/loaders.cache'
+2.63.5
+Updated registry for librsvg to version 2.63.5
+[VERSION] librsvg: 2.63.5
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package librsvg in /var/lib/custom-packages/
