@@ -1,0 +1,141 @@
+[21:13:00] Found custom package for libnvme, bypassing BLFS aliases.
+[21:13:00] Custom package detected at /home/fusion809/lfs_packaging/libnvme (package: libnvme)
+[21:13:00] Extracting dependencies for custom package 'libnvme'...
+[21:13:00] Required deps: dbus glibc json-c keyutils openssl systemd 
+[21:13:00] Dependency 'dbus' already installed.
+[21:13:00] Dependency 'glibc' already installed.
+[21:13:00] Dependency 'json-c' already installed.
+[21:13:00] Dependency 'keyutils' already installed.
+[21:13:00] Dependency 'openssl' already installed.
+[21:13:00] Dependency 'systemd' already installed.
+[VERSION] libnvme: 1.17
+[21:13:01] Installing libnvme version: 1.17
+[21:13:01] Starting remote custom build for libnvme...
+--2026-12-18 21:13:22--  https://github.com/linux-nvme/libnvme/archive/v1.17.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/linux-nvme/libnvme/tar.gz/refs/tags/v1.17 [following]
+--2026-12-18 21:13:23--  https://codeload.github.com/linux-nvme/libnvme/tar.gz/refs/tags/v1.17
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘libnvme-1.17.tar.gz’
+
+libnvme-1.17.tar.gz     [<=>                 ]       0  --.-KB/s               libnvme-1.17.tar.gz     [ <=>                ] 844.59K  4.62MB/s    in 0.2s    
+
+2026-12-18 21:13:23 (4.62 MB/s) - ‘libnvme-1.17.tar.gz’ saved [864861]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <libdbus=auto>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <libdbus=auto> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17
+Build dir: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build
+Build type: native build
+Project name: libnvme
+Project version: 1.17
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency json-c found: YES 0.19
+Run-time dependency openssl found: YES 4.1.1
+Header "openssl/opensslv.h" has symbol "LIBRESSL_VERSION_NUMBER" with dependency openssl: NO 
+Has header "openssl/core_names.h" with dependency openssl: YES 
+Run-time dependency libkeyutils found: YES 1.6.3
+Run-time dependency dbus-1 found: YES 1.16.6
+Checking if "__builtin_type_compatible_p" compiles: YES 
+Checking if "typeof" compiles: YES 
+Checking if "byteswap.h" compiles: YES 
+Checking if "bswap64" links: YES 
+Checking if "statement-expr" compiles: YES 
+Checking if "isblank" links: YES 
+Checking if "linux/mctp.h" compiles: YES 
+Checking if "netdb" links: YES 
+Run-time dependency threads found: YES
+Run-time dependency dl found: YES
+Checking for function "dlsym" with dependency dl: YES 
+Compiler for C supports function attribute fallthrough: YES 
+Checking if "check hkdf_add1" with dependency openssl runs: YES
+Message: EVP_PKEY_CTX_add1_hkdf_info behaves sanely
+Configuring libnvme.spec using configuration
+Configuring config.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program python3 found: YES (/usr/bin/python3)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency python found: YES 3.15
+Program swig found: YES (/usr/bin/swig)
+Has header "Python.h" with dependency python-3.15: YES 
+Configuring __init__.py using configuration
+Checking if "ioctl has glibc-style prototype" compiles: YES 
+Configuring nbft-dump-diff.sh using configuration
+Configuring gen-nbft-diffs.sh using configuration
+Program diff found: YES (/usr/bin/diff)
+Program diff found: YES (/usr/bin/diff)
+Program tree-diff.sh found: YES (/bin/bash -e /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/test/sysfs/tree-diff.sh)
+Program diff found: YES (/usr/bin/diff)
+Program config-diff.sh found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/test/config/config-diff.sh)
+Configuring conf.py using configuration
+Configuring api.rst using configuration
+Configuring index.rst using configuration
+Configuring quickstart.rst using configuration
+Configuring installation.rst using configuration
+Configuring mi.rst using configuration
+Configuring config-schema.json using configuration
+Program /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc)
+Program /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc-check found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc-check)
+../meson.build:307: WARNING: Conditional on version '>= 0.53.0' always evaluates to true
+Build targets in project: 48
+NOTICE: Future-deprecated features used:
+ * 1.11.0: {'should_fail arg in test'}
+
+libnvme 1.17
+
+  Paths
+    prefixdir     : /usr
+    sysconfdir    : /usr/etc
+    bindir        : /usr/bin
+    includedir    : /usr/include
+    datadir       : /usr/share
+    mandir        : /usr/share/man
+    libdir        : /usr/lib
+    build location: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build
+
+  Dependencies
+    json-c        : true
+    OpenSSL       : true
+    keyutitls     : true
+    libdbus       : true
+    Python 3      : true
+    liburing      : false
+
+  Configuration
+    git version   : "1.17"
+
+  User defined options
+    buildtype     : release
+    libdbus       : auto
+    prefix        : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+
+ERROR: Clock skew detected. File /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-private/coredata.dat has a time stamp 0.5458s in the future.
+
+A full log can be found at /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-logs/meson-log.txt
+[ERROR] build.sh exited with code 1 for libnvme
+[ERROR] Custom build failed for libnvme
+[21:13:27] ========================================
+[21:13:27] Build completed with 1 failure(s):
+[21:13:27]   - libnvme
+[21:13:27] ========================================

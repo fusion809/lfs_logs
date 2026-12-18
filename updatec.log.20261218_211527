@@ -1,0 +1,664 @@
+===== Update check started: 2026-12-18 21:15:27 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261218_211527
+Packages needing attention: libnvme
+===== Starting updatec: 2026-12-18 21:15:30 AEST =====
+Checking for packages with missing file inventories...
+Applying updates in dependency order:
+  - libnvme
+
+Building custom package libnvme...
+[21:15:32] Found custom package for libnvme, bypassing BLFS aliases.
+[21:15:32] Custom package detected at /home/fusion809/lfs_packaging/libnvme (package: libnvme)
+[21:15:32] Extracting dependencies for custom package 'libnvme'...
+[21:15:32] Required deps: dbus glibc json-c keyutils openssl systemd 
+[21:15:32] Dependency 'dbus' already installed.
+[21:15:32] Dependency 'glibc' already installed.
+[21:15:32] Dependency 'json-c' already installed.
+[21:15:32] Dependency 'keyutils' already installed.
+[21:15:32] Dependency 'openssl' already installed.
+[21:15:32] Dependency 'systemd' already installed.
+[VERSION] libnvme: 1.17
+[21:15:32] Installing libnvme version: 1.17
+[21:15:32] Starting remote custom build for libnvme...
+libnvme-1.17.tar.gz already present and appears valid.
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <libdbus=auto>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <libdbus=auto> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17
+Build dir: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build
+Build type: native build
+Project name: libnvme
+Project version: 1.17
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency json-c found: YES 0.19
+Run-time dependency openssl found: YES 4.1.1
+Header "openssl/opensslv.h" has symbol "LIBRESSL_VERSION_NUMBER" with dependency openssl: NO 
+Has header "openssl/core_names.h" with dependency openssl: YES 
+Run-time dependency libkeyutils found: YES 1.6.3
+Run-time dependency dbus-1 found: YES 1.16.6
+Checking if "__builtin_type_compatible_p" compiles: YES 
+Checking if "typeof" compiles: YES 
+Checking if "byteswap.h" compiles: YES 
+Checking if "bswap64" links: YES 
+Checking if "statement-expr" compiles: YES 
+Checking if "isblank" links: YES 
+Checking if "linux/mctp.h" compiles: YES 
+Checking if "netdb" links: YES 
+Run-time dependency threads found: YES
+Run-time dependency dl found: YES
+Checking for function "dlsym" with dependency dl: YES 
+Compiler for C supports function attribute fallthrough: YES 
+Checking if "check hkdf_add1" with dependency openssl runs: YES
+Message: EVP_PKEY_CTX_add1_hkdf_info behaves sanely
+Configuring libnvme.spec using configuration
+Configuring config.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program python3 found: YES (/usr/bin/python3)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency python found: YES 3.15
+Program swig found: YES (/usr/bin/swig)
+Has header "Python.h" with dependency python-3.15: YES 
+Configuring __init__.py using configuration
+Checking if "ioctl has glibc-style prototype" compiles: YES 
+Configuring nbft-dump-diff.sh using configuration
+Configuring gen-nbft-diffs.sh using configuration
+Program diff found: YES (/usr/bin/diff)
+Program diff found: YES (/usr/bin/diff)
+Program tree-diff.sh found: YES (/bin/bash -e /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/test/sysfs/tree-diff.sh)
+Program diff found: YES (/usr/bin/diff)
+Program config-diff.sh found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/test/config/config-diff.sh)
+Configuring conf.py using configuration
+Configuring api.rst using configuration
+Configuring index.rst using configuration
+Configuring quickstart.rst using configuration
+Configuring installation.rst using configuration
+Configuring mi.rst using configuration
+Configuring config-schema.json using configuration
+Program /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc)
+Program /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc-check found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc-check)
+../meson.build:307: WARNING: Conditional on version '>= 0.53.0' always evaluates to true
+Build targets in project: 48
+NOTICE: Future-deprecated features used:
+ * 1.11.0: {'should_fail arg in test'}
+
+libnvme 1.17
+
+  Paths
+    prefixdir     : /usr
+    sysconfdir    : /usr/etc
+    bindir        : /usr/bin
+    includedir    : /usr/include
+    datadir       : /usr/share
+    mandir        : /usr/share/man
+    libdir        : /usr/lib
+    build location: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build
+
+  Dependencies
+    json-c        : true
+    OpenSSL       : true
+    keyutitls     : true
+    libdbus       : true
+    Python 3      : true
+    liburing      : false
+
+  Configuration
+    git version   : "1.17"
+
+  User defined options
+    buildtype     : release
+    libdbus       : auto
+    prefix        : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/117] Compiling C object ccan/libccan.a.p/ccan_str_debug.c.o
+[2/117] Compiling C object ccan/libccan.a.p/ccan_list_list.c.o
+[3/117] Compiling C object ccan/libccan.a.p/ccan_str_str.c.o
+[4/117] Linking static target ccan/libccan.a
+[5/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_filters.c.o
+[6/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_nbft.c.o
+[7/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_fabrics.c.o
+[8/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_ioctl.c.o
+[9/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_log.c.o
+[10/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_linux.c.o
+[11/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_sysfs.c.o
+[12/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_base64.c.o
+[13/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_crc32.c.o
+[14/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_util.c.o
+[15/117] Compiling C object src/libnvme-mi.so.1.17.0.p/nvme_log.c.o
+[16/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_json.c.o
+[17/117] Compiling C object src/libnvme-mi.so.1.17.0.p/nvme_mi-mctp.c.o
+[18/117] Compiling C object src/libnvme-mi-test.so.p/nvme_log.c.o
+[19/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_tree.c.o
+[20/117] Compiling C object src/libnvme-mi.so.1.17.0.p/nvme_mi.c.o
+[21/117] Compiling C object src/libnvme-mi-test.so.p/nvme_mi-mctp.c.o
+[22/117] Compiling C object test/libmock-ifaddrs.so.p/mock-ifaddrs.c.o
+[23/117] Compiling C object test/ioctl/libmock-ioctl.so.p/mock.c.o
+[24/117] Compiling C object test/ioctl/libmock-ioctl.so.p/util.c.o
+[25/117] Linking target src/libnvme-mi.so.1.17.0
+[26/117] Linking target src/libnvme.so.1.17.0
+[27/117] Linking target test/libmock-ifaddrs.so
+[28/117] Generating test/test-libnvme-sym.c with a custom command (wrapped by meson to capture output)
+[29/117] Generating test/test-libnvme-mi-sym.c with a custom command (wrapped by meson to capture output)
+[30/117] Compiling C object src/libnvme-mi-test.so.p/nvme_mi.c.o
+[31/117] Linking target src/libnvme-mi-test.so
+[32/117] Linking target test/ioctl/libmock-ioctl.so
+[33/117] Generating symbol file src/libnvme-mi.so.1.17.0.p/libnvme-mi.so.1.17.0.symbols
+[34/117] Generating symbol file src/libnvme.so.1.17.0.p/libnvme.so.1.17.0.symbols
+[35/117] Generating libnvme/nvme.py with a custom command
+[36/117] Generating symbol file src/libnvme-mi-test.so.p/libnvme-mi-test.so.symbols
+[37/117] Compiling C object test/main-test.p/test.c.o
+[38/117] Compiling C++ object test/test-misc.p/misc.cc.o
+[39/117] Compiling C object test/test-register.p/register.c.o
+[40/117] Compiling C object test/test-zns.p/zns.c.o
+[41/117] Compiling C++ object test/test-cpp.p/cpp.cc.o
+[42/117] Compiling C object test/test-mi.p/utils.c.o
+[43/117] Compiling C object test/test-mi-mctp.p/mi-mctp.c.o
+[44/117] Compiling C object test/test-mi-mctp.p/utils.c.o
+[45/117] Compiling C object test/test-uuid.p/uuid.c.o
+[46/117] Compiling C object test/test-uriparser.p/uriparser.c.o
+[47/117] Generating symbol file test/libmock-ifaddrs.so.p/libmock-ifaddrs.so.symbols
+[48/117] Compiling C object test/test-mi.p/mi.c.o
+[49/117] Compiling C object test/tree.p/tree.c.o
+[50/117] Compiling C object test/test-util.p/test-util.c.o
+[51/117] Compiling C object test/test-psk.p/psk.c.o
+[52/117] Compiling C object test/test-base64.p/base64.c.o
+[53/117] Compiling C object test/test-base64.p/.._src_nvme_base64.c.o
+[54/117] Compiling C object test/test-libnvme-sym.p/meson-generated_.._test-libnvme-sym.c.o
+[55/117] Compiling C object test/test-libnvme-mi-sym.p/meson-generated_.._test-libnvme-mi-sym.c.o
+[56/117] Generating symbol file test/ioctl/libmock-ioctl.so.p/libmock-ioctl.so.symbols
+[57/117] Compiling C object test/ioctl/test-ana.p/ana.c.o
+[58/117] Compiling C object test/ioctl/test-discovery.p/discovery.c.o
+[59/117] Compiling C object test/ioctl/test-identify.p/identify.c.o
+[60/117] Compiling C object test/ioctl/test-features.p/features.c.o
+[61/117] Compiling C object test/ioctl/test-zns.p/zns.c.o
+[62/117] Compiling C object test/ioctl/test-logs.p/logs.c.o
+[63/117] Compiling C object test/nbft/nbft-dump.p/nbft-dump.c.o
+[64/117] Compiling C object test/sysfs/test-tree-dump.p/tree-dump.c.o
+[65/117] Compiling C object test/ioctl/test-misc.p/misc.c.o
+[66/117] Compiling C object test/config/test-config-dump.p/config-dump.c.o
+[67/117] Compiling C object test/config/test-hostnqn-order.p/hostnqn-order.c.o
+[68/117] Compiling C object test/config/test-psk-json.p/psk-json.c.o
+[69/117] Compiling C object test/hkdf_add1.p/hkdf_add1.c.o
+[70/117] Compiling C object test/config/test-dhchap-key.p/dhchap-key.c.o
+[71/117] Compiling C object examples/telemetry-listen.p/telemetry-listen.c.o
+[72/117] Compiling C object examples/display-columnar.p/display-columnar.c.o
+[73/117] Compiling C object examples/display-tree.p/display-tree.c.o
+[74/117] Compiling C object examples/discover-loop.p/discover-loop.c.o
+[75/117] Compiling C object examples/mi-mctp-csi-test.p/mi-mctp-csi-test.c.o
+[76/117] Compiling C object examples/mi-mctp-ae.p/mi-mctp-ae.c.o
+[77/117] Compiling C object examples/mi-mctp.p/mi-mctp.c.o
+[78/117] Compiling C object examples/mi-conf.p/mi-conf.c.o
+[79/117] Linking target test/main-test
+[80/117] Linking target test/test-misc
+[81/117] Linking target test/test-cpp
+[82/117] Linking target test/test-register
+[83/117] Linking target test/test-mi
+[84/117] Linking target test/test-mi-mctp
+[85/117] Linking target test/test-zns
+[86/117] Linking target test/test-uuid
+[87/117] Linking target test/test-uriparser
+[88/117] Linking target test/test-util
+[89/117] Linking target test/tree
+[90/117] Linking target test/test-base64
+[91/117] Linking target test/test-psk
+[92/117] Linking target test/test-libnvme-sym
+[93/117] Linking target test/test-libnvme-mi-sym
+[94/117] Linking target test/ioctl/test-discovery
+[95/117] Linking target test/ioctl/test-ana
+[96/117] Compiling C object libnvme/_nvme.cpython-315-x86_64-linux-gnu.so.p/meson-generated_.._nvme_wrap.c.o
+[97/117] Linking target libnvme/_nvme.cpython-315-x86_64-linux-gnu.so
+[98/117] Linking target test/ioctl/test-features
+[99/117] Linking target test/ioctl/test-identify
+[100/117] Linking target test/ioctl/test-zns
+[101/117] Linking target test/ioctl/test-misc
+[102/117] Linking target test/ioctl/test-logs
+[103/117] Linking target test/nbft/nbft-dump
+[104/117] Linking target test/sysfs/test-tree-dump
+[105/117] Linking target test/config/test-config-dump
+[106/117] Linking target test/config/test-psk-json
+[107/117] Linking target test/config/test-hostnqn-order
+[108/117] Linking target test/hkdf_add1
+[109/117] Linking target test/config/test-dhchap-key
+[110/117] Linking target examples/telemetry-listen
+[111/117] Linking target examples/display-columnar
+[112/117] Linking target examples/display-tree
+[113/117] Linking target examples/mi-mctp
+[114/117] Linking target examples/discover-loop
+[115/117] Linking target examples/mi-mctp-csi-test
+[116/117] Linking target examples/mi-mctp-ae
+[117/117] Linking target examples/mi-conf
+[0/1] Installing files
+Compiling '/usr/lib/python3.15/site-packages/libnvme/nvme.py'...
+Compiling '/usr/lib/python3.15/site-packages/libnvme/__init__.py'...
+Installing src/libnvme.so.1.17.0 to /usr/lib
+Installing src/libnvme-mi.so.1.17.0 to /usr/lib
+Installing libnvme/nvme.py to /usr/lib/python3.15/site-packages/libnvme
+Installing libnvme/_nvme.cpython-315-x86_64-linux-gnu.so to /usr/lib/python3.15/site-packages/libnvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/libnvme.h to /usr/include
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/libnvme-mi.h to /usr/include
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/api-types.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/fabrics.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/filters.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/ioctl.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/linux.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/log.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/nbft.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/tree.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/types.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/util.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/mi.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-private/libnvme.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-private/libnvme-mi.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/libnvme/__init__.py to /usr/lib/python3.15/site-packages/libnvme
+Installing symlink pointing to libnvme.so.1.17.0 to /usr/lib/libnvme.so.1
+Installing symlink pointing to libnvme.so.1 to /usr/lib/libnvme.so
+Installing symlink pointing to libnvme-mi.so.1.17.0 to /usr/lib/libnvme-mi.so.1
+Installing symlink pointing to libnvme-mi.so.1 to /usr/lib/libnvme-mi.so
+Running custom install script '/usr/bin/python3 /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-private/pycompile.py python-3.15-installed.json 0'
+1.17
+Updated registry for libnvme to version 1.17
+[VERSION] libnvme: 1.17
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package libnvme in /var/lib/custom-packages/
+Updating Python packages via pip...
+Requirement already satisfied: affine in /usr/lib/python3.15/site-packages (3.0.1)
+Requirement already satisfied: alabaster in /usr/lib/python3.15/site-packages (1.0.0)
+Requirement already satisfied: anyio in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: appdirs in /usr/lib/python3.15/site-packages (1.4.4)
+Requirement already satisfied: argcomplete in /usr/lib/python3.15/site-packages (3.7.2)
+Collecting argcomplete
+  Using cached argcomplete-3.9.1-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: arrow in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: asgiref in /usr/lib/python3.15/site-packages (3.13.0)
+Collecting asgiref
+  Using cached asgiref-3.14.0-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: astroid in /usr/lib/python3.15/site-packages (4.3.4)
+Collecting astroid
+  Using cached astroid-4.4.1-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: asttokens in /usr/lib/python3.15/site-packages (3.0.2)
+Requirement already satisfied: attrs in /usr/lib/python3.15/site-packages (26.1.0)
+Requirement already satisfied: babel in /usr/lib/python3.15/site-packages (2.18.0)
+Collecting babel
+  Using cached babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: beautifulsoup4 in /usr/lib/python3.15/site-packages (4.15.0)
+Requirement already satisfied: black in /usr/lib/python3.15/site-packages (26.10.1)
+Collecting black
+  Using cached black-26.12.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (124 kB)
+Requirement already satisfied: bleach in /usr/lib/python3.15/site-packages (6.4.0)
+Requirement already satisfied: brotli in /usr/lib/python3.15/site-packages (1.2.1)
+Requirement already satisfied: build in /usr/lib/python3.15/site-packages (1.6.1)
+Requirement already satisfied: cclib in /usr/lib/python3.15/site-packages (1.8.1)
+Requirement already satisfied: certifi in /usr/lib/python3.15/site-packages (2026.10.23)
+Collecting certifi
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: cffi in /usr/lib/python3.15/site-packages (2.1.1)
+Requirement already satisfied: chardet in /usr/lib/python3.15/site-packages (5.2.0)
+Collecting chardet
+  Using cached chardet-7.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Requirement already satisfied: click in /usr/lib/python3.15/site-packages (8.5.1)
+Requirement already satisfied: colorama in /usr/lib/python3.15/site-packages (0.4.6)
+Requirement already satisfied: columnize in /usr/lib/python3.15/site-packages (0.3.11)
+Requirement already satisfied: comm in /usr/lib/python3.15/site-packages (0.2.3)
+Requirement already satisfied: contourpy in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: cryptography in /usr/lib/python3.15/site-packages (50.0.2)
+Collecting cryptography
+  Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+Requirement already satisfied: cssselect in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: cycler in /usr/lib/python3.15/site-packages (0.12.1)
+Requirement already satisfied: dateutils in /usr/lib/python3.15/site-packages (0.6.12)
+Requirement already satisfied: debugpy in /usr/lib/python3.15/site-packages (1.8.22)
+Requirement already satisfied: decorator in /usr/lib/python3.15/site-packages (5.3.2)
+Requirement already satisfied: defusedxml in /usr/lib/python3.15/site-packages (0.7.1)
+Requirement already satisfied: dill in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: docutils in /usr/lib/python3.15/site-packages (0.22.4)
+Collecting docutils
+  Using cached docutils-0.23.2-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: doxypypy in /usr/lib/python3.15/site-packages (0.8.8.7)
+Requirement already satisfied: doxyqml in /usr/lib/python3.15/site-packages (0.6.0)
+Requirement already satisfied: editables in /usr/lib/python3.15/site-packages (0.6)
+Requirement already satisfied: executing in /usr/lib/python3.15/site-packages (2.3.0)
+Requirement already satisfied: fastjsonschema in /usr/lib/python3.15/site-packages (2.22.3)
+Requirement already satisfied: flake8 in /usr/lib/python3.15/site-packages (7.5.0)
+Requirement already satisfied: flexcache in /usr/lib/python3.15/site-packages (0.3)
+Requirement already satisfied: flexparser in /usr/lib/python3.15/site-packages (0.4)
+Requirement already satisfied: flit_core in /usr/lib/python3.15/site-packages (4.2.0)
+Requirement already satisfied: fonttools in /usr/lib/python3.15/site-packages (4.68.0)
+Collecting fonttools
+  Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Requirement already satisfied: fqdn in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: gobject in /usr/lib/python3.15/site-packages (0.1.0)
+Requirement already satisfied: h11 in /usr/lib/python3.15/site-packages (0.16.0)
+Requirement already satisfied: hatchling in /usr/lib/python3.15/site-packages (1.33.0)
+Requirement already satisfied: html5lib in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: httpcore in /usr/lib/python3.15/site-packages (1.0.9)
+Requirement already satisfied: httpx in /usr/lib/python3.15/site-packages (0.28.1)
+Collecting httpx
+  Using cached httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: idna in /usr/lib/python3.15/site-packages (3.20)
+Collecting idna
+  Using cached idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Requirement already satisfied: imagesize in /usr/lib/python3.15/site-packages (2.0.1)
+Requirement already satisfied: installer in /usr/lib/python3.15/site-packages (1.1.0)
+Requirement already satisfied: ipykernel in /usr/lib/python3.15/site-packages (7.4.0)
+Requirement already satisfied: ipython in /usr/lib/python3.15/site-packages (9.18.1)
+Collecting ipython
+  Using cached ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: ipython_pygments_lexers in /usr/lib/python3.15/site-packages (1.1.1)
+Collecting ipython_pygments_lexers
+  Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+Requirement already satisfied: isoduration in /usr/lib/python3.15/site-packages (20.11.0)
+Requirement already satisfied: isort in /usr/lib/python3.15/site-packages (9.0.2)
+Requirement already satisfied: jedi in /usr/lib/python3.15/site-packages (0.20.1)
+Collecting jedi
+  Using cached jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+Requirement already satisfied: json5 in /usr/lib/python3.15/site-packages (0.17.3)
+Requirement already satisfied: jsonpointer in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: jsonschema in /usr/lib/python3.15/site-packages (4.26.0)
+Requirement already satisfied: jupyter_builder in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting jupyter_builder
+  Using cached jupyter_builder-1.4.0-py3-none-any.whl.metadata (9.0 kB)
+Requirement already satisfied: jupyter_client in /usr/lib/python3.15/site-packages (8.10.0)
+Requirement already satisfied: jupyter_core in /usr/lib/python3.15/site-packages (5.9.1)
+Requirement already satisfied: jupyter_server in /usr/lib/python3.15/site-packages (2.21.1)
+Collecting jupyter_server
+  Using cached jupyter_server-2.21.2-py3-none-any.whl.metadata (8.5 kB)
+Requirement already satisfied: jupyter_server_terminals in /usr/lib/python3.15/site-packages (0.5.4)
+Requirement already satisfied: jupyterlab in /usr/lib/python3.15/site-packages (4.6.6)
+Collecting jupyterlab
+  Using cached jupyterlab-4.7.0-py3-none-any.whl.metadata (14 kB)
+Requirement already satisfied: jupyterlab_pygments in /usr/lib/python3.15/site-packages (0.3.0)
+Requirement already satisfied: jupyterlab_server in /usr/lib/python3.15/site-packages (2.28.1)
+Collecting jupyterlab_server
+  Using cached jupyterlab_server-2.29.0-py3-none-any.whl.metadata (5.8 kB)
+Requirement already satisfied: kiwisolver in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: lark in /usr/lib/python3.15/site-packages (1.3.1)
+Requirement already satisfied: lxml in /usr/lib/python3.15/site-packages (6.1.3)
+Collecting lxml
+  Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+Requirement already satisfied: mathics3_notebook_frontends in /usr/lib/python3.15/site-packages (1.0.1)
+Requirement already satisfied: mathicsscript in /usr/lib/python3.15/site-packages (10.0.0)
+Requirement already satisfied: matplotlib in /usr/lib/python3.15/site-packages (3.11.2)
+Requirement already satisfied: mccabe in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: meson in /usr/lib/python3.15/site-packages (1.12.1)
+Requirement already satisfied: metakernel in /usr/lib/python3.15/site-packages (1.0.7)
+Requirement already satisfied: mistune in /usr/lib/python3.15/site-packages (3.4.0)
+Requirement already satisfied: mpmath in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting mpmath
+  Using cached mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Requirement already satisfied: msgpack in /usr/lib/python3.15/site-packages (1.2.4)
+Requirement already satisfied: mypy_extensions in /usr/lib/python3.15/site-packages (1.2.0)
+Requirement already satisfied: narwhals in /usr/lib/python3.15/site-packages (2.29.0)
+Collecting narwhals
+  Using cached narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: nbclient in /usr/lib/python3.15/site-packages (0.11.0)
+Requirement already satisfied: nbconvert in /usr/lib/python3.15/site-packages (7.17.2)
+Collecting nbconvert
+  Using cached nbconvert-7.18.0-py3-none-any.whl.metadata (8.4 kB)
+Requirement already satisfied: nbformat in /usr/lib/python3.15/site-packages (5.11.1)
+Requirement already satisfied: networkx in /usr/lib/python3.15/site-packages (3.7)
+Requirement already satisfied: notebook_shim in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: numpy in /usr/lib/python3.15/site-packages (2.5.5)
+Requirement already satisfied: octave_kernel in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: packaging in /usr/lib/python3.15/site-packages (26.3)
+Collecting packaging
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: palettable in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pandocfilters in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: parameterized in /usr/lib/python3.15/site-packages (0.9.0)
+Requirement already satisfied: parso in /usr/lib/python3.15/site-packages (0.8.7)
+Collecting parso
+  Using cached parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+Requirement already satisfied: pathspec in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: periodictable in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: pexpect in /usr/lib/python3.15/site-packages (4.9.0)
+Requirement already satisfied: pillow in /usr/lib/python3.15/site-packages (13.0.0)
+Requirement already satisfied: pip in /usr/lib/python3.15/site-packages (26.3)
+Collecting pip
+  Using cached pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: platformdirs in /usr/lib/python3.15/site-packages (4.14.8)
+Collecting platformdirs
+  Using cached platformdirs-4.16.0-py3-none-any.whl.metadata (5.7 kB)
+Requirement already satisfied: pluggy in /usr/lib/python3.15/site-packages (1.7.0)
+Requirement already satisfied: prometheus_client in /usr/lib/python3.15/site-packages (0.26.0)
+Collecting prometheus_client
+  Using cached prometheus_client-0.27.0-py3-none-any.whl.metadata (2.0 kB)
+Requirement already satisfied: prompt_toolkit in /usr/lib/python3.15/site-packages (3.0.53)
+Requirement already satisfied: psutil in /usr/lib/python3.15/site-packages (7.2.2)
+Requirement already satisfied: ptyprocess in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: pure_eval in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: pyasn1 in /usr/lib/python3.15/site-packages (0.6.5)
+Requirement already satisfied: pybind11 in /usr/lib/python3.15/site-packages (3.1.0)
+Requirement already satisfied: pycairo in /usr/lib/python3.15/site-packages (1.29.2)
+Requirement already satisfied: pycodestyle in /usr/lib/python3.15/site-packages (2.15.0)
+Requirement already satisfied: pycparser in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: pydeck in /usr/lib/python3.15/site-packages (0.9.3)
+Collecting pydeck
+  Using cached pydeck-0.9.4-py2.py3-none-any.whl.metadata (4.2 kB)
+Requirement already satisfied: pyelftools in /usr/lib/python3.15/site-packages (0.33)
+Requirement already satisfied: pyflakes in /usr/lib/python3.15/site-packages (4.1.0)
+Requirement already satisfied: pygdbmi in /usr/lib/python3.15/site-packages (0.11.0.0)
+Requirement already satisfied: pylint in /usr/lib/python3.15/site-packages (4.1.4)
+Collecting pylint
+  Using cached pylint-4.2.0-py3-none-any.whl.metadata (11 kB)
+Requirement already satisfied: Pympler in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: pyparsing in /usr/lib/python3.15/site-packages (3.3.3)
+Collecting pyparsing
+  Using cached pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Requirement already satisfied: pyproject_hooks in /usr/lib/python3.15/site-packages (1.3.3)
+Requirement already satisfied: pyserial in /usr/lib/python3.15/site-packages (3.5)
+Requirement already satisfied: pyte in /usr/lib/python3.15/site-packages (0.8.2)
+Requirement already satisfied: pytokens in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: pytz in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: pyzmq in /usr/lib/python3.15/site-packages (27.3.0)
+Requirement already satisfied: rasterio in /usr/lib/python3.15/site-packages (1.5.2)
+Requirement already satisfied: rdflib in /usr/lib/python3.15/site-packages (7.6.0)
+Requirement already satisfied: referencing in /usr/lib/python3.15/site-packages (0.37.0)
+Requirement already satisfied: requests in /usr/lib/python3.15/site-packages (2.34.2)
+Requirement already satisfied: rnc2rng in /usr/lib/python3.15/site-packages (2.8.0)
+Collecting rnc2rng
+  Using cached rnc2rng-2.9.0-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: rply in /usr/lib/python3.15/site-packages (0.7.8)
+Requirement already satisfied: scikit_build_core in /usr/lib/python3.15/site-packages (1.1.2)
+Collecting scikit_build_core
+  Using cached scikit_build_core-1.2.0-py3-none-any.whl.metadata (19 kB)
+Requirement already satisfied: scipy in /usr/lib/python3.15/site-packages (1.18.1)
+Requirement already satisfied: scour in /usr/lib/python3.15/site-packages (0.38.2)
+Requirement already satisfied: setuptools in /usr/lib/python3.15/site-packages (84.2.1)
+Requirement already satisfied: sip in /usr/lib/python3.15/site-packages (6.17.3)
+Requirement already satisfied: six in /usr/lib/python3.15/site-packages (1.17.0)
+Requirement already satisfied: smartypants in /usr/lib/python3.15/site-packages (2.0.2)
+Requirement already satisfied: snowballstemmer in /usr/lib/python3.15/site-packages (3.1.1)
+Collecting snowballstemmer
+  Using cached snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+Requirement already satisfied: soupsieve in /usr/lib/python3.15/site-packages (4.1.3)
+Collecting soupsieve
+  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)
+Requirement already satisfied: sphinx_lv2_theme in /usr/lib/python3.15/site-packages (1.4.6)
+Requirement already satisfied: sphinxygen in /usr/lib/python3.15/site-packages (1.0.12)
+Requirement already satisfied: sqlparse in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: sympy in /usr/lib/python3.15/site-packages (1.14.0)
+Requirement already satisfied: terminado in /usr/lib/python3.15/site-packages (0.18.1)
+Collecting terminado
+  Using cached terminado-0.19.0-py3-none-any.whl.metadata (6.4 kB)
+Requirement already satisfied: tinycss2 in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: tomlkit in /usr/lib/python3.15/site-packages (0.15.2)
+Collecting tomlkit
+  Using cached tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Requirement already satisfied: tornado in /usr/lib/python3.15/site-packages (6.6.1)
+Collecting tornado
+  Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+Requirement already satisfied: traitlets in /usr/lib/python3.15/site-packages (5.16.1)
+Requirement already satisfied: typing_extensions in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: typogrify in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: tzdata in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: urllib3 in /usr/lib/python3.15/site-packages (2.8.0)
+Collecting urllib3
+  Using cached urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Requirement already satisfied: wcwidth in /usr/lib/python3.15/site-packages (0.9.4)
+Collecting wcwidth
+  Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Requirement already satisfied: webcolors in /usr/lib/python3.15/site-packages (25.10.0)
+Requirement already satisfied: webencodings in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: wheel in /usr/lib/python3.15/site-packages (0.48.0)
+Requirement already satisfied: python-dateutil>=2.7.0 in /usr/lib/python3.15/site-packages (from arrow) (3.0.0)
+Requirement already satisfied: trove-classifiers in /usr/lib/python3.15/site-packages (from hatchling) (2026.6.1.19)
+Requirement already satisfied: matplotlib-inline>=0.1 in /usr/lib/python3.15/site-packages (from ipykernel) (0.2.2)
+Requirement already satisfied: nest-asyncio2>=1.7.0 in /usr/lib/python3.15/site-packages (from ipykernel) (1.7.4)
+Requirement already satisfied: pygments>=2.14.0 in /usr/lib/python3.15/site-packages (from ipython) (2.21.0)
+Requirement already satisfied: stack_data>=0.6.0 in /usr/lib/python3.15/site-packages (from ipython) (0.6.3)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /usr/lib/python3.15/site-packages (from jsonschema) (2025.9.1)
+Requirement already satisfied: rpds-py>=0.25.0 in /usr/lib/python3.15/site-packages (from jsonschema) (2026.9.1)
+Requirement already satisfied: argon2-cffi>=21.1 in /usr/lib/python3.15/site-packages (from jupyter_server) (25.1.0)
+Requirement already satisfied: jinja2>=3.0.3 in /usr/lib/python3.15/site-packages (from jupyter_server) (3.1.6)
+Requirement already satisfied: jupyter-events>=0.11.0 in /usr/lib/python3.15/site-packages (from jupyter_server) (0.12.1)
+Requirement already satisfied: send2trash>=1.8.2 in /usr/lib/python3.15/site-packages (from jupyter_server) (2.1.0)
+Requirement already satisfied: websocket-client>=1.7 in /usr/lib/python3.15/site-packages (from jupyter_server) (1.9.2)
+Requirement already satisfied: async-lru>=2.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.4.0)
+Collecting httpx2<3,>=2 (from jupyterlab)
+  Using cached httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+Requirement already satisfied: jupyter-lsp>=2.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.3.1)
+Collecting httpcore2==2.18.1 (from httpx2<3,>=2->jupyterlab)
+  Using cached httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+Collecting truststore>=0.10 (from httpx2<3,>=2->jupyterlab)
+  Using cached truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Requirement already satisfied: Mathics3>=10.0.1 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (10.0.1)
+Requirement already satisfied: charset-normalizer<4.0.0,>=2.0.0 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (3.5.2)
+Requirement already satisfied: Mathics3_Scanner>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.1)
+Requirement already satisfied: Mathics3_pygments>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.0)
+Requirement already satisfied: term-background>=1.0.5 in /usr/lib/python3.15/site-packages (from mathicsscript) (1.0.5)
+Requirement already satisfied: markupsafe>=2.0 in /usr/lib/python3.15/site-packages (from nbconvert) (3.0.4)
+Collecting turbohtml>=1.16.1 (from nbconvert)
+  Using cached turbohtml-1.17.4-cp315-cp315-manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+Requirement already satisfied: sphinx in /usr/lib/python3.15/site-packages (from sphinx_lv2_theme) (9.1.0)
+Requirement already satisfied: argon2-cffi-bindings in /usr/lib/python3.15/site-packages (from argon2-cffi>=21.1->jupyter_server) (26.1.0)
+Requirement already satisfied: python-json-logger>=2.0.4 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (4.2.0)
+Requirement already satisfied: pyyaml>=5.3 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (6.0.3)
+Requirement already satisfied: rfc3339-validator in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.4)
+Requirement already satisfied: rfc3986-validator>=0.1.1 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.1)
+Requirement already satisfied: rfc3987-syntax>=1.1.0 in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.1.0)
+Requirement already satisfied: uri-template in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.3.0)
+Requirement already satisfied: pint>=0.24 in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (0.26.2)
+Requirement already satisfied: Timed-Threads in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (2.0.0)
+Requirement already satisfied: sphinxcontrib-applehelp>=1.0.7 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-devhelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-htmlhelp>=2.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.1.0)
+Requirement already satisfied: sphinxcontrib-jsmath>=1.0.1 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (1.0.1)
+Requirement already satisfied: sphinxcontrib-qthelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-serializinghtml>=1.1.9 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: roman-numerals>=1.0.0 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (4.1.0)
+Using cached argcomplete-3.9.1-py3-none-any.whl (45 kB)
+Using cached asgiref-3.14.0-py3-none-any.whl (28 kB)
+Using cached astroid-4.4.1-py3-none-any.whl (304 kB)
+Using cached babel-2.19.0-py3-none-any.whl (11.0 MB)
+Using cached black-26.12.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.0 MB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl (5.2 MB)
+Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+Using cached httpx-0.29.0-py3-none-any.whl (73 kB)
+Using cached idna-3.22-py3-none-any.whl (70 kB)
+Using cached ipython-9.19.1-py3-none-any.whl (649 kB)
+Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+Using cached jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+Using cached parso-0.8.8-py2.py3-none-any.whl (107 kB)
+Using cached jupyter_builder-1.4.0-py3-none-any.whl (955 kB)
+Using cached jupyter_server-2.21.2-py3-none-any.whl (395 kB)
+Using cached jupyterlab-4.7.0-py3-none-any.whl (17.3 MB)
+Using cached jupyterlab_server-2.29.0-py3-none-any.whl (60 kB)
+Using cached httpx2-2.18.1-py3-none-any.whl (99 kB)
+Using cached httpcore2-2.18.1-py3-none-any.whl (87 kB)
+Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+Using cached urllib3-2.8.1-py3-none-any.whl (137 kB)
+Using cached narwhals-2.31.0-py3-none-any.whl (510 kB)
+Using cached nbconvert-7.18.0-py3-none-any.whl (266 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pip-26.3.1-py3-none-any.whl (2.0 MB)
+Using cached platformdirs-4.16.0-py3-none-any.whl (95 kB)
+Using cached prometheus_client-0.27.0-py3-none-any.whl (68 kB)
+Using cached pydeck-0.9.4-py2.py3-none-any.whl (13.1 MB)
+Using cached pylint-4.2.0-py3-none-any.whl (602 kB)
+Using cached pyparsing-3.3.4-py3-none-any.whl (124 kB)
+Using cached rnc2rng-2.9.0-py3-none-any.whl (16 kB)
+Using cached scikit_build_core-1.2.0-py3-none-any.whl (300 kB)
+Using cached snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+Using cached soupsieve-4.1.5-py3-none-any.whl (62 kB)
+Using cached terminado-0.19.0-py3-none-any.whl (21 kB)
+Using cached tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+Using cached truststore-0.10.5-py3-none-any.whl (19 kB)
+Using cached turbohtml-1.17.4-cp315-cp315-manylinux_2_28_x86_64.whl (2.3 MB)
+WARNING: Error parsing dependencies of certifi: No package metadata was found.
+WARNING: Error parsing dependencies of wcwidth: No package metadata was found.
+Installing collected packages: wcwidth, urllib3, turbohtml, truststore, tornado, tomlkit, soupsieve, snowballstemmer, pyparsing, prometheus_client, platformdirs, pip, parso, packaging, narwhals, lxml, ipython_pygments_lexers, idna, fonttools, certifi, babel, astroid, asgiref, argcomplete, terminado, scikit_build_core, rnc2rng, pylint, pydeck, jedi, httpcore2, cryptography, black, jupyter_builder, ipython, httpx2, httpx, nbconvert, jupyter_server, jupyterlab_server, jupyterlab
+  Attempting uninstall: wcwidth
+ERROR: Could not install packages due to an OSError: No package metadata was found.
+
+
+Checking system health before committing updates...
+System healthy. Triggering automated registry commit...
+Committing updates in /var/lib/custom-packages: libnvme: 1.16.2->1.17.
+[master 01828cc] libnvme: 1.16.2->1.17.
+ 1 file changed, 19 insertions(+), 20 deletions(-)
+Pushing changes in /var/lib/custom-packages...
+Committing changes in ~/build_duration: libnvme: 1.16.2->1.17.
+[master b24706d] libnvme: 1.16.2->1.17.
+ 1 file changed, 1 insertion(+)
+Pushing changes in ~/build_duration...
+r13.1-49
+r13.1-885
+[LFS-AUTOBUILD] Generating dependency and package caches. This ensures accurate and fast cleanup...
+Dependency cache is up-to-date.
+[LFS-AUTOBUILD] Caches generated. Evaluating system libraries...
+cand_dir=/usr/lib
+cand_base=libnvme-mi.so.1.16.2
+cand_sobase=libnvme-mi.so
+search_base=libnvme-mi
+replacement_found=true
+Skipping registered directory: /usr/lib/gnome-settings-daemon-3.0 (belongs to an installed package)
+Skipping registered directory: /usr/lib/gtk-3.0 (belongs to an installed package)
+------------------------------------------------
+Checking obsolete version (file): libnvme-mi.so.1.16.2
+Path: /usr/lib/libnvme-mi.so.1.16.2
+Skipping generic/unsafe name 'libnvme-mi.so.' to prevent false positive matches.
+i_dir=/usr/lib
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libnvme-mi.so.1.16.2...
+------------------------------------------------
+Checking obsolete version (file): libnvme.so.1.16.2
+Path: /usr/lib/libnvme.so.1.16.2
+Skipping generic/unsafe name 'libnvme.so.' to prevent false positive matches.
+i_dir=/usr/lib
+i_base=libnvme-mi.so.1.16.2
+i_sobase=libnvme-mi.so
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libnvme.so.1.16.2...
+Scanning /usr/share/doc for stale old-version directories...
+---
+Removed : 0
+Kept    : 0
+Deleting kernels older than 7.3.9...
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.3.9-lfs-r13.1-46
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Scanning /usr/share for orphaned directories...
+No orphaned versioned directories were found to delete.
+Cleanup of /usr/share complete.
+~
+~/logs ~ ~/lfs_packaging

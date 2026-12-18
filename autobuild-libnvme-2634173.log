@@ -1,0 +1,266 @@
+[21:15:32] Found custom package for libnvme, bypassing BLFS aliases.
+[21:15:32] Custom package detected at /home/fusion809/lfs_packaging/libnvme (package: libnvme)
+[21:15:32] Extracting dependencies for custom package 'libnvme'...
+[21:15:32] Required deps: dbus glibc json-c keyutils openssl systemd 
+[21:15:32] Dependency 'dbus' already installed.
+[21:15:32] Dependency 'glibc' already installed.
+[21:15:32] Dependency 'json-c' already installed.
+[21:15:32] Dependency 'keyutils' already installed.
+[21:15:32] Dependency 'openssl' already installed.
+[21:15:32] Dependency 'systemd' already installed.
+[VERSION] libnvme: 1.17
+[21:15:32] Installing libnvme version: 1.17
+[21:15:32] Starting remote custom build for libnvme...
+libnvme-1.17.tar.gz already present and appears valid.
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <libdbus=auto>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <libdbus=auto> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17
+Build dir: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build
+Build type: native build
+Project name: libnvme
+Project version: 1.17
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency json-c found: YES 0.19
+Run-time dependency openssl found: YES 4.1.1
+Header "openssl/opensslv.h" has symbol "LIBRESSL_VERSION_NUMBER" with dependency openssl: NO 
+Has header "openssl/core_names.h" with dependency openssl: YES 
+Run-time dependency libkeyutils found: YES 1.6.3
+Run-time dependency dbus-1 found: YES 1.16.6
+Checking if "__builtin_type_compatible_p" compiles: YES 
+Checking if "typeof" compiles: YES 
+Checking if "byteswap.h" compiles: YES 
+Checking if "bswap64" links: YES 
+Checking if "statement-expr" compiles: YES 
+Checking if "isblank" links: YES 
+Checking if "linux/mctp.h" compiles: YES 
+Checking if "netdb" links: YES 
+Run-time dependency threads found: YES
+Run-time dependency dl found: YES
+Checking for function "dlsym" with dependency dl: YES 
+Compiler for C supports function attribute fallthrough: YES 
+Checking if "check hkdf_add1" with dependency openssl runs: YES
+Message: EVP_PKEY_CTX_add1_hkdf_info behaves sanely
+Configuring libnvme.spec using configuration
+Configuring config.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program python3 found: YES (/usr/bin/python3)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency python found: YES 3.15
+Program swig found: YES (/usr/bin/swig)
+Has header "Python.h" with dependency python-3.15: YES 
+Configuring __init__.py using configuration
+Checking if "ioctl has glibc-style prototype" compiles: YES 
+Configuring nbft-dump-diff.sh using configuration
+Configuring gen-nbft-diffs.sh using configuration
+Program diff found: YES (/usr/bin/diff)
+Program diff found: YES (/usr/bin/diff)
+Program tree-diff.sh found: YES (/bin/bash -e /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/test/sysfs/tree-diff.sh)
+Program diff found: YES (/usr/bin/diff)
+Program config-diff.sh found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/test/config/config-diff.sh)
+Configuring conf.py using configuration
+Configuring api.rst using configuration
+Configuring index.rst using configuration
+Configuring quickstart.rst using configuration
+Configuring installation.rst using configuration
+Configuring mi.rst using configuration
+Configuring config-schema.json using configuration
+Program /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc)
+Program /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc-check found: YES (/home/fusion809/lfs_packaging/libnvme/libnvme-1.17/doc/../scripts/kernel-doc-check)
+../meson.build:307: WARNING: Conditional on version '>= 0.53.0' always evaluates to true
+Build targets in project: 48
+NOTICE: Future-deprecated features used:
+ * 1.11.0: {'should_fail arg in test'}
+
+libnvme 1.17
+
+  Paths
+    prefixdir     : /usr
+    sysconfdir    : /usr/etc
+    bindir        : /usr/bin
+    includedir    : /usr/include
+    datadir       : /usr/share
+    mandir        : /usr/share/man
+    libdir        : /usr/lib
+    build location: /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build
+
+  Dependencies
+    json-c        : true
+    OpenSSL       : true
+    keyutitls     : true
+    libdbus       : true
+    Python 3      : true
+    liburing      : false
+
+  Configuration
+    git version   : "1.17"
+
+  User defined options
+    buildtype     : release
+    libdbus       : auto
+    prefix        : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/117] Compiling C object ccan/libccan.a.p/ccan_str_debug.c.o
+[2/117] Compiling C object ccan/libccan.a.p/ccan_list_list.c.o
+[3/117] Compiling C object ccan/libccan.a.p/ccan_str_str.c.o
+[4/117] Linking static target ccan/libccan.a
+[5/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_filters.c.o
+[6/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_nbft.c.o
+[7/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_fabrics.c.o
+[8/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_ioctl.c.o
+[9/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_log.c.o
+[10/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_linux.c.o
+[11/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_sysfs.c.o
+[12/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_base64.c.o
+[13/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_crc32.c.o
+[14/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_util.c.o
+[15/117] Compiling C object src/libnvme-mi.so.1.17.0.p/nvme_log.c.o
+[16/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_json.c.o
+[17/117] Compiling C object src/libnvme-mi.so.1.17.0.p/nvme_mi-mctp.c.o
+[18/117] Compiling C object src/libnvme-mi-test.so.p/nvme_log.c.o
+[19/117] Compiling C object src/libnvme.so.1.17.0.p/nvme_tree.c.o
+[20/117] Compiling C object src/libnvme-mi.so.1.17.0.p/nvme_mi.c.o
+[21/117] Compiling C object src/libnvme-mi-test.so.p/nvme_mi-mctp.c.o
+[22/117] Compiling C object test/libmock-ifaddrs.so.p/mock-ifaddrs.c.o
+[23/117] Compiling C object test/ioctl/libmock-ioctl.so.p/mock.c.o
+[24/117] Compiling C object test/ioctl/libmock-ioctl.so.p/util.c.o
+[25/117] Linking target src/libnvme-mi.so.1.17.0
+[26/117] Linking target src/libnvme.so.1.17.0
+[27/117] Linking target test/libmock-ifaddrs.so
+[28/117] Generating test/test-libnvme-sym.c with a custom command (wrapped by meson to capture output)
+[29/117] Generating test/test-libnvme-mi-sym.c with a custom command (wrapped by meson to capture output)
+[30/117] Compiling C object src/libnvme-mi-test.so.p/nvme_mi.c.o
+[31/117] Linking target src/libnvme-mi-test.so
+[32/117] Linking target test/ioctl/libmock-ioctl.so
+[33/117] Generating symbol file src/libnvme-mi.so.1.17.0.p/libnvme-mi.so.1.17.0.symbols
+[34/117] Generating symbol file src/libnvme.so.1.17.0.p/libnvme.so.1.17.0.symbols
+[35/117] Generating libnvme/nvme.py with a custom command
+[36/117] Generating symbol file src/libnvme-mi-test.so.p/libnvme-mi-test.so.symbols
+[37/117] Compiling C object test/main-test.p/test.c.o
+[38/117] Compiling C++ object test/test-misc.p/misc.cc.o
+[39/117] Compiling C object test/test-register.p/register.c.o
+[40/117] Compiling C object test/test-zns.p/zns.c.o
+[41/117] Compiling C++ object test/test-cpp.p/cpp.cc.o
+[42/117] Compiling C object test/test-mi.p/utils.c.o
+[43/117] Compiling C object test/test-mi-mctp.p/mi-mctp.c.o
+[44/117] Compiling C object test/test-mi-mctp.p/utils.c.o
+[45/117] Compiling C object test/test-uuid.p/uuid.c.o
+[46/117] Compiling C object test/test-uriparser.p/uriparser.c.o
+[47/117] Generating symbol file test/libmock-ifaddrs.so.p/libmock-ifaddrs.so.symbols
+[48/117] Compiling C object test/test-mi.p/mi.c.o
+[49/117] Compiling C object test/tree.p/tree.c.o
+[50/117] Compiling C object test/test-util.p/test-util.c.o
+[51/117] Compiling C object test/test-psk.p/psk.c.o
+[52/117] Compiling C object test/test-base64.p/base64.c.o
+[53/117] Compiling C object test/test-base64.p/.._src_nvme_base64.c.o
+[54/117] Compiling C object test/test-libnvme-sym.p/meson-generated_.._test-libnvme-sym.c.o
+[55/117] Compiling C object test/test-libnvme-mi-sym.p/meson-generated_.._test-libnvme-mi-sym.c.o
+[56/117] Generating symbol file test/ioctl/libmock-ioctl.so.p/libmock-ioctl.so.symbols
+[57/117] Compiling C object test/ioctl/test-ana.p/ana.c.o
+[58/117] Compiling C object test/ioctl/test-discovery.p/discovery.c.o
+[59/117] Compiling C object test/ioctl/test-identify.p/identify.c.o
+[60/117] Compiling C object test/ioctl/test-features.p/features.c.o
+[61/117] Compiling C object test/ioctl/test-zns.p/zns.c.o
+[62/117] Compiling C object test/ioctl/test-logs.p/logs.c.o
+[63/117] Compiling C object test/nbft/nbft-dump.p/nbft-dump.c.o
+[64/117] Compiling C object test/sysfs/test-tree-dump.p/tree-dump.c.o
+[65/117] Compiling C object test/ioctl/test-misc.p/misc.c.o
+[66/117] Compiling C object test/config/test-config-dump.p/config-dump.c.o
+[67/117] Compiling C object test/config/test-hostnqn-order.p/hostnqn-order.c.o
+[68/117] Compiling C object test/config/test-psk-json.p/psk-json.c.o
+[69/117] Compiling C object test/hkdf_add1.p/hkdf_add1.c.o
+[70/117] Compiling C object test/config/test-dhchap-key.p/dhchap-key.c.o
+[71/117] Compiling C object examples/telemetry-listen.p/telemetry-listen.c.o
+[72/117] Compiling C object examples/display-columnar.p/display-columnar.c.o
+[73/117] Compiling C object examples/display-tree.p/display-tree.c.o
+[74/117] Compiling C object examples/discover-loop.p/discover-loop.c.o
+[75/117] Compiling C object examples/mi-mctp-csi-test.p/mi-mctp-csi-test.c.o
+[76/117] Compiling C object examples/mi-mctp-ae.p/mi-mctp-ae.c.o
+[77/117] Compiling C object examples/mi-mctp.p/mi-mctp.c.o
+[78/117] Compiling C object examples/mi-conf.p/mi-conf.c.o
+[79/117] Linking target test/main-test
+[80/117] Linking target test/test-misc
+[81/117] Linking target test/test-cpp
+[82/117] Linking target test/test-register
+[83/117] Linking target test/test-mi
+[84/117] Linking target test/test-mi-mctp
+[85/117] Linking target test/test-zns
+[86/117] Linking target test/test-uuid
+[87/117] Linking target test/test-uriparser
+[88/117] Linking target test/test-util
+[89/117] Linking target test/tree
+[90/117] Linking target test/test-base64
+[91/117] Linking target test/test-psk
+[92/117] Linking target test/test-libnvme-sym
+[93/117] Linking target test/test-libnvme-mi-sym
+[94/117] Linking target test/ioctl/test-discovery
+[95/117] Linking target test/ioctl/test-ana
+[96/117] Compiling C object libnvme/_nvme.cpython-315-x86_64-linux-gnu.so.p/meson-generated_.._nvme_wrap.c.o
+[97/117] Linking target libnvme/_nvme.cpython-315-x86_64-linux-gnu.so
+[98/117] Linking target test/ioctl/test-features
+[99/117] Linking target test/ioctl/test-identify
+[100/117] Linking target test/ioctl/test-zns
+[101/117] Linking target test/ioctl/test-misc
+[102/117] Linking target test/ioctl/test-logs
+[103/117] Linking target test/nbft/nbft-dump
+[104/117] Linking target test/sysfs/test-tree-dump
+[105/117] Linking target test/config/test-config-dump
+[106/117] Linking target test/config/test-psk-json
+[107/117] Linking target test/config/test-hostnqn-order
+[108/117] Linking target test/hkdf_add1
+[109/117] Linking target test/config/test-dhchap-key
+[110/117] Linking target examples/telemetry-listen
+[111/117] Linking target examples/display-columnar
+[112/117] Linking target examples/display-tree
+[113/117] Linking target examples/mi-mctp
+[114/117] Linking target examples/discover-loop
+[115/117] Linking target examples/mi-mctp-csi-test
+[116/117] Linking target examples/mi-mctp-ae
+[117/117] Linking target examples/mi-conf
+[0/1] Installing files
+Compiling '/usr/lib/python3.15/site-packages/libnvme/nvme.py'...
+Compiling '/usr/lib/python3.15/site-packages/libnvme/__init__.py'...
+Installing src/libnvme.so.1.17.0 to /usr/lib
+Installing src/libnvme-mi.so.1.17.0 to /usr/lib
+Installing libnvme/nvme.py to /usr/lib/python3.15/site-packages/libnvme
+Installing libnvme/_nvme.cpython-315-x86_64-linux-gnu.so to /usr/lib/python3.15/site-packages/libnvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/libnvme.h to /usr/include
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/libnvme-mi.h to /usr/include
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/api-types.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/fabrics.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/filters.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/ioctl.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/linux.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/log.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/nbft.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/tree.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/types.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/util.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/src/nvme/mi.h to /usr/include/nvme
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-private/libnvme.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-private/libnvme-mi.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/libnvme/__init__.py to /usr/lib/python3.15/site-packages/libnvme
+Installing symlink pointing to libnvme.so.1.17.0 to /usr/lib/libnvme.so.1
+Installing symlink pointing to libnvme.so.1 to /usr/lib/libnvme.so
+Installing symlink pointing to libnvme-mi.so.1.17.0 to /usr/lib/libnvme-mi.so.1
+Installing symlink pointing to libnvme-mi.so.1 to /usr/lib/libnvme-mi.so
+Running custom install script '/usr/bin/python3 /home/fusion809/lfs_packaging/libnvme/libnvme-1.17/build/meson-private/pycompile.py python-3.15-installed.json 0'
+1.17
+Updated registry for libnvme to version 1.17
+[VERSION] libnvme: 1.17
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package libnvme in /var/lib/custom-packages/
