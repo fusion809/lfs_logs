@@ -1,0 +1,2262 @@
+===== Update check started: 2026-12-21 13:09:37 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261221_130937
+Packages needing attention: appstream less reshiki-git
+===== Starting updatec: 2026-12-21 13:09:40 AEST =====
+Checking for packages with missing file inventories...
+name=appstream
+local_ver=1.2.3
+remote_ver=1.2.4
+name=less
+local_ver=715
+remote_ver=716
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - appstream
+  - less
+  - reshiki-git
+
+Building custom package appstream...
+[13:09:42] Found custom package for appstream, bypassing BLFS aliases.
+[13:09:42] Custom package detected at /home/fusion809/lfs_packaging/appstream (package: appstream)
+[13:09:42] Extracting dependencies for custom package 'appstream'...
+[13:09:42] Required deps: brotli curl cyrus-sasl docbook-xsl-nons double-conversion freetype gcc glib2 glibc icu itstool libffi libfyaml libidn2 libpsl libunistring libxml2 libxmlb libxslt llvm nghttp2 openldap openssl pcre2 qt6 systemd util-linux webkitgtk xz zlib zstd 
+[13:09:42] Dependency 'brotli' already installed.
+[13:09:42] Dependency 'curl' already installed.
+[13:09:42] Dependency 'cyrus-sasl' already installed.
+[13:09:42] Dependency 'docbook-xsl-nons' already installed.
+[13:09:42] Dependency 'double-conversion' already installed.
+[13:09:42] Dependency 'freetype' already installed.
+[13:09:42] Dependency 'gcc' already installed.
+[13:09:42] Dependency 'glib2' already installed.
+[13:09:42] Dependency 'glibc' already installed.
+[13:09:42] Dependency 'icu' already installed.
+[13:09:42] Dependency 'itstool' already installed.
+[13:09:42] Dependency 'libffi' already installed.
+[13:09:42] Dependency 'libfyaml' already installed.
+[13:09:42] Dependency 'libidn2' already installed.
+[13:09:42] Dependency 'libpsl' already installed.
+[13:09:42] Dependency 'libunistring' already installed.
+[13:09:42] Dependency 'libxml2' already installed.
+[13:09:42] Dependency 'libxmlb' already installed.
+[13:09:42] Dependency 'libxslt' already installed.
+[13:09:42] Dependency 'llvm' already installed.
+[13:09:42] Dependency 'nghttp2' already installed.
+[13:09:42] Dependency 'openldap' already installed.
+[13:09:42] Dependency 'openssl' already installed.
+[13:09:42] Dependency 'pcre2' already installed.
+[13:09:42] Dependency 'qt6' already installed.
+[13:09:42] Dependency 'systemd' already installed.
+[13:09:42] Dependency 'util-linux' already installed.
+[13:09:42] Dependency 'webkitgtk' already installed.
+[13:09:42] Dependency 'xz' already installed.
+[13:09:42] Dependency 'zlib' already installed.
+[13:09:42] Dependency 'zstd' already installed.
+[VERSION] appstream: 1.2.4
+[13:09:43] Installing appstream version: 1.2.4
+[13:09:43] Starting remote custom build for appstream...
+--2026-12-21 13:10:11--  https://www.freedesktop.org/software/appstream/releases/AppStream-1.2.4.tar.xz
+Resolving www.freedesktop.org (www.freedesktop.org)... 151.101.131.52, 151.101.3.52, 151.101.67.52, ...
+Connecting to www.freedesktop.org (www.freedesktop.org)|151.101.131.52|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 3047036 (2.9M) [application/x-xz]
+Saving to: ‘AppStream-1.2.4.tar.xz’
+
+AppStream-1.2.4.tar   0%[                    ]       0  --.-KB/s               AppStream-1.2.4.tar  64%[===========>        ]   1.88M  9.36MB/s               AppStream-1.2.4.tar 100%[===================>]   2.91M  9.73MB/s    in 0.3s    
+
+2026-12-21 13:10:14 (9.73 MB/s) - ‘AppStream-1.2.4.tar.xz’ saved [3047036/3047036]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <-D>
+meson_args: <apidocs=false>
+meson_args: <-D>
+meson_args: <qt=true>
+meson_args: <-D>
+meson_args: <bash-completion=false>
+meson_args: <-D>
+meson_args: <stemming=false>
+meson_args: <-D>
+meson_args: <man=false>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <-D> <apidocs=false> <-D> <qt=true> <-D> <bash-completion=false> <-D> <stemming=false> <-D> <man=false> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4
+Build dir: /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build
+Build type: native build
+Project name: AppStream
+Project version: 1.2.4
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Has header "linux/openat2.h" : YES 
+Header "fcntl.h" has symbol "openat2" : YES 
+Header "dlfcn.h" has symbol "dladdr" : YES 
+Header "sys/mman.h" has symbol "memfd_create" : YES 
+Has header "linux/landlock.h" : YES 
+Header "sys/syscall.h" has symbol "SYS_landlock_create_ruleset" : YES 
+Compiler for C supports arguments -Werror=shadow: YES 
+Compiler for C supports arguments -Werror=empty-body: YES 
+Compiler for C supports arguments -Werror=strict-prototypes: YES 
+Compiler for C supports arguments -Werror=missing-prototypes: YES 
+Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+Compiler for C supports arguments -Werror=pointer-arith: YES 
+Compiler for C supports arguments -Werror=missing-declarations: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=int-conversion: YES 
+Compiler for C supports arguments -Werror=incompatible-pointer-types: YES 
+Compiler for C supports arguments -Werror=misleading-indentation: YES 
+Compiler for C supports arguments -Werror=missing-include-dirs: YES 
+Compiler for C supports arguments -Werror=declaration-after-statement: YES 
+Compiler for C supports arguments -Werror=format-security: NO 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-error=missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wno-error=unused-parameter: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.91.1
+Run-time dependency gobject-2.0 found: YES 2.91.1
+Run-time dependency gio-2.0 found: YES 2.91.1
+Run-time dependency gmodule-2.0 found: YES 2.91.1
+Run-time dependency gio-unix-2.0 found: YES 2.91.1
+Run-time dependency libcurl found: YES 8.24.0
+Run-time dependency libxml-2.0 found: YES 2.15.4
+Run-time dependency libfyaml found: YES 0.9.6
+Run-time dependency xmlb found: YES 0.3.30
+Library m found: YES
+Run-time dependency libzstd found: YES 1.6.0
+Run-time dependency libsystemd found: YES 263
+Run-time dependency wayland-client found: YES 1.26.0
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Program gperf found: YES (/usr/bin/gperf)
+Configuring config.h using configuration
+Configuring as-version.h using configuration
+Dependency glib-2.0 for host machine found: YES 2.91.1 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.91.1 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gio-2.0 for host machine found: YES 2.91.1 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Program sed found: YES (/usr/bin/sed)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program itstool found: YES (/usr/bin/itstool)
+Configuring metainfo-validate.test using configuration
+C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
+C++ linker for the host machine: c++ ld.bfd 2.47.20260726
+qmake6 found: YES (/opt/qt6/bin/qmake6) 6.12.1
+Run-time dependency qt6 (modules: Core) found: YES 6.12.1 (qmake)
+Detecting Qt6 tools
+qmake6 found: YES (/opt/qt6/bin/qmake6) 6.12.1
+Run-time dependency qt6 (modules: Core) found: YES 6.12.1 (qmake)
+Program /opt/qt6/bin/lrelease found: YES 6.12.1 6.12.1 (/opt/qt6/bin/lrelease)
+Program /opt/qt6/bin/uic found: NO
+Program /opt/qt6/libexec/uic found: YES 6.12.1 6.12.1 (/opt/qt6/libexec/uic)
+Program /opt/qt6/bin/moc found: NO
+Program /opt/qt6/libexec/moc found: YES 6.12.1 6.12.1 (/opt/qt6/libexec/moc)
+Program /opt/qt6/bin/qmltyperegistrar found: NO
+Program /opt/qt6/libexec/qmltyperegistrar found: YES 6.12.1 6.12.1 (/opt/qt6/libexec/qmltyperegistrar)
+Program /opt/qt6/bin/qmlcachegen found: NO
+Program /opt/qt6/libexec/qmlcachegen found: YES 6.12.1 6.12.1 (/opt/qt6/libexec/qmlcachegen)
+Program /opt/qt6/bin/rcc found: NO
+Program /opt/qt6/libexec/rcc found: YES 6.12.1 6.12.1 (/opt/qt6/libexec/rcc)
+Configuring version.h using configuration
+Configuring AppStreamQtConfig.cmake using configuration
+Configuring AppStreamQtConfigVersion.cmake using configuration
+../qt/meson.build:146: WARNING: '/home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/qt/AppStreamQtConfig.cmake' is a generated file, and should be passed by reference instead of string name. This will become a hard error in Meson 2.0
+../qt/meson.build:146: WARNING: '/home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/qt/AppStreamQtConfigVersion.cmake' is a generated file, and should be passed by reference instead of string name. This will become a hard error in Meson 2.0
+qmake6 found: YES (/opt/qt6/bin/qmake6) 6.12.1
+Run-time dependency qt6 (modules: Core, Test) found: YES 6.12.1 (qmake)
+Configuring testpaths.h using configuration
+Compiler for C++ supports link arguments -Wl,-rpath-link,/home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/src: YES 
+WARNING: Please do not define rpath with a linker argument, use install_rpath
+or build_rpath properties instead.
+This will become a hard error in a future Meson release.
+
+WARNING: Please do not define rpath with a linker argument, use install_rpath
+or build_rpath properties instead.
+This will become a hard error in a future Meson release.
+
+Build targets in project: 82
+
+AppStream 1.2.4
+
+  User defined options
+    apidocs        : false
+    bash-completion: false
+    buildtype      : release
+    man            : false
+    prefix         : /usr
+    qt             : true
+    stemming       : false
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/256] Generating src/as-resources_c with a custom command
+[2/256] Generating src/as-resources_h with a custom command
+[3/256] Generating src/gperf as-xml-tag with a custom command
+[4/256] Generating src/gperf as-yaml-tag with a custom command
+[5/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_appstreamqt_export.cpp'
+../qt/appstreamqt_export.h: note: No relevant classes found. No output generated.
+[6/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_agreement.cpp'
+[7/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_agreement-section.cpp'
+[8/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_artifact.cpp'
+[9/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_branding.cpp'
+[10/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_bundle.cpp'
+[11/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_category.cpp'
+[12/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_checksum.cpp'
+[13/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_component-box.cpp'
+[14/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_component.cpp'
+[15/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_contentrating.cpp'
+[16/256] Generating GObject enum file src/as-enum-types.h (wrapped by meson because command contains newlines, to capture output)
+[17/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_developer.cpp'
+[18/256] Generating GObject enum file src/as-enum-types.c (wrapped by meson because command contains newlines, to capture output)
+[19/256] Compiling C object src/libappstream.so.1.2.4.p/meson-generated_.._as-resources.c.o
+[20/256] Compiling C object src/libappstream.so.1.2.4.p/meson-generated_.._as-enum-types.c.o
+[21/256] Compiling C object src/libappstream.so.1.2.4.p/as-curl.c.o
+[22/256] Compiling C object src/libappstream.so.1.2.4.p/as-cache.c.o
+[23/256] Compiling C object src/libappstream.so.1.2.4.p/as-utils.c.o
+[24/256] Compiling C object src/libappstream.so.1.2.4.p/as-desktop-entry.c.o
+[25/256] Compiling C object src/libappstream.so.1.2.4.p/as-distro-extras.c.o
+[26/256] Compiling C object src/libappstream.so.1.2.4.p/as-gcve.c.o
+[27/256] Compiling C object src/libappstream.so.1.2.4.p/as-file-monitor.c.o
+[28/256] Compiling C object src/libappstream.so.1.2.4.p/as-profile.c.o
+[29/256] Compiling C object src/libappstream.so.1.2.4.p/as-locale.c.o
+[30/256] Compiling C object src/libappstream.so.1.2.4.p/as-stemmer.c.o
+[31/256] Compiling C object src/libappstream.so.1.2.4.p/as-tag.c.o
+[32/256] Compiling C object src/libappstream.so.1.2.4.p/as-wayland-private.c.o
+[33/256] Compiling C object src/libappstream.so.1.2.4.p/as-news-convert.c.o
+[34/256] Compiling C object src/libappstream.so.1.2.4.p/as-yaml.c.o
+[35/256] Compiling C object src/libappstream.so.1.2.4.p/as-zstd-decompressor.c.o
+[36/256] Compiling C object src/libappstream.so.1.2.4.p/as-agreement.c.o
+[37/256] Compiling C object src/libappstream.so.1.2.4.p/as-xml.c.o
+[38/256] Compiling C object src/libappstream.so.1.2.4.p/as-artifact.c.o
+[39/256] Compiling C object src/libappstream.so.1.2.4.p/as-agreement-section.c.o
+[40/256] Compiling C object src/libappstream.so.1.2.4.p/as-branding.c.o
+[41/256] Compiling C object src/libappstream.so.1.2.4.p/as-category.c.o
+[42/256] Compiling C object src/libappstream.so.1.2.4.p/as-bundle.c.o
+[43/256] Compiling C object src/libappstream.so.1.2.4.p/as-checksum.c.o
+[44/256] Compiling C object src/libappstream.so.1.2.4.p/as-component-box.c.o
+[45/256] Compiling C object src/libappstream.so.1.2.4.p/as-context.c.o
+[46/256] Compiling C object src/libappstream.so.1.2.4.p/as-content-rating.c.o
+[47/256] Compiling C object src/libappstream.so.1.2.4.p/as-developer.c.o
+[48/256] Compiling C object src/libappstream.so.1.2.4.p/as-icon.c.o
+[49/256] Compiling C object src/libappstream.so.1.2.4.p/as-image.c.o
+[50/256] Compiling C object src/libappstream.so.1.2.4.p/as-issue.c.o
+[51/256] Compiling C object src/libappstream.so.1.2.4.p/as-launchable.c.o
+[52/256] Compiling C object src/libappstream.so.1.2.4.p/as-component.c.o
+[53/256] Compiling C object src/libappstream.so.1.2.4.p/as-provided.c.o
+[54/256] Compiling C object src/libappstream.so.1.2.4.p/as-metadata.c.o
+[55/256] Compiling C object src/libappstream.so.1.2.4.p/as-reference.c.o
+[56/256] Compiling C object src/libappstream.so.1.2.4.p/as-relation.c.o
+[57/256] Compiling C object src/libappstream.so.1.2.4.p/as-relation-check-result.c.o
+[58/256] Compiling C object src/libappstream.so.1.2.4.p/as-pool.c.o
+[59/256] Compiling C object src/libappstream.so.1.2.4.p/as-release-list.c.o
+[60/256] Compiling C object src/libappstream.so.1.2.4.p/as-release.c.o
+[61/256] Compiling C object src/libappstream.so.1.2.4.p/as-review.c.o
+[62/256] Compiling C object src/libappstream.so.1.2.4.p/as-screenshot.c.o
+[63/256] Compiling C object src/libappstream.so.1.2.4.p/as-reviews-client.c.o
+[64/256] Compiling C object src/libappstream.so.1.2.4.p/as-suggested.c.o
+[65/256] Compiling C object src/libappstream.so.1.2.4.p/as-system-info.c.o
+[66/256] Compiling C object src/libappstream.so.1.2.4.p/as-spdx.c.o
+[67/256] Compiling C object src/libappstream.so.1.2.4.p/as-translation.c.o
+[68/256] Compiling C object src/libappstream.so.1.2.4.p/as-validator-issue.c.o
+[69/256] Compiling C object src/libappstream.so.1.2.4.p/as-version.c.o
+[70/256] Compiling C object src/libappstream.so.1.2.4.p/as-vercmp.c.o
+[71/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_icon.cpp'
+[72/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_image.cpp'
+[73/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_issue.cpp'
+[74/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_launchable.cpp'
+[75/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_metadata.cpp'
+[76/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_pool.cpp'
+[77/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_provided.cpp'
+[78/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_reference.cpp'
+[79/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_relation.cpp'
+[80/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_relation-check-result.cpp'
+[81/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_release.cpp'
+[82/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_review.cpp'
+[83/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_release-list.cpp'
+[84/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_screenshot.cpp'
+[85/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_spdx.cpp'
+../qt/spdx.h: note: No relevant classes found. No output generated.
+[86/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_suggested.cpp'
+[87/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_systeminfo.cpp'
+[88/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_translation.cpp'
+[89/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_utils.cpp'
+../qt/utils.h: note: No relevant classes found. No output generated.
+[90/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_video.cpp'
+[91/256] Generating 'qt/libAppStreamQt.so.1.2.4.p/moc_chelpers.cpp'
+../qt/chelpers.h: note: No relevant classes found. No output generated.
+[92/256] Compiling C object src/libappstream.so.1.2.4.p/as-video.c.o
+[93/256] Compiling C object tools/appstreamcli.p/ascli-utils.c.o
+[94/256] Compiling C object tools/appstreamcli.p/appstreamcli.c.o
+[95/256] Compiling C object tools/appstreamcli.p/ascli-actions-pkgmgr.c.o
+[96/256] Compiling C object src/libappstream.so.1.2.4.p/as-validator.c.o
+[97/256] Linking target src/libappstream.so.1.2.4
+[98/256] Compiling C object tools/appstreamcli.p/ascli-actions-validate.c.o
+[99/256] Generating symbol file src/libappstream.so.1.2.4.p/libappstream.so.1.2.4.symbols
+[100/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_appstreamqt_export.cpp.o
+[101/256] Compiling C object tools/appstreamcli.p/ascli-actions-mdata.c.o
+[102/256] Compiling C object tools/appstreamcli.p/ascli-actions-misc.c.o
+[103/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_agreement.cpp.o
+[104/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_agreement-section.cpp.o
+[105/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_artifact.cpp.o
+[106/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_branding.cpp.o
+[107/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_bundle.cpp.o
+[108/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_category.cpp.o
+[109/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_checksum.cpp.o
+[110/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_component-box.cpp.o
+[111/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_component.cpp.o
+[112/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_contentrating.cpp.o
+[113/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_developer.cpp.o
+[114/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_icon.cpp.o
+[115/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_image.cpp.o
+[116/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_issue.cpp.o
+[117/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_launchable.cpp.o
+[118/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_metadata.cpp.o
+[119/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_pool.cpp.o
+[120/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_provided.cpp.o
+[121/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_reference.cpp.o
+[122/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_relation-check-result.cpp.o
+[123/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_relation.cpp.o
+[124/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_release.cpp.o
+[125/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_review.cpp.o
+[126/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_spdx.cpp.o
+[127/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_release-list.cpp.o
+[128/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_screenshot.cpp.o
+[129/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_suggested.cpp.o
+[130/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_utils.cpp.o
+[131/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_systeminfo.cpp.o
+[132/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_chelpers.cpp.o
+[133/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_translation.cpp.o
+[134/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/meson-generated_moc_video.cpp.o
+[135/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/agreement.cpp.o
+[136/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/agreement-section.cpp.o
+[137/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/artifact.cpp.o
+[138/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/bundle.cpp.o
+[139/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/branding.cpp.o
+[140/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/category.cpp.o
+[141/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/checksum.cpp.o
+[142/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/component-box.cpp.o
+[143/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/contentrating.cpp.o
+[144/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/developer.cpp.o
+[145/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/icon.cpp.o
+[146/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/image.cpp.o
+[147/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/component.cpp.o
+[148/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/issue.cpp.o
+[149/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/launchable.cpp.o
+[150/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/metadata.cpp.o
+[151/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/pool.cpp.o
+[152/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/provided.cpp.o
+[153/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/reference.cpp.o
+[154/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/relation.cpp.o
+[155/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/relation-check-result.cpp.o
+[156/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/review.cpp.o
+[157/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/release.cpp.o
+[158/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/release-list.cpp.o
+[159/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/spdx.cpp.o
+[160/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/screenshot.cpp.o
+[161/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/suggested.cpp.o
+[162/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/systeminfo.cpp.o
+[163/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/translation.cpp.o
+[164/256] Linking target tools/appstreamcli
+[165/256] Generating 'qt/tests/as-test_qt-pool.p/asqt-pool-test.moc'
+[166/256] Generating 'qt/tests/as-test_qt-misc.p/asqt-misc-test.moc'
+[167/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/utils.cpp.o
+[168/256] Building translation po/ain/LC_MESSAGES/appstream-ain.mo
+[169/256] Building translation po/ar/LC_MESSAGES/appstream-ar.mo
+[170/256] Building translation po/bg/LC_MESSAGES/appstream-bg.mo
+[171/256] Building translation po/bn/LC_MESSAGES/appstream-bn.mo
+[172/256] Building translation po/bn_BD/LC_MESSAGES/appstream-bn_BD.mo
+[173/256] Building translation po/ca/LC_MESSAGES/appstream-ca.mo
+[174/256] Building translation po/ckb/LC_MESSAGES/appstream-ckb.mo
+[175/256] Building translation po/cs/LC_MESSAGES/appstream-cs.mo
+[176/256] Building translation po/da/LC_MESSAGES/appstream-da.mo
+[177/256] Building translation po/de/LC_MESSAGES/appstream-de.mo
+[178/256] Building translation po/en_GB/LC_MESSAGES/appstream-en_GB.mo
+[179/256] Building translation po/eo/LC_MESSAGES/appstream-eo.mo
+[180/256] Building translation po/es/LC_MESSAGES/appstream-es.mo
+[181/256] Building translation po/et/LC_MESSAGES/appstream-et.mo
+[182/256] Building translation po/eu/LC_MESSAGES/appstream-eu.mo
+[183/256] Building translation po/fi/LC_MESSAGES/appstream-fi.mo
+[184/256] Building translation po/fr/LC_MESSAGES/appstream-fr.mo
+[185/256] Building translation po/gd/LC_MESSAGES/appstream-gd.mo
+[186/256] Building translation po/gl/LC_MESSAGES/appstream-gl.mo
+[187/256] Building translation po/he/LC_MESSAGES/appstream-he.mo
+[188/256] Building translation po/hi/LC_MESSAGES/appstream-hi.mo
+[189/256] Building translation po/hr/LC_MESSAGES/appstream-hr.mo
+[190/256] Building translation po/hu/LC_MESSAGES/appstream-hu.mo
+[191/256] Building translation po/ia/LC_MESSAGES/appstream-ia.mo
+[192/256] Building translation po/id/LC_MESSAGES/appstream-id.mo
+[193/256] Building translation po/it/LC_MESSAGES/appstream-it.mo
+[194/256] Building translation po/ja/LC_MESSAGES/appstream-ja.mo
+[195/256] Building translation po/ka/LC_MESSAGES/appstream-ka.mo
+[196/256] Building translation po/kk/LC_MESSAGES/appstream-kk.mo
+[197/256] Building translation po/ko/LC_MESSAGES/appstream-ko.mo
+[198/256] Building translation po/kw/LC_MESSAGES/appstream-kw.mo
+[199/256] Building translation po/lt/LC_MESSAGES/appstream-lt.mo
+[200/256] Building translation po/mk/LC_MESSAGES/appstream-mk.mo
+[201/256] Building translation po/nb/LC_MESSAGES/appstream-nb.mo
+[202/256] Compiling C++ object qt/libAppStreamQt.so.1.2.4.p/video.cpp.o
+[203/256] Building translation po/nl/LC_MESSAGES/appstream-nl.mo
+[204/256] Building translation po/nn/LC_MESSAGES/appstream-nn.mo
+[205/256] Building translation po/oc/LC_MESSAGES/appstream-oc.mo
+[206/256] Generating src/AppStream-1.0.gir with a custom command (wrapped by meson to set env)
+/home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-tag-xml.gperf:62: syntax error, unexpected '[' in '      [[fallthrough]];' at '['
+/home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-tag-yaml.gperf:62: syntax error, unexpected '[' in '      [[fallthrough]];' at '['
+[207/256] Building translation po/pl/LC_MESSAGES/appstream-pl.mo
+[208/256] Building translation po/pt/LC_MESSAGES/appstream-pt.mo
+[209/256] Building translation po/pt_BR/LC_MESSAGES/appstream-pt_BR.mo
+[210/256] Building translation po/ro/LC_MESSAGES/appstream-ro.mo
+[211/256] Building translation po/rom/LC_MESSAGES/appstream-rom.mo
+[212/256] Building translation po/ru/LC_MESSAGES/appstream-ru.mo
+[213/256] Building translation po/sk/LC_MESSAGES/appstream-sk.mo
+[214/256] Building translation po/sl/LC_MESSAGES/appstream-sl.mo
+[215/256] Building translation po/sr/LC_MESSAGES/appstream-sr.mo
+[216/256] Linking target qt/libAppStreamQt.so.1.2.4
+[217/256] Building translation po/sr@latin/LC_MESSAGES/appstream-sr@latin.mo
+[218/256] Building translation po/sv/LC_MESSAGES/appstream-sv.mo
+[219/256] Building translation po/ta/LC_MESSAGES/appstream-ta.mo
+[220/256] Building translation po/th/LC_MESSAGES/appstream-th.mo
+[221/256] Building translation po/tr/LC_MESSAGES/appstream-tr.mo
+[222/256] Building translation po/uk/LC_MESSAGES/appstream-uk.mo
+[223/256] Generating data/gen-output with a custom command
+[224/256] Building translation po/zh_CN/LC_MESSAGES/appstream-zh_CN.mo
+[225/256] Building translation po/zh_TW/LC_MESSAGES/appstream-zh_TW.mo
+[226/256] Compiling C object docs/gen-validator-tag-sections.p/.._compose_asc-hint-tags.c.o
+[227/256] Compiling C object docs/gen-validator-tag-sections.p/gen-valtag-sections.c.o
+[228/256] Compiling C object tests/as-test_basic.p/as-test-utils.c.o
+[229/256] Compiling C object tests/as-test_xml.p/as-test-utils.c.o
+[230/256] Compiling C object tests/as-test_basic.p/test-basics.c.o
+[231/256] Compiling C object tests/as-test_xml.p/test-xmldata.c.o
+[232/256] Compiling C object tests/as-test_yaml.p/as-test-utils.c.o
+[233/256] Compiling C object tests/as-test_yaml.p/test-yamldata.c.o
+[234/256] Compiling C object tests/as-test_pool.p/as-test-utils.c.o
+[235/256] Compiling C object tests/as-test_validate.p/as-test-utils.c.o
+[236/256] Compiling C object tests/as-test_validate.p/test-validate.c.o
+[237/256] Compiling C object tests/as-test_perf.p/test-performance.c.o
+[238/256] Compiling C object tests/as-test_perf.p/as-test-utils.c.o
+[239/256] Compiling C object tests/as-test_pool.p/test-pool.c.o
+[240/256] Generating symbol file qt/libAppStreamQt.so.1.2.4.p/libAppStreamQt.so.1.2.4.symbols
+[241/256] Compiling C object tests/as-test_misc.p/as-test-utils.c.o
+[242/256] Compiling C object tests/as-test_misc.p/test-misc.c.o
+[243/256] Generating src/AppStream-1.0.typelib with a custom command
+[244/256] Merging translations for data/org.freedesktop.appstream.cli.metainfo.xml
+[245/256] Linking target docs/gen-validator-tag-sections
+[246/256] Linking target tests/as-test_basic
+[247/256] Linking target tests/as-test_xml
+[248/256] Linking target tests/as-test_yaml
+[249/256] Linking target tests/as-test_pool
+[250/256] Linking target tests/as-test_validate
+[251/256] Linking target tests/as-test_perf
+[252/256] Linking target tests/as-test_misc
+[253/256] Compiling C++ object qt/tests/as-test_qt-pool.p/asqt-pool-test.cpp.o
+[254/256] Linking target qt/tests/as-test_qt-pool
+[255/256] Compiling C++ object qt/tests/as-test_qt-misc.p/asqt-misc-test.cpp.o
+[256/256] Linking target qt/tests/as-test_qt-misc
+[1/20] Linking target src/libappstream.so.1.2.4
+[2/20] Generating symbol file src/libappstream.so.1.2.4.p/libappstream.so.1.2.4.symbols
+[3/5] Generating src/AppStream-1.0.gir with a custom command (wrapped by meson to set env)
+/home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-tag-xml.gperf:62: syntax error, unexpected '[' in '      [[fallthrough]];' at '['
+/home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-tag-yaml.gperf:62: syntax error, unexpected '[' in '      [[fallthrough]];' at '['
+[4/5] Generating src/AppStream-1.0.typelib with a custom command
+[4/5] Installing files
+Installing subdir /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-AppStream-ManualPages.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Localization.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Firmware.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-OS.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/ix01.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/re01.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-WebApplication.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Codec.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-AppStream-IconCache.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Quickstart-Addons.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Quickstart-Releases.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-ConsoleApplication.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-Quickstart.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-AppStream-API.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Driver.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Addon.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Quickstart-Distros.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/re02.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-InputMethod.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Releases.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Fonts.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/index.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Repository.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-AppStream-Misc-URIHandler.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-AppStream-Misc.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-Metadata.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Runtime.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-IconTheme.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Application.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-AppStream-YAML.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-Validation.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Quickstart-Translation.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-AppStream-About.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/chap-CatalogData.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/sect-Metadata-Service.html to /usr/share/doc/appstream/html
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/screxample_wireshark-good.png to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/screxample_xmedcon-bad.png to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/appstream-button1.svg to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/screxample_gameconqueror-bad.png to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/appstream-button2.svg to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/architecture.png to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/appstream-logo.svg to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/screxample_geany-good.png to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/screxample_xonotic-good.png to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/images/screxample_xterm-bad.png to /usr/share/doc/appstream/html/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/dots-orange.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/icon-important.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/icons.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/dots-blue.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/draft.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/tick.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/dots-red.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/arrow.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/logo.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/dots-darkgray.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/dots-gray.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/icon-warning.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/icon-tip.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/images/icon-note.png to /usr/share/doc/appstream/html/static/images
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/js/INFO.md to /usr/share/doc/appstream/html/static/js
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/css/style.css to /usr/share/doc/appstream/html/static/css
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/docs/html/static/css/highlight.css to /usr/share/doc/appstream/html/static/css
+Installing src/as-enum-types.h to /usr/include/appstream
+Installing src/libappstream.so.1.2.4 to /usr/lib
+Installing src/AppStream-1.0.gir to /usr/share/gir-1.0
+Installing src/AppStream-1.0.typelib to /usr/lib/girepository-1.0
+Installing tools/appstreamcli to /usr/bin
+Installing po/ain/LC_MESSAGES/appstream.mo to /usr/share/locale/ain/LC_MESSAGES
+Installing po/ar/LC_MESSAGES/appstream.mo to /usr/share/locale/ar/LC_MESSAGES
+Installing po/bg/LC_MESSAGES/appstream.mo to /usr/share/locale/bg/LC_MESSAGES
+Installing po/bn/LC_MESSAGES/appstream.mo to /usr/share/locale/bn/LC_MESSAGES
+Installing po/bn_BD/LC_MESSAGES/appstream.mo to /usr/share/locale/bn_BD/LC_MESSAGES
+Installing po/ca/LC_MESSAGES/appstream.mo to /usr/share/locale/ca/LC_MESSAGES
+Installing po/ckb/LC_MESSAGES/appstream.mo to /usr/share/locale/ckb/LC_MESSAGES
+Installing po/cs/LC_MESSAGES/appstream.mo to /usr/share/locale/cs/LC_MESSAGES
+Installing po/da/LC_MESSAGES/appstream.mo to /usr/share/locale/da/LC_MESSAGES
+Installing po/de/LC_MESSAGES/appstream.mo to /usr/share/locale/de/LC_MESSAGES
+Installing po/en_GB/LC_MESSAGES/appstream.mo to /usr/share/locale/en_GB/LC_MESSAGES
+Installing po/eo/LC_MESSAGES/appstream.mo to /usr/share/locale/eo/LC_MESSAGES
+Installing po/es/LC_MESSAGES/appstream.mo to /usr/share/locale/es/LC_MESSAGES
+Installing po/et/LC_MESSAGES/appstream.mo to /usr/share/locale/et/LC_MESSAGES
+Installing po/eu/LC_MESSAGES/appstream.mo to /usr/share/locale/eu/LC_MESSAGES
+Installing po/fi/LC_MESSAGES/appstream.mo to /usr/share/locale/fi/LC_MESSAGES
+Installing po/fr/LC_MESSAGES/appstream.mo to /usr/share/locale/fr/LC_MESSAGES
+Installing po/gd/LC_MESSAGES/appstream.mo to /usr/share/locale/gd/LC_MESSAGES
+Installing po/gl/LC_MESSAGES/appstream.mo to /usr/share/locale/gl/LC_MESSAGES
+Installing po/he/LC_MESSAGES/appstream.mo to /usr/share/locale/he/LC_MESSAGES
+Installing po/hi/LC_MESSAGES/appstream.mo to /usr/share/locale/hi/LC_MESSAGES
+Installing po/hr/LC_MESSAGES/appstream.mo to /usr/share/locale/hr/LC_MESSAGES
+Installing po/hu/LC_MESSAGES/appstream.mo to /usr/share/locale/hu/LC_MESSAGES
+Installing po/ia/LC_MESSAGES/appstream.mo to /usr/share/locale/ia/LC_MESSAGES
+Installing po/id/LC_MESSAGES/appstream.mo to /usr/share/locale/id/LC_MESSAGES
+Installing po/it/LC_MESSAGES/appstream.mo to /usr/share/locale/it/LC_MESSAGES
+Installing po/ja/LC_MESSAGES/appstream.mo to /usr/share/locale/ja/LC_MESSAGES
+Installing po/ka/LC_MESSAGES/appstream.mo to /usr/share/locale/ka/LC_MESSAGES
+Installing po/kk/LC_MESSAGES/appstream.mo to /usr/share/locale/kk/LC_MESSAGES
+Installing po/ko/LC_MESSAGES/appstream.mo to /usr/share/locale/ko/LC_MESSAGES
+Installing po/kw/LC_MESSAGES/appstream.mo to /usr/share/locale/kw/LC_MESSAGES
+Installing po/lt/LC_MESSAGES/appstream.mo to /usr/share/locale/lt/LC_MESSAGES
+Installing po/mk/LC_MESSAGES/appstream.mo to /usr/share/locale/mk/LC_MESSAGES
+Installing po/nb/LC_MESSAGES/appstream.mo to /usr/share/locale/nb/LC_MESSAGES
+Installing po/nl/LC_MESSAGES/appstream.mo to /usr/share/locale/nl/LC_MESSAGES
+Installing po/nn/LC_MESSAGES/appstream.mo to /usr/share/locale/nn/LC_MESSAGES
+Installing po/oc/LC_MESSAGES/appstream.mo to /usr/share/locale/oc/LC_MESSAGES
+Installing po/pl/LC_MESSAGES/appstream.mo to /usr/share/locale/pl/LC_MESSAGES
+Installing po/pt/LC_MESSAGES/appstream.mo to /usr/share/locale/pt/LC_MESSAGES
+Installing po/pt_BR/LC_MESSAGES/appstream.mo to /usr/share/locale/pt_BR/LC_MESSAGES
+Installing po/ro/LC_MESSAGES/appstream.mo to /usr/share/locale/ro/LC_MESSAGES
+Installing po/rom/LC_MESSAGES/appstream.mo to /usr/share/locale/rom/LC_MESSAGES
+Installing po/ru/LC_MESSAGES/appstream.mo to /usr/share/locale/ru/LC_MESSAGES
+Installing po/sk/LC_MESSAGES/appstream.mo to /usr/share/locale/sk/LC_MESSAGES
+Installing po/sl/LC_MESSAGES/appstream.mo to /usr/share/locale/sl/LC_MESSAGES
+Installing po/sr/LC_MESSAGES/appstream.mo to /usr/share/locale/sr/LC_MESSAGES
+Installing po/sr@latin/LC_MESSAGES/appstream.mo to /usr/share/locale/sr@latin/LC_MESSAGES
+Installing po/sv/LC_MESSAGES/appstream.mo to /usr/share/locale/sv/LC_MESSAGES
+Installing po/ta/LC_MESSAGES/appstream.mo to /usr/share/locale/ta/LC_MESSAGES
+Installing po/th/LC_MESSAGES/appstream.mo to /usr/share/locale/th/LC_MESSAGES
+Installing po/tr/LC_MESSAGES/appstream.mo to /usr/share/locale/tr/LC_MESSAGES
+Installing po/uk/LC_MESSAGES/appstream.mo to /usr/share/locale/uk/LC_MESSAGES
+Installing po/zh_CN/LC_MESSAGES/appstream.mo to /usr/share/locale/zh_CN/LC_MESSAGES
+Installing po/zh_TW/LC_MESSAGES/appstream.mo to /usr/share/locale/zh_TW/LC_MESSAGES
+Installing data/org.freedesktop.appstream.cli.metainfo.xml to /usr/share/metainfo
+Installing qt/libAppStreamQt.so.1.2.4 to /usr/lib
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/appstream.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-agreement.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-agreement-section.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-artifact.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-branding.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-bundle.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-category.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-checksum.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-component.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-component-box.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-content-rating.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-context.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-developer.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-icon.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-image.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-issue.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-launchable.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-locale.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-macros.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-metadata.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-pool.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-provided.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-reference.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-relation.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-relation-check-result.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-release.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-release-list.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-review.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-reviews-client.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-screenshot.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-spdx.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-suggested.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-system-info.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-translation.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-utils.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-validator.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-validator-issue.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-vercmp.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-video.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/src/as-category-gi.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/appstreamqt_export.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/agreement.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/agreement-section.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/artifact.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/branding.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/bundle.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/category.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/checksum.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/component-box.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/component.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/contentrating.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/developer.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/icon.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/image.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/issue.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/launchable.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/metadata.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/pool.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/provided.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/reference.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/relation.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/relation-check-result.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/release.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/review.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/release-list.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/screenshot.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/spdx.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/suggested.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/systeminfo.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/translation.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/utils.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/qt/video.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/src/as-version.h to /usr/include/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/meson-private/appstream.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/data/its/metainfo.its to /usr/share/gettext/its
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/data/its/metainfo.loc to /usr/share/gettext/its
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/data/appstream.conf to /usr/share/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/tests/installed-tests/metainfo-validate.test to /usr/share/installed-tests/appstream
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/qt/version.h to /usr/include/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/qt/AppStreamQtConfig.cmake to /usr/lib/cmake/AppStreamQt
+Installing /home/fusion809/lfs_packaging/appstream/AppStream-1.2.4/build/qt/AppStreamQtConfigVersion.cmake to /usr/lib/cmake/AppStreamQt
+Installing symlink pointing to libappstream.so.1.2.4 to /usr/lib/libappstream.so.5
+Installing symlink pointing to libappstream.so.5 to /usr/lib/libappstream.so
+Installing symlink pointing to libAppStreamQt.so.1.2.4 to /usr/lib/libAppStreamQt.so.3
+Installing symlink pointing to libAppStreamQt.so.3 to /usr/lib/libAppStreamQt.so
+renamed '/usr/share/doc/appstream' -> '/usr/share/doc/appstream-1.2.4'
+1.2.4
+Updated registry for appstream to version 1.2.4
+[VERSION] appstream: 1.2.4
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package appstream in /var/lib/custom-packages/
+Building custom package less...
+[13:13:57] Found custom package for less, bypassing BLFS aliases.
+[13:13:57] Custom package detected at /home/fusion809/lfs_packaging/less (package: less)
+[13:13:57] Extracting dependencies for custom package 'less'...
+[13:13:57] Required deps: glibc ncurses pcre2 
+[13:13:57] Dependency 'glibc' already installed.
+[13:13:57] Dependency 'ncurses' already installed.
+[13:13:57] Dependency 'pcre2' already installed.
+[VERSION] less: 716
+[13:13:58] Installing less version: 716
+[13:13:58] Starting remote custom build for less...
+--2026-12-21 13:14:03--  https://github.com/gwsw/less/archive/v716.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://codeload.github.com/gwsw/less/tar.gz/refs/tags/v716 [following]
+--2026-12-21 13:14:03--  https://codeload.github.com/gwsw/less/tar.gz/refs/tags/v716
+Resolving codeload.github.com (codeload.github.com)... 4.237.22.35
+Connecting to codeload.github.com (codeload.github.com)|4.237.22.35|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-gzip]
+Saving to: ‘less-716.tar.gz’
+
+less-716.tar.gz         [<=>                 ]       0  --.-KB/s               less-716.tar.gz         [ <=>                ] 889.41K  4.34MB/s               less-716.tar.gz         [  <=>               ]   1.27M  5.27MB/s    in 0.2s    
+
+2026-12-21 13:14:04 (5.27 MB/s) - ‘less-716.tar.gz’ saved [1332315]
+
+autoreconf: export WARNINGS=
+autoreconf: Entering directory '.'
+autoreconf: configure.ac: no obvious need to run autopoint
+autoreconf: running: aclocal --force 
+autoreconf: configure.ac: tracing
+autoreconf: configure.ac: not using Libtool
+autoreconf: configure.ac: not using Intltool
+autoreconf: configure.ac: not using Gtkdoc
+autoreconf: configure.ac: no need to run autopoint (confirmed)
+autoreconf: running: /usr/bin/autoconf --force
+autoreconf: running: /usr/bin/autoheader --force
+autoreconf: configure.ac: not using Automake
+autoreconf: './install-sh' is created
+autoreconf: configure.ac: not running make: --make not given
+autoreconf: Leaving directory '.'
+configure: WARNING: unrecognized options: --disable-static
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C23 features... none needed
+checking for library containing strerror... none required
+checking for a BSD-compatible install... /usr/bin/install -c
+checking for gcc option to support large files... none needed
+checking for tgoto in -ltinfo... no
+checking for tgoto in -ltinfow... no
+checking for initscr in -lxcurses... no
+checking for initscr in -lncursesw... yes
+checking for initscr in -lncurses... yes
+checking for initscr in -lcurses... yes
+checking for tgetent in -ltermcap... no
+checking for tgetent in -ltermlib... no
+checking for library containing regcmp... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for ctype.h... yes
+checking for errno.h... yes
+checking for fcntl.h... yes
+checking for langinfo.h... yes
+checking for limits.h... yes
+checking for stdckdint.h... yes
+checking for termcap.h... yes
+checking for ncurses/termcap.h... no
+checking for ncursesw/termcap.h... no
+checking for termio.h... no
+checking for termios.h... yes
+checking for time.h... yes
+checking for values.h... yes
+checking for sys/ioctl.h... yes
+checking for sys/stream.h... no
+checking for sys/time.h... yes
+checking for sys/wait.h... yes
+checking whether stat file-mode macros are broken... no
+checking for an ANSI C-conforming const... yes
+checking for off_t... yes
+checking for size_t... yes
+checking for working terminal libraries... using -lncursesw
+checking for terminfo... yes
+checking for const... yes
+checking for time_t... yes
+checking for st_ino in struct stat... yes
+checking for fchmod... yes
+checking for fsync... yes
+checking for nanosleep... yes
+checking for poll... yes
+checking for popen... yes
+checking for realpath... yes
+checking for _setjmp... yes
+checking for setitimer... yes
+checking for sigprocmask... yes
+checking for sigsetmask... yes
+checking for snprintf... yes
+checking for stat... yes
+checking for strsignal... yes
+checking for system... yes
+checking for ttyname... yes
+checking for usleep... yes
+checking for gcc options to detect undeclared functions... none needed
+checking for gcc options to ignore future-version functions... none needed
+checking whether sigsetjmp is declared... yes
+checking for memcpy... yes
+checking for strchr... yes
+checking for strstr... yes
+checking for tcgetattr... yes
+checking for fileno... yes
+checking for strerror... yes
+checking for sys_errlist... yes
+checking for sigset_t... yes
+checking for sigemptyset... yes
+checking for errno... yes - in errno.h
+checking for settable errno... yes
+checking for locale... yes
+checking for ctype functions... yes
+checking termcap for ospeed... yes - in termcap.h
+checking for POSIX regcomp... yes
+regular expression library:  posix
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating defines.h
+configure: WARNING: unrecognized options: --disable-static
+mv -f ./help.c ./help.c.old
+mv: cannot stat './help.c': No such file or directory
+make: [Makefile.aut:71: help.c] Error 1 (ignored)
+rm -rf help.c
+./mkhelp.pl < less.hlp > help.c
+if cmp -s help.c help.c.old; then mv -f help.c.old help.c; fi
+mv -f ./funcs.h ./funcs.h.old
+mv: cannot stat './funcs.h': No such file or directory
+make: [Makefile.aut:81: funcs.h] Error 1 (ignored)
+grep -h '^public [^;]*$' ./main.c ./screen.c ./brac.c ./ch.c ./charset.c ./cmdbuf.c ./command.c ./cvt.c ./decode.c ./edit.c ./evar.c ./filename.c ./forwback.c ./help.c ./ifile.c ./input.c ./jump.c ./lesskey_parse.c ./line.c ./linenum.c ./lmsg.c ./lsystem.c ./mark.c ./optfunc.c ./option.c ./opttbl.c ./os.c ./output.c ./pattern.c ./position.c ./prompt.c ./search.c ./signal.c ./tags.c ./ttyin.c ./version.c ./xbuf.c | sed 's/$/;/' >./funcs.h
+mv -f lessmsg.inc lessmsg.inc.old
+mv: cannot stat 'lessmsg.inc': No such file or directory
+make: [Makefile.aut:85: lessmsg.inc] Error 1 (ignored)
+sed -e '/^ *#/d' -e '/^ *$/d' -e 's/^ *\([^ ]*\)  *\(.*\)/M(\1,"\2")/' lessmsg lessmsg_int > lessmsg.inc
+make: Warning: File 'config.status' has modification time 0.055 s in the future
+CONFIG_FILES=Makefile CONFIG_HEADERS= ./config.status
+config.status: creating Makefile
+test ! -f stamp-h || CONFIG_FILES= CONFIG_HEADERS=defines.h ./config.status
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o lessecho.o lessecho.c
+touch stamp-h
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o main.o main.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o screen.o screen.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o brac.o brac.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o ch.o ch.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o charset.o charset.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o cmdbuf.o cmdbuf.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o command.o command.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o cvt.o cvt.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o decode.o decode.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o edit.o edit.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o evar.o evar.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o filename.o filename.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o forwback.o forwback.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o help.o help.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o ifile.o ifile.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o input.o input.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o jump.o jump.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o line.o line.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o linenum.o linenum.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o lmsg.o lmsg.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o lsystem.o lsystem.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o mark.o mark.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o optfunc.o optfunc.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o option.o option.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o opttbl.o opttbl.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o os.o os.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o output.o output.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o pattern.o pattern.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o position.o position.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o prompt.o prompt.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o search.o search.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o signal.o signal.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o tags.o tags.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o ttyin.o ttyin.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o version.o version.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o xbuf.o xbuf.c
+gcc -I. -c -DBINDIR=\"/usr/bin\" -DLIBEXECDIR=\"/usr/libexec\" -DSYSDIR=\"/usr/etc\"  -g -O2 -o lesskey_parse.o lesskey_parse.c
+gcc  -o lessecho lessecho.o version.o   -lncursesw
+gcc  -o less main.o screen.o brac.o ch.o charset.o cmdbuf.o command.o cvt.o decode.o edit.o evar.o filename.o forwback.o help.o ifile.o input.o jump.o line.o linenum.o lmsg.o lsystem.o mark.o optfunc.o option.o opttbl.o os.o output.o pattern.o position.o prompt.o search.o signal.o tags.o ttyin.o version.o xbuf.o   lesskey_parse.o   -lncursesw
+if [ -n "" ]; then DFLAG="-d@"; fi; DT=`date $DFLAG '+%d %h %Y'`; echo "Stuffing version number 716 into less.nro"; rm -f less.nro; sed -e "s;@@VERSION@@;716;" -e "s;@@DATE@@;$DT;" >less.nro ./less.nro.VER
+Stuffing version number 716 into less.nro
+if [ -n "" ]; then DFLAG="-d@"; fi; DT=`date $DFLAG '+%d %h %Y'`; echo "Stuffing version number 716 into lesskey.nro"; rm -f lesskey.nro; sed -e "s;@@VERSION@@;716;" -e "s;@@DATE@@;$DT;" >lesskey.nro ./lesskey.nro.VER
+Stuffing version number 716 into lesskey.nro
+if [ -n "" ]; then DFLAG="-d@"; fi; DT=`date $DFLAG '+%d %h %Y'`; echo "Stuffing version number 716 into lessecho.nro"; rm -f lessecho.nro; sed -e "s;@@VERSION@@;716;" -e "s;@@DATE@@;$DT;" >lessecho.nro ./lessecho.nro.VER
+Stuffing version number 716 into lessecho.nro
+./mkinstalldirs /usr/bin /usr/libexec /usr/share/man/man1 /usr/share/man/man5
+/usr/bin/install -c less /usr/bin/less
+/usr/bin/install -c lessecho /usr/libexec/lessecho
+/usr/bin/install -c ./less-osc8-open.sh /usr/libexec/less-osc8-open
+/usr/bin/install -c -m 644 ./less.nro /usr/share/man/man1/less.1
+/usr/bin/install -c -m 644 ./lesskey.nro /usr/share/man/man5/lesskey.5
+/usr/bin/install -c -m 644 ./lessecho.nro /usr/share/man/man1/lessecho.1
+716
+Updated registry for less to version 716
+[VERSION] less: 716
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package less in /var/lib/custom-packages/
+Building custom package reshiki-git...
+[13:14:33] Found custom package for reshiki-git, bypassing BLFS aliases.
+[13:14:33] Custom package detected at /home/fusion809/lfs_packaging/reshiki-git (package: reshiki-git)
+[13:14:33] Extracting dependencies for custom package 'reshiki-git'...
+[13:14:33] Required deps: acl at-spi2-core brotli bzip2 cairo dbus expat fontconfig freetype fribidi gcc gdk-pixbuf glib2 glibc glycin graphite2 gtk3 harfbuzz libcanberra libepoxy libffi libice libogg libpng libseccomp libselinux libsm libtool libvorbis libx11 libxau libxcb libxcomposite libxcursor libxdamage libxdmcp libxext libxfixes libxi libxinerama libxkbcommon libxrandr libxrender libxres libxt ncurses pango pcre2 pixman systemd util-linux wayland zlib 
+[13:14:33] Dependency 'acl' already installed.
+[13:14:33] Dependency 'at-spi2-core' already installed.
+[13:14:33] Dependency 'brotli' already installed.
+[13:14:33] Dependency 'bzip2' already installed.
+[13:14:33] Dependency 'cairo' already installed.
+[13:14:33] Dependency 'dbus' already installed.
+[13:14:33] Dependency 'expat' already installed.
+[13:14:33] Dependency 'fontconfig' already installed.
+[13:14:33] Dependency 'freetype' already installed.
+[13:14:33] Dependency 'fribidi' already installed.
+[13:14:33] Dependency 'gcc' already installed.
+[13:14:33] Dependency 'gdk-pixbuf' already installed.
+[13:14:33] Dependency 'glib2' already installed.
+[13:14:33] Dependency 'glibc' already installed.
+[13:14:33] Dependency 'glycin' already installed.
+[13:14:33] Dependency 'graphite2' already installed.
+[13:14:33] Dependency 'gtk3' already installed.
+[13:14:33] Dependency 'harfbuzz' already installed.
+[13:14:33] Dependency 'libcanberra' already installed.
+[13:14:33] Dependency 'libepoxy' already installed.
+[13:14:33] Dependency 'libffi' already installed.
+[13:14:33] Dependency 'libice' already installed.
+[13:14:33] Dependency 'libogg' already installed.
+[13:14:33] Dependency 'libpng' already installed.
+[13:14:33] Dependency 'libseccomp' already installed.
+[13:14:33] Dependency 'libselinux' already installed.
+[13:14:33] Dependency 'libsm' already installed.
+[13:14:33] Dependency 'libtool' already installed.
+[13:14:33] Dependency 'libvorbis' already installed.
+[13:14:33] Dependency 'libx11' already installed.
+[13:14:33] Dependency 'libxau' already installed.
+[13:14:33] Dependency 'libxcb' already installed.
+[13:14:33] Dependency 'libxcomposite' already installed.
+[13:14:33] Dependency 'libxcursor' already installed.
+[13:14:33] Dependency 'libxdamage' already installed.
+[13:14:33] Dependency 'libxdmcp' already installed.
+[13:14:33] Dependency 'libxext' already installed.
+[13:14:33] Dependency 'libxfixes' already installed.
+[13:14:33] Dependency 'libxi' already installed.
+[13:14:33] Dependency 'libxinerama' already installed.
+[13:14:33] Dependency 'libxkbcommon' already installed.
+[13:14:33] Dependency 'libxrandr' already installed.
+[13:14:33] Dependency 'libxrender' already installed.
+[13:14:33] Dependency 'libxres' already installed.
+[13:14:33] Dependency 'libxt' already installed.
+[13:14:33] Dependency 'ncurses' already installed.
+[13:14:33] Dependency 'pango' already installed.
+[13:14:33] Dependency 'pcre2' already installed.
+[13:14:33] Dependency 'pixman' already installed.
+[13:14:33] Dependency 'systemd' already installed.
+[13:14:33] Dependency 'util-linux' already installed.
+[13:14:33] Dependency 'wayland' already installed.
+[13:14:33] Dependency 'zlib' already installed.
+[VERSION] reshiki-git: 28549c6ebf5c764f740497ef4f0687a343e792c7
+[13:14:34] Installing reshiki-git version: 28549c6ebf5c764f740497ef4f0687a343e792c7
+[13:14:34] Starting remote custom build for reshiki-git...
+From https://github.com/Ameyanagi/ReShiki
+ * [new branch] feat/coordgen-macrocycles -> origin/feat/coordgen-macrocycles
+   f4f72bf94..28549c6eb main       -> origin/main
+ * [new branch] review/evidence/coordgen-automatic-porphine -> origin/review/evidence/coordgen-automatic-porphine
+ * [new branch] review/evidence/coordgen-layouts -> origin/review/evidence/coordgen-layouts
+ * [new branch] review/evidence/coordgen-porphine -> origin/review/evidence/coordgen-porphine
+ * [new branch] t3/update-general-dependencies -> origin/t3/update-general-dependencies
+ ! [rejected] v0.18.0    -> v0.18.0  (would clobber existing tag)
+Previous HEAD position was f4f72bf94 Add default journal preset and color theme settings (#1787)
+HEAD is now at 28549c6eb Merge pull request #1810 from Ameyanagi/feat/coordgen-macrocycles
+    Updating git repository `https://github.com/Ameyanagi/axtb`
+    Updating git repository `https://github.com/Ameyanagi/COSMolKit.git`
+    Skipping git submodule `https://github.com/IUPAC-InChI/InChI.git` due to update strategy in .gitmodules
+    Skipping git submodule `https://github.com/rareylab/RingDecomposerLib.git` due to update strategy in .gitmodules
+    Skipping git submodule `https://github.com/project-gemmi/gemmi.git` due to update strategy in .gitmodules
+    Skipping git submodule `https://git.musl-libc.org/git/musl` due to update strategy in .gitmodules
+    Skipping git submodule `https://github.com/rdkit/rdkit.git` due to update strategy in .gitmodules
+    Updating git repository `https://github.com/Ameyanagi/nazuchem`
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded async-io v2.7.0
+  Downloaded arrayvec v0.7.9
+  Downloaded async-task v4.8.0
+  Downloaded calloop-wayland-source v0.4.2
+  Downloaded async-signal v0.2.15
+  Downloaded ab_glyph v0.2.33
+  Downloaded async-fs v2.3.0
+  Downloaded async-process v2.6.0
+  Downloaded async-lock v3.5.0
+  Downloaded cc v1.15.0
+  Downloaded find-msvc-tools v0.1.18
+  Downloaded fontconfig-parser v0.5.9
+  Downloaded fs-set-times v0.20.4
+  Downloaded futures-lite v2.7.0
+  Downloaded h2 v0.4.21
+  Downloaded hashify v0.3.2
+  Downloaded http v1.6.0
+  Downloaded hyper-util v0.1.22
+  Downloaded hyper-rustls v0.27.11
+  Downloaded hyper v1.13.1
+  Downloaded io-extras v0.19.1
+  Downloaded io-lifetimes v3.0.2
+  Downloaded ipnet v2.12.3
+  Downloaded jobserver v0.1.36
+  Downloaded kamadak-exif v0.6.2
+  Downloaded kurbo v0.13.2
+  Downloaded litrs v1.1.0
+  Downloaded lyon_geom v1.0.20
+  Downloaded lyon_algorithms v1.0.22
+  Downloaded lyon_tessellation v1.0.23
+  Downloaded openssl-probe v0.2.2
+  Downloaded open v5.4.5
+  Downloaded ordered-stream v0.2.1
+  Downloaded owned_ttf_parser v0.25.3
+  Downloaded polling v3.12.0
+  Downloaded rangemap v1.10.0
+  Downloaded roxmltree v0.21.3
+  Downloaded rustc-hash v2.1.5
+  Downloaded schemars v1.2.3
+  Downloaded rustls-native-certs v0.8.5
+  Downloaded rustls-pki-types v1.16.0
+  Downloaded schemars_derive v1.2.3
+  Downloaded rustls-webpki v0.103.17
+  Downloaded rustls v0.23.47
+  Downloaded serde_derive v1.0.230
+  Downloaded signal-hook-registry v1.4.9
+  Downloaded smallvec v1.16.7
+  Downloaded swash v0.2.11
+  Downloaded sync_wrapper v1.0.3
+  Downloaded tokio-rustls v0.26.6
+  Downloaded tokio v1.54.2
+  Downloaded toml_edit v0.25.22+spec-1.1.0
+  Downloaded tracing-core v0.1.37
+  Downloaded trash v5.3.0
+  Downloaded unicode-properties v0.1.5
+  Downloaded unicode-script v0.5.9
+  Downloaded unicode-segmentation v1.14.0
+  Downloaded uuid v1.29.3
+  Downloaded xcursor v0.3.12
+  Downloaded yazi v0.2.2
+  Downloaded zcheapstr v1.4.0
+  Downloaded zerocopy-derive v0.8.66
+  Downloaded zeroize v1.9.2
+  Downloaded zlib-rs v0.6.10
+  Downloaded zune-core v0.5.5
+   Compiling unicode-ident v1.0.27
+   Compiling cfg-if v1.0.5
+   Compiling serde_core v1.0.230
+   Compiling log v0.4.35
+   Compiling proc-macro2 v1.0.107
+   Compiling smallvec v1.16.7
+   Compiling autocfg v1.5.2
+   Compiling quote v1.0.47
+   Compiling pin-project-lite v0.2.19
+   Compiling num-traits v0.2.19
+   Compiling syn v3.0.5
+   Compiling syn v2.0.119
+   Compiling serde v1.0.230
+   Compiling itoa v1.0.19
+   Compiling libloading v0.8.9
+   Compiling bytes v1.12.2
+   Compiling find-msvc-tools v0.1.18
+   Compiling arrayvec v0.7.9
+   Compiling cc v1.15.0
+   Compiling errno v0.3.15
+   Compiling signal-hook-registry v1.4.9
+   Compiling serde_derive v1.0.230
+   Compiling thiserror-impl v2.0.20
+   Compiling bytemuck_derive v1.12.1
+   Compiling thiserror v2.0.20
+   Compiling zerocopy v0.8.66
+   Compiling zerocopy-derive v0.8.66
+   Compiling bytemuck v1.25.2
+   Compiling tokio-macros v2.7.2
+   Compiling mio v1.2.4
+   Compiling tokio v1.54.2
+   Compiling serde_json v1.0.157
+   Compiling memmap2 v0.9.12
+   Compiling crc32fast v1.5.6
+   Compiling equivalent v1.0.3
+   Compiling hashbrown v0.17.2
+   Compiling synstructure v0.14.0
+   Compiling dlib v0.5.3
+   Compiling indexmap v2.15.0
+   Compiling wayland-backend v0.3.17
+   Compiling futures-macro v0.3.34
+   Compiling zlib-rs v0.6.10
+   Compiling futures-util v0.3.34
+   Compiling flate2 v1.1.11
+   Compiling wayland-sys v0.31.11
+   Compiling zerofrom-derive v0.1.8
+   Compiling tracing-attributes v0.1.31
+   Compiling polling v3.12.0
+   Compiling tracing-core v0.1.37
+   Compiling tracing v0.1.44
+   Compiling zerofrom v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling half v2.7.1
+   Compiling yoke v0.8.4
+   Compiling wayland-scanner v0.31.11
+   Compiling hashify v0.3.2
+   Compiling zerovec-derive v0.11.7
+   Compiling cosmolkit-types v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling displaydoc v0.2.7
+   Compiling wayland-client v0.31.15
+   Compiling roxmltree v0.21.3
+   Compiling zerovec v0.11.9
+   Compiling rustc-hash v2.1.5
+   Compiling fontconfig-parser v0.5.9
+   Compiling cosmolkit-model v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling cosmolkit-ringdecomposer v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling cosmolkit-macros v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling unicode-script v0.5.9
+   Compiling fontdb v0.23.0
+   Compiling cosmolkit-core v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling getrandom v0.3.4
+   Compiling wayland-protocols v0.32.13
+   Compiling tinystr v0.8.5
+   Compiling utf_types v1.0.0
+   Compiling zune-core v0.5.5
+   Compiling icu_locale_core v2.4.0
+   Compiling zune-jpeg v0.5.15 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/zune-jpeg)
+   Compiling image-webp v0.2.5
+   Compiling utf8_iter v1.1.0
+   Compiling iced_core v0.14.0
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling euclid v0.22.14
+   Compiling icu_normalizer_data v2.4.0
+   Compiling winnow v1.0.5
+   Compiling pxfm v0.2.2
+   Compiling icu_properties_data v2.4.0
+   Compiling tiff v0.11.3
+   Compiling moxcms v0.8.2
+   Compiling icu_provider v2.4.0
+   Compiling icu_collections v2.4.0
+   Compiling png v0.18.1
+   Compiling zeroize_derive v1.5.0
+   Compiling unicode-segmentation v1.14.0
+   Compiling tiny-skia-path v0.11.4
+   Compiling zeroize v1.9.2
+   Compiling image v0.25.10
+   Compiling toml_parser v1.1.7+spec-1.1.0
+   Compiling event-listener v5.4.2
+   Compiling futures-executor v0.3.34
+   Compiling font-types v0.10.1
+   Compiling toml_datetime v1.1.3+spec-1.1.0
+   Compiling png v0.17.16
+   Compiling toml_edit v0.25.22+spec-1.1.0
+   Compiling read-fonts v0.35.0
+   Compiling futures v0.3.34
+   Compiling event-listener-strategy v0.5.4
+   Compiling icu_properties v2.4.0
+   Compiling icu_normalizer v2.4.0
+   Compiling sha2 v0.10.9
+   Compiling cosmolkit-cx v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling futures-lite v2.7.0
+   Compiling enumflags2_derive v0.7.12
+   Compiling unicode-width v0.2.3
+   Compiling codespan-reporting v0.12.0
+   Compiling idna_adapter v1.2.2
+   Compiling tiny-skia v0.11.4
+   Compiling proc-macro-crate v3.5.0
+   Compiling getrandom v0.4.3
+   Compiling parking_lot_core v0.9.12
+   Compiling zvariant_utils v4.2.0
+   Compiling lyon_geom v1.0.20
+   Compiling xcursor v0.3.12
+   Compiling wayland-csd-frame v0.3.0
+   Compiling wayland-cursor v0.31.14
+   Compiling naga v27.0.3
+   Compiling parking_lot v0.12.5
+   Compiling lyon_path v1.0.19
+   Compiling zvariant_derive v5.15.1
+   Compiling idna v1.1.0
+   Compiling khronos-egl v6.0.0
+   Compiling ash v0.38.0+1.3.281
+   Compiling skrifa v0.37.0
+   Compiling cosmolkit-search v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling wayland-protocols-wlr v0.3.12
+   Compiling form_urlencoded v1.2.3
+   Compiling wgpu-types v27.0.1
+   Compiling ordered-float v5.5.1
+   Compiling async-io v2.7.0
+   Compiling yazi v0.2.2
+   Compiling async-task v4.8.0
+   Compiling swash v0.2.11
+   Compiling wgpu-hal v27.0.4
+   Compiling url v2.5.9
+   Compiling uuid v1.29.3
+   Compiling harfrust v0.3.2
+   Compiling async-channel v2.5.0
+   Compiling iced_futures v0.14.0
+   Compiling font-types v0.11.3
+   Compiling ring v0.17.14
+   Compiling kurbo v0.11.3
+   Compiling litrs v1.1.0
+   Compiling siphasher v1.0.5
+   Compiling unicode-properties v0.1.5
+   Compiling rangemap v1.10.0
+   Compiling cosmic-text v0.15.0
+   Compiling rustybuzz v0.20.1
+   Compiling svgtypes v0.15.3
+   Compiling document-features v0.2.12
+   Compiling read-fonts v0.39.2
+   Compiling wgpu-core-deps-windows-linux-android v27.0.0
+   Compiling enumflags2 v0.7.12
+   Compiling reshiki-qcdata v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/qcdata)
+   Compiling zcheapstr v1.4.0
+   Compiling calloop v0.14.5
+   Compiling thiserror-impl v1.0.69
+   Compiling polycool v0.4.0
+   Compiling http v1.6.0
+   Compiling simplecss v0.2.2
+   Compiling usvg v0.45.1 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/usvg)
+   Compiling kamadak-exif v0.6.2
+   Compiling chrono v0.4.46
+   Compiling zvariant v5.15.1
+   Compiling kurbo v0.13.2
+   Compiling thiserror v1.0.69
+   Compiling calloop-wayland-source v0.4.2
+   Compiling blocking v1.7.0
+   Compiling wgpu-core v27.0.3
+   Compiling cosmolkit-alignment v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling cosmolkit-forcefields v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling async-lock v3.5.0
+   Compiling rustls-pki-types v1.16.0
+   Compiling reshiki-chemistry v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/chemistry)
+   Compiling wayland-protocols-misc v0.3.12
+   Compiling wayland-protocols-experimental v20250721.0.1
+   Compiling tokio-util v0.7.20
+   Compiling nazuchem-ir v0.3.0 (https://github.com/Ameyanagi/nazuchem?rev=bb56c8810369458b484f8f040a17b25d2209e3af#bb56c881)
+   Compiling rgb v0.8.53
+   Compiling serde_bytes v0.11.19
+   Compiling getrandom v0.2.17
+   Compiling cpu-time v1.0.0
+   Compiling ipnet v2.12.3
+   Compiling io-lifetimes v3.0.2
+   Compiling x11rb v0.13.2
+   Compiling wgpu v27.0.1
+   Compiling cosmolkit-inchi v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling resvg v0.45.1
+   Compiling smithay-client-toolkit v0.20.0
+   Compiling cosmolkit-conformer v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling calloop v0.13.0
+   Compiling zbus_names v4.3.5
+   Compiling write-fonts v0.48.1
+   Compiling iced_graphics v0.14.0
+   Compiling http-body v1.1.0
+   Compiling skrifa v0.42.1
+   Compiling async-signal v0.2.15
+   Compiling cosmolkit-smiles v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling reshiki-model v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/model)
+   Compiling cosmolkit-stereo v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling cosmolkit-io v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling rand_core v0.9.5
+   Compiling ppv-lite86 v0.2.21
+   Compiling num-integer v0.1.47
+   Compiling rustls v0.23.47
+   Compiling io-extras v0.19.1
+   Compiling pdf-writer v0.12.1
+   Compiling lyon_tessellation v1.0.23
+   Compiling directories-next v2.0.0
+   Compiling rand_chacha v0.9.0
+   Compiling cosmolkit v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling async-process v2.6.0
+   Compiling subsetter v0.2.6
+   Compiling zbus_macros v5.19.0
+   Compiling calloop-wayland-source v0.3.0
+   Compiling smithay-clipboard v0.7.3 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/smithay-clipboard)
+   Compiling rustls-webpki v0.103.17
+   Compiling etagere v0.2.15
+   Compiling iced_debug v0.14.0
+   Compiling async-executor v1.14.1
+   Compiling lyon_algorithms v1.0.22
+   Compiling async-broadcast v0.7.2
+   Compiling tempfile v3.27.0
+   Compiling owned_ttf_parser v0.25.3
+   Compiling async-recursion v1.2.0
+   Compiling async-trait v0.1.92
+   Compiling serde_repr v0.1.21
+   Compiling sync_wrapper v1.0.3
+   Compiling ordered-stream v0.2.1
+   Compiling ahash v0.8.17
+   Compiling ab_glyph v0.2.33
+   Compiling zbus v5.19.0
+   Compiling cryoglyph v0.1.0
+   Compiling want v0.3.2
+   Compiling lyon v1.0.19
+   Compiling fs-set-times v0.20.4
+   Compiling smithay-client-toolkit v0.19.2
+   Compiling svg2pdf v0.13.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/svg2pdf)
+   Compiling reshiki-geometry v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/native/geometry)
+   Compiling rand v0.9.5
+   Compiling trash v5.3.0
+   Compiling h2 v0.4.21
+   Compiling guillotiere v0.6.2
+   Compiling reshiki-optimize v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/optimize)
+   Compiling cosmolkit-depict v0.6.6 (https://github.com/Ameyanagi/COSMolKit.git?rev=c753835e5bef582bb737c7a19819633df32dff76#c753835e)
+   Compiling ref-cast-impl v1.0.27
+   Compiling serde_derive_internals v0.30.0
+   Compiling anyhow v1.0.105
+   Compiling cap-primitives v4.0.3
+   Compiling reshiki-io v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/io)
+   Compiling schemars_derive v1.2.3
+   Compiling ref-cast v1.0.27
+   Compiling hyper v1.13.1
+   Compiling iced_wgpu v0.14.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/iced_wgpu)
+   Compiling sctk-adwaita v0.10.1
+   Compiling cipher v0.4.4
+   Compiling clipboard_wayland v0.2.2
+   Compiling num-iter v0.1.46
+   Compiling num-bigint v0.4.8
+   Compiling clipboard_x11 v0.4.3
+   Compiling iced_runtime v0.14.0
+   Compiling xkbcommon-dl v0.4.2
+   Compiling wayland-protocols-plasma v0.3.12
+   Compiling regex-syntax v0.8.12
+   Compiling openssl-probe v0.2.2
+   Compiling winit v0.30.13
+   Compiling tower v0.5.3
+   Compiling hyper-util v0.1.22
+   Compiling rustls-native-certs v0.8.5
+   Compiling schemars v1.2.3
+   Compiling regex-automata v0.4.19
+   Compiling iced_program v0.14.0
+   Compiling window_clipboard v0.5.1 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/window_clipboard)
+   Compiling num-rational v0.4.2
+   Compiling iced_renderer v0.14.0
+   Compiling cap-std v4.0.3
+   Compiling tokio-rustls v0.26.6
+   Compiling async-fs v2.3.0
+   Compiling async-net v2.0.0
+   Compiling nazuchem-kernel v0.3.0 (https://github.com/Ameyanagi/nazuchem?rev=bb56c8810369458b484f8f040a17b25d2209e3af#bb56c881)
+   Compiling num-complex v0.4.6
+   Compiling rmcp v3.5.1
+   Compiling reshiki-xtb-worker v0.18.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/xtb-worker)
+   Compiling num v0.4.3
+   Compiling ashpd v0.11.1
+   Compiling hyper-rustls v0.27.11
+   Compiling reshiki-agent v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/agent)
+   Compiling reshiki v0.18.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki)
+   Compiling iced_widget v0.14.2 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/iced_widget)
+warning: use of deprecated constant `std::f32::INFINITY`: replaced by the `INFINITY` associated constant on `f32`
+   --> vendor/iced_widget/src/pick_list.rs:375:22
+    |
+375 |                 f32::INFINITY,
+    |                      ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: `iced_widget` (lib) generated 1 warning
+   Compiling iced_winit v0.14.1 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/vendor/iced_winit)
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:612:55
+    |
+612 |         let event = if let Ok(event) = event_receiver.try_next() {
+    |                                                       ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:312:64
+    |
+312 |                     task::Poll::Pending => match self.receiver.try_next() {
+    |                                                                ^^^^^^^^
+
+warning: `iced_winit` (lib) generated 2 warnings
+   Compiling regex v1.13.2
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling tower-http v0.6.11
+   Compiling num-bigint-dig v0.9.1
+   Compiling aes v0.8.4
+   Compiling cbc v0.1.2
+   Compiling ashpd v0.13.13
+   Compiling http-body-util v0.1.5
+   Compiling md-5 v0.10.6
+   Compiling typed-path v0.13.0
+   Compiling zip v9.4.1
+   Compiling reshiki-mlip v0.18.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/mlip)
+   Compiling oo7 v0.6.0
+   Compiling reqwest v0.13.5
+   Compiling nazuchem-n2s v0.3.0 (https://github.com/Ameyanagi/nazuchem?rev=bb56c8810369458b484f8f040a17b25d2209e3af#bb56c881)
+   Compiling iced v0.14.0
+   Compiling reshiki-mcp v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/mcp)
+   Compiling rfd v0.15.4
+   Compiling open v5.4.5
+   Compiling reshiki-xtb-jobs v0.18.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/crates/xtb-jobs)
+   Compiling nazuchem-s2n v0.3.0 (https://github.com/Ameyanagi/nazuchem?rev=bb56c8810369458b484f8f040a17b25d2209e3af#bb56c881)
+   Compiling reshiki-linux v0.1.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki/native/linux)
+   Compiling cfb v0.17.0
+   Compiling accesskit v0.24.1
+    Finished `release` profile [optimized + debuginfo] target(s) in 94m 30s
+[Desktop Entry]
+Name=ReShiki (git)
+Type=Application
+Exec=/usr/bin/reshiki-git %U
+TryExec=/usr/bin/reshiki-git
+Icon=reshiki-git
+MimeType=chemical/x-mdl-molfile;chemical/x-mdl-rxnfile;chemical/x-smiles;chemical/x-cml;chemical/x-inchi;
+StartupNotify=true
+Categories=Education;Science;Chemistry;
+StartupWMClass=reshiki-git
+Saved working directory and index state WIP on (no branch): 28549c6eb Merge pull request #1810 from Ameyanagi/feat/coordgen-macrocycles
+28549c6ebf5c764f740497ef4f0687a343e792c7
+Updated registry for reshiki-git to version 28549c6ebf5c764f740497ef4f0687a343e792c7
+[VERSION] reshiki-git: 28549c6ebf5c764f740497ef4f0687a343e792c7
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package reshiki-git in /var/lib/custom-packages/
+Updating Python packages via pip...
+Requirement already satisfied: affine in /usr/lib/python3.15/site-packages (3.0.1)
+Requirement already satisfied: alabaster in /usr/lib/python3.15/site-packages (1.0.0)
+Requirement already satisfied: anyio in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: appdirs in /usr/lib/python3.15/site-packages (1.4.4)
+Requirement already satisfied: argcomplete in /usr/lib/python3.15/site-packages (3.7.2)
+Collecting argcomplete
+  Using cached argcomplete-3.9.3-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: arrow in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: asgiref in /usr/lib/python3.15/site-packages (3.13.0)
+Collecting asgiref
+  Using cached asgiref-3.14.0-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: astroid in /usr/lib/python3.15/site-packages (4.3.4)
+Collecting astroid
+  Using cached astroid-4.4.2-py3-none-any.whl.metadata (4.3 kB)
+Requirement already satisfied: asttokens in /usr/lib/python3.15/site-packages (3.0.2)
+Requirement already satisfied: attrs in /usr/lib/python3.15/site-packages (26.1.0)
+Requirement already satisfied: babel in /usr/lib/python3.15/site-packages (2.18.0)
+Collecting babel
+  Using cached babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: beautifulsoup4 in /usr/lib/python3.15/site-packages (4.15.0)
+Requirement already satisfied: black in /usr/lib/python3.15/site-packages (26.10.1)
+Collecting black
+  Using cached black-26.12.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (124 kB)
+Requirement already satisfied: bleach in /usr/lib/python3.15/site-packages (6.4.0)
+Requirement already satisfied: brotli in /usr/lib/python3.15/site-packages (1.2.1)
+Requirement already satisfied: build in /usr/lib/python3.15/site-packages (1.6.1)
+Requirement already satisfied: cclib in /usr/lib/python3.15/site-packages (1.8.1)
+Requirement already satisfied: certifi in /usr/lib/python3.15/site-packages (2026.10.23)
+Collecting certifi
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: cffi in /usr/lib/python3.15/site-packages (2.1.1)
+Requirement already satisfied: chardet in /usr/lib/python3.15/site-packages (5.2.0)
+Collecting chardet
+  Using cached chardet-7.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Requirement already satisfied: click in /usr/lib/python3.15/site-packages (8.5.1)
+Requirement already satisfied: colorama in /usr/lib/python3.15/site-packages (0.4.6)
+Requirement already satisfied: columnize in /usr/lib/python3.15/site-packages (0.3.11)
+Requirement already satisfied: comm in /usr/lib/python3.15/site-packages (0.2.3)
+Requirement already satisfied: contourpy in /usr/lib/python3.15/site-packages (1.4.0)
+Requirement already satisfied: cryptography in /usr/lib/python3.15/site-packages (50.0.2)
+Collecting cryptography
+  Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+Requirement already satisfied: cssselect in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: cycler in /usr/lib/python3.15/site-packages (0.12.1)
+Requirement already satisfied: dateutils in /usr/lib/python3.15/site-packages (0.6.12)
+Requirement already satisfied: debugpy in /usr/lib/python3.15/site-packages (1.8.22)
+Collecting debugpy
+  Using cached debugpy-1.8.23-cp315-cp315-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+Requirement already satisfied: decorator in /usr/lib/python3.15/site-packages (5.3.2)
+Requirement already satisfied: defusedxml in /usr/lib/python3.15/site-packages (0.7.1)
+Requirement already satisfied: dill in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: docutils in /usr/lib/python3.15/site-packages (0.22.4)
+Collecting docutils
+  Using cached docutils-0.23.2-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: doxypypy in /usr/lib/python3.15/site-packages (0.8.8.7)
+Requirement already satisfied: doxyqml in /usr/lib/python3.15/site-packages (0.6.0)
+Requirement already satisfied: editables in /usr/lib/python3.15/site-packages (0.6)
+Requirement already satisfied: executing in /usr/lib/python3.15/site-packages (2.3.0)
+Requirement already satisfied: fastjsonschema in /usr/lib/python3.15/site-packages (2.22.3)
+Requirement already satisfied: flake8 in /usr/lib/python3.15/site-packages (7.5.0)
+Requirement already satisfied: flexcache in /usr/lib/python3.15/site-packages (0.3)
+Requirement already satisfied: flexparser in /usr/lib/python3.15/site-packages (0.4)
+Requirement already satisfied: flit_core in /usr/lib/python3.15/site-packages (4.2.0)
+Requirement already satisfied: fonttools in /usr/lib/python3.15/site-packages (4.68.0)
+Collecting fonttools
+  Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Requirement already satisfied: fqdn in /usr/lib/python3.15/site-packages (1.6.0)
+Requirement already satisfied: gobject in /usr/lib/python3.15/site-packages (0.1.0)
+Requirement already satisfied: h11 in /usr/lib/python3.15/site-packages (0.16.0)
+Requirement already satisfied: hatchling in /usr/lib/python3.15/site-packages (1.33.0)
+Requirement already satisfied: html5lib in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: httpcore in /usr/lib/python3.15/site-packages (1.0.9)
+Requirement already satisfied: httpx in /usr/lib/python3.15/site-packages (0.28.1)
+Collecting httpx
+  Using cached httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: idna in /usr/lib/python3.15/site-packages (3.20)
+Collecting idna
+  Using cached idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Requirement already satisfied: imagesize in /usr/lib/python3.15/site-packages (2.0.1)
+Requirement already satisfied: installer in /usr/lib/python3.15/site-packages (1.1.0)
+Requirement already satisfied: ipykernel in /usr/lib/python3.15/site-packages (7.4.0)
+Requirement already satisfied: ipython in /usr/lib/python3.15/site-packages (9.18.1)
+Collecting ipython
+  Using cached ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: ipython_pygments_lexers in /usr/lib/python3.15/site-packages (1.1.1)
+Collecting ipython_pygments_lexers
+  Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+Requirement already satisfied: isoduration in /usr/lib/python3.15/site-packages (20.11.0)
+Requirement already satisfied: isort in /usr/lib/python3.15/site-packages (9.0.2)
+Requirement already satisfied: jedi in /usr/lib/python3.15/site-packages (0.20.1)
+Collecting jedi
+  Using cached jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+Requirement already satisfied: json5 in /usr/lib/python3.15/site-packages (0.17.3)
+Requirement already satisfied: jsonpointer in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: jsonschema in /usr/lib/python3.15/site-packages (4.26.0)
+Requirement already satisfied: jupyter_builder in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting jupyter_builder
+  Using cached jupyter_builder-1.4.0-py3-none-any.whl.metadata (9.0 kB)
+Requirement already satisfied: jupyter_client in /usr/lib/python3.15/site-packages (8.10.0)
+Requirement already satisfied: jupyter_core in /usr/lib/python3.15/site-packages (5.9.1)
+Requirement already satisfied: jupyter_server in /usr/lib/python3.15/site-packages (2.21.1)
+Collecting jupyter_server
+  Using cached jupyter_server-2.21.3-py3-none-any.whl.metadata (8.6 kB)
+Requirement already satisfied: jupyter_server_terminals in /usr/lib/python3.15/site-packages (0.5.4)
+Requirement already satisfied: jupyterlab in /usr/lib/python3.15/site-packages (4.6.6)
+Collecting jupyterlab
+  Using cached jupyterlab-4.7.0-py3-none-any.whl.metadata (14 kB)
+Requirement already satisfied: jupyterlab_pygments in /usr/lib/python3.15/site-packages (0.3.0)
+Requirement already satisfied: jupyterlab_server in /usr/lib/python3.15/site-packages (2.28.1)
+Collecting jupyterlab_server
+  Using cached jupyterlab_server-2.29.0-py3-none-any.whl.metadata (5.8 kB)
+Requirement already satisfied: kiwisolver in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: lark in /usr/lib/python3.15/site-packages (1.3.1)
+Requirement already satisfied: lxml in /usr/lib/python3.15/site-packages (6.1.3)
+Collecting lxml
+  Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+Requirement already satisfied: mathics3_notebook_frontends in /usr/lib/python3.15/site-packages (1.0.1)
+Requirement already satisfied: mathicsscript in /usr/lib/python3.15/site-packages (10.0.0)
+Requirement already satisfied: matplotlib in /usr/lib/python3.15/site-packages (3.11.2)
+Requirement already satisfied: mccabe in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: meson in /usr/lib/python3.15/site-packages (1.12.1)
+Collecting meson
+  Using cached meson-1.13.0-py3-none-any.whl.metadata (1.7 kB)
+Requirement already satisfied: metakernel in /usr/lib/python3.15/site-packages (1.0.7)
+Requirement already satisfied: mistune in /usr/lib/python3.15/site-packages (3.4.0)
+Requirement already satisfied: mpmath in /usr/lib/python3.15/site-packages (1.3.0)
+Collecting mpmath
+  Using cached mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Requirement already satisfied: msgpack in /usr/lib/python3.15/site-packages (1.2.4)
+Requirement already satisfied: mypy_extensions in /usr/lib/python3.15/site-packages (1.2.0)
+Requirement already satisfied: narwhals in /usr/lib/python3.15/site-packages (2.29.0)
+Collecting narwhals
+  Using cached narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: nbclient in /usr/lib/python3.15/site-packages (0.11.0)
+Requirement already satisfied: nbconvert in /usr/lib/python3.15/site-packages (7.17.2)
+Collecting nbconvert
+  Using cached nbconvert-7.18.0-py3-none-any.whl.metadata (8.4 kB)
+Requirement already satisfied: nbformat in /usr/lib/python3.15/site-packages (5.11.1)
+Requirement already satisfied: networkx in /usr/lib/python3.15/site-packages (3.7)
+Requirement already satisfied: notebook_shim in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: numpy in /usr/lib/python3.15/site-packages (2.5.5)
+Requirement already satisfied: octave_kernel in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: packaging in /usr/lib/python3.15/site-packages (26.3)
+Collecting packaging
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: palettable in /usr/lib/python3.15/site-packages (3.3.3)
+Requirement already satisfied: pandocfilters in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: parameterized in /usr/lib/python3.15/site-packages (0.9.0)
+Requirement already satisfied: parso in /usr/lib/python3.15/site-packages (0.8.7)
+Collecting parso
+  Using cached parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+Requirement already satisfied: pathspec in /usr/lib/python3.15/site-packages (1.1.1)
+Requirement already satisfied: periodictable in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: pexpect in /usr/lib/python3.15/site-packages (4.9.0)
+Requirement already satisfied: pillow in /usr/lib/python3.15/site-packages (13.0.0)
+Requirement already satisfied: pip in /usr/lib/python3.15/site-packages (26.3)
+Collecting pip
+  Using cached pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: platformdirs in /usr/lib/python3.15/site-packages (4.14.8)
+Collecting platformdirs
+  Using cached platformdirs-4.16.0-py3-none-any.whl.metadata (5.7 kB)
+Requirement already satisfied: pluggy in /usr/lib/python3.15/site-packages (1.7.0)
+Requirement already satisfied: prometheus_client in /usr/lib/python3.15/site-packages (0.26.0)
+Collecting prometheus_client
+  Using cached prometheus_client-0.27.0-py3-none-any.whl.metadata (2.0 kB)
+Requirement already satisfied: prompt_toolkit in /usr/lib/python3.15/site-packages (3.0.53)
+Requirement already satisfied: psutil in /usr/lib/python3.15/site-packages (7.2.2)
+Requirement already satisfied: ptyprocess in /usr/lib/python3.15/site-packages (0.7.0)
+Requirement already satisfied: pure_eval in /usr/lib/python3.15/site-packages (0.2.4)
+Requirement already satisfied: pwquality in /usr/lib/python3.15/site-packages (1.5.0)
+Requirement already satisfied: pyasn1 in /usr/lib/python3.15/site-packages (0.6.5)
+Requirement already satisfied: pybind11 in /usr/lib/python3.15/site-packages (3.1.0)
+Requirement already satisfied: pycairo in /usr/lib/python3.15/site-packages (1.29.2)
+Requirement already satisfied: pycodestyle in /usr/lib/python3.15/site-packages (2.15.0)
+Requirement already satisfied: pycparser in /usr/lib/python3.15/site-packages (3.12)
+Requirement already satisfied: pydeck in /usr/lib/python3.15/site-packages (0.9.3)
+Collecting pydeck
+  Using cached pydeck-0.9.4-py2.py3-none-any.whl.metadata (4.2 kB)
+Requirement already satisfied: pyelftools in /usr/lib/python3.15/site-packages (0.33)
+Requirement already satisfied: pyflakes in /usr/lib/python3.15/site-packages (4.1.0)
+Requirement already satisfied: pygdbmi in /usr/lib/python3.15/site-packages (0.11.0.0)
+Requirement already satisfied: pylint in /usr/lib/python3.15/site-packages (4.1.4)
+Collecting pylint
+  Using cached pylint-4.2.1-py3-none-any.whl.metadata (11 kB)
+Requirement already satisfied: Pympler in /usr/lib/python3.15/site-packages (1.1)
+Requirement already satisfied: pyparsing in /usr/lib/python3.15/site-packages (3.3.3)
+Collecting pyparsing
+  Using cached pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Requirement already satisfied: pyproject_hooks in /usr/lib/python3.15/site-packages (1.3.3)
+Requirement already satisfied: pyserial in /usr/lib/python3.15/site-packages (3.5)
+Requirement already satisfied: pyte in /usr/lib/python3.15/site-packages (0.8.2)
+Requirement already satisfied: pytokens in /usr/lib/python3.15/site-packages (0.4.1)
+Requirement already satisfied: pytz in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: pyzmq in /usr/lib/python3.15/site-packages (27.3.0)
+Requirement already satisfied: rasterio in /usr/lib/python3.15/site-packages (1.5.2)
+Requirement already satisfied: rdflib in /usr/lib/python3.15/site-packages (7.6.0)
+Requirement already satisfied: referencing in /usr/lib/python3.15/site-packages (0.37.0)
+Requirement already satisfied: requests in /usr/lib/python3.15/site-packages (2.34.2)
+Requirement already satisfied: rnc2rng in /usr/lib/python3.15/site-packages (2.8.0)
+Collecting rnc2rng
+  Using cached rnc2rng-2.9.0-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: rply in /usr/lib/python3.15/site-packages (0.7.8)
+Requirement already satisfied: scikit_build_core in /usr/lib/python3.15/site-packages (1.1.2)
+Collecting scikit_build_core
+  Using cached scikit_build_core-1.2.1-py3-none-any.whl.metadata (19 kB)
+Requirement already satisfied: scipy in /usr/lib/python3.15/site-packages (1.18.1)
+Requirement already satisfied: scour in /usr/lib/python3.15/site-packages (0.38.2)
+Requirement already satisfied: setuptools in /usr/lib/python3.15/site-packages (84.2.1)
+Requirement already satisfied: sip in /usr/lib/python3.15/site-packages (6.17.3)
+Collecting sip
+  Using cached sip-6.17.4-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: six in /usr/lib/python3.15/site-packages (1.17.0)
+Requirement already satisfied: smartypants in /usr/lib/python3.15/site-packages (2.0.2)
+Requirement already satisfied: snowballstemmer in /usr/lib/python3.15/site-packages (3.1.1)
+Collecting snowballstemmer
+  Using cached snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+Requirement already satisfied: soupsieve in /usr/lib/python3.15/site-packages (4.1.3)
+Collecting soupsieve
+  Using cached soupsieve-4.1.6-py3-none-any.whl.metadata (4.4 kB)
+Requirement already satisfied: sphinx_lv2_theme in /usr/lib/python3.15/site-packages (1.4.6)
+Requirement already satisfied: sphinxygen in /usr/lib/python3.15/site-packages (1.0.12)
+Requirement already satisfied: sqlparse in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: sympy in /usr/lib/python3.15/site-packages (1.14.0)
+Requirement already satisfied: terminado in /usr/lib/python3.15/site-packages (0.18.1)
+Collecting terminado
+  Using cached terminado-0.19.0-py3-none-any.whl.metadata (6.4 kB)
+Requirement already satisfied: tinycss2 in /usr/lib/python3.15/site-packages (1.5.1)
+Requirement already satisfied: tomlkit in /usr/lib/python3.15/site-packages (0.15.2)
+Collecting tomlkit
+  Using cached tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Requirement already satisfied: tornado in /usr/lib/python3.15/site-packages (6.6.1)
+Collecting tornado
+  Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+Requirement already satisfied: traitlets in /usr/lib/python3.15/site-packages (5.16.1)
+Requirement already satisfied: typing_extensions in /usr/lib/python3.15/site-packages (4.16.0)
+Requirement already satisfied: typogrify in /usr/lib/python3.15/site-packages (2.1.0)
+Requirement already satisfied: tzdata in /usr/lib/python3.15/site-packages (2026.6)
+Requirement already satisfied: urllib3 in /usr/lib/python3.15/site-packages (2.8.0)
+Collecting urllib3
+  Using cached urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Requirement already satisfied: wcwidth in /usr/lib/python3.15/site-packages (0.9.4)
+Collecting wcwidth
+  Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Requirement already satisfied: webcolors in /usr/lib/python3.15/site-packages (25.10.0)
+Requirement already satisfied: webencodings in /usr/lib/python3.15/site-packages (0.6.1)
+Requirement already satisfied: wheel in /usr/lib/python3.15/site-packages (0.48.0)
+Requirement already satisfied: python-dateutil>=2.7.0 in /usr/lib/python3.15/site-packages (from arrow) (3.0.0)
+Requirement already satisfied: trove-classifiers in /usr/lib/python3.15/site-packages (from hatchling) (2026.6.1.19)
+Requirement already satisfied: matplotlib-inline>=0.1 in /usr/lib/python3.15/site-packages (from ipykernel) (0.2.2)
+Requirement already satisfied: nest-asyncio2>=1.7.0 in /usr/lib/python3.15/site-packages (from ipykernel) (1.7.4)
+Requirement already satisfied: pygments>=2.14.0 in /usr/lib/python3.15/site-packages (from ipython) (2.21.0)
+Requirement already satisfied: stack_data>=0.6.0 in /usr/lib/python3.15/site-packages (from ipython) (0.6.3)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /usr/lib/python3.15/site-packages (from jsonschema) (2025.9.1)
+Requirement already satisfied: rpds-py>=0.25.0 in /usr/lib/python3.15/site-packages (from jsonschema) (2026.9.1)
+Requirement already satisfied: argon2-cffi>=21.1 in /usr/lib/python3.15/site-packages (from jupyter_server) (25.1.0)
+Requirement already satisfied: jinja2>=3.0.3 in /usr/lib/python3.15/site-packages (from jupyter_server) (3.1.6)
+Requirement already satisfied: jupyter-events>=0.11.0 in /usr/lib/python3.15/site-packages (from jupyter_server) (0.12.1)
+Requirement already satisfied: send2trash>=1.8.2 in /usr/lib/python3.15/site-packages (from jupyter_server) (2.1.0)
+Requirement already satisfied: websocket-client>=1.7 in /usr/lib/python3.15/site-packages (from jupyter_server) (1.9.2)
+Requirement already satisfied: async-lru>=2.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.4.0)
+Collecting httpx2<3,>=2 (from jupyterlab)
+  Using cached httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+Requirement already satisfied: jupyter-lsp>=2.0.0 in /usr/lib/python3.15/site-packages (from jupyterlab) (2.3.1)
+Collecting httpcore2==2.18.1 (from httpx2<3,>=2->jupyterlab)
+  Using cached httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+Collecting truststore>=0.10 (from httpx2<3,>=2->jupyterlab)
+  Using cached truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Requirement already satisfied: Mathics3>=10.0.1 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (10.0.1)
+Requirement already satisfied: charset-normalizer<4.0.0,>=2.0.0 in /usr/lib/python3.15/site-packages (from mathics3_notebook_frontends) (3.5.2)
+Requirement already satisfied: Mathics3_Scanner>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.1)
+Requirement already satisfied: Mathics3_pygments>=10.0.0 in /usr/lib/python3.15/site-packages (from mathicsscript) (10.0.0)
+Requirement already satisfied: term-background>=1.0.5 in /usr/lib/python3.15/site-packages (from mathicsscript) (1.0.5)
+Requirement already satisfied: markupsafe>=2.0 in /usr/lib/python3.15/site-packages (from nbconvert) (3.0.4)
+Collecting turbohtml>=1.16.1 (from nbconvert)
+  Using cached turbohtml-1.17.5-cp315-cp315-manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+Requirement already satisfied: sphinx in /usr/lib/python3.15/site-packages (from sphinx_lv2_theme) (9.1.0)
+Requirement already satisfied: argon2-cffi-bindings in /usr/lib/python3.15/site-packages (from argon2-cffi>=21.1->jupyter_server) (26.1.0)
+Requirement already satisfied: python-json-logger>=2.0.4 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (4.2.0)
+Requirement already satisfied: pyyaml>=5.3 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (6.0.3)
+Requirement already satisfied: rfc3339-validator in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.4)
+Requirement already satisfied: rfc3986-validator>=0.1.1 in /usr/lib/python3.15/site-packages (from jupyter-events>=0.11.0->jupyter_server) (0.1.1)
+Requirement already satisfied: rfc3987-syntax>=1.1.0 in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.1.0)
+Requirement already satisfied: uri-template in /usr/lib/python3.15/site-packages (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter_server) (1.3.0)
+Requirement already satisfied: pint>=0.24 in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (0.26.2)
+Requirement already satisfied: Timed-Threads in /usr/lib/python3.15/site-packages (from Mathics3>=10.0.1->mathics3_notebook_frontends) (2.0.0)
+Requirement already satisfied: sphinxcontrib-applehelp>=1.0.7 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-devhelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-htmlhelp>=2.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.1.0)
+Requirement already satisfied: sphinxcontrib-jsmath>=1.0.1 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (1.0.1)
+Requirement already satisfied: sphinxcontrib-qthelp>=1.0.6 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: sphinxcontrib-serializinghtml>=1.1.9 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (2.0.0)
+Requirement already satisfied: roman-numerals>=1.0.0 in /usr/lib/python3.15/site-packages (from sphinx->sphinx_lv2_theme) (4.1.0)
+Using cached argcomplete-3.9.3-py3-none-any.whl (45 kB)
+Using cached asgiref-3.14.0-py3-none-any.whl (28 kB)
+Using cached astroid-4.4.2-py3-none-any.whl (304 kB)
+Using cached babel-2.19.0-py3-none-any.whl (11.0 MB)
+Using cached black-26.12.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (2.0 MB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached cryptography-51.0.1-cp315-abi3.abi3t-manylinux_2_34_x86_64.whl (5.2 MB)
+Using cached debugpy-1.8.23-cp315-cp315-manylinux_2_34_x86_64.whl (4.0 MB)
+Using cached fonttools-4.69.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+Using cached httpx-0.29.0-py3-none-any.whl (73 kB)
+Using cached idna-3.22-py3-none-any.whl (70 kB)
+Using cached ipython-9.19.1-py3-none-any.whl (649 kB)
+Using cached ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+Using cached jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+Using cached parso-0.8.8-py2.py3-none-any.whl (107 kB)
+Using cached jupyter_builder-1.4.0-py3-none-any.whl (955 kB)
+Using cached jupyter_server-2.21.3-py3-none-any.whl (395 kB)
+Using cached jupyterlab-4.7.0-py3-none-any.whl (17.3 MB)
+Using cached jupyterlab_server-2.29.0-py3-none-any.whl (60 kB)
+Using cached httpx2-2.18.1-py3-none-any.whl (99 kB)
+Using cached httpcore2-2.18.1-py3-none-any.whl (87 kB)
+Using cached lxml-6.2.1-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+Using cached urllib3-2.8.1-py3-none-any.whl (137 kB)
+Using cached meson-1.13.0-py3-none-any.whl (1.1 MB)
+Using cached narwhals-2.31.0-py3-none-any.whl (510 kB)
+Using cached nbconvert-7.18.0-py3-none-any.whl (266 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pip-26.3.1-py3-none-any.whl (2.0 MB)
+Using cached platformdirs-4.16.0-py3-none-any.whl (95 kB)
+Using cached prometheus_client-0.27.0-py3-none-any.whl (68 kB)
+Using cached pydeck-0.9.4-py2.py3-none-any.whl (13.1 MB)
+Using cached pylint-4.2.1-py3-none-any.whl (604 kB)
+Using cached pyparsing-3.3.4-py3-none-any.whl (124 kB)
+Using cached rnc2rng-2.9.0-py3-none-any.whl (16 kB)
+Using cached scikit_build_core-1.2.1-py3-none-any.whl (300 kB)
+Using cached sip-6.17.4-py3-none-any.whl (3.5 MB)
+Using cached snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+Using cached soupsieve-4.1.6-py3-none-any.whl (66 kB)
+Using cached terminado-0.19.0-py3-none-any.whl (21 kB)
+Using cached tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Using cached tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+Using cached wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+Using cached truststore-0.10.5-py3-none-any.whl (19 kB)
+Using cached turbohtml-1.17.5-cp315-cp315-manylinux_2_28_x86_64.whl (2.3 MB)
+WARNING: Error parsing dependencies of certifi: No package metadata was found.
+WARNING: Error parsing dependencies of wcwidth: No package metadata was found.
+Installing collected packages: wcwidth, urllib3, turbohtml, truststore, tornado, tomlkit, soupsieve, snowballstemmer, pyparsing, prometheus_client, platformdirs, pip, parso, packaging, narwhals, meson, lxml, ipython_pygments_lexers, idna, fonttools, debugpy, certifi, babel, astroid, asgiref, argcomplete, terminado, sip, scikit_build_core, rnc2rng, pylint, pydeck, jedi, httpcore2, cryptography, black, jupyter_builder, ipython, httpx2, httpx, nbconvert, jupyter_server, jupyterlab_server, jupyterlab
+  Attempting uninstall: wcwidth
+ERROR: Could not install packages due to an OSError: No package metadata was found.
+
+
+Checking system health before committing updates...
+System healthy. Triggering automated registry commit...
+Committing updates in /var/lib/custom-packages: Updating packages
+[master 1c3ff20] Updating packages
+ 3 files changed, 97 insertions(+), 74 deletions(-)
+Pushing changes in /var/lib/custom-packages...
+Committing changes in ~/build_duration: Updating packages
+[master 84fff80] Updating packages
+ 3 files changed, 3 insertions(+)
+Pushing changes in ~/build_duration...
+r13.1-51
+r13.1-912
+[LFS-AUTOBUILD] Generating dependency and package caches. This ensures accurate and fast cleanup...
+Building dependency cache (searching )...
+Dependency cache built.
+[LFS-AUTOBUILD] Caches generated. Evaluating system libraries...
+cand_dir=/usr/lib
+cand_base=libAppStreamQt.so.1.2.3
+cand_sobase=libAppStreamQt.so
+search_base=libAppStreamQt
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libappstream.so.1.2.3
+cand_sobase=libappstream.so
+search_base=libappstream
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libgio-2.0.so.0.9100.0
+cand_sobase=libgio.so
+search_base=libgio
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libglib-2.0.so.0.9100.0
+cand_sobase=libglib.so
+search_base=libglib
+replacement_found=true
+cand_dir=/usr/lib
+cand_base=libgmodule-2.0.so.0.9100.0
+cand_sobase=libgmodule.so
+search_base=libgmodule
+replacement_found=true
+Skipping registered directory: /usr/lib/gnome-settings-daemon-3.0 (belongs to an installed package)
+Skipping registered directory: /usr/lib/gtk-3.0 (belongs to an installed package)
+------------------------------------------------
+Checking obsolete version (file): libAppStreamQt.so.1.2.3
+Path: /usr/lib/libAppStreamQt.so.1.2.3
+Skipping generic/unsafe name 'libAppStreamQt.so.' to prevent false positive matches.
+i_dir=/usr/lib
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libAppStreamQt.so.1.2.3...
+------------------------------------------------
+Checking obsolete version (file): libappstream.so.1.2.3
+Path: /usr/lib/libappstream.so.1.2.3
+Skipping generic/unsafe name 'libappstream.so.' to prevent false positive matches.
+i_dir=/usr/lib
+i_base=libAppStreamQt.so.1.2.3
+i_sobase=libAppStreamQt.so
+replacement_found=true
+Result: Unused. Deleting /usr/lib/libappstream.so.1.2.3...
+------------------------------------------------
+Checking obsolete version (file): libgio-2.0.so.0.9100.0
+Path: /usr/lib/libgio-2.0.so.0.9100.0
+Skipping generic/unsafe name 'libgio-2.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 87 remaining dependents.
+Names tracked: libgio-2.0.so.0 libgio-2.0.so.0.9100.0
+Example dependents: ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libappindicator.so.1 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libnotify.so.4 ...
+Warning: No parent package found for ANY of the 87 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libgio-2.0.so.0.9100.0:
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libappindicator.so.1
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libnotify.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libappindicator.so.1
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libindicator.so.7
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libnotify.so.4
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/bin/codex-voice-host
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtpmanager.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/bin/codex-voice-host
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtpmanager.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./lfs_packaging/gedit/gedit/build/gedit/gedit
+  - ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/bookmarks/libbookmarks.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/codecomment/libcodecomment.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/drawspaces/libdrawspaces.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/filebrowser/libfilebrowser.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/modelines/libmodelines.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/sort/libsort.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/spell/libspell.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/time/libtime.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/wordcompletion/libwordcompletion.so
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/amtk/libgedit-amtk-5.so.0
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-headerbar
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-traditional-ui
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-action-map
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/gfls/libgedit-gfls-1.so.0
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-gui
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-program
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-test-race-read-content
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-input-stream
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-completion
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-search
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer-input-stream
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-model
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-words
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-iter
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-languagemanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language-specs
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-mark
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-regex
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-region
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-search-context
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-space-drawer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-style
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-stylescheme
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschememanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschemeparser
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-undo-manager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-view
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tepl/libgedit-tepl-6.so.5
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-gutter-renderer-folds
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-dialog
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-widget
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-switcher-menu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-space-drawer-prefs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-status-menu-button
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-tab
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-code-comment
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-utils-gsettings
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-icu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-info-bar
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata-manager
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-item
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-simple
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-view
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libgio-2.0.so.0.9100.0.
+------------------------------------------------
+Checking obsolete version (file): libglib-2.0.so.0.9100.0
+Path: /usr/lib/libglib-2.0.so.0.9100.0
+Skipping generic/unsafe name 'libglib-2.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 144 remaining dependents.
+Names tracked: libglib-2.0.so.0 libglib-2.0.so.0.9100.0
+Example dependents: ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libappindicator.so.1 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libgconf-2.so.4 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7 ...
+Warning: No parent package found for ANY of the 144 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libglib-2.0.so.0.9100.0:
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libappindicator.so.1
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libgconf-2.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libnotify.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libappindicator.so.1
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libgconf-2.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libindicator.so.7
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libnotify.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/linux-arm64/desktop-file-validate
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/linux-ia32/desktop-file-validate
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/linux-x64/desktop-file-validate
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/bin/codex-voice-host
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstapp.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioconvert.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioresample.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstcoreelements.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstopus.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtpmanager.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtp.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgio-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgmodule-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstallocators-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstapp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstaudio-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstbase-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstpbutils-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstreamer-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstrtp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgsttag-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstvideo-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/bin/codex-voice-host
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstapp.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioconvert.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioresample.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstcoreelements.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstopus.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtpmanager.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtp.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgio-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgmodule-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgobject-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstallocators-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstapp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstaudio-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstbase-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstpbutils-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstreamer-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstrtp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgsttag-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstvideo-1.0.so.0
+  - ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/bookmarks/libbookmarks.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/codecomment/libcodecomment.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/drawspaces/libdrawspaces.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/filebrowser/libfilebrowser.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/modelines/libmodelines.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/quickhighlight/libquickhighlight.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/smartspaces/libsmartspaces.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/sort/libsort.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/spell/libspell.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/time/libtime.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/wordcompletion/libwordcompletion.so
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/amtk/libgedit-amtk-5.so.0
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-headerbar
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-traditional-ui
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-tree-view-scrolled-window-sizing
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-action-info-store
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-action-map
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/gfls/libgedit-gfls-1.so.0
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-gui
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-program
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-test-race-read-content
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-attribute-keys
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-byte-array
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-encoding
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-encoding-conversion
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-encoding-converter
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-iconv
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-input-stream
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-unsaved-document-titles
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-utf8
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-validated-string
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-completion
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-search
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-search-performances
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-undo-manager-performances
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer-input-stream
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-model
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-words
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-iter
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-languagemanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language-specs
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-mark
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-regex
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-region
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-search-context
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-space-drawer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-style
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-stylescheme
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschememanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschemeparser
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-undo-manager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-view
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tools/list-langs/list-langs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tepl/libgedit-tepl-6.so.5
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-gutter-renderer-folds
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-dialog
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-widget
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-switcher-menu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-space-drawer-prefs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-status-menu-button
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-tab
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-code-comment
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-utils-gsettings
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-icu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-info-bar
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata-manager
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-item
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-simple
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-view
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libglib-2.0.so.0.9100.0.
+------------------------------------------------
+Checking obsolete version (file): libgmodule-2.0.so.0.9100.0
+Path: /usr/lib/libgmodule-2.0.so.0.9100.0
+Skipping generic/unsafe name 'libgmodule-2.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 14 remaining dependents.
+Names tracked: libgmodule-2.0.so.0 libgmodule-2.0.so.0.9100.0
+Example dependents: ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libgconf-2.so.4 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libgconf-2.so.4 ...
+Warning: No parent package found for ANY of the 14 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libgmodule-2.0.so.0.9100.0:
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libgconf-2.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libgconf-2.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libindicator.so.7
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstcoreelements.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgio-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstbase-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstreamer-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstcoreelements.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgio-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstbase-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstreamer-1.0.so.0
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libgmodule-2.0.so.0.9100.0.
+------------------------------------------------
+Checking obsolete version (file): libgobject-2.0.so.0.9100.0
+Path: /usr/lib/libgobject-2.0.so.0.9100.0
+Skipping generic/unsafe name 'libgobject-2.0.so.' to prevent false positive matches.
+Status: Library (or its symlinks) has 134 remaining dependents.
+Names tracked: libgobject-2.0.so.0 libgobject-2.0.so.0.9100.0
+Example dependents: ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libappindicator.so.1 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libgconf-2.so.4 ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7 ...
+Warning: No parent package found for ANY of the 134 dependents.
+These dependents are likely orphaned files from a previous version (e.g., protobuf binaries).
+Orphaned files preventing deletion of /usr/lib/libgobject-2.0.so.0.9100.0:
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libappindicator.so.1
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libgconf-2.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libindicator.so.7
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/ia32/libnotify.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libappindicator.so.1
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libgconf-2.so.4
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libindicator.so.7
+  - ./.cache/electron-builder/appimage-12.0.1/appimage-12.0.1-qkv17/lib/x64/libnotify.so.4
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/bin/codex-voice-host
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstapp.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioconvert.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioresample.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstcoreelements.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstopus.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtpmanager.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtp.so
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgio-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstallocators-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstapp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstaudio-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstbase-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstpbutils-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstreamer-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstrtp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgsttag-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.177.4-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstvideo-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/bin/codex-voice-host
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstapp.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioconvert.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstaudioresample.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstcoreelements.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstopus.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtpmanager.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/gstreamer-1.0/libgstrtp.so
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgio-2.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstallocators-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstapp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstaudio-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstbase-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstnet-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstpbutils-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstreamer-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstrtp-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgsttag-1.0.so.0
+  - ./.codex/packages/app-server-daemon/releases/0.178.0-x86_64-unknown-linux-musl/codex-resources/voice/lib/libgstvideo-1.0.so.0
+  - ./lfs_packaging/gedit/gedit/build/gedit/gedit
+  - ./lfs_packaging/gedit/gedit/build/gedit/libgedit-51.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/bookmarks/libbookmarks.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/codecomment/libcodecomment.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/docinfo/libdocinfo.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/drawspaces/libdrawspaces.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/filebrowser/libfilebrowser.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/modelines/libmodelines.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/quickhighlight/libquickhighlight.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/smartspaces/libsmartspaces.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/sort/libsort.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/spell/libspell.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/textsize/libtextsize.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/time/libtime.so
+  - ./lfs_packaging/gedit/gedit/build/plugins/wordcompletion/libwordcompletion.so
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/amtk/libgedit-amtk-5.so.0
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-headerbar
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-traditional-ui
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/interactive-tests/test-tree-view-scrolled-window-sizing
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-action-info-store
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-action-map
+  - ./lfs_packaging/libgedit-amtk/libgedit-amtk/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/gfls/libgedit-gfls-1.so.0
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-gui
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-program
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/interactive-tests/gfls-test-race-read-content
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-attribute-keys
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-encoding-converter
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-input-stream
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-unsaved-document-titles
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-utf8
+  - ./lfs_packaging/libgedit-gfls/libgedit-gfls/build/tests/unit-tests/test-validated-string
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/gtksourceview/libgedit-gtksourceview-300.so.6
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-completion
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-search
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-search-performances
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-space-drawing
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-undo-manager-performances
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/interactive-tests/test-widget
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-buffer-input-stream
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-model
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-completion-words
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-iter
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-languagemanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-language-specs
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-mark
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-printcompositor
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-regex
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-region
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-search-context
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-space-drawer
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-style
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-stylescheme
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschememanager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-styleschemeparser
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-undo-manager
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tests/unit-tests/test-view
+  - ./lfs_packaging/libgedit-gtksourceview/libgedit-gtksourceview/build/tools/list-langs/list-langs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tepl/libgedit-tepl-6.so.5
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-gutter-renderer-folds
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-dialog
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-language-chooser-widget
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-panel-switcher-menu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-space-drawer-prefs
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-status-menu-button
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/interactive-tests/test-tab
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-code-comment
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/other-tests/test-utils-gsettings
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-loader
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-file-saver
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-fold-region
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-icu
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-info-bar
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-metadata-manager
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-notebook
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-item
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-panel-simple
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-utils
+  - ./lfs_packaging/libgedit-tepl/libgedit-tepl/build/tests/unit-tests/test-view
+Please manually delete these orphaned files if they are no longer needed.
+Safety Hold: Keeping /usr/lib/libgobject-2.0.so.0.9100.0.
+Scanning /usr/share/doc for stale old-version directories...
+Removing stale: appstream-1.2.3  (newer: appstream-1.2.4)
+---
+Removed : 1
+Kept    : 0
+Deleting kernels older than 7.3.10...
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.3.10-lfs-r13.1-51
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Scanning /usr/share for orphaned directories...
+No orphaned versioned directories were found to delete.
+Cleanup of /usr/share complete.
+~
+~/logs ~ ~/lfs_packaging
