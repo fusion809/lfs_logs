@@ -1,0 +1,184 @@
+[12:20:10] Found custom package for onetbb, bypassing BLFS aliases.
+[12:20:10] Custom package detected at /home/fusion809/lfs_packaging/onetbb (package: onetbb)
+[12:20:10] Extracting dependencies for custom package 'onetbb'...
+[VERSION] onetbb: 2023.3.0
+[12:20:10] Installing onetbb version: 2023.3.0
+[12:20:10] Starting remote custom build for onetbb...
+oneTBB-2023.3.0.tar.gz already present and appears valid.
+Upstream version and arch ver differ, so patch may fail.
+--2026-12-23 12:20:17--  https://gitlab.archlinux.org/archlinux/packaging/packages/onetbb/-/raw/main/010-onetbb-fix-linkage-of-test-malloc-pure-c.patch?ref_type=heads&inline=false
+Resolving gitlab.archlinux.org (gitlab.archlinux.org)... 213.133.111.15, 2a01:4f8:222:174c::1
+Connecting to gitlab.archlinux.org (gitlab.archlinux.org)|213.133.111.15|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 462 [application/octet-stream]
+Saving to: ‘010-onetbb-fix-linkage-of-test-malloc-pure-c.patch’
+
+          010-onetb   0%[                    ]       0  --.-KB/s               010-onetbb-fix-link 100%[===================>]     462  --.-KB/s    in 0s      
+
+2026-12-23 12:20:19 (120 MB/s) - ‘010-onetbb-fix-linkage-of-test-malloc-pure-c.patch’ saved [462/462]
+
+patching file test/CMakeLists.txt
+Hunk #1 succeeded at 835 (offset 92 lines).
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Checking for one of the modules 'hwloc'
+-- Looking for getcontext
+-- Looking for getcontext - found
+-- GNU Assembler version: 2.47  (2047)
+-- IPO enabled
+-- Performing Test TBB_HAS_WNO_HARDENED
+-- Performing Test TBB_HAS_WNO_HARDENED - Success
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- The tbbbind_2_5 target will be configured using the HWLOC 2.16.0rc2-git
+-- Enabling build of Thread Composability Manager (TCM). Specify -DTCM_BUILD=OFF to disable.
+-- Found Python3: /usr/bin/python3.15 (found suitable version "3.15.3", minimum required is "3.5") found components: Interpreter
+-- Configuring done (3.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/build
+[  2%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o
+[  2%] Building CXX object src/tbbbind/CMakeFiles/tbbbind_2_5.dir/tbb_bind.cpp.o
+[  4%] Building CXX object src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o
+[  5%] Linking CXX shared library ../../gnu_16.2_cxx11_64_release/libtbbbind_2_5.so
+[  6%] Building CXX object src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o
+[  8%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o
+[  8%] Built target tbbbind_2_5
+[  9%] Building CXX object thread_composability_manager/src/CMakeFiles/tcm.dir/tcm.cpp.o
+[ 10%] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena.cpp.o
+[ 12%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o
+[ 13%] Building CXX object thread_composability_manager/src/CMakeFiles/tcm.dir/version.cpp.o
+[ 14%] Linking CXX shared library ../../gnu_16.2_cxx11_64_release/libtcm.so
+[ 16%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o
+[ 17%] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o
+[ 18%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o
+[ 20%] Building CXX object src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o
+[ 20%] Built target tcm
+[ 21%] Building CXX object src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o
+[ 22%] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o
+[ 24%] Linking C shared library ../../gnu_16.2_cxx11_64_release/libtbbmalloc.so
+[ 25%] Building CXX object src/tbb/CMakeFiles/tbb.dir/exception.cpp.o
+[ 27%] Building CXX object src/tbb/CMakeFiles/tbb.dir/governor.cpp.o
+[ 28%] Building CXX object src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o
+[ 29%] Building CXX object thread_composability_manager/test/CMakeFiles/test_premature_exit.dir/test_premature_exit.cpp.o
+[ 31%] Building CXX object src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o
+[ 31%] Built target tbbmalloc
+[ 32%] Building CXX object src/tbb/CMakeFiles/tbb.dir/main.cpp.o
+[ 33%] Building CXX object src/tbb/CMakeFiles/tbb.dir/market.cpp.o
+[ 35%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_premature_exit
+[ 35%] Built target test_premature_exit
+[ 36%] Building CXX object src/tbb/CMakeFiles/tbb.dir/numa_allocation.cpp.o
+[ 37%] Building CXX object src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o
+[ 39%] Building CXX object thread_composability_manager/test/CMakeFiles/test_cgroups_support.dir/test_cgroup_support.cpp.o
+[ 40%] Building CXX object python/rml/CMakeFiles/irml.dir/__/__/src/tbb/allocator.cpp.o
+[ 41%] Building CXX object python/rml/CMakeFiles/irml.dir/__/__/src/tbb/dynamic_link.cpp.o
+[ 43%] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc.cpp.o
+[ 44%] Building CXX object python/rml/CMakeFiles/irml.dir/__/__/src/tbb/misc.cpp.o
+[ 45%] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o
+[ 47%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_cgroups_support
+[ 47%] Built target test_cgroups_support
+[ 48%] Building CXX object python/rml/CMakeFiles/irml.dir/__/__/src/tbb/misc_ex.cpp.o
+[ 48%] Built target python_copy
+[ 50%] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o
+[ 51%] Building CXX object src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o
+[ 52%] Building CXX object python/rml/CMakeFiles/irml.dir/__/__/src/tbb/exception.cpp.o
+[ 54%] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o
+[ 55%] Building CXX object src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o
+[ 56%] Building CXX object python/rml/CMakeFiles/irml.dir/ipc_server.cpp.o
+[ 58%] Linking CXX shared library ../../gnu_16.2_cxx11_64_release/libtbbmalloc_proxy.so
+[ 58%] Built target tbbmalloc_proxy
+[ 59%] Building CXX object src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o
+[ 60%] Building CXX object src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o
+[ 62%] Building CXX object python/rml/CMakeFiles/irml.dir/ipc_utils.cpp.o
+[ 63%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o
+[ 64%] Linking CXX shared library ../../gnu_16.2_cxx11_64_release/libirml.so
+/usr/bin/ld: CMakeFiles/irml.dir/ipc_server.cpp.o: in function `tbb::detail::rml::set_sem_name(char const*, char const*)':
+ipc_server.cpp:(.text+0x376): warning: the use of `mktemp' is dangerous, better use `mkstemp' or `mkdtemp'
+[ 66%] Building CXX object thread_composability_manager/test/CMakeFiles/test_basic_apis.dir/test_basic_apis.cpp.o
+[ 67%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o
+[ 67%] Built target irml
+[ 68%] Building CXX object thread_composability_manager/test/CMakeFiles/test_rb.dir/test_rb.cpp.o
+[ 70%] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o
+[ 71%] Building CXX object src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o
+[ 72%] Building CXX object src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o
+[ 74%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task.cpp.o
+[ 75%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_basic_apis
+[ 75%] Built target test_basic_apis
+[ 77%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o
+[ 78%] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o
+[ 79%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_rb
+[ 79%] Built target test_rb
+[ 81%] Building CXX object thread_composability_manager/test/CMakeFiles/test_constrained_requests.dir/test_constrained_requests.cpp.o
+[ 82%] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o
+[ 83%] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o
+[ 85%] Building CXX object src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o
+[ 86%] Building CXX object src/tbb/CMakeFiles/tbb.dir/version.cpp.o
+[ 87%] Building CXX object src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o
+[ 89%] Building CXX object thread_composability_manager/test/CMakeFiles/test_tcm_version.dir/test_tcm_version.cpp.o
+[ 90%] Linking CXX shared library ../../gnu_16.2_cxx11_64_release/libtbb.so
+/home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/test/test_tcm_version.cpp: In function ‘void tcm_test28()’:
+/home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/test/test_tcm_version.cpp:29:52: warning: ‘const char* tcmRuntimeVersion()’ is deprecated [-Wdeprecated-declarations]
+   29 |     const char* runtime_version = tcmRuntimeVersion();
+      |                                   ~~~~~~~~~~~~~~~~~^~
+In file included from /home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/src/../include/tcm.h:13,
+                 from /home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/test/test_tcm_version.cpp:8:
+/home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/src/../include/tcm/version.h:25:41: note: declared here
+   25 | [[deprecated]] __TCM_EXPORT const char* tcmRuntimeVersion();
+      |                                         ^~~~~~~~~~~~~~~~~
+/home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/test/test_tcm_version.cpp: In function ‘void tcm_test36()’:
+/home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/test/test_tcm_version.cpp:39:60: warning: ‘unsigned int tcmRuntimeInterfaceVersion()’ is deprecated [-Wdeprecated-declarations]
+   39 |     const unsigned api_version = tcmRuntimeInterfaceVersion();
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/home/fusion809/lfs_packaging/onetbb/oneTBB-2023.3.0/thread_composability_manager/src/../include/tcm/version.h:26:38: note: declared here
+   26 | [[deprecated]] __TCM_EXPORT unsigned tcmRuntimeInterfaceVersion();
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 91%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_constrained_requests
+[ 91%] Built target test_constrained_requests
+[ 93%] Building CXX object thread_composability_manager/test/CMakeFiles/test_tcm_environment.dir/test_tcm_environment.cpp.o
+[ 94%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_tcm_version
+[ 94%] Built target test_tcm_version
+[ 95%] Building CXX object thread_composability_manager/test/CMakeFiles/test_tcm_disabling.dir/test_tcm_disabling.cpp.o
+[ 97%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_tcm_environment
+[ 97%] Built target test_tcm_environment
+[ 98%] Linking CXX executable ../../gnu_16.2_cxx11_64_release/test_tcm_disabling
+[ 98%] Built target test_tcm_disabling
+[ 98%] Built target tbb
+[100%] Build and install to work directory the oneTBB Python module
+Processing ./python_build
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: TBB
+  Building wheel for TBB (pyproject.toml): started
+  Building wheel for TBB (pyproject.toml): finished with status 'done'
+  Created wheel for TBB: filename=tbb-2023.3.0-cp315-cp315-linux_x86_64.whl size=265892 sha256=f52841c1c32fe9aa6a4f9a72a71820f698196c37f6959f7b2a029f28d8ef417c
+  Stored in directory: /tmp/pip-ephem-wheel-cache-9z8f2yf0/wheels/74/05/5f/b6d2247640337e30529655e4808b881fb798b0aee761267a4b
+Successfully built TBB
+WARNING: Error parsing dependencies of certifi: No package metadata was found.
+WARNING: Error parsing dependencies of wcwidth: No package metadata was found.
+Installing collected packages: TBB
+  Attempting uninstall: TBB
+    Found existing installation: TBB 2023.2.0
+    Uninstalling TBB-2023.2.0:
+      ERROR: Could not restore '/usr/lib/python3.15/site-packages/TBB.py' from '/tmp/pip-uninstall-vb75uzmq/TBB.py'. Check both paths before retrying.
+ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: '/usr/lib/python3.15/site-packages/TBB.py'
+Consider using the `--user` option or check the permissions.
+
+make[2]: *** [python/CMakeFiles/python_build.dir/build.make:71: python/CMakeFiles/python_build] Error 1
+make[1]: *** [CMakeFiles/Makefile2:850: python/CMakeFiles/python_build.dir/all] Error 2
+make: *** [Makefile:166: all] Error 2
+[ERROR] build.sh exited with code 2 for onetbb
+[ERROR] Custom build failed for onetbb
+[12:21:58] ========================================
+[12:21:58] Build completed with 1 failure(s):
+[12:21:58]   - onetbb
+[12:21:58] ========================================
