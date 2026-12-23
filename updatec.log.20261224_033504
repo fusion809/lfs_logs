@@ -1,0 +1,191 @@
+===== Update check started: 2026-12-24 03:35:04 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261224_033504
+Packages needing attention: reshiki-git sagemath vim
+===== Starting updatec: 2026-12-24 03:35:06 AEST =====
+Checking for packages with missing file inventories...
+name=reshiki-git
+local_ver=acc9a5d
+remote_ver=4f74c1a
+name=sagemath
+local_ver=10.10
+remote_ver=11.0
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - reshiki-git
+  - sagemath
+  - vim
+
+Building custom package reshiki-git...
+[03:35:08] Found custom package for reshiki-git, bypassing BLFS aliases.
+[03:35:08] Custom package detected at /home/fusion809/lfs_packaging/reshiki-git (package: reshiki-git)
+[03:35:08] Extracting dependencies for custom package 'reshiki-git'...
+[03:35:08] Required deps: acl at-spi2-core brotli bzip2 cairo dbus expat fontconfig freetype fribidi gcc gdk-pixbuf glib2 glibc glycin graphite2 gtk3 harfbuzz libcanberra libepoxy libffi libice libogg libpng libseccomp libselinux libsm libtool libvorbis libx11 libxau libxcb libxcomposite libxcursor libxdamage libxdmcp libxext libxfixes libxi libxinerama libxkbcommon libxrandr libxrender libxres libxt ncurses pango pcre2 pixman systemd util-linux wayland zlib 
+[03:35:09] Dependency 'acl' already installed.
+[03:35:09] Dependency 'at-spi2-core' already installed.
+[03:35:09] Dependency 'brotli' already installed.
+[03:35:09] Dependency 'bzip2' already installed.
+[03:35:09] Dependency 'cairo' already installed.
+[03:35:09] Dependency 'dbus' already installed.
+[03:35:09] Dependency 'expat' already installed.
+[03:35:09] Dependency 'fontconfig' already installed.
+[03:35:09] Dependency 'freetype' already installed.
+[03:35:09] Dependency 'fribidi' already installed.
+[03:35:09] Dependency 'gcc' already installed.
+[03:35:09] Dependency 'gdk-pixbuf' already installed.
+[03:35:09] Dependency 'glib2' already installed.
+[03:35:09] Dependency 'glibc' already installed.
+[03:35:09] Dependency 'glycin' already installed.
+[03:35:09] Dependency 'graphite2' already installed.
+[03:35:09] Dependency 'gtk3' already installed.
+[03:35:09] Dependency 'harfbuzz' already installed.
+[03:35:09] Dependency 'libcanberra' already installed.
+[03:35:09] Dependency 'libepoxy' already installed.
+[03:35:09] Dependency 'libffi' already installed.
+[03:35:09] Dependency 'libice' already installed.
+[03:35:09] Dependency 'libogg' already installed.
+[03:35:09] Dependency 'libpng' already installed.
+[03:35:09] Dependency 'libseccomp' already installed.
+[03:35:09] Dependency 'libselinux' already installed.
+[03:35:09] Dependency 'libsm' already installed.
+[03:35:09] Dependency 'libtool' already installed.
+[03:35:09] Dependency 'libvorbis' already installed.
+[03:35:09] Dependency 'libx11' already installed.
+[03:35:09] Dependency 'libxau' already installed.
+[03:35:09] Dependency 'libxcb' already installed.
+[03:35:09] Dependency 'libxcomposite' already installed.
+[03:35:09] Dependency 'libxcursor' already installed.
+[03:35:09] Dependency 'libxdamage' already installed.
+[03:35:09] Dependency 'libxdmcp' already installed.
+[03:35:09] Dependency 'libxext' already installed.
+[03:35:09] Dependency 'libxfixes' already installed.
+[03:35:09] Dependency 'libxi' already installed.
+[03:35:09] Dependency 'libxinerama' already installed.
+[03:35:09] Dependency 'libxkbcommon' already installed.
+[03:35:09] Dependency 'libxrandr' already installed.
+[03:35:09] Dependency 'libxrender' already installed.
+[03:35:09] Dependency 'libxres' already installed.
+[03:35:09] Dependency 'libxt' already installed.
+[03:35:09] Dependency 'ncurses' already installed.
+[03:35:09] Dependency 'pango' already installed.
+[03:35:09] Dependency 'pcre2' already installed.
+[03:35:09] Dependency 'pixman' already installed.
+[03:35:09] Dependency 'systemd' already installed.
+[03:35:09] Dependency 'util-linux' already installed.
+[03:35:09] Dependency 'wayland' already installed.
+[03:35:09] Dependency 'zlib' already installed.
+[VERSION] reshiki-git: 4f74c1a448d8abda1716b774665796cbd04038dd
+[03:35:09] Installing reshiki-git version: 4f74c1a448d8abda1716b774665796cbd04038dd
+[03:35:09] Starting remote custom build for reshiki-git...
+From https://github.com/Ameyanagi/ReShiki
+   acc9a5d38..4f74c1a44 main                -> origin/main
+ * [new branch] release/web-preview -> origin/release/web-preview
+ ! [rejected] v0.18.0             -> v0.18.0  (would clobber existing tag)
+Previous HEAD position was acc9a5d38 Merge pull request #1827 from Ameyanagi/stack/15-offline-demo
+HEAD is now at 4f74c1a44 Merge pull request #1828 from Ameyanagi/release/web-preview
+warning: use of deprecated constant `std::f32::INFINITY`: replaced by the `INFINITY` associated constant on `f32`
+   --> vendor/iced_widget/src/pick_list.rs:375:22
+    |
+375 |                 f32::INFINITY,
+    |                      ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: `iced_widget` (lib) generated 1 warning
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:627:55
+    |
+627 |         let event = if let Ok(event) = event_receiver.try_next() {
+    |                                                       ^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated method `iced_debug::iced_futures::futures::futures_channel::mpsc::UnboundedReceiver::<T>::try_next`: please use `try_recv` instead
+   --> vendor/iced_winit/src/lib.rs:324:64
+    |
+324 |                     task::Poll::Pending => match self.receiver.try_next() {
+    |                                                                ^^^^^^^^
+
+warning: `iced_winit` (lib) generated 2 warnings
+   Compiling reshiki v0.18.0 (/home/fusion809/lfs_packaging/reshiki-git/ReShiki)
+    Finished `release` profile [optimized + debuginfo] target(s) in 18m 54s
+[Desktop Entry]
+Name=ReShiki (git)
+Type=Application
+Exec=/usr/bin/reshiki-git %U
+TryExec=/usr/bin/reshiki-git
+Icon=reshiki-git
+MimeType=chemical/x-mdl-molfile;chemical/x-mdl-rxnfile;chemical/x-smiles;chemical/x-cml;chemical/x-inchi;
+StartupNotify=true
+Categories=Education;Science;Chemistry;
+StartupWMClass=reshiki-git
+Saved working directory and index state WIP on (no branch): 4f74c1a44 Merge pull request #1828 from Ameyanagi/release/web-preview
+4f74c1a448d8abda1716b774665796cbd04038dd
+Updated registry for reshiki-git to version 4f74c1a448d8abda1716b774665796cbd04038dd
+[VERSION] reshiki-git: 4f74c1a448d8abda1716b774665796cbd04038dd
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package reshiki-git in /var/lib/custom-packages/
+Building custom package sagemath...
+[03:54:24] Found custom package for sagemath, bypassing BLFS aliases.
+[03:54:24] Custom package detected at /home/fusion809/lfs_packaging/sagemath (package: sagemath)
+[03:54:24] Extracting dependencies for custom package 'sagemath'...
+[03:54:24] Required deps: blas-lapack-git brotli bzip2 cmake dav1d freetype gcc glibc glpk gmp icu lcms2 libaom libavif libffi libjpeg-turbo libpng libtirpc libunwind libwebp libxau libxcb libxdmcp libyaml make mpc mpfr ncurses openblas openjpeg pcre2 python qhull r readline suitesparse svt-av1 tiff xz zlib zstd 
+[03:54:24] Dependency 'blas-lapack-git' already installed.
+[03:54:24] Dependency 'brotli' already installed.
+[03:54:24] Dependency 'bzip2' already installed.
+[03:54:24] Dependency 'cmake' already installed.
+[03:54:24] Dependency 'dav1d' already installed.
+[03:54:24] Dependency 'freetype' already installed.
+[03:54:24] Dependency 'gcc' already installed.
+[03:54:24] Dependency 'glibc' already installed.
+[03:54:24] Dependency 'glpk' already installed.
+[03:54:24] Dependency 'gmp' already installed.
+[03:54:24] Dependency 'icu' already installed.
+[03:54:24] Dependency 'lcms2' already installed.
+[03:54:24] Dependency 'libaom' already installed.
+[03:54:24] Dependency 'libavif' already installed.
+[03:54:24] Dependency 'libffi' already installed.
+[03:54:24] Dependency 'libjpeg-turbo' already installed.
+[03:54:24] Dependency 'libpng' already installed.
+[03:54:24] Dependency 'libtirpc' already installed.
+[03:54:24] Dependency 'libunwind' already installed.
+[03:54:24] Dependency 'libwebp' already installed.
+[03:54:24] Dependency 'libxau' already installed.
+[03:54:24] Dependency 'libxcb' already installed.
+[03:54:24] Dependency 'libxdmcp' already installed.
+[03:54:24] Dependency 'libyaml' already installed.
+[03:54:24] Dependency 'make' already installed.
+[03:54:24] Dependency 'mpc' already installed.
+[03:54:24] Dependency 'mpfr' already installed.
+[03:54:24] Dependency 'ncurses' already installed.
+[03:54:24] Dependency 'openblas' already installed.
+[03:54:24] Dependency 'openjpeg' already installed.
+[03:54:24] Dependency 'pcre2' already installed.
+[03:54:24] Dependency 'python' already installed.
+[03:54:24] Dependency 'qhull' already installed.
+[03:54:24] Dependency 'r' already installed.
+[03:54:24] Dependency 'readline' already installed.
+[03:54:24] Dependency 'suitesparse' already installed.
+[03:54:24] Dependency 'svt-av1' already installed.
+[03:54:24] Dependency 'tiff' already installed.
+[03:54:24] Dependency 'xz' already installed.
+[03:54:24] Dependency 'zlib' already installed.
+[03:54:24] Dependency 'zstd' already installed.
+[VERSION] sagemath: 11.0
+[03:54:26] Installing sagemath version: 11.0
+[03:54:26] Starting remote custom build for sagemath...
+--2026-12-24 03:54:31--  https://mirror.aarnet.edu.au/pub/sage/src/sage-11.0.tar.gz
+Resolving mirror.aarnet.edu.au (mirror.aarnet.edu.au)... 202.158.214.106, 2001:388:30bc:cafe::beef
+Connecting to mirror.aarnet.edu.au (mirror.aarnet.edu.au)|202.158.214.106|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-24 03:54:31 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for sagemath
+[ERROR] Custom build failed for sagemath
+[03:54:31] ========================================
+[03:54:31] Build completed with 1 failure(s):
+[03:54:31]   - sagemath
+[03:54:31] ========================================
+Error: Build failed for sagemath. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-24 03:54:31 AEST
+Exit status: 1
