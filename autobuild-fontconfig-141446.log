@@ -1,0 +1,556 @@
+[21:37:54] Found custom package for fontconfig, bypassing BLFS aliases.
+[21:37:54] Custom package detected at /home/fusion809/lfs_packaging/fontconfig (package: fontconfig)
+[21:37:54] Extracting dependencies for custom package 'fontconfig'...
+[21:37:54] Required deps: brotli bzip2 expat freetype glibc libpng zlib 
+[21:37:54] Dependency 'brotli' already installed.
+[21:37:54] Dependency 'bzip2' already installed.
+[21:37:54] Dependency 'expat' already installed.
+[21:37:54] Dependency 'freetype' already installed.
+[21:37:54] Dependency 'glibc' already installed.
+[21:37:54] Dependency 'libpng' already installed.
+[21:37:54] Dependency 'zlib' already installed.
+[VERSION] fontconfig: 2.19.0
+[21:37:56] Installing fontconfig version: 2.19.0
+[21:37:56] Starting remote custom build for fontconfig...
+fontconfig-2.19.0.tar.xz already present and appears valid.
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--sysconfdir=/etc>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--sysconfdir=/etc> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0
+Build dir: /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/build
+Build type: native build
+Project name: fontconfig
+Project version: 2.19.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Library m found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency freetype2 found: YES 26.7.20
+Run-time dependency json-c found: YES 0.19
+Run-time dependency expat found: YES 2.11.0
+Program python3 found: YES (/usr/bin/python3.15)
+Program pytest found: YES (/opt/sage/var/lib/sage/venv-python3.15/bin/pytest)
+Run-time dependency intl found: YES
+Has header "dirent.h" : YES 
+Has header "dlfcn.h" : YES 
+Has header "fcntl.h" : YES 
+Has header "inttypes.h" : YES 
+Has header "stdint.h" : YES 
+Has header "stdio.h" : YES 
+Has header "stdlib.h" : YES 
+Has header "strings.h" : YES 
+Has header "string.h" : YES 
+Has header "unistd.h" : YES 
+Has header "sys/statvfs.h" : YES 
+Has header "sys/vfs.h" : YES 
+Has header "sys/statfs.h" : YES 
+Has header "sys/stat.h" : YES 
+Has header "sys/types.h" : YES 
+Has header "sys/param.h" : YES 
+Has header "sys/mount.h" : YES 
+Has header "time.h" : YES 
+Has header "wchar.h" : YES 
+Has header "xlocale.h" : NO 
+Checking for function "link" : YES 
+Checking for function "symlink" : YES 
+Checking for function "mkstemp" : YES 
+Checking for function "_mktemp_s" : NO 
+Checking for function "mkdtemp" : YES 
+Checking for function "getopt" : YES 
+Checking for function "getopt_long" : YES 
+Checking for function "getprogname" : NO 
+Checking for function "getexecname" : NO 
+Checking for function "rand" : YES 
+Checking for function "random" : YES 
+Checking for function "lrand48" : YES 
+Checking for function "random_r" : YES 
+Checking for function "rand_r" : YES 
+Checking for function "readlink" : YES 
+Checking for function "fstatvfs" : YES 
+Checking for function "fstatfs" : YES 
+Checking for function "lstat" : YES 
+Checking for function "strerror" : YES 
+Checking for function "strerror_r" : YES 
+Checking for function "mmap" : YES 
+Checking for function "vasprintf_l" : NO 
+Checking for function "vasprintf" : YES 
+Checking for function "vprintf" : YES 
+Checking for function "vsnprintf" : YES 
+Checking for function "_vsnprintf_l" : NO 
+Checking for function "_vsnprintf_l" : NO 
+Checking for function "vsprintf" : YES 
+Checking for function "getpagesize" : YES 
+Checking for function "getpid" : YES 
+Checking for function "dcgettext" : YES 
+Checking for function "gettext" : YES 
+Checking for function "localtime_r" : YES 
+Checking for function "strdup" : YES 
+Checking for function "posix_memalign" : NO 
+Checking for function "uselocale" : YES 
+Checking for function "XML_GetCurrentLineNumber64" with dependency expat: YES 
+Checking for function "FT_Get_BDF_Property" with dependency freetype2: YES 
+Checking for function "FT_Get_PS_Font_Info" with dependency freetype2: YES 
+Checking for function "FT_Has_PS_Glyph_Names" with dependency freetype2: YES 
+Checking for function "FT_Get_X11_Font_Format" with dependency freetype2: YES 
+Checking for function "FT_Done_MM_Var" with dependency freetype2: YES 
+Header "fcntl.h" has symbol "posix_fadvise" : NO 
+Header "stdlib.h" has symbol "mkostemp" : NO 
+Checking whether type "struct statvfs" has member "f_basetype" : NO 
+Checking whether type "struct statvfs" has member "f_fstypename" : NO 
+Checking whether type "struct statfs" has member "f_flags" : YES 
+Checking whether type "struct statfs" has member "f_fstypename" : NO 
+Checking whether type "struct stat" has member "st_mtim" : NO 
+Checking whether type "struct dirent" has member "d_type" : YES 
+Checking for size of "void *" : 8 
+Checking for alignment of "void *" : 8 
+Checking for alignment of "double" : 8 
+Checking if "stdatomic.h atomics" links: YES 
+Checking if "Intel atomics" links: YES 
+Checking if "Solaris atomic ops" links: NO 
+Run-time dependency threads found: YES
+Has header "pthread.h" : YES 
+Program gperf found: YES (/usr/bin/gperf)
+Message: gperf len type is size_t
+Checking for type "uint64_t" : YES 
+Checking for type "int32_t" : YES 
+Checking for type "uintptr_t" : YES 
+Checking for type "intptr_t" : YES 
+Configuring fontconfig.h using configuration
+Program fc-case.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fc-case/fc-case.py)
+Program curl found: YES (/usr/bin/curl)
+Program fc-lang.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fc-lang/fc-lang.py)
+Program fc-const.py found: YES (/usr/bin/python3.15 /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fc-const/fc-const.py)
+Program fc-const.py found: YES (/usr/bin/python3.15 /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fc-const/fc-const.py)
+Program fc-genericfamily.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fc-genericfamily/fc-genericfamily.py)
+Compiler for C supports link arguments -Wl,--version-script=/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/src/fontconfig.map: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Configuring test-fonts.conf using configuration
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Dependency threads for host machine found: YES unknown (cached)
+Program write-35-lang-normalize-conf.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/write-35-lang-normalize-conf.py)
+Configuring README using configuration
+Program xgettext found: YES (/usr/bin/xgettext)
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program check-whitespace-in-args.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/doc/check-whitespace-in-args.py)
+Program docbook2man found: NO
+Program docbook2txt found: NO
+Program docbook2pdf wkhtmltopdf found: NO
+Program docbook2html found: NO
+Program run-quiet.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/doc/run-quiet.py)
+Program extract-man-list.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/doc/extract-man-list.py)
+Program edit-sgml.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/doc/edit-sgml.py)
+Configuring cache-version.sgml using configuration
+Configuring version.sgml using configuration
+Configuring confdir.sgml using configuration
+Program check-missing-doc.py found: YES (/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/doc/check-missing-doc.py)
+Configuring meson-config.h using configuration
+Configuring fonts.conf using configuration
+Build targets in project: 107
+
+fontconfig 2.19.0
+
+  General
+    Documentation              : NO
+    NLS                        : YES
+    Tests                      : YES
+    Tests (external fonts)     : YES
+    Pytest                     : YES
+    Tools                      : YES
+    iconv                      : NO
+    XML backend                : expat
+    FreeType support           : YES
+    Fontations support         : disabled
+    WOFF support (Fontations)  : NO
+    WOFF2 support (Fontations) : NO
+
+  Defaults
+    Hinting                    : slight
+    Sub Pixel Rendering        : none
+    Bitmap                     : no-except-emoji
+    Font directories           : /usr/share/fonts, /usr/local/share/fonts
+    Additional font directories:
+
+  Paths
+    Cache directory            : /var/cache/fontconfig
+    Template directory         : /usr/share/fontconfig/conf.avail
+    Base config directory      : /etc/fonts
+    Config directory           : /etc/fonts/conf.d
+    XML directory              : /usr/share/xml/fontconfig
+
+  User defined options
+    prefix                     : /usr
+    sysconfdir                 : /etc
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/183] Compiling C object src/preprocessor_0.p/fcobjshash.gperf.c.i
+[2/183] Copying file fcstdint.h
+[3/183] Generating alias_headers with a custom command
+[4/183] Generating ft_alias_headers with a custom command
+[5/183] Generating fc-genericfamily/fcgenericfamily.gperf with a custom command
+[6/183] Generating src/fcobjshash.gperf with a custom command
+[7/183] Generating fc-case/fccase.h with a custom command
+[8/183] Generating fc-const/fcconst.h with a custom command
+[9/183] Generating src/fcobjshash.h with a custom command
+[10/183] Generating fc-const/test_const_name.c with a custom command
+[11/183] Compiling C object fc-cache/fc-cache.p/fc-cache.c.o
+[12/183] Compiling C object fc-cat/fc-cat.p/fc-cat.c.o
+[13/183] Compiling C object fc-conflist/fc-conflist.p/fc-conflist.c.o
+[14/183] Compiling C object fc-genconf/fc-genconf.p/fc-genconf.c.o
+[15/183] Compiling C object fc-list/fc-list.p/fc-list.c.o
+[16/183] Generating fc-lang/fclang.h with a custom command
+[17/183] Compiling C object fc-match/fc-match.p/fc-match.c.o
+[18/183] Compiling C object src/fcarch.p/fcarch.c.o
+[19/183] Compiling C object fc-pattern/fc-pattern.p/fc-pattern.c.o
+[20/183] Compiling C object fc-query/fc-query.p/fc-query.c.o
+[21/183] Compiling C object fc-scan/fc-scan.p/fc-scan.c.o
+[22/183] Compiling C object fc-validate/fc-validate.p/fc-validate.c.o
+[23/183] Compiling C object test/test_bz89617.p/test-bz89617.c.o
+[24/183] Compiling C object test/test_bz131804.p/test-bz131804.c.o
+[25/183] Compiling C object test/test_bz96676.p/test-bz96676.c.o
+[26/183] Compiling C object test/test_name_parse.p/test-name-parse.c.o
+[27/183] Compiling C object test/test_bz106618.p/test-bz106618.c.o
+[28/183] Compiling C object test/test_bz1744377.p/test-bz1744377.c.o
+[29/183] Compiling C object test/test_issue180.p/test-issue180.c.o
+[30/183] Compiling C object src/libpatternlib_internal.a.p/fcpat.c.o
+[31/183] Linking static target src/libpatternlib_internal.a
+[32/183] Compiling C object test/test_family_matching.p/test-family-matching.c.o
+[33/183] Compiling C object test/test_ptrlist.p/test-ptrlist.c.o
+[34/183] Compiling C object test/test_fcstr.p/test-fcstr.c.o
+[35/183] Compiling C object test/test_ostest.p/test-ostest.c.o
+[36/183] Compiling C object test/test_versioned_conf.p/test-versioned-conf.c.o
+[37/183] Compiling C object test/test_issue77.p/test-issue77.c.o
+[38/183] Compiling C object test/test_y2038.p/test-y2038.c.o
+[39/183] Compiling C object test/test_charset_merge.p/test-charset-merge.c.o
+[40/183] Compiling C object test/test_lang_coverage.p/test-lang-coverage.c.o
+[41/183] Compiling C object test/test_bz106632.p/test-bz106632.c.o
+[42/183] Compiling C object test/test_issue107.p/test-issue107.c.o
+[43/183] Compiling C object test/test_sorted_fontset.p/test-sorted-fontset.c.o
+[44/183] Compiling C object test/test_issue583.p/test-issue583.c.o
+[45/183] Compiling C object test/test_foundry.p/test-foundry.c.o
+[46/183] Compiling C object test/test_spacing.p/test-spacing.c.o
+[47/183] Compiling C object test/test_issue493.p/test-issue493.c.o
+[48/183] Compiling C object test/test_crbug1004254.p/test-crbug1004254.c.o
+[49/183] Compiling C object test/test_pthread.p/test-pthread.c.o
+[50/183] Compiling C object test/test_mt_fccfg.p/test-mt-fccfg.c.o
+[51/183] Compiling C object test/test_mt_fcinit.p/test-mt-fcinit.c.o
+[52/183] Compiling C object test/test_mt_cache_stress.p/test-mt-cache-stress.c.o
+[53/183] Compiling C object test/test_appfont.p/test-appfont.c.o
+[54/183] Compiling C object test/test_mt_fontsort_race.p/test-mt-fontsort-race.c.o
+[55/183] Compiling C object test/test_mt_fontmatch_race.p/test-mt-fontmatch-race.c.o
+[56/183] Compiling C object test/test_mt_fontlist_race.p/test-mt-fontlist-race.c.o
+[57/183] Compiling C object test/test_mt_appfontclear_race.p/test-mt-appfontclear-race.c.o
+[58/183] Compiling C object test/test_rwlock.p/test-rwlock.c.o
+[59/183] Compiling C object test/test_gen_testcache.p/test-gen-testcache.c.o
+[60/183] Compiling C object test/bench_cache.p/bench-cache.c.o
+[61/183] Compiling C object test/test_const_name.p/meson-generated_.._.._fc-const_test_const_name.c.o
+[62/183] Linking target src/fcarch
+[63/183] Copying file test/out.expected
+[64/183] Generating conf.d/35-lang-normalize.conf with a custom command
+[65/183] Building translation po/ka/LC_MESSAGES/fontconfig-ka.mo
+[66/183] Compiling C object test/test-conf.p/test-conf.c.o
+[67/183] Building translation po/zh_CN/LC_MESSAGES/fontconfig-zh_CN.mo
+[68/183] Building translation po-conf/ka/LC_MESSAGES/fontconfig-conf-ka.mo
+[69/183] Building translation po-conf/zh_CN/LC_MESSAGES/fontconfig-conf-zh_CN.mo
+[70/183] Copying file doc/fontconfig-devel.sgml
+[71/183] Copying file doc/fontconfig-user.sgml
+[72/183] Generating fc-genericfamily/fcgenericfamily.h with a custom command
+[73/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcatomic.c.o
+[74/183] Compiling C object libfontconfig.so.1.18.0.p/src_fccache.c.o
+[75/183] Compiling C object libfontconfig.so.1.18.0.p/src_fccharset.c.o
+[76/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcconffile.c.o
+[77/183] Compiling C object libfontconfig.so.1.18.0.p/src_fccompat.c.o
+[78/183] Compiling C object libfontconfig.so.1.18.0.p/src_fccfg.c.o
+[79/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcdbg.c.o
+[80/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcdefault.c.o
+[81/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcdir.c.o
+[82/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcfs.c.o
+[83/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcgenericalias.c.o
+[84/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcformat.c.o
+[85/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcptrlist.c.o
+[86/183] Compiling C object libfontconfig.so.1.18.0.p/src_fchash.c.o
+[87/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcindex.c.o
+[88/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcinit.c.o
+[89/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcfreetype.c.o
+[90/183] Compiling C object libfontconfig.so.1.18.0.p/src_fclist.c.o
+[91/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcmatrix.c.o
+[92/183] Compiling C object libfontconfig.so.1.18.0.p/src_fclang.c.o
+[93/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcobjs.c.o
+[94/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcname.c.o
+[95/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcmatch.c.o
+[96/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcrange.c.o
+[97/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcserialize.c.o
+[98/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcstat.c.o
+[99/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcweight.c.o
+[100/183] Compiling C object libfontconfig.so.1.18.0.p/src_ftglue.c.o
+[101/183] Compiling C object libfontconfig_internal.a.p/src_fcatomic.c.o
+[102/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcstr.c.o
+[103/183] Compiling C object libfontconfig_internal.a.p/src_fccache.c.o
+[104/183] Compiling C object libfontconfig.so.1.18.0.p/src_fcxml.c.o
+[105/183] Linking target libfontconfig.so.1.18.0
+[106/183] Compiling C object libfontconfig_internal.a.p/src_fcconffile.c.o
+[107/183] Compiling C object libfontconfig_internal.a.p/src_fccfg.c.o
+[108/183] Compiling C object libfontconfig_internal.a.p/src_fccompat.c.o
+[109/183] Compiling C object libfontconfig_internal.a.p/src_fcdbg.c.o
+[110/183] Compiling C object libfontconfig_internal.a.p/src_fcdefault.c.o
+[111/183] Compiling C object libfontconfig_internal.a.p/src_fccharset.c.o
+[112/183] Compiling C object libfontconfig_internal.a.p/src_fcdir.c.o
+[113/183] Compiling C object libfontconfig_internal.a.p/src_fcfs.c.o
+[114/183] Compiling C object libfontconfig_internal.a.p/src_fcformat.c.o
+[115/183] Compiling C object libfontconfig_internal.a.p/src_fcptrlist.c.o
+[116/183] Compiling C object libfontconfig_internal.a.p/src_fcgenericalias.c.o
+[117/183] Compiling C object libfontconfig_internal.a.p/src_fchash.c.o
+[118/183] Compiling C object libfontconfig_internal.a.p/src_fcindex.c.o
+[119/183] Compiling C object libfontconfig_internal.a.p/src_fcinit.c.o
+[120/183] Compiling C object libfontconfig_internal.a.p/src_fcfreetype.c.o
+[121/183] Compiling C object libfontconfig_internal.a.p/src_fclist.c.o
+[122/183] Compiling C object libfontconfig_internal.a.p/src_fclang.c.o
+[123/183] Compiling C object libfontconfig_internal.a.p/src_fcmatrix.c.o
+[124/183] Compiling C object libfontconfig_internal.a.p/src_fcobjs.c.o
+[125/183] Compiling C object libfontconfig_internal.a.p/src_fcmatch.c.o
+[126/183] Compiling C object libfontconfig_internal.a.p/src_fcname.c.o
+[127/183] Compiling C object libfontconfig_internal.a.p/src_fcrange.c.o
+[128/183] Compiling C object libfontconfig_internal.a.p/src_fcserialize.c.o
+[129/183] Compiling C object libfontconfig_internal.a.p/src_fcstat.c.o
+[130/183] Compiling C object libfontconfig_internal.a.p/src_fcweight.c.o
+[131/183] Compiling C object libfontconfig_internal.a.p/src_ftglue.c.o
+[132/183] Generating symbol file libfontconfig.so.1.18.0.p/libfontconfig.so.1.18.0.symbols
+[133/183] Linking target fc-cache/fc-cache
+[134/183] Linking target fc-cat/fc-cat
+[135/183] Linking target fc-conflist/fc-conflist
+[136/183] Compiling C object libfontconfig_internal.a.p/src_fcstr.c.o
+[137/183] Linking target fc-genconf/fc-genconf
+[138/183] Linking target fc-list/fc-list
+[139/183] Linking target fc-match/fc-match
+[140/183] Linking target fc-pattern/fc-pattern
+[141/183] Linking target fc-query/fc-query
+[142/183] Linking target fc-scan/fc-scan
+[143/183] Linking target fc-validate/fc-validate
+[144/183] Linking target test/test_const_name
+[145/183] Linking target test/test-conf
+[146/183] Compiling C object libfontconfig_internal.a.p/src_fcxml.c.o
+[147/183] Linking static target libfontconfig_internal.a
+[148/183] Linking target test/test_bz96676
+[149/183] Linking target test/test_bz89617
+[150/183] Linking target test/test_bz131804
+[151/183] Linking target test/test_bz106618
+[152/183] Linking target test/test_bz1744377
+[153/183] Linking target test/test_name_parse
+[154/183] Linking target test/test_ptrlist
+[155/183] Linking target test/test_issue180
+[156/183] Linking target test/test_fcstr
+[157/183] Linking target test/test_family_matching
+[158/183] Linking target test/test_ostest
+[159/183] Linking target test/test_y2038
+[160/183] Linking target test/test_versioned_conf
+[161/183] Linking target test/test_charset_merge
+[162/183] Linking target test/test_issue77
+[163/183] Linking target test/test_bz106632
+[164/183] Linking target test/test_issue107
+[165/183] Linking target test/test_lang_coverage
+[166/183] Linking target test/test_issue493
+[167/183] Linking target test/test_sorted_fontset
+[168/183] Linking target test/test_foundry
+[169/183] Linking target test/test_issue583
+[170/183] Linking target test/test_crbug1004254
+[171/183] Linking target test/test_spacing
+[172/183] Linking target test/test_pthread
+[173/183] Linking target test/test_mt_fccfg
+[174/183] Linking target test/test_mt_fcinit
+[175/183] Linking target test/test_mt_cache_stress
+[176/183] Linking target test/test_appfont
+[177/183] Linking target test/test_mt_fontsort_race
+[178/183] Linking target test/test_mt_fontlist_race
+[179/183] Linking target test/test_mt_fontmatch_race
+[180/183] Linking target test/test_mt_appfontclear_race
+[181/183] Linking target test/test_rwlock
+[182/183] Linking target test/bench_cache
+[183/183] Linking target test/test_gen_testcache
+[1/56] Generating src/fcobjshash.gperf with a custom command
+[2/56] Generating src/fcobjshash.h with a custom command
+[3/56] Compiling C object libfontconfig.so.1.18.0.p/src_fcobjs.c.o
+[4/56] Compiling C object libfontconfig_internal.a.p/src_fcobjs.c.o
+[5/56] Linking static target libfontconfig_internal.a
+[6/56] Linking target test/test_bz96676
+[7/56] Linking target test/test_bz131804
+[8/56] Linking target libfontconfig.so.1.18.0
+[9/56] Linking target test/test_bz89617
+[10/56] Linking target test/test_name_parse
+[11/56] Linking target test/test_bz106618
+[12/56] Linking target test/test_bz1744377
+[13/56] Linking target test/test_fcstr
+[14/56] Linking target test/test_issue180
+[15/56] Linking target test/test_ptrlist
+[16/56] Linking target test/test_family_matching
+[17/56] Linking target test/test_ostest
+[18/56] Generating symbol file libfontconfig.so.1.18.0.p/libfontconfig.so.1.18.0.symbols
+[19/44] Linking target test/test_y2038
+[20/44] Linking target test/test_issue77
+[21/44] Linking target test/test_versioned_conf
+[22/44] Linking target test/test_charset_merge
+[23/44] Linking target test/test_issue107
+[24/44] Linking target test/test_lang_coverage
+[25/44] Linking target test/test_bz106632
+[26/44] Linking target test/test_sorted_fontset
+[27/44] Linking target test/test_issue583
+[28/44] Linking target test/test_issue493
+[29/44] Linking target test/test_foundry
+[30/44] Linking target test/test_mt_fcinit
+[31/44] Linking target test/test_spacing
+[32/44] Linking target test/test_mt_fccfg
+[33/44] Linking target test/test_crbug1004254
+[34/44] Linking target test/test_pthread
+[35/44] Linking target test/test_mt_cache_stress
+[36/44] Linking target test/test_mt_fontsort_race
+[37/44] Linking target test/test_appfont
+[38/44] Linking target test/test_mt_fontmatch_race
+[39/44] Linking target test/test_rwlock
+[40/44] Linking target test/test_mt_fontlist_race
+[41/44] Linking target test/bench_cache
+[42/44] Linking target test/test_mt_appfontclear_race
+[43/44] Linking target test/test_gen_testcache
+[43/44] Installing files
+Font directories:
+	/usr/share/fonts
+	/usr/local/share/fonts
+	/usr/share/fonts/X11
+	/usr/share/fonts/X11-OTF
+	/usr/share/fonts/X11-TTF
+	/usr/share/fonts/X11/100dpi
+	/usr/share/fonts/X11/75dpi
+	/usr/share/fonts/X11/OTF
+	/usr/share/fonts/X11/TTF
+	/usr/share/fonts/X11/Type1
+	/usr/share/fonts/X11/cyrillic
+	/usr/share/fonts/X11/encodings
+	/usr/share/fonts/X11/misc
+	/usr/share/fonts/X11/util
+	/usr/share/fonts/X11/encodings/large
+/usr/share/fonts: caching, new cache contents: 0 fonts, 3 dirs
+/usr/share/fonts/X11: caching, new cache contents: 0 fonts, 9 dirs
+/usr/share/fonts/X11/100dpi: caching, new cache contents: 0 fonts, 0 dirs
+/usr/share/fonts/X11/75dpi: caching, new cache contents: 0 fonts, 0 dirs
+/usr/share/fonts/X11/OTF: caching, new cache contents: 1 fonts, 0 dirs
+/usr/share/fonts/X11/TTF: caching, new cache contents: 13 fonts, 0 dirs
+/usr/share/fonts/X11/Type1: caching, new cache contents: 21 fonts, 0 dirs
+/usr/share/fonts/X11/cyrillic: caching, new cache contents: 0 fonts, 0 dirs
+/usr/share/fonts/X11/encodings: caching, new cache contents: 0 fonts, 1 dirs
+/usr/share/fonts/X11/encodings/large: caching, new cache contents: 0 fonts, 0 dirs
+/usr/share/fonts/X11/misc: caching, new cache contents: 0 fonts, 0 dirs
+/usr/share/fonts/X11/util: caching, new cache contents: 0 fonts, 0 dirs
+/usr/share/fonts/X11-OTF: caching, new cache contents: 1 fonts, 0 dirs
+/usr/share/fonts/X11-TTF: caching, new cache contents: 13 fonts, 0 dirs
+/usr/local/share/fonts: skipping, no such directory
+/usr/share/fonts/X11: skipping, looped directory detected
+/usr/share/fonts/X11-OTF: skipping, looped directory detected
+/usr/share/fonts/X11-TTF: skipping, looped directory detected
+/usr/share/fonts/X11/100dpi: skipping, looped directory detected
+/usr/share/fonts/X11/75dpi: skipping, looped directory detected
+/usr/share/fonts/X11/OTF: skipping, looped directory detected
+/usr/share/fonts/X11/TTF: skipping, looped directory detected
+/usr/share/fonts/X11/Type1: skipping, looped directory detected
+/usr/share/fonts/X11/cyrillic: skipping, looped directory detected
+/usr/share/fonts/X11/encodings: skipping, looped directory detected
+/usr/share/fonts/X11/misc: skipping, looped directory detected
+/usr/share/fonts/X11/util: skipping, looped directory detected
+/usr/share/fonts/X11/encodings/large: skipping, looped directory detected
+/var/cache/fontconfig: cleaning cache directory
+/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/build/fc-cache/fc-cache: succeeded
+Installing libfontconfig.so.1.18.0 to /usr/lib
+Installing fc-cache/fc-cache to /usr/bin
+Installing fc-cat/fc-cat to /usr/bin
+Installing fc-conflist/fc-conflist to /usr/bin
+Installing fc-genconf/fc-genconf to /usr/bin
+Installing fc-list/fc-list to /usr/bin
+Installing fc-match/fc-match to /usr/bin
+Installing fc-pattern/fc-pattern to /usr/bin
+Installing fc-query/fc-query to /usr/bin
+Installing fc-scan/fc-scan to /usr/bin
+Installing fc-validate/fc-validate to /usr/bin
+Installing conf.d/35-lang-normalize.conf to /usr/share/fontconfig/conf.avail
+Installing po/ka/LC_MESSAGES/fontconfig.mo to /usr/share/locale/ka/LC_MESSAGES
+Installing po/zh_CN/LC_MESSAGES/fontconfig.mo to /usr/share/locale/zh_CN/LC_MESSAGES
+Installing po-conf/ka/LC_MESSAGES/fontconfig-conf.mo to /usr/share/locale/ka/LC_MESSAGES
+Installing po-conf/zh_CN/LC_MESSAGES/fontconfig-conf.mo to /usr/share/locale/zh_CN/LC_MESSAGES
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/build/fontconfig/fontconfig.h to /usr/include/fontconfig
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fontconfig/fcprivate.h to /usr/include/fontconfig
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fontconfig/fcfreetype.h to /usr/include/fontconfig
+Installing new directory /var/cache/fontconfig
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/build/meson-private/fontconfig.pc to /usr/lib/pkgconfig
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/05-reset-dirs-sample.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/09-autohint-if-no-hinting.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-autohint.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-hinting-full.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-hinting-medium.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-hinting-none.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-hinting-slight.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-no-antialias.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-scale-bitmap-fonts.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-sub-pixel-bgr.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-sub-pixel-none.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-sub-pixel-rgb.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-sub-pixel-vbgr.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-sub-pixel-vrgb.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-unhinted.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/10-yes-antialias.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/11-lcdfilter-default.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/11-lcdfilter-legacy.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/11-lcdfilter-light.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/11-lcdfilter-none.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/20-unhint-small-vera.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/25-unhint-nonlatin.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/30-metric-aliases.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/40-nonlatin.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/45-generic.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/45-latin.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/48-guessfamily.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/48-spacing.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/49-sansserif.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/50-user.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/51-local.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/60-generic.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/60-latin.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/65-fonts-persian.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/65-khmer.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/65-nonlatin.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/69-unifont.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/70-no-bitmaps.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/70-no-bitmaps-and-emoji.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/70-no-bitmaps-except-emoji.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/70-yes-bitmaps.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/80-delicious.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/90-synthetic.conf to /usr/share/fontconfig/conf.avail
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/build/conf.d/README to /etc/fonts/conf.d
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/its/fontconfig.its to /usr/share/gettext/its
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/its/fontconfig.loc to /usr/share/gettext/its
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/build/fonts.conf to /etc/fonts
+Installing /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/fonts.dtd to /usr/share/xml/fontconfig
+Installing symlink pointing to libfontconfig.so.1.18.0 to /usr/lib/libfontconfig.so.1
+Installing symlink pointing to libfontconfig.so.1 to /usr/lib/libfontconfig.so
+Running custom install script '/home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/build/fc-cache/fc-cache -s -f -v'
+Running custom install script '/usr/bin/python3.15 /home/fusion809/lfs_packaging/fontconfig/fontconfig-2.19.0/conf.d/link_confs.py /usr/share/fontconfig/conf.avail /etc/fonts/conf.d 10-scale-bitmap-fonts.conf 10-yes-antialias.conf 11-lcdfilter-default.conf 20-unhint-small-vera.conf 30-metric-aliases.conf 40-nonlatin.conf 45-generic.conf 45-latin.conf 48-guessfamily.conf 48-spacing.conf 49-sansserif.conf 50-user.conf 51-local.conf 60-generic.conf 60-latin.conf 65-fonts-persian.conf 65-nonlatin.conf 69-unifont.conf 80-delicious.conf 90-synthetic.conf 10-hinting-slight.conf 10-sub-pixel-none.conf 70-no-bitmaps-except-emoji.conf'
+zsh:2: no matches found: doc/*.1
+[ERROR] build.sh exited with code 1 for fontconfig
+[ERROR] Custom build failed for fontconfig
+[21:38:53] ========================================
+[21:38:53] Build completed with 1 failure(s):
+[21:38:53]   - fontconfig
+[21:38:53] ========================================

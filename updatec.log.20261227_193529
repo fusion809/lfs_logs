@@ -1,0 +1,55 @@
+===== Update check started: 2026-12-27 19:35:29 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261227_193529
+Packages needing attention: fontconfig iana-etc
+===== Starting updatec: 2026-12-27 19:35:32 AEST =====
+Checking for packages with missing file inventories...
+name=fontconfig
+local_ver=2.18.4
+remote_ver=2.19.0
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - fontconfig
+  - iana-etc
+
+Building custom package fontconfig...
+[19:35:33] Found custom package for fontconfig, bypassing BLFS aliases.
+[19:35:33] Custom package detected at /home/fusion809/lfs_packaging/fontconfig (package: fontconfig)
+[19:35:33] Extracting dependencies for custom package 'fontconfig'...
+[19:35:33] Required deps: brotli bzip2 expat freetype glibc libpng zlib 
+[19:35:33] Dependency 'brotli' already installed.
+[19:35:33] Dependency 'bzip2' already installed.
+[19:35:33] Dependency 'expat' already installed.
+[19:35:33] Dependency 'freetype' already installed.
+[19:35:33] Dependency 'glibc' already installed.
+[19:35:33] Dependency 'libpng' already installed.
+[19:35:33] Dependency 'zlib' already installed.
+[VERSION] fontconfig: 2.19.0
+[19:35:36] Installing fontconfig version: 2.19.0
+[19:35:36] Starting remote custom build for fontconfig...
+--2026-12-27 19:35:42--  https://gitlab.freedesktop.org/api/v4/projects/890/packages/generic/fontconfig/2.19.0/fontconfig-2.19.0.tar.xz
+Resolving gitlab.freedesktop.org (gitlab.freedesktop.org)... 151.101.131.52, 151.101.195.52, 151.101.3.52, ...
+Connecting to gitlab.freedesktop.org (gitlab.freedesktop.org)|151.101.131.52|:443... connected.
+HTTP request sent, awaiting response... 302 
+Location: https://fsn1.your-objectstorage.com/fdo-gitlab-packages/e6/f0/e6f095e985e6762f1538b47ff1abda58dbe8ce088b16d8a5744fc179e9a2fc16/%40final/bd/a1/3b0bc75d577fca32a0bced56c7b0caab9ff3d7db4abe6d10c68edc5a6daa?response-content-disposition=attachment%3B%20filename%3D%22fontconfig-2.19.0.tar.xz%22%3B%20filename%2A%3DUTF-8%27%27fontconfig-2.19.0.tar.xz&response-content-type=application%2Fx-xz&X-Amz-Expires=600&X-Amz-Date=20261227T093543Z&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=HUZAP6VQ6FOSXT1W3SLF%2F20261227%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-SignedHeaders=host&X-Amz-Signature=d6b427cc820f046e2fb44af5633256ee8bed8d2adffeca9097d72119b0246bab [following]
+--2026-12-27 19:35:43--  https://fsn1.your-objectstorage.com/fdo-gitlab-packages/e6/f0/e6f095e985e6762f1538b47ff1abda58dbe8ce088b16d8a5744fc179e9a2fc16/%40final/bd/a1/3b0bc75d577fca32a0bced56c7b0caab9ff3d7db4abe6d10c68edc5a6daa?response-content-disposition=attachment%3B%20filename%3D%22fontconfig-2.19.0.tar.xz%22%3B%20filename%2A%3DUTF-8%27%27fontconfig-2.19.0.tar.xz&response-content-type=application%2Fx-xz&X-Amz-Expires=600&X-Amz-Date=20261227T093543Z&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=HUZAP6VQ6FOSXT1W3SLF%2F20261227%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-SignedHeaders=host&X-Amz-Signature=d6b427cc820f046e2fb44af5633256ee8bed8d2adffeca9097d72119b0246bab
+Resolving fsn1.your-objectstorage.com (fsn1.your-objectstorage.com)... 88.198.120.64, 2a01:4f8:b001::1
+Connecting to fsn1.your-objectstorage.com (fsn1.your-objectstorage.com)|88.198.120.64|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 911004 (890K) [application/x-xz]
+Saving to: ‘fontconfig-2.19.0.tar.xz’
+
+fontconfig-2.19.0.t   0%[                    ]       0  --.-KB/s               fontconfig-2.19.0.t   3%[                    ]  29.88K  76.0KB/s               fontconfig-2.19.0.t   6%[>                   ]  59.76K  93.7KB/s               fontconfig-2.19.0.t  11%[=>                  ] 105.58K   116KB/s               fontconfig-2.19.0.t  20%[===>                ] 181.27K   160KB/s               fontconfig-2.19.0.t  32%[=====>              ] 286.85K   214KB/s               fontconfig-2.19.0.t  52%[=========>          ] 467.11K   300KB/s               fontconfig-2.19.0.t  81%[===============>    ] 722.06K   411KB/s               fontconfig-2.19.0.t 100%[===================>] 889.65K   481KB/s    in 1.8s    
+
+2026-12-27 19:35:46 (481 KB/s) - ‘fontconfig-2.19.0.tar.xz’ saved [911004/911004]
+
+configure, autogen.sh and bootstrap scripts not found
+[ERROR] build.sh exited with code 1 for fontconfig
+[ERROR] Custom build failed for fontconfig
+[19:35:47] ========================================
+[19:35:47] Build completed with 1 failure(s):
+[19:35:47]   - fontconfig
+[19:35:47] ========================================
+Error: Build failed for fontconfig. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-27 19:35:47 AEST
+Exit status: 1

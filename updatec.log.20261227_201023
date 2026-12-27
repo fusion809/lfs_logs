@@ -1,0 +1,48 @@
+===== Update check started: 2026-12-27 20:10:23 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261227_201023
+Packages needing attention: fontconfig iana-etc ketcher-desktop-git vim
+===== Starting updatec: 2026-12-27 20:10:26 AEST =====
+Checking for packages with missing file inventories...
+name=fontconfig
+local_ver=2.18.4
+remote_ver=2.19.0
+name=iana-etc
+local_ver=20261218
+remote_ver=20261224
+name=ketcher-desktop-git
+local_ver=49e52a9
+remote_ver=3a43125
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - fontconfig
+  - iana-etc
+  - ketcher-desktop-git
+  - vim
+
+Building custom package fontconfig...
+[20:10:27] Found custom package for fontconfig, bypassing BLFS aliases.
+[20:10:27] Custom package detected at /home/fusion809/lfs_packaging/fontconfig (package: fontconfig)
+[20:10:27] Extracting dependencies for custom package 'fontconfig'...
+[20:10:27] Required deps: brotli bzip2 expat freetype glibc libpng zlib 
+[20:10:27] Dependency 'brotli' already installed.
+[20:10:27] Dependency 'bzip2' already installed.
+[20:10:27] Dependency 'expat' already installed.
+[20:10:27] Dependency 'freetype' already installed.
+[20:10:27] Dependency 'glibc' already installed.
+[20:10:27] Dependency 'libpng' already installed.
+[20:10:27] Dependency 'zlib' already installed.
+[VERSION] fontconfig: 2.19.0
+[20:10:29] Installing fontconfig version: 2.19.0
+[20:10:29] Starting remote custom build for fontconfig...
+fontconfig-2.19.0.tar.xz already present and appears valid.
+configure, autogen.sh and bootstrap scripts not found
+[ERROR] build.sh exited with code 1 for fontconfig
+[ERROR] Custom build failed for fontconfig
+[20:10:36] ========================================
+[20:10:36] Build completed with 1 failure(s):
+[20:10:36]   - fontconfig
+[20:10:36] ========================================
+Error: Build failed for fontconfig. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-27 20:10:36 AEST
+Exit status: 1

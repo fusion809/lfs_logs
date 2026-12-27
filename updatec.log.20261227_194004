@@ -1,0 +1,40 @@
+===== Update check started: 2026-12-27 19:40:04 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261227_194004
+Packages needing attention: fontconfig iana-etc
+===== Starting updatec: 2026-12-27 19:40:08 AEST =====
+Checking for packages with missing file inventories...
+name=fontconfig
+local_ver=2.18.4
+remote_ver=2.19.0
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - fontconfig
+  - iana-etc
+
+Building custom package fontconfig...
+[19:40:09] Found custom package for fontconfig, bypassing BLFS aliases.
+[19:40:09] Custom package detected at /home/fusion809/lfs_packaging/fontconfig (package: fontconfig)
+[19:40:09] Extracting dependencies for custom package 'fontconfig'...
+[19:40:09] Required deps: brotli bzip2 expat freetype glibc libpng zlib 
+[19:40:09] Dependency 'brotli' already installed.
+[19:40:09] Dependency 'bzip2' already installed.
+[19:40:09] Dependency 'expat' already installed.
+[19:40:09] Dependency 'freetype' already installed.
+[19:40:09] Dependency 'glibc' already installed.
+[19:40:09] Dependency 'libpng' already installed.
+[19:40:09] Dependency 'zlib' already installed.
+[VERSION] fontconfig: 2.19.0
+[19:40:12] Installing fontconfig version: 2.19.0
+[19:40:12] Starting remote custom build for fontconfig...
+fontconfig-2.19.0.tar.xz already present and appears valid.
+configure, autogen.sh and bootstrap scripts not found
+[ERROR] build.sh exited with code 1 for fontconfig
+[ERROR] Custom build failed for fontconfig
+[19:40:19] ========================================
+[19:40:19] Build completed with 1 failure(s):
+[19:40:19]   - fontconfig
+[19:40:19] ========================================
+Error: Build failed for fontconfig. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-27 19:40:19 AEST
+Exit status: 1
