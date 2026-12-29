@@ -1,0 +1,700 @@
+[01:47:04] Found custom package for libunwind, bypassing BLFS aliases.
+[01:47:04] Custom package detected at /home/fusion809/lfs_packaging/libunwind (package: libunwind)
+[01:47:04] Extracting dependencies for custom package 'libunwind'...
+[01:47:04] Required deps: gcc glibc xz zlib 
+[01:47:04] Dependency 'gcc' already installed.
+[01:47:04] Dependency 'glibc' already installed.
+[01:47:04] Dependency 'xz' already installed.
+[01:47:04] Dependency 'zlib' already installed.
+[VERSION] libunwind: 1.10.0
+[01:47:05] Installing libunwind version: 1.10.0
+[01:47:05] Starting remote custom build for libunwind...
+--2026-12-30 01:47:10--  https://github.com/libunwind/libunwind/releases/download/v1.10.0/libunwind-1.10.0.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://release-assets.githubusercontent.com/github-production-release-asset/78870047/e75fbc48-569b-4bc1-8d6c-e07e12254b19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-29T16%3A41%3A35Z&rscd=attachment%3B+filename%3Dlibunwind-1.10.0.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-29T15%3A40%3A43Z&ske=2026-12-29T16%3A41%3A35Z&sks=b&skv=2018-11-09&sig=hjnWzBA7cp%2BTeiXe38pUV4e0WUtTQM87sjdFxiVkWfI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODU1OTUzMSwibmJmIjoxNzk4NTU5MjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NGMJnYIn-89cLxYkCuEYYp2qSNztuYar3dmnf8XDTAw&response-content-disposition=attachment%3B%20filename%3Dlibunwind-1.10.0.tar.gz&response-content-type=application%2Foctet-stream [following]
+--2026-12-30 01:47:11--  https://release-assets.githubusercontent.com/github-production-release-asset/78870047/e75fbc48-569b-4bc1-8d6c-e07e12254b19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-29T16%3A41%3A35Z&rscd=attachment%3B+filename%3Dlibunwind-1.10.0.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-29T15%3A40%3A43Z&ske=2026-12-29T16%3A41%3A35Z&sks=b&skv=2018-11-09&sig=hjnWzBA7cp%2BTeiXe38pUV4e0WUtTQM87sjdFxiVkWfI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODU1OTUzMSwibmJmIjoxNzk4NTU5MjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NGMJnYIn-89cLxYkCuEYYp2qSNztuYar3dmnf8XDTAw&response-content-disposition=attachment%3B%20filename%3Dlibunwind-1.10.0.tar.gz&response-content-type=application%2Foctet-stream
+Resolving release-assets.githubusercontent.com (release-assets.githubusercontent.com)... 185.199.108.133, 185.199.110.133, 185.199.111.133, ...
+Connecting to release-assets.githubusercontent.com (release-assets.githubusercontent.com)|185.199.108.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1761753 (1.7M) [application/octet-stream]
+Saving to: ‘libunwind-1.10.0.tar.gz’
+
+libunwind-1.10.0.ta   0%[                    ]       0  --.-KB/s               libunwind-1.10.0.ta   5%[>                   ]  92.78K   427KB/s               libunwind-1.10.0.ta  13%[=>                  ] 236.78K   556KB/s               libunwind-1.10.0.ta  31%[=====>              ] 540.78K   860KB/s               libunwind-1.10.0.ta  67%[============>       ]   1.14M  1.36MB/s               libunwind-1.10.0.ta 100%[===================>]   1.68M  1.84MB/s    in 0.9s    
+
+2026-12-30 01:47:13 (1.84 MB/s) - ‘libunwind-1.10.0.tar.gz’ saved [1761753/1761753]
+
+configure found
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... -std=gnu++11
+checking dependency style of g++ -std=gnu++11... gcc3
+checking whether make sets $(MAKE)... (cached) yes
+checking for ar... ar
+checking the archiver (ar) interface... ar
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... mt
+checking if mt is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking how to run the C++ preprocessor... g++ -std=gnu++11 -E
+checking for ld used by g++ -std=gnu++11... /usr/bin/ld -m elf_x86_64
+checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+/usr/bin/grep: warning: stray \ before -
+checking for g++ -std=gnu++11 option to produce PIC... -fPIC -DPIC
+checking if g++ -std=gnu++11 PIC flag -fPIC -DPIC works... yes
+checking if g++ -std=gnu++11 static flag -static works... yes
+checking if g++ -std=gnu++11 supports -c -o file.o... yes
+checking if g++ -std=gnu++11 supports -c -o file.o... (cached) yes
+checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking dependency style of gcc... gcc3
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for size_t... yes
+checking for special C compiler options needed for large files... no
+checking for _FILE_OFFSET_BITS value needed for large files... no
+checking size of off_t... 8
+configure: --- Checking for header files ---
+checking for asm/ptrace_offsets.h... no
+checking for asm/ptrace.h... yes
+checking for asm/vsyscall.h... yes
+checking for endian.h... yes
+checking for sys/endian.h... no
+checking for sys/param.h... yes
+checking for execinfo.h... yes
+checking for ia64intrin.h... no
+checking for sys/uc_access.h... no
+checking for unistd.h... (cached) yes
+checking for signal.h... yes
+checking for sys/types.h... (cached) yes
+checking for sys/procfs.h... yes
+checking for sys/ptrace.h... yes
+checking for sys/syscall.h... yes
+checking for byteswap.h... yes
+checking for elf.h... yes
+checking for sys/elf.h... no
+checking for link.h... yes
+checking for sys/link.h... no
+checking for threads.h... yes
+configure: --- Checking for available types ---
+checking for struct dl_phdr_info.dlpi_subs... no
+checking for struct elf_prstatus... yes
+checking for struct prstatus... no
+checking for procfs_status... no
+checking for elf_fpregset_t... yes
+configure: --- Checking for libraries ---
+checking for library containing __uc_get_grs... no
+checking for library containing getcontext... none required
+checking for dl_iterate_phdr... yes
+checking for _dl_find_object... yes
+checking for dl_phdr_removals_counter... no
+checking for dlmodinfo... no
+checking for getunwind... no
+checking for ttrace... no
+checking for mincore... yes
+checking for pipe2... yes
+checking for sigaltstack... yes
+checking for execvpe... yes
+checking for process_vm_readv... yes
+checking if libunwind-coredump should be built... yes
+checking if libunwind-ptrace should be built... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+configure: --- Checking for ptrace symbols ---
+checking whether PTRACE_POKEUSER is declared... yes
+checking whether PTRACE_POKEDATA is declared... yes
+checking whether PTRACE_SETREGSET is declared... yes
+checking whether PTRACE_TRACEME is declared... yes
+checking whether PTRACE_CONT is declared... yes
+checking whether PTRACE_SINGLESTEP is declared... yes
+checking whether PTRACE_SYSCALL is declared... yes
+checking whether PT_IO is declared... no
+checking whether PT_GETREGS is declared... yes
+checking whether PT_GETFPREGS is declared... yes
+checking whether PT_CONTINUE is declared... yes
+checking whether PT_TRACE_ME is declared... yes
+checking whether PT_STEP is declared... yes
+checking whether PT_SYSCALL is declared... yes
+checking if libunwind-nto should be built... checking for sys/neutrino.h... no
+no
+checking if libunwind-setjmp should be built... yes
+checking if weak-backtrace is enabled... yes
+checking if unwind.h should be exported... yes
+checking whether to support UNW_CACHE_PER_THREAD... no
+checking if testsuite should be built... yes
+configure: --- Checking for extra libraries linked to tests ---
+checking for library containing dlopen... none required
+checking for library containing pthread_create... none required
+checking for library containing backtrace... none required
+checking if debug support should be built... no
+checking if C++ exception support should be built... no
+checking if documentation should be built... yes
+checking for latex2man... /opt/texlive/2026/bin/x86_64-linux/latex2man
+checking for pdflatex... /opt/texlive/2026/bin/x86_64-linux/pdflatex
+checking if we should enable unw_resume tests... yes
+checking for build architecture... x86_64
+checking for host architecture... x86_64
+checking for target architecture... x86_64
+checking for target operating system... linux-gnu
+checking whether programs built for x86_64-pc-linux-gnu can be run... yes
+checking for ELF helper width... 64
+checking whether to include DWARF support... yes
+checking whether to restrict build to remote support... no
+checking whether to load .debug_frame sections... no
+checking whether to block signals during mutex ops... yes
+checking whether to validate memory addresses before use... yes
+checking whether to enable msabi support... 
+checking whether to support LZMA-compressed symbol tables... auto
+checking for lzma_mf_is_supported in -llzma... yes
+checking whether to support ZLIB-compressed symbol tables... auto
+checking for uncompress in -lz... yes
+checking if -fcf-protection is on by default... no
+checking whether to enable Intel CET support... auto
+checking for Intel compiler... no
+checking for QCC compiler... no
+checking if compiler supports -march=armv8-a+sve... no
+checking for __builtin___clear_cache... yes
+checking for C23 unreachable()... yes
+checking for __builtin_unreachable... yes
+checking for abidw... no
+checking for ABI baseline variant... none
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating tests/Makefile
+config.status: creating tests/check-namespace.sh
+config.status: creating doc/Makefile
+config.status: creating doc/common.tex
+config.status: creating Makefile
+config.status: creating src/Makefile
+config.status: creating include/api/libunwind-common.h
+config.status: creating include/api/libunwind.h
+config.status: creating include/tdep/libunwind_i.h
+config.status: creating src/unwind/libunwind.pc
+config.status: creating src/coredump/libunwind-coredump.pc
+config.status: creating src/ptrace/libunwind-ptrace.pc
+config.status: creating src/setjmp/libunwind-setjmp.pc
+config.status: creating src/libunwind-generic.pc
+config.status: creating include/config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+Making all in src
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+make  all-am
+make[2]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+  CC       dl-iterate-phdr.lo
+  CC       os-linux.lo
+  CC       mi/backtrace.lo
+  CC       mi/dyn-cancel.lo
+  CC       mi/dyn-info-list.lo
+  CC       mi/dyn-register.lo
+  CC       mi/Laddress_validator.lo
+  CC       mi/Ldestroy_addr_space.lo
+  CC       mi/Ldyn-extract.lo
+  CC       mi/Lfind_dynamic_proc_info.lo
+  CC       mi/Lget_accessors.lo
+  CC       mi/Lget_fpreg.lo
+  CC       mi/Lget_proc_info_by_ip.lo
+  CC       mi/Lset_fpreg.lo
+  CC       mi/Lget_proc_name.lo
+  CC       mi/Lget_reg.lo
+  CC       mi/Literate_phdr_for_ip.lo
+  CC       mi/Lput_dynamic_unwind_info.lo
+  CC       mi/Lset_cache_size.lo
+  CC       mi/Lset_caching_policy.lo
+  CC       mi/Lset_iterate_phdr_function.lo
+  CC       mi/Lset_reg.lo
+  CC       mi/Lget_elf_filename.lo
+  CPPAS    x86_64/getcontext.lo
+  CC       x86_64/Lcreate_addr_space.lo
+  CC       x86_64/Lapply_reg_state.lo
+  CC       x86_64/Lget_proc_info.lo
+  CC       x86_64/Lget_save_loc.lo
+  CC       x86_64/Lglobal.lo
+  CC       x86_64/Linit.lo
+  CC       x86_64/Linit_local.lo
+  CC       x86_64/Linit_remote.lo
+  CC       x86_64/Lregs.lo
+  CC       x86_64/Lreg_states_iterate.lo
+  CC       x86_64/Lresume.lo
+  CC       x86_64/Lstash_frame.lo
+  CC       x86_64/Lstep.lo
+  CC       x86_64/Ltrace.lo
+  CPPAS    x86_64/setcontext.lo
+  CC       x86_64/Gos-linux.lo
+  CC       elf64.lo
+  CC       mi/Gaddress_validator.lo
+  CC       mi/Gdestroy_addr_space.lo
+  CC       mi/Gdyn-extract.lo
+  CC       mi/Gdyn-remote.lo
+  CC       mi/Gfind_dynamic_proc_info.lo
+  CC       mi/Gget_accessors.lo
+  CC       mi/Gget_fpreg.lo
+  CC       mi/Gget_proc_info_by_ip.lo
+  CC       mi/Gget_proc_name.lo
+  CC       mi/Gget_reg.lo
+  CC       mi/Giterate_phdr_for_ip.lo
+  CC       mi/Gput_dynamic_unwind_info.lo
+  CC       mi/Gset_cache_size.lo
+  CC       mi/Gset_caching_policy.lo
+  CC       mi/Gset_fpreg.lo
+  CC       mi/Gset_iterate_phdr_function.lo
+  CC       mi/Gset_reg.lo
+  CC       mi/Gget_elf_filename.lo
+  CC       x86_64/Gapply_reg_state.lo
+  CC       x86_64/Gcreate_addr_space.lo
+  CC       x86_64/Gget_proc_info.lo
+  CC       x86_64/Gget_save_loc.lo
+  CC       x86_64/Gglobal.lo
+  CC       x86_64/Ginit.lo
+  CC       x86_64/Ginit_local.lo
+  CC       x86_64/Ginit_remote.lo
+  CC       x86_64/Gregs.lo
+  CC       x86_64/Greg_states_iterate.lo
+  CC       x86_64/Gstash_frame.lo
+  CC       x86_64/Gresume.lo
+  CC       x86_64/Gstep.lo
+  CC       x86_64/Gtrace.lo
+  CC       dwarf/Gexpr.lo
+  CC       dwarf/Gfde.lo
+  CC       dwarf/Gfind_proc_info-lsb.lo
+  CC       dwarf/Gfind_unwind_table.lo
+  CC       dwarf/Gget_proc_info_in_range.lo
+  CC       dwarf/Gparser.lo
+  CC       dwarf/Gpe.lo
+  CPPAS    x86_64/longjmp.lo
+  CPPAS    x86_64/siglongjmp.lo
+  CC       mi/init.lo
+  CC       mi/flush_cache.lo
+  CC       mi/mempool.lo
+  CC       mi/strerror.lo
+  CC       x86_64/is_fpreg.lo
+  CC       x86_64/regname.lo
+  CC       x86_64/Los-linux.lo
+  CC       dwarf/Lexpr.lo
+  CC       dwarf/Lfde.lo
+  CC       dwarf/Lfind_proc_info-lsb.lo
+  CC       dwarf/Lfind_unwind_table.lo
+  CC       dwarf/Lget_proc_info_in_range.lo
+  CC       dwarf/Lparser.lo
+  CC       dwarf/Lpe.lo
+  CC       dwarf/global.lo
+  CCLD     libunwind-elf64.la
+  CC       coredump/_UCD_add_backing_file_at_vaddr.lo
+  CC       coredump/_UCD_access_mem.lo
+  CC       coredump/_UCD_accessors.lo
+  CC       coredump/_UCD_corefile_elf.lo
+  CC       coredump/_UCD_create.lo
+  CC       coredump/_UCD_destroy.lo
+  CC       coredump/_UCD_elf_map_image.lo
+  CC       coredump/ucd_file_table.lo
+  CC       coredump/_UCD_find_proc_info.lo
+  CC       coredump/_UCD_get_proc_name.lo
+  CC       coredump/_UCD_get_elf_filename.lo
+  CC       coredump/_UPT_elf.lo
+  CC       coredump/_UPT_access_fpreg.lo
+  CC       coredump/_UPT_get_dyn_info_list_addr.lo
+  CC       coredump/_UPT_put_unwind_info.lo
+  CC       coredump/_UPT_resume.lo
+  CC       coredump/_UCD_access_reg_linux.lo
+  CC       coredump/_UCD_get_threadinfo_prstatus.lo
+  CC       coredump/_UCD_get_mapinfo_linux.lo
+  CC       ptrace/_UPT_access_fpreg.lo
+  CC       ptrace/_UPT_access_mem.lo
+  CC       ptrace/_UPT_accessors.lo
+  CC       ptrace/_UPT_access_reg.lo
+  CC       ptrace/_UPT_create.lo
+  CC       ptrace/_UPT_destroy.lo
+  CC       ptrace/_UPT_find_proc_info.lo
+  CC       ptrace/_UPT_elf.lo
+  CC       ptrace/_UPT_get_dyn_info_list_addr.lo
+  CC       ptrace/_UPT_get_proc_name.lo
+  CC       ptrace/_UPT_get_elf_filename.lo
+  CC       ptrace/_UPT_put_unwind_info.lo
+  CC       ptrace/_UPT_reg_offset.lo
+  CC       ptrace/_UPT_resume.lo
+  CC       ptrace/_UPT_ptrauth_insn_mask.lo
+  CC       setjmp/longjmp.lo
+  CC       setjmp/siglongjmp.lo
+  CCLD     libunwind-dwarf-common.la
+  CCLD     libunwind-dwarf-local.la
+  CCLD     libunwind-dwarf-generic.la
+  CCLD     libunwind-local.la
+  CCLD     libunwind.la
+  CCLD     libunwind-x86_64.la
+  CCLD     libunwind-ptrace.la
+  CCLD     libunwind-coredump.la
+  CCLD     libunwind-setjmp.la
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+Making all in tests
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/tests'
+  CC       Gperf-simple.o
+  CC       forker.o
+  CC       Lperf-simple.o
+  CC       Gperf-trace.o
+  CC       Lperf-trace.o
+  CC       mapper.o
+  CC       ptrace-tracee.o
+  CC       test-ptrace-misc.o
+  CC       ident.o
+  CC       test-debuglink.o
+  CC       crasher-crasher.o
+  CC       test-coredump-unwind.o
+  CC       test-proc-info.o
+  CC       test-static-link-loc.o
+  CC       test-static-link-gen.o
+  CC       test-strerror.o
+  CC       test-eh-frame-hdr-sdata8.o
+  CC       Gtest-bt.o
+  CC       Ltest-bt.o
+  CXX      Gtest-init.o
+  CXX      Ltest-init.o
+  CC       Gtest-concurrent.o
+  CC       Ltest-concurrent.o
+  CC       Gtest-sig-context.o
+  CC       Ltest-sig-context.o
+  CC       Gtest-trace.o
+  CC       Ltest-trace.o
+  CC       Gtest-get_proc_name.o
+  CC       test-async-sig.o
+  CC       test-flush-cache.o
+  CC       test-init-remote.o
+  CC       test-dwarf-leb128.o
+  CC       test-iterate-phdr-reentry.o
+  CC       test-iterate-phdr-cache-null.o
+  CC       test-mem.o
+  CC       test-reg-state.o
+  CC       Ltest-varargs.o
+  CC       Ltest-nomalloc.o
+  CC       Ltest-nocalloc.o
+  CC       Lrs-race.o
+  CC       Ltest_sig_first_insn-Ltest-sig-first-insn.o
+  CC       test-getcontext-gp.o
+  CC       Ltest-init-local-signal.o
+  CC       Ltest-init-local-signal-lib.o
+  CC       Ltest-mem-validate.o
+  CC       Ltest-mem-validate-fd-leak.o
+  CC       Gtest-exc.o
+  CC       Ltest-exc.o
+  CC       Gtest-resume-sig.o
+  CC       Ltest-resume-sig.o
+  CC       Gtest-resume-sig-rt.o
+  CC       Ltest-resume-sig-rt.o
+  CC       test-ptrace.o
+  CC       test-setjmp.o
+  CC       test-dwarf-encoded-pointer.o
+  CC       test-elf64-gnu-hash.o
+  CC       test-elf64-find-section.o
+  CC       test-elf64-dynamic-symtab.o
+  CXX      Ltest-cxx-exceptions.o
+  CC       Gx64_test_dwarf_expressions-Gx64-test-dwarf-expressions.o
+  CPPAS    x64-test-dwarf-expressions.o
+  CC       Lx64_test_dwarf_expressions-Lx64-test-dwarf-expressions.o
+  CC       x64-unwind-badjmp-signal-frame.o
+  CC       x64_test_rbp_fallback-x64-test-rbp-fallback.o
+  CPPAS    x64-test-rbp-fallback-asm.o
+  GEN      test-runner
+  CCLD     forker
+  CCLD     Gperf-simple
+  CCLD     Lperf-simple
+  CCLD     Gperf-trace
+  CCLD     Lperf-trace
+  CCLD     mapper
+  CCLD     ptrace-tracee
+  CCLD     test-ptrace-misc
+  CCLD     test-debuglink
+  CCLD     crasher
+  CCLD     test-coredump-unwind
+  CCLD     test-proc-info
+  CCLD     test-static-link
+  CCLD     test-strerror
+  CCLD     test-eh-frame-hdr-sdata8
+  CCLD     Gtest-bt
+  CCLD     Ltest-bt
+  CXXLD    Gtest-init
+  CXXLD    Ltest-init
+  CCLD     Gtest-concurrent
+  CCLD     Ltest-concurrent
+  CCLD     Gtest-sig-context
+  CCLD     Ltest-sig-context
+  CCLD     Gtest-trace
+  CCLD     Ltest-trace
+  CCLD     Gtest-get_proc_name
+  CCLD     test-async-sig
+  CCLD     test-flush-cache
+  CCLD     test-init-remote
+  CCLD     test-dwarf-leb128
+  CCLD     test-iterate-phdr-reentry
+  CCLD     test-iterate-phdr-cache-null
+  CCLD     test-mem
+  CCLD     test-reg-state
+  CCLD     Ltest-varargs
+  CCLD     Ltest-nomalloc
+  CCLD     Ltest-nocalloc
+  CCLD     Lrs-race
+  CCLD     Ltest-sig-first-insn
+  CCLD     test-getcontext-gp
+  CCLD     Ltest-init-local-signal
+  CCLD     Ltest-mem-validate
+  CCLD     Ltest-mem-validate-fd-leak
+  CCLD     Gtest-exc
+  CCLD     Ltest-exc
+  CCLD     Gtest-resume-sig
+  CCLD     Ltest-resume-sig
+  CCLD     Gtest-resume-sig-rt
+  CCLD     Ltest-resume-sig-rt
+  CCLD     test-ptrace
+  CCLD     test-setjmp
+  CCLD     test-dwarf-encoded-pointer
+  CCLD     test-elf64-gnu-hash
+  CCLD     test-elf64-find-section
+  CCLD     test-elf64-dynamic-symtab
+  CXXLD    Ltest-cxx-exceptions
+  CCLD     Gx64-test-dwarf-expressions
+  CCLD     Lx64-test-dwarf-expressions
+  CCLD     x64-unwind-badjmp-signal-frame
+  CCLD     x64-test-rbp-fallback
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/tests'
+Making all in doc
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/doc'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/doc'
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0'
+make[1]: Nothing to be done for 'all-am'.
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0'
+Making install in src
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+make  install-am
+make[2]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+make[3]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+ /usr/bin/mkdir -p '/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libunwind.la libunwind-x86_64.la libunwind-coredump.la libunwind-ptrace.la libunwind-setjmp.la '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libunwind.so.11.0.0 /usr/lib/libunwind.so.11.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libunwind.so.11.0.0 libunwind.so.11 || { rm -f libunwind.so.11 && ln -s libunwind.so.11.0.0 libunwind.so.11; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libunwind.so.11.0.0 libunwind.so || { rm -f libunwind.so && ln -s libunwind.so.11.0.0 libunwind.so; }; })
+libtool: install: /usr/bin/install -c .libs/libunwind.lai /usr/lib/libunwind.la
+libtool: warning: relinking 'libunwind-x86_64.la'
+libtool: install: (cd /home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src; /bin/sh "/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/libtool"  --silent --tag CC --mode=relink gcc -fexceptions -Wall -Wsign-compare -g -O2 -XCClinker -nostartfiles -version-info 11:0:0 -o libunwind-x86_64.la -rpath /usr/lib os-linux.lo dl-iterate-phdr.lo mi/init.lo mi/flush_cache.lo mi/mempool.lo mi/strerror.lo x86_64/is_fpreg.lo x86_64/regname.lo x86_64/Gos-linux.lo mi/Gaddress_validator.lo mi/Gdestroy_addr_space.lo mi/Gdyn-extract.lo mi/Gdyn-remote.lo mi/Gfind_dynamic_proc_info.lo mi/Gget_accessors.lo mi/Gget_fpreg.lo mi/Gget_proc_info_by_ip.lo mi/Gget_proc_name.lo mi/Gget_reg.lo mi/Giterate_phdr_for_ip.lo mi/Gput_dynamic_unwind_info.lo mi/Gset_cache_size.lo mi/Gset_caching_policy.lo mi/Gset_fpreg.lo mi/Gset_iterate_phdr_function.lo mi/Gset_reg.lo mi/Gget_elf_filename.lo x86_64/Gapply_reg_state.lo x86_64/Gcreate_addr_space.lo x86_64/Gget_proc_info.lo x86_64/Gget_save_loc.lo x86_64/Gglobal.lo x86_64/Ginit.lo x86_64/Ginit_local.lo x86_64/Ginit_remote.lo x86_64/Gregs.lo x86_64/Greg_states_iterate.lo x86_64/Gresume.lo x86_64/Gstash_frame.lo x86_64/Gstep.lo x86_64/Gtrace.lo libunwind-dwarf-generic.la libunwind-elf64.la libunwind.la )
+libtool: install: /usr/bin/install -c .libs/libunwind-x86_64.so.11.0.0T /usr/lib/libunwind-x86_64.so.11.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-x86_64.so.11.0.0 libunwind-x86_64.so.11 || { rm -f libunwind-x86_64.so.11 && ln -s libunwind-x86_64.so.11.0.0 libunwind-x86_64.so.11; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-x86_64.so.11.0.0 libunwind-x86_64.so || { rm -f libunwind-x86_64.so && ln -s libunwind-x86_64.so.11.0.0 libunwind-x86_64.so; }; })
+libtool: install: /usr/bin/install -c .libs/libunwind-x86_64.lai /usr/lib/libunwind-x86_64.la
+libtool: warning: relinking 'libunwind-coredump.la'
+libtool: install: (cd /home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src; /bin/sh "/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/libtool"  --silent --tag CC --mode=relink gcc -fexceptions -Wall -Wsign-compare -g -O2 -XCClinker -nostartfiles -version-info 1:0:1 -o libunwind-coredump.la -rpath /usr/lib coredump/_UCD_add_backing_file_at_vaddr.lo coredump/_UCD_access_mem.lo coredump/_UCD_accessors.lo coredump/_UCD_corefile_elf.lo coredump/_UCD_create.lo coredump/_UCD_destroy.lo coredump/_UCD_elf_map_image.lo coredump/ucd_file_table.lo coredump/_UCD_find_proc_info.lo coredump/_UCD_get_proc_name.lo coredump/_UCD_get_elf_filename.lo mi/init.lo coredump/_UPT_elf.lo coredump/_UPT_access_fpreg.lo coredump/_UPT_get_dyn_info_list_addr.lo coredump/_UPT_put_unwind_info.lo coredump/_UPT_resume.lo coredump/_UCD_access_reg_linux.lo coredump/_UCD_get_threadinfo_prstatus.lo coredump/_UCD_get_mapinfo_linux.lo libunwind-x86_64.la -llzma -lz )
+libtool: install: /usr/bin/install -c .libs/libunwind-coredump.so.0.1.0T /usr/lib/libunwind-coredump.so.0.1.0
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-coredump.so.0.1.0 libunwind-coredump.so.0 || { rm -f libunwind-coredump.so.0 && ln -s libunwind-coredump.so.0.1.0 libunwind-coredump.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-coredump.so.0.1.0 libunwind-coredump.so || { rm -f libunwind-coredump.so && ln -s libunwind-coredump.so.0.1.0 libunwind-coredump.so; }; })
+libtool: install: /usr/bin/install -c .libs/libunwind-coredump.lai /usr/lib/libunwind-coredump.la
+libtool: warning: relinking 'libunwind-ptrace.la'
+libtool: install: (cd /home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src; /bin/sh "/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/libtool"  --silent --tag CC --mode=relink gcc -fexceptions -Wall -Wsign-compare -g -O2 -XCClinker -nostartfiles -version-info 0:0:0 -o libunwind-ptrace.la -rpath /usr/lib mi/init.lo ptrace/_UPT_access_fpreg.lo ptrace/_UPT_access_mem.lo ptrace/_UPT_accessors.lo ptrace/_UPT_access_reg.lo ptrace/_UPT_create.lo ptrace/_UPT_destroy.lo ptrace/_UPT_elf.lo ptrace/_UPT_find_proc_info.lo ptrace/_UPT_get_dyn_info_list_addr.lo ptrace/_UPT_get_proc_name.lo ptrace/_UPT_get_elf_filename.lo ptrace/_UPT_put_unwind_info.lo ptrace/_UPT_reg_offset.lo ptrace/_UPT_resume.lo ptrace/_UPT_ptrauth_insn_mask.lo libunwind-x86_64.la -llzma -lz )
+libtool: install: /usr/bin/install -c .libs/libunwind-ptrace.so.0.0.0T /usr/lib/libunwind-ptrace.so.0.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-ptrace.so.0.0.0 libunwind-ptrace.so.0 || { rm -f libunwind-ptrace.so.0 && ln -s libunwind-ptrace.so.0.0.0 libunwind-ptrace.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-ptrace.so.0.0.0 libunwind-ptrace.so || { rm -f libunwind-ptrace.so && ln -s libunwind-ptrace.so.0.0.0 libunwind-ptrace.so; }; })
+libtool: install: /usr/bin/install -c .libs/libunwind-ptrace.lai /usr/lib/libunwind-ptrace.la
+libtool: warning: relinking 'libunwind-setjmp.la'
+libtool: install: (cd /home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src; /bin/sh "/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/libtool"  --silent --tag CC --mode=relink gcc -fexceptions -Wall -Wsign-compare -g -O2 -XCClinker -nostartfiles -version-info 0:0:0 -o libunwind-setjmp.la -rpath /usr/lib mi/init.lo setjmp/longjmp.lo setjmp/siglongjmp.lo x86_64/longjmp.lo x86_64/siglongjmp.lo libunwind-x86_64.la libunwind.la )
+libtool: install: /usr/bin/install -c .libs/libunwind-setjmp.so.0.0.0T /usr/lib/libunwind-setjmp.so.0.0.0
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-setjmp.so.0.0.0 libunwind-setjmp.so.0 || { rm -f libunwind-setjmp.so.0 && ln -s libunwind-setjmp.so.0.0.0 libunwind-setjmp.so.0; }; })
+libtool: install: (cd /usr/lib && { ln -s -f libunwind-setjmp.so.0.0.0 libunwind-setjmp.so || { rm -f libunwind-setjmp.so && ln -s libunwind-setjmp.so.0.0.0 libunwind-setjmp.so; }; })
+libtool: install: /usr/bin/install -c .libs/libunwind-setjmp.lai /usr/lib/libunwind-setjmp.la
+libtool: finish: PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make  install-exec-hook
+make[4]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+if test -f /usr/lib/libunwind-x86_64.a; then \
+	cd /usr/lib && ln -s -f libunwind-x86_64.a libunwind-generic.a; \
+fi
+if test -f /usr/lib/libunwind-x86_64.so; then \
+	cd /usr/lib && ln -s -f libunwind-x86_64.so \
+	libunwind-generic.so; \
+fi
+make[4]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+ /usr/bin/mkdir -p '/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libunwind-generic.pc unwind/libunwind.pc coredump/libunwind-coredump.pc ptrace/libunwind-ptrace.pc setjmp/libunwind-setjmp.pc '/usr/lib/pkgconfig'
+make[3]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/src'
+Making install in tests
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/tests'
+make[2]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/tests'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/libexec/libunwind'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c test-proc-info test-static-link test-strerror test-eh-frame-hdr-sdata8 Gtest-bt Ltest-bt Gtest-init Ltest-init Gtest-concurrent Ltest-concurrent Gtest-sig-context Ltest-sig-context Gtest-trace Ltest-trace Gtest-get_proc_name test-async-sig test-flush-cache test-init-remote test-dwarf-leb128 test-iterate-phdr-reentry test-iterate-phdr-cache-null test-mem test-reg-state Ltest-varargs Ltest-nomalloc Ltest-nocalloc Lrs-race Ltest-sig-first-insn test-getcontext-gp Ltest-init-local-signal Ltest-mem-validate Ltest-mem-validate-fd-leak Gtest-exc Ltest-exc Gtest-resume-sig Ltest-resume-sig Gtest-resume-sig-rt Ltest-resume-sig-rt test-ptrace test-setjmp test-dwarf-encoded-pointer test-elf64-gnu-hash test-elf64-find-section test-elf64-dynamic-symtab Ltest-cxx-exceptions Gx64-test-dwarf-expressions Lx64-test-dwarf-expressions x64-unwind-badjmp-signal-frame x64-test-rbp-fallback forker Gperf-simple Lperf-simple Gperf-trace Lperf-trace mapper ptrace-tracee test-ptrace-misc test-debuglink crasher test-coredump-unwind '/usr/libexec/libunwind'
+libtool: install: /usr/bin/install -c .libs/test-proc-info /usr/libexec/libunwind/test-proc-info
+libtool: install: /usr/bin/install -c test-static-link /usr/libexec/libunwind/test-static-link
+libtool: install: /usr/bin/install -c .libs/test-strerror /usr/libexec/libunwind/test-strerror
+libtool: install: /usr/bin/install -c test-eh-frame-hdr-sdata8 /usr/libexec/libunwind/test-eh-frame-hdr-sdata8
+libtool: install: /usr/bin/install -c .libs/Gtest-bt /usr/libexec/libunwind/Gtest-bt
+libtool: install: /usr/bin/install -c .libs/Ltest-bt /usr/libexec/libunwind/Ltest-bt
+libtool: install: /usr/bin/install -c .libs/Gtest-init /usr/libexec/libunwind/Gtest-init
+libtool: install: /usr/bin/install -c .libs/Ltest-init /usr/libexec/libunwind/Ltest-init
+libtool: install: /usr/bin/install -c .libs/Gtest-concurrent /usr/libexec/libunwind/Gtest-concurrent
+libtool: install: /usr/bin/install -c .libs/Ltest-concurrent /usr/libexec/libunwind/Ltest-concurrent
+libtool: install: /usr/bin/install -c .libs/Gtest-sig-context /usr/libexec/libunwind/Gtest-sig-context
+libtool: install: /usr/bin/install -c .libs/Ltest-sig-context /usr/libexec/libunwind/Ltest-sig-context
+libtool: install: /usr/bin/install -c .libs/Gtest-trace /usr/libexec/libunwind/Gtest-trace
+libtool: install: /usr/bin/install -c .libs/Ltest-trace /usr/libexec/libunwind/Ltest-trace
+libtool: install: /usr/bin/install -c .libs/Gtest-get_proc_name /usr/libexec/libunwind/Gtest-get_proc_name
+libtool: install: /usr/bin/install -c .libs/test-async-sig /usr/libexec/libunwind/test-async-sig
+libtool: install: /usr/bin/install -c .libs/test-flush-cache /usr/libexec/libunwind/test-flush-cache
+libtool: install: /usr/bin/install -c .libs/test-init-remote /usr/libexec/libunwind/test-init-remote
+libtool: install: /usr/bin/install -c .libs/test-dwarf-leb128 /usr/libexec/libunwind/test-dwarf-leb128
+libtool: install: /usr/bin/install -c .libs/test-iterate-phdr-reentry /usr/libexec/libunwind/test-iterate-phdr-reentry
+libtool: install: /usr/bin/install -c .libs/test-iterate-phdr-cache-null /usr/libexec/libunwind/test-iterate-phdr-cache-null
+libtool: install: /usr/bin/install -c .libs/test-mem /usr/libexec/libunwind/test-mem
+libtool: install: /usr/bin/install -c .libs/test-reg-state /usr/libexec/libunwind/test-reg-state
+libtool: install: /usr/bin/install -c .libs/Ltest-varargs /usr/libexec/libunwind/Ltest-varargs
+libtool: install: /usr/bin/install -c .libs/Ltest-nomalloc /usr/libexec/libunwind/Ltest-nomalloc
+libtool: install: /usr/bin/install -c .libs/Ltest-nocalloc /usr/libexec/libunwind/Ltest-nocalloc
+libtool: install: /usr/bin/install -c .libs/Lrs-race /usr/libexec/libunwind/Lrs-race
+libtool: install: /usr/bin/install -c .libs/Ltest-sig-first-insn /usr/libexec/libunwind/Ltest-sig-first-insn
+libtool: install: /usr/bin/install -c .libs/test-getcontext-gp /usr/libexec/libunwind/test-getcontext-gp
+libtool: install: /usr/bin/install -c .libs/Ltest-init-local-signal /usr/libexec/libunwind/Ltest-init-local-signal
+libtool: install: /usr/bin/install -c .libs/Ltest-mem-validate /usr/libexec/libunwind/Ltest-mem-validate
+libtool: install: /usr/bin/install -c .libs/Ltest-mem-validate-fd-leak /usr/libexec/libunwind/Ltest-mem-validate-fd-leak
+libtool: install: /usr/bin/install -c .libs/Gtest-exc /usr/libexec/libunwind/Gtest-exc
+libtool: install: /usr/bin/install -c .libs/Ltest-exc /usr/libexec/libunwind/Ltest-exc
+libtool: install: /usr/bin/install -c .libs/Gtest-resume-sig /usr/libexec/libunwind/Gtest-resume-sig
+libtool: install: /usr/bin/install -c .libs/Ltest-resume-sig /usr/libexec/libunwind/Ltest-resume-sig
+libtool: install: /usr/bin/install -c .libs/Gtest-resume-sig-rt /usr/libexec/libunwind/Gtest-resume-sig-rt
+libtool: install: /usr/bin/install -c .libs/Ltest-resume-sig-rt /usr/libexec/libunwind/Ltest-resume-sig-rt
+libtool: install: /usr/bin/install -c .libs/test-ptrace /usr/libexec/libunwind/test-ptrace
+libtool: install: /usr/bin/install -c .libs/test-setjmp /usr/libexec/libunwind/test-setjmp
+libtool: install: /usr/bin/install -c test-dwarf-encoded-pointer /usr/libexec/libunwind/test-dwarf-encoded-pointer
+libtool: install: /usr/bin/install -c test-elf64-gnu-hash /usr/libexec/libunwind/test-elf64-gnu-hash
+libtool: install: /usr/bin/install -c test-elf64-find-section /usr/libexec/libunwind/test-elf64-find-section
+libtool: install: /usr/bin/install -c test-elf64-dynamic-symtab /usr/libexec/libunwind/test-elf64-dynamic-symtab
+libtool: install: /usr/bin/install -c .libs/Ltest-cxx-exceptions /usr/libexec/libunwind/Ltest-cxx-exceptions
+libtool: install: /usr/bin/install -c .libs/Gx64-test-dwarf-expressions /usr/libexec/libunwind/Gx64-test-dwarf-expressions
+libtool: install: /usr/bin/install -c .libs/Lx64-test-dwarf-expressions /usr/libexec/libunwind/Lx64-test-dwarf-expressions
+libtool: install: /usr/bin/install -c .libs/x64-unwind-badjmp-signal-frame /usr/libexec/libunwind/x64-unwind-badjmp-signal-frame
+libtool: install: /usr/bin/install -c .libs/x64-test-rbp-fallback /usr/libexec/libunwind/x64-test-rbp-fallback
+libtool: install: /usr/bin/install -c forker /usr/libexec/libunwind/forker
+libtool: install: /usr/bin/install -c .libs/Gperf-simple /usr/libexec/libunwind/Gperf-simple
+libtool: install: /usr/bin/install -c .libs/Lperf-simple /usr/libexec/libunwind/Lperf-simple
+libtool: install: /usr/bin/install -c .libs/Gperf-trace /usr/libexec/libunwind/Gperf-trace
+libtool: install: /usr/bin/install -c .libs/Lperf-trace /usr/libexec/libunwind/Lperf-trace
+libtool: install: /usr/bin/install -c mapper /usr/libexec/libunwind/mapper
+libtool: install: /usr/bin/install -c ptrace-tracee /usr/libexec/libunwind/ptrace-tracee
+libtool: install: /usr/bin/install -c test-ptrace-misc /usr/libexec/libunwind/test-ptrace-misc
+libtool: install: /usr/bin/install -c .libs/test-debuglink /usr/libexec/libunwind/test-debuglink
+libtool: install: /usr/bin/install -c crasher /usr/libexec/libunwind/crasher
+libtool: install: /usr/bin/install -c .libs/test-coredump-unwind /usr/libexec/libunwind/test-coredump-unwind
+ /usr/bin/mkdir -p '/usr/libexec/libunwind'
+ /usr/bin/install -c check-namespace.sh run-ptrace-mapper run-ptrace-misc run-debuglink run-coredump-unwind run-coredump-unwind-mdi test-runner '/usr/libexec/libunwind'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/tests'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/tests'
+Making install in doc
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/doc'
+make[2]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/man/man3'
+ /usr/bin/install -c -m 644 libunwind.3 libunwind-dynamic.3 libunwind-ia64.3 libunwind-coredump.3 libunwind-ptrace.3 libunwind-setjmp.3 libunwind-nto.3 unw_apply_reg_state.3 unw_backtrace.3 unw_flush_cache.3 unw_get_accessors.3 unw_get_proc_info.3 unw_get_proc_info_by_ip.3 unw_get_proc_info_in_range.3 unw_get_proc_name.3 unw_get_proc_name_by_ip.3 unw_get_fpreg.3 unw_get_reg.3 unw_getcontext.3 unw_init_local.3 unw_init_remote.3 unw_init_local2.3 unw_is_fpreg.3 unw_is_signal_frame.3 unw_create_addr_space.3 unw_destroy_addr_space.3 unw_regname.3 unw_resume.3 unw_reg_states_iterate.3 unw_set_caching_policy.3 unw_set_iterate_phdr_function.3 unw_set_cache_size.3 unw_set_fpreg.3 unw_set_reg.3 unw_step.3 unw_strerror.3 _U_dyn_register.3 _U_dyn_cancel.3 unw_get_elf_filename.3 unw_get_elf_filename_by_ip.3 '/usr/share/man/man3'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/doc'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0/doc'
+make[1]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0'
+make[2]: Entering directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/include'
+ /usr/bin/install -c -m 644 include/api/libunwind-dynamic.h include/api/libunwind-ptrace.h include/api/libunwind-coredump.h include/api/libunwind-x86_64.h include/api/libunwind.h include/api/unwind.h '/usr/include'
+ /usr/bin/mkdir -p '/usr/include'
+ /usr/bin/install -c -m 644 include/api/libunwind-common.h '/usr/include'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/libunwind/libunwind-1.10.0'
+1.10.0
+Updated registry for libunwind to version 1.10.0
+[VERSION] libunwind: 1.10.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package libunwind in /var/lib/custom-packages/
