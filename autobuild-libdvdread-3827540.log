@@ -1,0 +1,109 @@
+[06:36:36] Found custom package for libdvdread, bypassing BLFS aliases.
+[06:36:36] Custom package detected at /home/fusion809/lfs_packaging/libdvdread (package: libdvdread)
+[06:36:36] Extracting dependencies for custom package 'libdvdread'...
+[06:36:36] Required deps: glibc 
+[06:36:36] Dependency 'glibc' already installed.
+[VERSION] libdvdread: 7.1.2
+[06:36:39] Installing libdvdread version: 7.1.2
+[06:36:39] Starting remote custom build for libdvdread...
+--2026-12-31 06:36:44--  https://code.videolan.org/videolan/libdvdread/-/archive/7.1.2/libdvdread-7.1.2.tar.bz2
+Resolving code.videolan.org (code.videolan.org)... 213.36.253.9, 2a01:e0d:1:3:58bf:fa02:c0de:70
+Connecting to code.videolan.org (code.videolan.org)|213.36.253.9|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/octet-stream]
+Saving to: ‘libdvdread-7.1.2.tar.bz2’
+
+libdvdread-7.1.2.ta     [<=>                 ]       0  --.-KB/s               libdvdread-7.1.2.ta     [ <=>                ]  31.17K  91.5KB/s               libdvdread-7.1.2.ta     [  <=>               ]  95.12K   139KB/s               libdvdread-7.1.2.ta     [   <=>              ] 104.40K   153KB/s    in 0.7s    
+
+2026-12-31 06:36:47 (153 KB/s) - ‘libdvdread-7.1.2.tar.bz2’ saved [106902]
+
+source_dir=..
+Optional 2 build, should be generally applicable
+meson_args: <--prefix=/usr>
+meson_args: <--buildtype=release>
+meson_args: <--default-library=shared>
+source_dir: <..>
+command: meson setup <--prefix=/usr> <--buildtype=release> <--default-library=shared> <..>
+The Meson build system
+Version: 1.12.1
+Source dir: /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2
+Build dir: /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/build
+Build type: native build
+Project name: libdvdread
+Project version: 7.1.2
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports function attribute unused: YES 
+Checking for function "getmntent_r" : YES 
+Checking for function "strerror_r" : YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.12
+Run-time dependency libdvdcss found: NO  (tried pkg-config)
+Checking for function "dlopen" : YES 
+Compiler for C supports arguments -Wsign-compare: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wvolatile-register-var: YES 
+Compiler for C supports arguments -Wformat: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wduplicated-branches: YES 
+Compiler for C supports arguments -Wduplicated-cond: YES 
+Compiler for C supports arguments -Wbad-function-cast: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wshadow=local: YES 
+Compiler for C supports arguments -Wmultistatement-macros: YES 
+Configuring config.h using configuration
+Configuring version.h using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.12
+Build targets in project: 1
+
+libdvdread 7.1.2
+
+  User defined options
+    buildtype      : release
+    default_library: shared
+    prefix         : /usr
+
+Found ninja-1.13.2 at /usr/bin/ninja
+[1/12] Compiling C object src/libdvdread.so.8.2.0.p/bitreader.c.o
+[2/12] Compiling C object src/libdvdread.so.8.2.0.p/dvd_input.c.o
+[3/12] Compiling C object src/libdvdread.so.8.2.0.p/dvd_udf.c.o
+[4/12] Compiling C object src/libdvdread.so.8.2.0.p/ifo_print.c.o
+[5/12] Compiling C object src/libdvdread.so.8.2.0.p/logger.c.o
+[6/12] Compiling C object src/libdvdread.so.8.2.0.p/dvd_reader.c.o
+[7/12] Compiling C object src/libdvdread.so.8.2.0.p/md5.c.o
+[8/12] Compiling C object src/libdvdread.so.8.2.0.p/nav_print.c.o
+[9/12] Compiling C object src/libdvdread.so.8.2.0.p/file_file_posix.c.o
+[10/12] Compiling C object src/libdvdread.so.8.2.0.p/nav_read.c.o
+[11/12] Compiling C object src/libdvdread.so.8.2.0.p/ifo_read.c.o
+[12/12] Linking target src/libdvdread.so.8.2.0
+[0/1] Installing files
+Installing src/libdvdread.so.8.2.0 to /usr/lib
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/attributes.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/bitreader.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/dvd_filesystem.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/dvd_reader.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/dvd_udf.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/ifo_print.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/ifo_read.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/ifo_types.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/nav_print.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/nav_read.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/src/dvdread/nav_types.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/build/src/dvdread/version.h to /usr/include/dvdread
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/AUTHORS to /usr/share/doc/libdvdread-7.1.2
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/COPYING to /usr/share/doc/libdvdread-7.1.2
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/NEWS to /usr/share/doc/libdvdread-7.1.2
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/README.md to /usr/share/doc/libdvdread-7.1.2
+Installing /home/fusion809/lfs_packaging/libdvdread/libdvdread-7.1.2/build/meson-private/dvdread.pc to /usr/lib/pkgconfig
+Installing symlink pointing to libdvdread.so.8.2.0 to /usr/lib/libdvdread.so.8
+Installing symlink pointing to libdvdread.so.8 to /usr/lib/libdvdread.so
+7.1.2
+Updated registry for libdvdread to version 7.1.2
+[VERSION] libdvdread: 7.1.2
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package libdvdread in /var/lib/custom-packages/

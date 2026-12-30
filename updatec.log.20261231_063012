@@ -1,0 +1,33 @@
+===== Update check started: 2026-12-31 06:30:12 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20261231_063012
+Packages needing attention: libdvdread
+===== Starting updatec: 2026-12-31 06:30:16 AEST =====
+Checking for packages with missing file inventories...
+Applying updates in dependency order:
+  - libdvdread
+
+Building custom package libdvdread...
+[06:30:17] Found custom package for libdvdread, bypassing BLFS aliases.
+[06:30:17] Custom package detected at /home/fusion809/lfs_packaging/libdvdread (package: libdvdread)
+[06:30:17] Extracting dependencies for custom package 'libdvdread'...
+[06:30:17] Required deps: glibc 
+[06:30:17] Dependency 'glibc' already installed.
+[VERSION] libdvdread: 7.1.2
+[06:30:19] Installing libdvdread version: 7.1.2
+[06:30:19] Starting remote custom build for libdvdread...
+--2026-12-31 06:30:25--  https://get.videolan.org/libdvdread/7.1.2/libdvdread-7.1.2.tar.xz
+Resolving get.videolan.org (get.videolan.org)... 62.210.246.226
+Connecting to get.videolan.org (get.videolan.org)|62.210.246.226|:443... connected.
+HTTP request sent, awaiting response... 500 Internal Server Error
+2026-12-31 06:30:28 ERROR 500: Internal Server Error.
+
+[ERROR] build.sh exited with code 8 for libdvdread
+[ERROR] Custom build failed for libdvdread
+[06:30:28] ========================================
+[06:30:28] Build completed with 1 failure(s):
+[06:30:28]   - libdvdread
+[06:30:28] ========================================
+Error: Build failed for libdvdread. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2026-12-31 06:30:28 AEST
+Exit status: 1
