@@ -1,0 +1,32 @@
+[22:30:13] Found custom package for scotch, bypassing BLFS aliases.
+[22:30:13] Custom package detected at /home/fusion809/lfs_packaging/scotch (package: scotch)
+[22:30:13] Extracting dependencies for custom package 'scotch'...
+[VERSION] scotch: 7.0.19
+[22:30:17] Installing scotch version: 7.0.19
+[22:30:17] Starting remote custom build for scotch...
+scotch-v7.0.19.tar.gz already present and appears valid.
+Upstream version and arch ver differ, so patch may fail.
+--2026-12-30 22:30:34--  https://gitlab.archlinux.org/archlinux/packaging/packages/scotch/-/raw/main/fortify-source.patch?ref_type=heads&inline=false
+Resolving gitlab.archlinux.org (gitlab.archlinux.org)... 213.133.111.15, 2a01:4f8:222:174c::1
+Connecting to gitlab.archlinux.org (gitlab.archlinux.org)|213.133.111.15|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 503 [application/octet-stream]
+Saving to: ‘fortify-source.patch’
+
+fortify-source.patc   0%[                    ]       0  --.-KB/s               fortify-source.patc 100%[===================>]     503  --.-KB/s    in 0s      
+
+2026-12-30 22:30:35 (316 MB/s) - ‘fortify-source.patch’ saved [503/503]
+
+patching file src/CMakeLists.txt
+Hunk #1 succeeded at 166 (offset 23 lines).
+patching file src/libscotch/CMakeLists.txt
+Reversed (or previously applied) patch detected!  Assume -R? [n] 
+Apply anyway? [n] 
+Skipping patch.
+2 out of 2 hunks ignored -- saving rejects to file src/libscotch/CMakeLists.txt.rej
+[ERROR] build.sh exited with code 1 for scotch
+[ERROR] Custom build failed for scotch
+[22:30:35] ========================================
+[22:30:35] Build completed with 1 failure(s):
+[22:30:35]   - scotch
+[22:30:35] ========================================
