@@ -1,0 +1,40 @@
+===== Update check started: 2027-01-01 02:30:14 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20270101_023014
+Packages needing attention: smartmontools vim
+===== Starting updatec: 2027-01-01 02:30:17 AEST =====
+Checking for packages with missing file inventories...
+name=smartmontools
+local_ver=7.5
+remote_ver=8.0
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - smartmontools
+  - vim
+
+Building custom package smartmontools...
+[02:30:18] Found custom package for smartmontools, bypassing BLFS aliases.
+[02:30:18] Custom package detected at /home/fusion809/lfs_packaging/smartmontools (package: smartmontools)
+[02:30:18] Extracting dependencies for custom package 'smartmontools'...
+[02:30:18] Required deps: gcc glibc systemd 
+[02:30:18] Dependency 'gcc' already installed.
+[02:30:18] Dependency 'glibc' already installed.
+[02:30:18] Dependency 'systemd' already installed.
+[VERSION] smartmontools: 8.0
+[02:30:19] Installing smartmontools version: 8.0
+[02:30:19] Starting remote custom build for smartmontools...
+--2027-01-01 02:30:23--  https://sourceforge.net/projects/smartmontools/files/smartmontools/8.0/smartmontools-8.0.tar.gz
+Resolving sourceforge.net (sourceforge.net)... 104.18.12.149, 104.18.13.149, 2606:4700::6812:d95, ...
+Connecting to sourceforge.net (sourceforge.net)|104.18.12.149|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2027-01-01 02:30:24 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for smartmontools
+[ERROR] Custom build failed for smartmontools
+[02:30:24] ========================================
+[02:30:24] Build completed with 1 failure(s):
+[02:30:24]   - smartmontools
+[02:30:24] ========================================
+Error: Build failed for smartmontools. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2027-01-01 02:30:24 AEST
+Exit status: 1

@@ -1,0 +1,943 @@
+[01:19:15] Found custom package for scotch, bypassing BLFS aliases.
+[01:19:15] Custom package detected at /home/fusion809/lfs_packaging/scotch (package: scotch)
+[01:19:15] Extracting dependencies for custom package 'scotch'...
+[VERSION] scotch: 7.1.0
+[01:19:20] Installing scotch version: 7.1.0
+[01:19:20] Starting remote custom build for scotch...
+--2027-01-01 01:19:27--  https://gitlab.inria.fr/scotch/scotch/-/archive/v7.1.0/scotch-v7.1.0.tar.gz
+Resolving gitlab.inria.fr (gitlab.inria.fr)... 128.93.193.18
+Connecting to gitlab.inria.fr (gitlab.inria.fr)|128.93.193.18|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 10234321 (9.8M) [application/octet-stream]
+Saving to: ‘scotch-v7.1.0.tar.gz’
+
+scotch-v7.1.0.tar.g   0%[                    ]       0  --.-KB/s               scotch-v7.1.0.tar.g   0%[                    ]  14.21K  41.6KB/s               scotch-v7.1.0.tar.g   0%[                    ]  42.05K  58.6KB/s               scotch-v7.1.0.tar.g   0%[                    ]  96.98K  88.8KB/s               scotch-v7.1.0.tar.g   2%[                    ] 208.98K   142KB/s               scotch-v7.1.0.tar.g   4%[                    ] 431.46K   234KB/s               scotch-v7.1.0.tar.g   8%[>                   ] 876.69K   395KB/s               scotch-v7.1.0.tar.g  17%[==>                 ]   1.73M   682KB/s               scotch-v7.1.0.tar.g  31%[=====>              ]   3.12M  1021KB/s    eta 7s     scotch-v7.1.0.tar.g  34%[=====>              ]   3.35M  1.00MB/s    eta 7s     scotch-v7.1.0.tar.g  61%[===========>        ]   6.04M  1.70MB/s    eta 7s     scotch-v7.1.0.tar.g  66%[============>       ]   6.44M  1.62MB/s    eta 7s     scotch-v7.1.0.tar.g  69%[============>       ]   6.75M  1.60MB/s    eta 2s     scotch-v7.1.0.tar.g  99%[==================> ]   9.67M  2.10MB/s    eta 2s     scotch-v7.1.0.tar.g 100%[===================>]   9.76M  2.11MB/s    in 4.6s    
+
+2027-01-01 01:19:35 (2.11 MB/s) - ‘scotch-v7.1.0.tar.gz’ saved [10234321/10234321]
+
+Upstream version and arch ver differ, so patch may fail.
+--2027-01-01 01:19:43--  https://gitlab.archlinux.org/archlinux/packaging/packages/scotch/-/raw/main/fortify-source.patch?ref_type=heads&inline=false
+Resolving gitlab.archlinux.org (gitlab.archlinux.org)... 213.133.111.15, 2a01:4f8:222:174c::1
+Connecting to gitlab.archlinux.org (gitlab.archlinux.org)|213.133.111.15|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 503 [application/octet-stream]
+Saving to: ‘fortify-source.patch’
+
+fortify-source.patc   0%[                    ]       0  --.-KB/s               fortify-source.patc 100%[===================>]     503  --.-KB/s    in 0s      
+
+2027-01-01 01:19:44 (456 MB/s) - ‘fortify-source.patch’ saved [503/503]
+
+patching file src/CMakeLists.txt
+Hunk #1 succeeded at 179 (offset 36 lines).
+patching file src/libscotch/CMakeLists.txt
+Reversed (or previously applied) patch detected!  Assume -R? [n] 
+Apply anyway? [n] 
+Skipping patch.
+2 out of 2 hunks ignored -- saving rejects to file src/libscotch/CMakeLists.txt.rej
+Patching fail
+The no-dev option is deprecated.  Use -Wno-author instead.
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- The Fortran compiler identification is GNU 16.2.0
+-- Detecting Fortran compiler ABI info
+-- Detecting Fortran compiler ABI info - done
+-- Check for working Fortran compiler: /usr/bin/gfortran - skipped
+-- Found BISON: /usr/bin/bison (found version "3.8.2")
+-- Bison found here: /usr/bin/bison
+-- Found FLEX: /usr/bin/flex (found version "2.7.29")
+-- Flex found here: /usr/bin/flex
+-- Determinism: fixed random seed
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found BZip2: /usr/lib/libbz2.so (found version "1.0.8")
+-- Looking for BZ2_bzCompressInit
+-- Looking for BZ2_bzCompressInit - found
+-- Looking for lzma_auto_decoder in /usr/lib/liblzma.so
+-- Looking for lzma_auto_decoder in /usr/lib/liblzma.so - found
+-- Looking for lzma_easy_encoder in /usr/lib/liblzma.so
+-- Looking for lzma_easy_encoder in /usr/lib/liblzma.so - found
+-- Looking for lzma_lzma_preset in /usr/lib/liblzma.so
+-- Looking for lzma_lzma_preset in /usr/lib/liblzma.so - found
+-- Found LibLZMA: /usr/lib/liblzma.so (found version "5.8.5")
+-- Found MPI_C: /usr/lib/libmpi.so (found version "3.1")
+-- Found MPI_Fortran: /usr/lib/libmpi_usempif08.so (found version "3.1")
+-- Found MPI: TRUE (found version "3.1") found components: C Fortran
+-- MPI implementation does NOT support MPI_THREAD_MULTIPLE
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of int
+-- Check size of int - done
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Open MPI v5.0.11, package: Open MPI builduser@buildhost Distribution, ident: 5.0.11, repo rev: v5.0.11rc1, Sep 16, 2026
+-- Found OpenMPI: using '--oversubscribe' policy for testing
+-- Found UnixCommands: /usr/bin/bash
+-- Configuring done (4.6s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/fusion809/lfs_packaging/scotch/scotch-v7.1.0/build
+[1/675] Building C object src/libscotch/CMakeFiles/dummysizes.dir/dummysizes.c.o
+[2/675] Building C object src/libscotch/CMakeFiles/ptdummysizes.dir/dummysizes.c.o
+[3/675] Linking C executable src/libscotch/dummysizes
+[4/675] Generate test_scotch_mesh_build_f.f90.tmp
+[5/675] Generate scotch.h
+[6/675] Generate test_libmetis_dual_f.f90.tmp
+[7/675] Linking C executable src/libscotch/ptdummysizes
+[8/675] Generate ptscotch.h
+[9/675] Building C object src/libscotch/CMakeFiles/scotcherr.dir/library_error.c.o
+[10/675] Building C object src/libscotch/CMakeFiles/scotcherrexit.dir/library_error_exit.c.o
+[11/675] Linking C shared library lib/libscotcherr.so.7.1.0
+[12/675] Building C object src/libscotch/CMakeFiles/ptscotcherr.dir/library_error.c.o
+[13/675] Linking C shared library lib/libscotcherrexit.so.7.1.0
+[14/675] Creating library symlink lib/libscotcherr.so.7.1 lib/libscotcherr.so
+[15/675] Linking C shared library lib/libptscotcherr.so.7.1.0
+[16/675] Creating library symlink lib/libscotcherrexit.so.7.1 lib/libscotcherrexit.so
+[17/675] Generate scotchf.h
+[18/675] Generating metis.h
+[19/675] Creating library symlink lib/libptscotcherr.so.7.1 lib/libptscotcherr.so
+[20/675] Generating metisf.h
+[21/675] Generating parmetis.h
+[22/675] Generate test_scotch_mesh_build_f.f90
+[23/675] Generate test_libmetis_dual_f.f90
+[24/675] Generate parser_yy.c and parser_ly.h using Bison
+[25/675] Generate parser_ll.c using Flex
+[26/675] Building C object src/libscotch/CMakeFiles/ptscotcherrexit.dir/library_error_exit.c.o
+[27/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch.c.o
+[28/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_cmplt.c.o
+[29/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_cmpltw.c.o
+[30/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_deco_build.c.o
+[31/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_deco.c.o
+[32/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_deco2.c.o
+[33/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_deco2_build.c.o
+[34/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_dist.c.o
+[35/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_hcub.c.o
+[36/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_mesh.c.o
+[37/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_tleaf.c.o
+[38/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_torus.c.o
+[39/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_vcmplt.c.o
+[40/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_sub.c.o
+[41/675] Building C object src/libscotch/CMakeFiles/scotch.dir/arch_vhcub.c.o
+[42/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph.c.o
+[43/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_bd.c.o
+[44/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_df.c.o
+[45/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_ex.c.o
+[46/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_ga.c.o
+[47/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_fm.c.o
+[48/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_gg.c.o
+[49/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_gp.c.o
+[50/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_st.c.o
+[51/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_ml.c.o
+[52/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_bipart_zr.c.o
+[53/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_cost.c.o
+[54/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_check.c.o
+[55/675] Building C object src/libscotch/CMakeFiles/scotch.dir/bgraph_store.c.o
+[56/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common.c.o
+[57/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_error.c.o
+[58/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_context.c.o
+[59/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_file.c.o
+[60/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_file_compress.c.o
+[61/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_file_decompress.c.o
+[62/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_string.c.o
+[63/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_integer.c.o
+[64/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_memory.c.o
+[65/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_thread_system.c.o
+[66/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_stub.c.o
+[67/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_timer.c.o
+[68/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_thread.c.o
+[69/675] Building C object src/libscotch/CMakeFiles/scotch.dir/common_values.c.o
+[70/675] Building C object src/libscotch/CMakeFiles/scotch.dir/fibo.c.o
+[71/675] Building C object src/libscotch/CMakeFiles/scotch.dir/context.c.o
+[72/675] Building C object src/libscotch/CMakeFiles/scotch.dir/gain.c.o
+[73/675] Building C object src/libscotch/CMakeFiles/scotch.dir/geom.c.o
+[74/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph.c.o
+[75/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_band.c.o
+[76/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_base.c.o
+[77/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_check.c.o
+[78/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_clone.c.o
+[79/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_connected.c.o
+[80/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_coarsen.c.o
+[81/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_diam.c.o
+[82/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_dump.c.o
+[83/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_ielo.c.o
+[84/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_induce.c.o
+[85/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_induce_f.c.o
+[86/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_induce.c.o
+[87/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_io.c.o
+[88/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_io_chac.c.o
+[89/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_io_habo.c.o
+[90/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_io_mmkt.c.o
+[91/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_list.c.o
+[92/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_io_scot.c.o
+[93/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_match.c.o
+[94/675] Building C object src/libscotch/CMakeFiles/scotch.dir/graph_quotient.c.o
+[95/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hall_order_hd.c.o
+[96/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hall_order_hf.c.o
+[97/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hall_order_hx.c.o
+[98/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph.c.o
+[99/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_dump.c.o
+[100/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_check.c.o
+[101/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_cc.c.o
+[102/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_induce.c.o
+[103/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_bl.c.o
+[104/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_cp.c.o
+[105/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_gp.c.o
+[106/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_hd.c.o
+[107/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_hf.c.o
+[108/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_kp.c.o
+[109/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_hx.c.o
+[110/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_nd.c.o
+[111/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_si.c.o
+[112/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_check.c.o
+[113/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hgraph_order_st.c.o
+[114/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh.c.o
+[115/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_induce.c.o
+[116/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_hgraph.c.o
+[117/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_mesh.c.o
+[118/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_bl.c.o
+[119/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_cp.c.o
+[120/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_gp.c.o
+[121/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_gr.c.o
+[122/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_hd.c.o
+[123/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_hf.c.o
+[124/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_hx.c.o
+[125/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_si.c.o
+[126/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_nd.c.o
+[127/675] Building C object src/libscotch/CMakeFiles/scotch.dir/hmesh_order_st.c.o
+[128/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph.c.o
+[129/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_check.c.o
+[130/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_band.c.o
+[131/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_cost.c.o
+[132/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_bd.c.o
+[133/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_cn.c.o
+[134/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_cp.c.o
+[135/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_df.c.o
+[136/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_ex.c.o
+[137/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_fm.c.o
+[138/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_ml.c.o
+[139/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_rb.c.o
+[140/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_rb_map.c.o
+[141/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_rb_part.c.o
+[142/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_map_st.c.o
+[143/675] Building C object src/libscotch/CMakeFiles/scotch.dir/kgraph_store.c.o
+[144/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_arch_build.c.o
+[145/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_arch.c.o
+[146/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_arch_build_f.c.o
+[147/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_arch_dom_f.c.o
+[148/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_arch_f.c.o
+[149/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_arch_dom.c.o
+[150/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_common.c.o
+[151/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_common_f.c.o
+[152/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_context.c.o
+[153/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_context_graph.c.o
+[154/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_context_graph_f.c.o
+[155/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_context_mesh.c.o
+[156/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_context_mesh_f.c.o
+[157/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_geom.c.o
+[158/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_context_f.c.o
+[159/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_geom_f.c.o
+[160/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_base.c.o
+[161/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph.c.o
+[162/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_base_f.c.o
+[163/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_check.c.o
+[164/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_check_f.c.o
+[165/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_coarsen.c.o
+[166/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_coarsen_f.c.o
+[167/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_color_f.c.o
+[168/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_color.c.o
+[169/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_connected.c.o
+[170/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_connected_f.c.o
+[171/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_diam.c.o
+[172/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_diam_f.c.o
+[173/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_dump.c.o
+[174/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_f.c.o
+[175/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_chac.c.o
+[176/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_chac_f.c.o
+[177/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_habo.c.o
+[178/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_habo_f.c.o
+[179/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_mmkt.c.o
+[180/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_mmkt_f.c.o
+[181/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_scot.c.o
+[182/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_io_scot_f.c.o
+[183/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_map_f.c.o
+[184/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_map.c.o
+[185/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_map_io.c.o
+[186/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_map_view_f.c.o
+[187/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_map_io_f.c.o
+[188/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_map_view.c.o
+[189/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_part_ovl.c.o
+[190/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_order.c.o
+[191/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_order_f.c.o
+[192/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_part_ovl_f.c.o
+[193/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_quotient.c.o
+[194/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_graph_quotient_f.c.o
+[195/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mapping.c.o
+[196/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_memory.c.o
+[197/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_memory_f.c.o
+[198/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_f.c.o
+[199/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh.c.o
+[200/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_graph.c.o
+[201/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_graph_f.c.o
+[202/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_io_habo.c.o
+[203/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_io_scot.c.o
+[204/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_io_habo_f.c.o
+[205/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_io_scot_f.c.o
+[206/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_order.c.o
+[207/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_mesh_order_f.c.o
+[208/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_order.c.o
+[209/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_parser.c.o
+[210/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_parser_f.c.o
+[211/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_random.c.o
+[212/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_random_f.c.o
+[213/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_strat.c.o
+[214/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_version.c.o
+[215/675] Building C object src/libscotch/CMakeFiles/scotch.dir/library_version_f.c.o
+[216/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mapping.c.o
+[217/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mapping_check.c.o
+[218/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mapping_io.c.o
+[219/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh.c.o
+[220/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh_check.c.o
+[221/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh_coarsen.c.o
+[222/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh_graph.c.o
+[223/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh_induce_sepa.c.o
+[224/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh_io_habo.c.o
+[225/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh_io.c.o
+[226/675] Building C object src/libscotch/CMakeFiles/scotch.dir/mesh_io_scot.c.o
+[227/675] Building C object src/libscotch/CMakeFiles/scotch.dir/order.c.o
+[228/675] Building C object src/libscotch/CMakeFiles/scotch.dir/order_check.c.o
+[229/675] Building C object src/libscotch/CMakeFiles/scotch.dir/order_io.c.o
+[230/675] Building C object src/libscotch/CMakeFiles/scotch.dir/parser.c.o
+[231/675] Building C object src/libscotch/CMakeFiles/scotch.dir/parser_ll.c.o
+[232/675] Building C object src/libscotch/CMakeFiles/scotch.dir/parser_yy.c.o
+[233/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph.c.o
+[234/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_check.c.o
+[235/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_bd.c.o
+[236/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_df.c.o
+[237/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_es.c.o
+[238/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_fm.c.o
+[239/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_gg.c.o
+[240/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_gp.c.o
+[241/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_ml.c.o
+[242/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_st.c.o
+[243/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_vw.c.o
+[244/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_th.c.o
+[245/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_store.c.o
+[246/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vgraph_separate_zr.c.o
+[247/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh.c.o
+[248/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_check.c.o
+[249/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_separate_gg.c.o
+[250/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_separate_gr.c.o
+[251/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_separate_fm.c.o
+[252/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_separate_ml.c.o
+[253/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_separate_st.c.o
+[254/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_separate_zr.c.o
+[255/675] Building C object src/libscotch/CMakeFiles/scotch.dir/vmesh_store.c.o
+[256/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph.c.o
+[257/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_check.c.o
+[258/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_part_fm.c.o
+[259/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_part_es.c.o
+[260/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_part_ml.c.o
+[261/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_part_rb.c.o
+[262/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_part_zr.c.o
+[263/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_part_st.c.o
+[264/675] Building C object src/libscotch/CMakeFiles/scotch.dir/wgraph_store.c.o
+[265/675] Linking C shared library lib/libscotch.so.7.1.0
+[266/675] Building C object src/scotch/CMakeFiles/gdump.dir/gdump.c.o
+[267/675] Creating library symlink lib/libscotch.so.7.1 lib/libscotch.so
+[268/675] Generate ptscotchf.h
+[269/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_order.c.o
+[270/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_order_f.c.o
+[271/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_cmplt_mpi.c.o
+[272/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_mpi.c.o
+[273/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_cmpltw_mpi.c.o
+[274/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_deco_mpi.c.o
+[275/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_deco2_mpi.c.o
+[276/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_dist_mpi.c.o
+[277/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_hcub_mpi.c.o
+[278/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_mesh_mpi.c.o
+[279/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_tleaf_mpi.c.o
+[280/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_sub_mpi.c.o
+[281/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph.c.o
+[282/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_vcmplt_mpi.c.o
+[283/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/arch_vhcub_mpi.c.o
+[284/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_bipart_bd.c.o
+[285/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_bipart_ex.c.o
+[286/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_bipart_df.c.o
+[287/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_bipart_ml.c.o
+[288/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_bipart_sq.c.o
+[289/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_bipart_st.c.o
+[290/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_bipart_zr.c.o
+[291/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_check.c.o
+[292/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_gather_all.c.o
+[293/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/comm.c.o
+[294/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/bdgraph_store.c.o
+[295/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_allreduce.c.o
+[296/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph.c.o
+[297/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_build.c.o
+[298/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_band.c.o
+[299/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_build_grid3d.c.o
+[300/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_build_hcub.c.o
+[301/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_check.c.o
+[302/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_compact.c.o
+[303/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_coarsen.c.o
+[304/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_connected.c.o
+[305/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_fold_dup.c.o
+[306/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_fold.c.o
+[307/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_fold_comm.c.o
+[308/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_gather_all.c.o
+[309/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_gather.c.o
+[310/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_ghst.c.o
+[311/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_halo.c.o
+[312/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_induce.c.o
+[313/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_io_load.c.o
+[314/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_io_save.c.o
+[315/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_match_check.c.o
+[316/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_match.c.o
+[317/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_match_sync_coll.c.o
+[318/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_match_sync_ptop.c.o
+[319/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_redist.c.o
+[320/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_scatter.c.o
+[321/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_quotient.c.o
+[322/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dgraph_view.c.o
+[323/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dmapping_io.c.o
+[324/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dmapping.c.o
+[325/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dmesh.c.o
+[326/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dmesh_build_adm.c.o
+[327/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dmesh_io_load.c.o
+[328/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dmesh_dgraph.c.o
+[329/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder.c.o
+[330/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder_check.c.o
+[331/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder_gather.c.o
+[332/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder_io.c.o
+[333/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder_io_block.c.o
+[334/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder_io_tree.c.o
+[335/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder_perm.c.o
+[336/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph.c.o
+[337/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_check.c.o
+[338/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/dorder_tree_dist.c.o
+[339/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_fold.c.o
+[340/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_induce.c.o
+[341/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_gather.c.o
+[342/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_order_nd.c.o
+[343/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_order_si.c.o
+[344/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_order_sq.c.o
+[345/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/hdgraph_order_st.c.o
+[346/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/kdgraph.c.o
+[347/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/kdgraph_gather.c.o
+[348/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/kdgraph_map_rb.c.o
+[349/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/kdgraph_map_cn.c.o
+[350/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/kdgraph_map_rb_map.c.o
+[351/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/kdgraph_map_st.c.o
+[352/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_arch_mpi.c.o
+[353/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/kdgraph_map_rb_part.c.o
+[354/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_arch_mpi_f.c.o
+[355/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_context_dgraph.c.o
+[356/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_context_dgraph_f.c.o
+[357/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph.c.o
+[358/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_band_f.c.o
+[359/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_band.c.o
+[360/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_build.c.o
+[361/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_build_grid3d_f.c.o
+[362/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_build_f.c.o
+[363/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_build_grid3d.c.o
+[364/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_check.c.o
+[365/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_check_f.c.o
+[366/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_coarsen.c.o
+[367/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_coarsen_f.c.o
+[368/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_connected_f.c.o
+[369/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_connected.c.o
+[370/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_f.c.o
+[371/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_gather.c.o
+[372/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_gather_f.c.o
+[373/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_halo.c.o
+[374/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_grow.c.o
+[375/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_grow_f.c.o
+[376/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_halo_f.c.o
+[377/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_induce.c.o
+[378/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_induce_f.c.o
+[379/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_io_load_f.c.o
+[380/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_io_load.c.o
+[381/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_io_save.c.o
+[382/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_io_save_f.c.o
+[383/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_map.c.o
+[384/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_map_stat.c.o
+[385/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_map_f.c.o
+[386/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_map_stat_f.c.o
+[387/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_map_view.c.o
+[388/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_map_view_f.c.o
+[389/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order.c.o
+[390/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_gather.c.o
+[391/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_f.c.o
+[392/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_io.c.o
+[393/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_gather_f.c.o
+[394/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_io_block.c.o
+[395/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_io_block_f.c.o
+[396/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_io_f.c.o
+[397/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_perm.c.o
+[398/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_perm_f.c.o
+[399/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_tree_dist.c.o
+[400/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_order_tree_dist_f.c.o
+[401/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_quotient.c.o
+[402/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_quotient_f.c.o
+[403/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_redist_f.c.o
+[404/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_redist.c.o
+[405/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_scatter.c.o
+[406/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_scatter_f.c.o
+[407/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_stat.c.o
+[408/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dgraph_stat_f.c.o
+[409/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh.c.o
+[410/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmapping.c.o
+[411/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh_f.c.o
+[412/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh_dgraph.c.o
+[413/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh_build_adm.c.o
+[414/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh_build_adm_f.c.o
+[415/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh_dgraph_f.c.o
+[416/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh_io_load.c.o
+[417/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dmesh_io_load_f.c.o
+[418/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/library_dorder.c.o
+[419/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph.c.o
+[420/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_check.c.o
+[421/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_separate_bd.c.o
+[422/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_gather_all.c.o
+[423/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_separate_df.c.o
+[424/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_separate_ml.c.o
+[425/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_separate_sq.c.o
+[426/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_separate_st.c.o
+[427/675] Linking C executable bin/gdump
+[428/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_separate_zr.c.o
+[429/675] Copy esmumps.h to include directory
+[430/675] Building C object src/libscotch/CMakeFiles/ptscotch.dir/vdgraph_store.c.o
+[431/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/dof.c.o
+[432/675] Linking C shared library lib/libptscotch.so.7.1.0
+[433/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_part.c.o
+[434/675] Creating library symlink lib/libptscotch.so.7.1 lib/libptscotch.so
+[435/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/esmumps.c.o
+[436/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/graph_graph.c.o
+[437/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/library_esmumps.c.o
+[438/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/library_esmumps_strats.c.o
+[439/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/library_esmumps_f.c.o
+[440/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/order.c.o
+[441/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/order_check.c.o
+[442/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/order_io.c.o
+[443/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/order_scotch_graph.c.o
+[444/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/symbol_check.c.o
+[445/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/symbol.c.o
+[446/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/symbol_cost.c.o
+[447/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/symbol_fax.c.o
+[448/675] Building C object src/esmumps/CMakeFiles/esmumps.dir/symbol_fax_graph.c.o
+[449/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_part_f.c.o
+[450/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_dual_f.c.o
+[451/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_dual.c.o
+[452/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_part_dual.c.o
+[453/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_graph_part_dual_f.c.o
+[454/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_options.c.o
+[455/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv3.dir/metis_options_f.c.o
+[456/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_order.c.o
+[457/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_order_f.c.o
+[458/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_part_f.c.o
+[459/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_part.c.o
+[460/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_dual_f.c.o
+[461/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_dual.c.o
+[462/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_part_dual.c.o
+[463/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_options.c.o
+[464/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_graph_part_dual_f.c.o
+[465/675] Building C object src/libscotchmetis/CMakeFiles/scotchmetisv5.dir/metis_options_f.c.o
+[466/675] Building C object src/libscotchmetis/CMakeFiles/ptscotchparmetisv3.dir/parmetis_dgraph_dual_f.c.o
+[467/675] Building C object src/libscotchmetis/CMakeFiles/ptscotchparmetisv3.dir/parmetis_dgraph_order.c.o
+[468/675] Building C object src/libscotchmetis/CMakeFiles/ptscotchparmetisv3.dir/parmetis_dgraph_dual.c.o
+[469/675] Building C object src/libscotchmetis/CMakeFiles/ptscotchparmetisv3.dir/parmetis_dgraph_order_f.c.o
+[470/675] Building C object src/libscotchmetis/CMakeFiles/ptscotchparmetisv3.dir/parmetis_dgraph_part_f.c.o
+[471/675] Building Fortran preprocessed src/check/CMakeFiles/test_scotch_mesh_build_f.dir/test_scotch_mesh_build_f.f90-pp.f90
+[472/675] Building Fortran preprocessed src/check/CMakeFiles/test_libmetis_dual_f_v3.dir/test_libmetis_dual_f.f90-pp.f90
+[473/675] Building Fortran preprocessed src/check/CMakeFiles/test_libmetis_dual_f_v5.dir/test_libmetis_dual_f.f90-pp.f90
+[474/675] Building C object src/libscotchmetis/CMakeFiles/ptscotchparmetisv3.dir/parmetis_dgraph_part.c.o
+[475/675] Generating m16x16_b1.c
+[476/675] Linking C shared library lib/libesmumps.so.7.1.0
+[477/675] Linking C shared library lib/libptscotcherrexit.so.7.1.0
+[478/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/dof.c.o
+[479/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/esmumps.c.o
+[480/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/graph_graph.c.o
+[481/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/library_esmumps.c.o
+[482/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/library_esmumps_f.c.o
+[483/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/order.c.o
+[484/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/library_esmumps_strats.c.o
+[485/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/order_check.c.o
+[486/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/order_io.c.o
+[487/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/order_scotch_graph.c.o
+[488/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/symbol.c.o
+[489/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/symbol_check.c.o
+[490/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/symbol_cost.c.o
+[491/675] Linking C shared library lib/libscotchmetisv3.so.7.1.0
+[492/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/symbol_fax_graph.c.o
+[493/675] Linking C shared library lib/libscotchmetisv5.so.7.1.0
+[494/675] Building C object src/esmumps/CMakeFiles/ptesmumps.dir/symbol_fax.c.o
+[495/675] Generating Fortran dyndep file src/check/CMakeFiles/test_scotch_mesh_build_f.dir/Fortran.dd
+[496/675] Linking C shared library lib/libptscotchparmetisv3.so.7.1.0
+[497/675] Generating Fortran dyndep file src/check/CMakeFiles/test_libmetis_dual_f_v3.dir/Fortran.dd
+[498/675] Generating Fortran dyndep file src/check/CMakeFiles/test_libmetis_dual_f_v5.dir/Fortran.dd
+[499/675] Generating test_scotch_graph_dump2.c
+[500/675] Creating library symlink lib/libptscotcherrexit.so.7.1 lib/libptscotcherrexit.so
+[501/675] Building C object src/scotch/CMakeFiles/acpl.dir/acpl.c.o
+[502/675] Building C object src/scotch/CMakeFiles/amk_fft2.dir/amk_fft2.c.o
+[503/675] Building C object src/scotch/CMakeFiles/amk_ccc.dir/amk_ccc.c.o
+[504/675] Building C object src/scotch/CMakeFiles/amk_grf.dir/amk_grf.c.o
+[505/675] Building C object src/scotch/CMakeFiles/amk_hy.dir/amk_hy.c.o
+[506/675] Building C object src/scotch/CMakeFiles/amk_m2.dir/amk_m2.c.o
+[507/675] Building C object src/scotch/CMakeFiles/amk_p2.dir/amk_p2.c.o
+[508/675] Building C object src/scotch/CMakeFiles/gbase.dir/gbase.c.o
+[509/675] Building C object src/scotch/CMakeFiles/atst.dir/atst.c.o
+[510/675] Building C object src/scotch/CMakeFiles/gmk_hy.dir/gmk_hy.c.o
+[511/675] Building C object src/scotch/CMakeFiles/gmap.dir/gmap.c.o
+[512/675] Building C object src/scotch/CMakeFiles/gcv.dir/gcv.c.o
+[513/675] Building C object src/scotch/CMakeFiles/gmk_msh.dir/gmk_msh.c.o
+[514/675] Building C object src/scotch/CMakeFiles/gmk_m2.dir/gmk_m2.c.o
+[515/675] Building C object src/scotch/CMakeFiles/gmk_m3.dir/gmk_m3.c.o
+[516/675] Building C object src/scotch/CMakeFiles/gmk_ub2.dir/gmk_ub2.c.o
+[517/675] Building C object src/scotch/CMakeFiles/gmtst.dir/gmtst.c.o
+[518/675] Building C object src/scotch/CMakeFiles/gord.dir/gord.c.o
+[519/675] Building C object src/scotch/CMakeFiles/gscat.dir/gscat.c.o
+[520/675] Building C object src/scotch/CMakeFiles/gtst.dir/gtst.c.o
+[521/675] Building C object src/scotch/CMakeFiles/gotst.dir/gotst.c.o
+[522/675] Building C object src/scotch/CMakeFiles/mcv.dir/mcv.c.o
+[523/675] Building C object src/scotch/CMakeFiles/mmk_m2.dir/mmk_m2.c.o
+[524/675] Building C object src/scotch/CMakeFiles/mmk_m3.dir/mmk_m3.c.o
+[525/675] Building C object src/scotch/CMakeFiles/mord.dir/mord.c.o
+[526/675] Building C object src/scotch/CMakeFiles/mtst.dir/mtst.c.o
+[527/675] Building C object src/scotch/CMakeFiles/gout.dir/gout_c.c.o
+[528/675] Building C object src/scotch/CMakeFiles/gpart.dir/gmap.c.o
+[529/675] Building C object src/scotch/CMakeFiles/dggath.dir/dggath.c.o
+[530/675] Building C object src/scotch/CMakeFiles/gout.dir/gout_o.c.o
+[531/675] Building C object src/scotch/CMakeFiles/dgmap.dir/dgmap.c.o
+[532/675] Building C object src/scotch/CMakeFiles/dgord.dir/dgord.c.o
+[533/675] Building C object src/scotch/CMakeFiles/dgscat.dir/dgscat.c.o
+[534/675] Building C object src/scotch/CMakeFiles/dgtst.dir/dgtst.c.o
+[535/675] Creating library symlink lib/libesmumps.so.7.1 lib/libesmumps.so
+[536/675] Building C object src/scotch/CMakeFiles/dgpart.dir/dgmap.c.o
+[537/675] Building C object src/esmumps/CMakeFiles/test_esmumps.dir/test_esmumps.c.o
+[538/675] Building C object src/esmumps/CMakeFiles/test_fax.dir/test_fax.c.o
+[539/675] Creating library symlink lib/libscotchmetisv3.so.7.1 lib/libscotchmetisv3.so
+[540/675] Linking C shared library lib/libptesmumps.so.7.1.0
+[541/675] Creating library symlink lib/libscotchmetisv5.so.7.1 lib/libscotchmetisv5.so
+[542/675] Creating library symlink lib/libptscotchparmetisv3.so.7.1 lib/libptscotchparmetisv3.so
+[543/675] Building C object src/libscotchmetis/CMakeFiles/adm2dgr.dir/adm2dgr.c.o
+[544/675] Building C object src/check/CMakeFiles/test_common_file_compress.dir/test_common_file_compress.c.o
+[545/675] Building C object src/check/CMakeFiles/test_common_crc.dir/test_common_crc.c.o
+[546/675] Building C object src/check/CMakeFiles/test_arch_deco.dir/test_arch_deco.c.o
+[547/675] Building C object src/check/CMakeFiles/test_common_thread.dir/test_common_thread.c.o
+[548/675] Building C object src/check/CMakeFiles/test_common_random.dir/test_common_random.c.o
+[549/675] Building Fortran object src/check/CMakeFiles/test_scotch_mesh_build_f.dir/test_scotch_mesh_build_f.f90.o
+[550/675] Building C object src/check/CMakeFiles/test_fibo.dir/test_fibo.c.o
+[551/675] Building C object src/check/CMakeFiles/test_libesmumps.dir/test_libesmumps.c.o
+[552/675] Building C object src/check/CMakeFiles/test_libmetis_dualv3.dir/test_libmetis_dual.c.o
+[553/675] Building C object src/check/CMakeFiles/test_libmetisv3.dir/test_libmetis.c.o
+[554/675] Building Fortran object src/check/CMakeFiles/test_libmetis_dual_f_v3.dir/test_libmetis_dual_f.f90.o
+[555/675] Building C object src/check/CMakeFiles/test_libmetisv5.dir/test_libmetis.c.o
+[556/675] Building Fortran object src/check/CMakeFiles/test_libmetis_dual_f_v5.dir/test_libmetis_dual_f.f90.o
+[557/675] Building C object src/check/CMakeFiles/test_libmetis_dualv5.dir/test_libmetis_dual.c.o
+[558/675] Building C object src/check/CMakeFiles/test_scotch_arch_deco.dir/test_scotch_arch_deco.c.o
+[559/675] Building C object src/check/CMakeFiles/test_scotch_arch.dir/test_scotch_arch.c.o
+[560/675] Building C object src/check/CMakeFiles/test_scotch_arch_build.dir/test_scotch_arch_build.c.o
+[561/675] Building C object src/check/CMakeFiles/test_scotch_context.dir/test_scotch_context.c.o
+[562/675] Building C object src/check/CMakeFiles/test_scotch_geom_load.dir/test_scotch_geom_load.c.o
+[563/675] Building C object src/check/CMakeFiles/test_scotch_graph_coarsen.dir/test_scotch_graph_coarsen.c.o
+[564/675] Building C object src/check/CMakeFiles/test_scotch_graph_color.dir/test_scotch_graph_color.c.o
+[565/675] Building C object src/check/CMakeFiles/test_scotch_graph_connected.dir/test_scotch_graph_connected.c.o
+[566/675] Building C object src/check/CMakeFiles/test_scotch_graph_diam.dir/test_scotch_graph_diam.c.o
+[567/675] Building C object src/check/CMakeFiles/test_scotch_graph_dump2.dir/test_scotch_graph_dump2.c.o
+[568/675] Building C object src/check/CMakeFiles/test_scotch_graph_induce.dir/test_scotch_graph_induce.c.o
+[569/675] Building C object src/check/CMakeFiles/test_scotch_graph_map.dir/test_scotch_graph_map.c.o
+[570/675] Building C object src/check/CMakeFiles/test_scotch_graph_map_cn.dir/test_scotch_graph_map_cn.c.o
+[571/675] Building C object src/check/CMakeFiles/test_scotch_graph_map_copy.dir/test_scotch_graph_map_copy.c.o
+[572/675] Building C object src/check/CMakeFiles/test_scotch_graph_order.dir/test_scotch_graph_order.c.o
+[573/675] Building C object src/check/CMakeFiles/test_scotch_mesh_graph.dir/test_scotch_mesh_graph.c.o
+[574/675] Building C object src/check/CMakeFiles/test_scotch_graph_part_ovl.dir/test_scotch_graph_part_ovl.c.o
+[575/675] Building C object src/check/CMakeFiles/test_scotch_graph_quotient.dir/test_scotch_graph_quotient.c.o
+[576/675] Building C object src/check/CMakeFiles/test_strat_seq.dir/test_strat_seq.c.o
+[577/675] Building C object src/check/CMakeFiles/test_strat_par.dir/test_strat_par.c.o
+[578/675] Building C object src/check/CMakeFiles/test_scotch_arch_load_mpi.dir/test_scotch_arch_load_mpi.c.o
+[579/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_coarsen.dir/test_scotch_dgraph_coarsen.c.o
+[580/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_band.dir/test_scotch_dgraph_band.c.o
+[581/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_order.dir/test_scotch_dgraph_order.c.o
+[582/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_check.dir/test_scotch_dgraph_check.c.o
+[583/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_connected.dir/test_scotch_dgraph_connected.c.o
+[584/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_grow.dir/test_scotch_dgraph_grow.c.o
+[585/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_induce.dir/test_scotch_dgraph_induce.c.o
+[586/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_map_cn.dir/test_scotch_dgraph_map_cn.c.o
+[587/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_map_build.dir/test_scotch_dgraph_map_build.c.o
+[588/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_redist.dir/test_scotch_dgraph_redist.c.o
+[589/675] Building C object src/check/CMakeFiles/test_scotch_dgraph_quotient.dir/test_scotch_dgraph_quotient.c.o
+[590/675] Building C object src/check/CMakeFiles/test_libparmetisv3.dir/test_libparmetis.c.o
+[591/675] Linking C executable bin/acpl
+[592/675] Linking C executable bin/amk_ccc
+[593/675] Linking C executable bin/amk_fft2
+[594/675] Linking C executable bin/amk_grf
+[595/675] Linking C executable bin/amk_hy
+[596/675] Linking C executable bin/amk_p2
+[597/675] Linking C executable bin/amk_m2
+[598/675] Linking C executable bin/atst
+[599/675] Linking C executable bin/gbase
+[600/675] Linking C executable bin/gcv
+[601/675] Linking C executable bin/gmap
+[602/675] Linking C executable bin/gmk_m2
+[603/675] Linking C executable bin/gmk_m3
+[604/675] Linking C executable bin/gmk_hy
+[605/675] Linking C executable bin/gmk_msh
+[606/675] Linking C executable bin/gmtst
+[607/675] Linking C executable bin/gmk_ub2
+[608/675] Linking C executable bin/gord
+[609/675] Linking C executable bin/gotst
+[610/675] Linking C executable bin/gtst
+[611/675] Linking C executable bin/gscat
+[612/675] Linking C executable bin/mcv
+[613/675] Linking C executable bin/mmk_m3
+[614/675] Linking C executable bin/mmk_m2
+[615/675] Linking C executable bin/mtst
+[616/675] Linking C executable bin/mord
+[617/675] Linking C executable bin/gout
+[618/675] Linking C executable bin/gpart
+[619/675] Linking C executable bin/dggath
+[620/675] Linking C executable bin/dgord
+[621/675] Linking C executable bin/dgmap
+[622/675] Linking C executable bin/dgscat
+[623/675] Linking C executable bin/dgtst
+[624/675] Linking C executable src/esmumps/test_esmumps
+[625/675] Linking C executable bin/dgpart
+[626/675] Creating library symlink lib/libptesmumps.so.7.1 lib/libptesmumps.so
+[627/675] Linking C executable src/esmumps/test_fax
+[628/675] Linking C executable src/check/test_common_file_compress
+[629/675] Linking C executable bin/adm2dgr
+[630/675] Linking C executable src/check/test_common_crc
+[631/675] Linking C executable src/check/test_common_random
+[632/675] Linking C executable src/check/test_common_thread
+[633/675] Linking C executable src/check/test_arch_deco
+[634/675] Linking C executable src/check/test_fibo
+[635/675] Linking C executable src/check/test_libesmumps
+[636/675] Linking Fortran executable src/check/test_scotch_mesh_build_f
+[637/675] Linking C executable src/check/test_libmetisv3
+[638/675] Linking C executable src/check/test_libmetis_dualv3
+[639/675] Linking C executable src/check/test_libmetisv5
+[640/675] Linking C executable src/check/test_libmetis_dualv5
+[641/675] Linking Fortran executable src/check/test_libmetis_dual_f_v3
+[642/675] Linking C executable src/check/test_scotch_arch
+[643/675] Linking C executable src/check/test_scotch_arch_build
+[644/675] Linking Fortran executable src/check/test_libmetis_dual_f_v5
+[645/675] Linking C executable src/check/test_scotch_context
+[646/675] Linking C executable src/check/test_scotch_arch_deco
+[647/675] Linking C executable src/check/test_scotch_geom_load
+[648/675] Linking C executable src/check/test_scotch_graph_coarsen
+[649/675] Linking C executable src/check/test_scotch_graph_color
+[650/675] Linking C executable src/check/test_scotch_graph_connected
+[651/675] Linking C executable src/check/test_scotch_graph_diam
+[652/675] Linking C executable src/check/test_scotch_graph_dump2
+[653/675] Linking C executable src/check/test_scotch_graph_induce
+[654/675] Linking C executable src/check/test_scotch_graph_map
+[655/675] Linking C executable src/check/test_scotch_graph_map_cn
+[656/675] Linking C executable src/check/test_scotch_graph_map_copy
+[657/675] Linking C executable src/check/test_scotch_graph_order
+[658/675] Linking C executable src/check/test_scotch_mesh_graph
+[659/675] Linking C executable src/check/test_scotch_graph_part_ovl
+[660/675] Linking C executable src/check/test_strat_seq
+[661/675] Linking C executable src/check/test_scotch_graph_quotient
+[662/675] Linking C executable src/check/test_strat_par
+[663/675] Linking C executable src/check/test_scotch_arch_load_mpi
+[664/675] Linking C executable src/check/test_scotch_dgraph_band
+[665/675] Linking C executable src/check/test_scotch_dgraph_coarsen
+[666/675] Linking C executable src/check/test_scotch_dgraph_connected
+[667/675] Linking C executable src/check/test_scotch_dgraph_order
+[668/675] Linking C executable src/check/test_scotch_dgraph_check
+[669/675] Linking C executable src/check/test_scotch_dgraph_induce
+[670/675] Linking C executable src/check/test_scotch_dgraph_grow
+[671/675] Linking C executable src/check/test_scotch_dgraph_map_cn
+[672/675] Linking C executable src/check/test_scotch_dgraph_map_build
+[673/675] Linking C executable src/check/test_scotch_dgraph_quotient
+[674/675] Linking C executable src/check/test_libparmetisv3
+[675/675] Linking C executable src/check/test_scotch_dgraph_redist
+[0/1] Install the project...
+-- Install configuration: "None"
+-- Installing: /usr/lib/libscotch.so.7.1.0
+-- Installing: /usr/lib/libscotch.so.7.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libscotch.so.7.1.0" to ""
+-- Installing: /usr/lib/libscotch.so
+-- Installing: /usr/include/scotch/scotch.h
+-- Installing: /usr/include/scotch/scotchf.h
+-- Installing: /usr/lib/libscotcherr.so.7.1.0
+-- Installing: /usr/lib/libscotcherr.so.7.1
+-- Installing: /usr/lib/libscotcherr.so
+-- Installing: /usr/lib/libscotcherrexit.so.7.1.0
+-- Installing: /usr/lib/libscotcherrexit.so.7.1
+-- Installing: /usr/lib/libscotcherrexit.so
+-- Installing: /usr/lib/cmake/scotch/scotchTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/scotchTargets-none.cmake
+-- Installing: /usr/lib/cmake/scotch/scotchDefaultSizes.cmake
+-- Installing: /usr/lib/libptscotch.so.7.1.0
+-- Installing: /usr/lib/libptscotch.so.7.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libptscotch.so.7.1.0" to ""
+-- Installing: /usr/lib/libptscotch.so
+-- Installing: /usr/include/scotch/ptscotch.h
+-- Installing: /usr/include/scotch/ptscotchf.h
+-- Installing: /usr/lib/libptscotcherr.so.7.1.0
+-- Installing: /usr/lib/libptscotcherr.so.7.1
+-- Installing: /usr/lib/libptscotcherr.so
+-- Installing: /usr/lib/libptscotcherrexit.so.7.1.0
+-- Installing: /usr/lib/libptscotcherrexit.so.7.1
+-- Installing: /usr/lib/libptscotcherrexit.so
+-- Installing: /usr/lib/cmake/scotch/ptscotchTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/ptscotchTargets-none.cmake
+-- Installing: /usr/bin/acpl
+-- Set non-toolchain portion of runtime path of "/usr/bin/acpl" to ""
+-- Installing: /usr/bin/amk_ccc
+-- Set non-toolchain portion of runtime path of "/usr/bin/amk_ccc" to ""
+-- Installing: /usr/bin/amk_fft2
+-- Set non-toolchain portion of runtime path of "/usr/bin/amk_fft2" to ""
+-- Installing: /usr/bin/amk_grf
+-- Set non-toolchain portion of runtime path of "/usr/bin/amk_grf" to ""
+-- Installing: /usr/bin/amk_hy
+-- Set non-toolchain portion of runtime path of "/usr/bin/amk_hy" to ""
+-- Installing: /usr/bin/amk_m2
+-- Set non-toolchain portion of runtime path of "/usr/bin/amk_m2" to ""
+-- Installing: /usr/bin/amk_p2
+-- Set non-toolchain portion of runtime path of "/usr/bin/amk_p2" to ""
+-- Installing: /usr/bin/atst
+-- Set non-toolchain portion of runtime path of "/usr/bin/atst" to ""
+-- Installing: /usr/bin/gbase
+-- Set non-toolchain portion of runtime path of "/usr/bin/gbase" to ""
+-- Installing: /usr/bin/gcv
+-- Set non-toolchain portion of runtime path of "/usr/bin/gcv" to ""
+-- Installing: /usr/bin/gdump
+-- Set non-toolchain portion of runtime path of "/usr/bin/gdump" to ""
+-- Installing: /usr/bin/gmap
+-- Set non-toolchain portion of runtime path of "/usr/bin/gmap" to ""
+-- Installing: /usr/bin/gmk_hy
+-- Set non-toolchain portion of runtime path of "/usr/bin/gmk_hy" to ""
+-- Installing: /usr/bin/gmk_m2
+-- Set non-toolchain portion of runtime path of "/usr/bin/gmk_m2" to ""
+-- Installing: /usr/bin/gmk_m3
+-- Set non-toolchain portion of runtime path of "/usr/bin/gmk_m3" to ""
+-- Installing: /usr/bin/gmk_msh
+-- Set non-toolchain portion of runtime path of "/usr/bin/gmk_msh" to ""
+-- Installing: /usr/bin/gmk_ub2
+-- Set non-toolchain portion of runtime path of "/usr/bin/gmk_ub2" to ""
+-- Installing: /usr/bin/gmtst
+-- Set non-toolchain portion of runtime path of "/usr/bin/gmtst" to ""
+-- Installing: /usr/bin/gord
+-- Set non-toolchain portion of runtime path of "/usr/bin/gord" to ""
+-- Installing: /usr/bin/gotst
+-- Set non-toolchain portion of runtime path of "/usr/bin/gotst" to ""
+-- Installing: /usr/bin/gscat
+-- Set non-toolchain portion of runtime path of "/usr/bin/gscat" to ""
+-- Installing: /usr/bin/gtst
+-- Set non-toolchain portion of runtime path of "/usr/bin/gtst" to ""
+-- Installing: /usr/bin/mcv
+-- Set non-toolchain portion of runtime path of "/usr/bin/mcv" to ""
+-- Installing: /usr/bin/mmk_m2
+-- Set non-toolchain portion of runtime path of "/usr/bin/mmk_m2" to ""
+-- Installing: /usr/bin/mmk_m3
+-- Set non-toolchain portion of runtime path of "/usr/bin/mmk_m3" to ""
+-- Installing: /usr/bin/mord
+-- Set non-toolchain portion of runtime path of "/usr/bin/mord" to ""
+-- Installing: /usr/bin/mtst
+-- Set non-toolchain portion of runtime path of "/usr/bin/mtst" to ""
+-- Installing: /usr/bin/gout
+-- Set non-toolchain portion of runtime path of "/usr/bin/gout" to ""
+-- Installing: /usr/bin/gpart
+-- Set non-toolchain portion of runtime path of "/usr/bin/gpart" to ""
+-- Installing: /usr/lib/cmake/scotch/scotchExecutablesTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/scotchExecutablesTargets-none.cmake
+-- Installing: /usr/bin/dggath
+-- Set non-toolchain portion of runtime path of "/usr/bin/dggath" to ""
+-- Installing: /usr/bin/dgmap
+-- Set non-toolchain portion of runtime path of "/usr/bin/dgmap" to ""
+-- Installing: /usr/bin/dgord
+-- Set non-toolchain portion of runtime path of "/usr/bin/dgord" to ""
+-- Installing: /usr/bin/dgscat
+-- Set non-toolchain portion of runtime path of "/usr/bin/dgscat" to ""
+-- Installing: /usr/bin/dgtst
+-- Set non-toolchain portion of runtime path of "/usr/bin/dgtst" to ""
+-- Installing: /usr/bin/dgpart
+-- Set non-toolchain portion of runtime path of "/usr/bin/dgpart" to ""
+-- Installing: /usr/lib/cmake/scotch/ptscotchExecutablesTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/ptscotchExecutablesTargets-none.cmake
+-- Installing: /usr/lib/cmake/scotch/esmumpsTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/esmumpsTargets-none.cmake
+-- Installing: /usr/lib/libesmumps.so.7.1.0
+-- Installing: /usr/lib/libesmumps.so.7.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libesmumps.so.7.1.0" to ""
+-- Installing: /usr/lib/libesmumps.so
+-- Installing: /usr/include/scotch/esmumps.h
+-- Installing: /usr/lib/cmake/scotch/ptesmumpsTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/ptesmumpsTargets-none.cmake
+-- Installing: /usr/lib/libptesmumps.so.7.1.0
+-- Installing: /usr/lib/libptesmumps.so.7.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libptesmumps.so.7.1.0" to ""
+-- Installing: /usr/lib/libptesmumps.so
+-- Up-to-date: /usr/include/scotch/esmumps.h
+-- Installing: /usr/lib/cmake/scotch/scotchmetisTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/scotchmetisTargets-none.cmake
+-- Installing: /usr/lib/libscotchmetisv3.so.7.1.0
+-- Installing: /usr/lib/libscotchmetisv3.so.7.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libscotchmetisv3.so.7.1.0" to ""
+-- Installing: /usr/lib/libscotchmetisv3.so
+-- Installing: /usr/include/scotch/metis.h
+-- Installing: /usr/include/scotch/metisf.h
+-- Up-to-date: /usr/lib/cmake/scotch/scotchmetisTargets.cmake
+-- Up-to-date: /usr/lib/cmake/scotch/scotchmetisTargets-none.cmake
+-- Installing: /usr/lib/libscotchmetisv5.so.7.1.0
+-- Installing: /usr/lib/libscotchmetisv5.so.7.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libscotchmetisv5.so.7.1.0" to ""
+-- Installing: /usr/lib/libscotchmetisv5.so
+-- Up-to-date: /usr/include/scotch/metis.h
+-- Up-to-date: /usr/include/scotch/metisf.h
+-- Installing: /usr/lib/cmake/scotch/ptscotchparmetisTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/ptscotchparmetisTargets-none.cmake
+-- Installing: /usr/lib/libptscotchparmetisv3.so.7.1.0
+-- Installing: /usr/lib/libptscotchparmetisv3.so.7.1
+-- Set non-toolchain portion of runtime path of "/usr/lib/libptscotchparmetisv3.so.7.1.0" to ""
+-- Installing: /usr/lib/libptscotchparmetisv3.so
+-- Installing: /usr/include/scotch/parmetis.h
+-- Installing: /usr/bin/adm2dgr
+-- Set non-toolchain portion of runtime path of "/usr/bin/adm2dgr" to ""
+-- Installing: /usr/lib/cmake/scotch/ptscotchparmetisExecutablesTargets.cmake
+-- Installing: /usr/lib/cmake/scotch/ptscotchparmetisExecutablesTargets-none.cmake
+-- Installing: /usr/lib/cmake/scotch/SCOTCHConfig.cmake
+-- Installing: /usr/lib/cmake/scotch/SCOTCHConfigVersion.cmake
+-- Installing: /usr/share/man/man1/acpl.1
+-- Installing: /usr/share/man/man1/amk_ccc.1
+-- Installing: /usr/share/man/man1/amk_grf.1
+-- Installing: /usr/share/man/man1/atst.1
+-- Installing: /usr/share/man/man1/gbase.1
+-- Installing: /usr/share/man/man1/gcv.1
+-- Installing: /usr/share/man/man1/gdump.1
+-- Installing: /usr/share/man/man1/gmap.1
+-- Installing: /usr/share/man/man1/gmk_hy.1
+-- Installing: /usr/share/man/man1/gmk_m2.1
+-- Installing: /usr/share/man/man1/gmk_msh.1
+-- Installing: /usr/share/man/man1/gmtst.1
+-- Installing: /usr/share/man/man1/gord.1
+-- Installing: /usr/share/man/man1/gotst.1
+-- Installing: /usr/share/man/man1/gout.1
+-- Installing: /usr/share/man/man1/gtst.1
+-- Installing: /usr/share/man/man1/mcv.1
+-- Installing: /usr/share/man/man1/mmk_m2.1
+-- Installing: /usr/share/man/man1/mord.1
+-- Installing: /usr/share/man/man1/mtst.1
+-- Installing: /usr/share/man/man1/dgmap.1
+-- Installing: /usr/share/man/man1/dgord.1
+-- Installing: /usr/share/man/man1/dgscat.1
+-- Installing: /usr/share/man/man1/dgtst.1
+7.1.0
+Updated registry for scotch to version 7.1.0
+[VERSION] scotch: 7.1.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package scotch in /var/lib/custom-packages/

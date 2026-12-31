@@ -1,0 +1,490 @@
+[03:08:19] Found custom package for smartmontools, bypassing BLFS aliases.
+[03:08:19] Custom package detected at /home/fusion809/lfs_packaging/smartmontools (package: smartmontools)
+[03:08:19] Extracting dependencies for custom package 'smartmontools'...
+[03:08:20] Required deps: gcc glibc systemd 
+[03:08:20] Dependency 'gcc' already installed.
+[03:08:20] Dependency 'glibc' already installed.
+[03:08:20] Dependency 'systemd' already installed.
+[VERSION] smartmontools: 8.0
+[03:08:21] Installing smartmontools version: 8.0
+[03:08:21] Starting remote custom build for smartmontools...
+--2027-01-01 03:08:25--  https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-8.0.tar.gz
+Resolving github.com (github.com)... 4.195.217.80
+Connecting to github.com (github.com)|4.195.217.80|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://release-assets.githubusercontent.com/github-production-release-asset/105252244/01f4a19d-9dcd-4230-80b8-93eb93a12271?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-31T17%3A53%3A26Z&rscd=attachment%3B+filename%3Dsmartmontools-8.0.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-31T16%3A52%3A58Z&ske=2026-12-31T17%3A53%3A26Z&sks=b&skv=2018-11-09&sig=Oh01RiMXN5gh7Lu4RF%2FibWiPjDZS6uP9TuZZc0GwECs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODczNzIwNSwibmJmIjoxNzk4NzM2OTA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ae8ByxSgh24WGxU14JClHzWZn0eorxvv9DqiaanzlTU&response-content-disposition=attachment%3B%20filename%3Dsmartmontools-8.0.tar.gz&response-content-type=application%2Foctet-stream [following]
+--2027-01-01 03:08:25--  https://release-assets.githubusercontent.com/github-production-release-asset/105252244/01f4a19d-9dcd-4230-80b8-93eb93a12271?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-31T17%3A53%3A26Z&rscd=attachment%3B+filename%3Dsmartmontools-8.0.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-31T16%3A52%3A58Z&ske=2026-12-31T17%3A53%3A26Z&sks=b&skv=2018-11-09&sig=Oh01RiMXN5gh7Lu4RF%2FibWiPjDZS6uP9TuZZc0GwECs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODczNzIwNSwibmJmIjoxNzk4NzM2OTA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ae8ByxSgh24WGxU14JClHzWZn0eorxvv9DqiaanzlTU&response-content-disposition=attachment%3B%20filename%3Dsmartmontools-8.0.tar.gz&response-content-type=application%2Foctet-stream
+Resolving release-assets.githubusercontent.com (release-assets.githubusercontent.com)... 185.199.111.133, 185.199.108.133, 185.199.110.133, ...
+Connecting to release-assets.githubusercontent.com (release-assets.githubusercontent.com)|185.199.111.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1454047 (1.4M) [application/octet-stream]
+Saving to: ‘smartmontools-8.0.tar.gz’
+
+smartmontools-8.0.t   0%[                    ]       0  --.-KB/s               smartmontools-8.0.t  93%[=================>  ]   1.30M  6.41MB/s               smartmontools-8.0.t 100%[===================>]   1.39M  6.59MB/s    in 0.2s    
+
+2027-01-01 03:08:26 (6.59 MB/s) - ‘smartmontools-8.0.tar.gz’ saved [1454047/1454047]
+
+configure found
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '1000' is supported by ustar format... yes
+checking whether GID '97' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking whether make supports the include directive... yes (GNU style)
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking dependency style of gcc... gcc3
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... mt
+checking if mt is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... -std=gnu++11
+checking dependency style of g++ -std=gnu++11... gcc3
+checking how to run the C++ preprocessor... g++ -std=gnu++11 -E
+checking for ld used by g++ -std=gnu++11... /usr/bin/ld -m elf_x86_64
+checking if the linker (/usr/bin/ld -m elf_x86_64) is GNU ld... yes
+checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking for g++ -std=gnu++11 option to produce PIC... -fPIC -DPIC
+checking if g++ -std=gnu++11 PIC flag -fPIC -DPIC works... yes
+checking if g++ -std=gnu++11 static flag -static works... yes
+checking if g++ -std=gnu++11 supports -c -o file.o... yes
+checking if g++ -std=gnu++11 supports -c -o file.o... (cached) yes
+checking whether the g++ -std=gnu++11 linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking dependency style of gcc... gcc3
+checking for locale.h... yes
+checking for byteswap.h... yes
+checking for sys/sysmacros.h... yes
+checking for linux/compiler.h... no
+checking for linux/cciss_ioctl.h... yes
+checking for __int128... yes
+checking for long double with more range or precision than double... yes
+checking for getopt_long... yes
+checking for close_range... yes
+checking whether byte ordering is bigendian... no
+checking whether g++ -std=gnu++11 supports __attribute__((packed))... yes
+checking for cap-ng.h... no
+checking for systemd/sd-daemon.h... yes
+checking for sd_notify in -lsystemd... yes
+checking for systemdsystemunitdir... /usr/lib/systemd/system
+checking for path of systemd EnvironmentFile... ${sysconfdir}/sysconfig/smartmontools
+checking for g++ -std=gnu++11 option to accept C++20... -std=gnu++20
+checking for g++ -std=gnu++11 option to accept C++17 but not C++20... -std=gnu++17
+checking for g++ -std=gnu++11 option to accept C++14 but not C++17... -std=gnu++14
+checking for g++ -std=gnu++11 option to accept C++11 but not C++14... none needed
+checking for regcomp... yes
+checking whether the OS provides a POSIX API... yes
+checking whether g++ -std=gnu++11 supports -Wformat=2... yes
+checking whether g++ -std=gnu++11 supports -Wsuggest-override... yes
+checking whether g++ -std=gnu++11 supports -Werror=return-type... yes
+checking whether g++ -std=gnu++11 supports -fstack-protector-strong... yes
+checking whether _FORTIFY_SOURCE is predefined... no
+checking whether g++ -std=gnu++11 supports _FORTIFY_SOURCE=3... yes
+checking for tar... tar
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating include/Makefile
+config.status: creating lib/Makefile
+config.status: creating src/Makefile
+config.status: creating src/examples/Makefile
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+checking whether make sets $(MAKE)... (cached) yes
+configure:
+-----------------------------------------------------------------------------
+smartmontools 8.0 configuration:
+host operating system:  x86_64-pc-linux-gnu
+C++ compiler:           g++ -std=gnu++11
+C compiler:             gcc
+preprocessor flags:     -D_FORTIFY_SOURCE=3
+C++ compiler flags:     -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong
+C compiler flags:       -g -O2
+linker flags:           
+build shared library:   no
+build static library:   yes
+OS specific modules:    os_linux.lo cciss.lo dev_areca.lo
+OS specific libraries:   
+lib examples flags:     -D_FORTIFY_SOURCE=3 -O2 -Wall -W -fstack-protector-strong 
+Build information:      "(local build)"
+Reproducible build:     [disabled]
+Monospace font (troff): CW
+binary dir:             /usr/sbin
+man page dir:           /usr/share/man
+doc file dir:           /usr/share/doc/smartmontools-8.0
+header dir:             /usr/include/smartmon
+library dir:            /usr/lib
+lib examples src dir:   /usr/share/doc/smartmontools-8.0/examplesrc
+lib examples bin dir:   /usr/libexec/smartmontools/examples
+smartd examples dir:    /usr/share/doc/smartmontools-8.0/examplescripts
+drive database file:    /usr/share/smartmontools/drivedb.h
+database update script: /usr/sbin/update-smart-drivedb
+database update branch: drivedb/8.0
+download tools:         curl wget lynx
+GnuPG for verification: gpg
+local drive database:   /etc/smart_drivedb.h
+smartd config file:     /etc/smartd.conf
+smartd warning script:  /etc/smartd_warning.sh
+smartd plugin dir:      /etc/smartd_warning.d
+PATH within scripts:    /usr/local/bin:/usr/bin:/bin
+smartd service file:    /usr/lib/systemd/system/smartd.service
+smartd environ file:    /etc/sysconfig/smartmontools
+smartd save files:      [disabled]
+smartd attribute logs:  [disabled]
+smartd JSON state:      [disabled]
+SELinux support:        no
+libcap-ng support:      no
+systemd notify support: yes
+use notify-reload:      no
+-----------------------------------------------------------------------------
+
+configure:
+systemd notify support has been enabled, consider enabling usage of notify-reload
+if smartd will run on a system with systemd version 253 or later.
+
+make  all-recursive
+make[1]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+Making all in include
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include'
+/usr/bin/mkdir -p smartmon
+../util/getversion.sh -s > smartmon/version.sh.tmp
+ $(CONFIG_FILTER) < ../config.h > smartmon/smartmon_config.h.tmp
+/usr/bin/mkdir -p smartmon
+mv -f smartmon/version.sh.tmp smartmon/version.sh
+# version.sh.  Generated by getversion.sh from configure.ac and git log.
+SMARTMONTOOLS_PKG_VER='8.0' # package version from configure.ac
+SMARTMONTOOLS_PKG_IS_RELEASE=1 # 0/1 if pre-release/release
+SMARTMONTOOLS_GIT_REV='59708a1d3c4c' # git revision
+SMARTMONTOOLS_GIT_REV_EPOCH=1798712174 # commit time (seconds since the epoch)
+SMARTMONTOOLS_GIT_REV_DATE='2026-12-31' # commit date
+SMARTMONTOOLS_GIT_REV_TIME='10:16:14' # commit time (UTC)
+unset SMARTMONTOOLS_GIT_PRE_REVS # commits since previous release
+SMARTMONTOOLS_GIT_SVN_REV=6407 # emulated svn revision number
+SMARTMONTOOLS_GIT_VER_DESC='8.0' # version description
+SMARTMONTOOLS_GIT_VER_FNAME='8.0' # version string for filenames
+SMARTMONTOOLS_GIT_VER_WIN='8.0.0.1000' # version for Windows VERSIONINFO
+../util/getversion.sh -i < smartmon/version.sh > smartmon/version.h.tmp
+mv -f smartmon/version.h.tmp smartmon/version.h
+mv -f smartmon/smartmon_config.h.tmp smartmon/smartmon_config.h
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include'
+Making all in lib
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+depbase=`echo append_sprintf.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT append_sprintf.lo -MD -MP -MF $depbase.Tpo -c -o append_sprintf.lo append_sprintf.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo atacmdnames.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT atacmdnames.lo -MD -MP -MF $depbase.Tpo -c -o atacmdnames.lo atacmdnames.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo atacmds.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT atacmds.lo -MD -MP -MF $depbase.Tpo -c -o atacmds.lo atacmds.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT atacmds.lo -MD -MP -MF .deps/atacmds.Tpo -c atacmds.cpp -o atacmds.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT atacmdnames.lo -MD -MP -MF .deps/atacmdnames.Tpo -c atacmdnames.cpp -o atacmdnames.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT append_sprintf.lo -MD -MP -MF .deps/append_sprintf.Tpo -c append_sprintf.cpp -o append_sprintf.o
+depbase=`echo dev_ata_cmd_set.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_ata_cmd_set.lo -MD -MP -MF $depbase.Tpo -c -o dev_ata_cmd_set.lo dev_ata_cmd_set.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_ata_cmd_set.lo -MD -MP -MF .deps/dev_ata_cmd_set.Tpo -c dev_ata_cmd_set.cpp -o dev_ata_cmd_set.o
+depbase=`echo dev_intelliprop.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_intelliprop.lo -MD -MP -MF $depbase.Tpo -c -o dev_intelliprop.lo dev_intelliprop.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_intelliprop.lo -MD -MP -MF .deps/dev_intelliprop.Tpo -c dev_intelliprop.cpp -o dev_intelliprop.o
+depbase=`echo dev_interface.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_interface.lo -MD -MP -MF $depbase.Tpo -c -o dev_interface.lo dev_interface.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_interface.lo -MD -MP -MF .deps/dev_interface.Tpo -c dev_interface.cpp -o dev_interface.o
+depbase=`echo dev_jmb39x_raid.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_jmb39x_raid.lo -MD -MP -MF $depbase.Tpo -c -o dev_jmb39x_raid.lo dev_jmb39x_raid.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_jmb39x_raid.lo -MD -MP -MF .deps/dev_jmb39x_raid.Tpo -c dev_jmb39x_raid.cpp -o dev_jmb39x_raid.o
+depbase=`echo dev_parse_debug.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_parse_debug.lo -MD -MP -MF $depbase.Tpo -c -o dev_parse_debug.lo dev_parse_debug.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_parse_debug.lo -MD -MP -MF .deps/dev_parse_debug.Tpo -c dev_parse_debug.cpp -o dev_parse_debug.o
+depbase=`echo farmcmds.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT farmcmds.lo -MD -MP -MF $depbase.Tpo -c -o farmcmds.lo farmcmds.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo hexdump.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT hexdump.lo -MD -MP -MF $depbase.Tpo -c -o hexdump.lo hexdump.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT hexdump.lo -MD -MP -MF .deps/hexdump.Tpo -c hexdump.cpp -o hexdump.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT farmcmds.lo -MD -MP -MF .deps/farmcmds.Tpo -c farmcmds.cpp -o farmcmds.o
+ sed $(ADD_VERSION) ../drivedb/drivedb.h > drivedb.h
+depbase=`echo nvmecmds.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT nvmecmds.lo -MD -MP -MF $depbase.Tpo -c -o nvmecmds.lo nvmecmds.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT nvmecmds.lo -MD -MP -MF .deps/nvmecmds.Tpo -c nvmecmds.cpp -o nvmecmds.o
+depbase=`echo json.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT json.lo -MD -MP -MF $depbase.Tpo -c -o json.lo json.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT json.lo -MD -MP -MF .deps/json.Tpo -c json.cpp -o json.o
+depbase=`echo scsicmds.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT scsicmds.lo -MD -MP -MF $depbase.Tpo -c -o scsicmds.lo scsicmds.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT scsicmds.lo -MD -MP -MF .deps/scsicmds.Tpo -c scsicmds.cpp -o scsicmds.o
+depbase=`echo scsiata.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT scsiata.lo -MD -MP -MF $depbase.Tpo -c -o scsiata.lo scsiata.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT scsiata.lo -MD -MP -MF .deps/scsiata.Tpo -c scsiata.cpp -o scsiata.o
+depbase=`echo scsinvme.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT scsinvme.lo -MD -MP -MF $depbase.Tpo -c -o scsinvme.lo scsinvme.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT scsinvme.lo -MD -MP -MF .deps/scsinvme.Tpo -c scsinvme.cpp -o scsinvme.o
+depbase=`echo utility.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT utility.lo -MD -MP -MF $depbase.Tpo -c -o utility.lo utility.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT utility.lo -MD -MP -MF .deps/utility.Tpo -c utility.cpp -o utility.o
+depbase=`echo os_linux.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT os_linux.lo -MD -MP -MF $depbase.Tpo -c -o os_linux.lo os_linux.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT os_linux.lo -MD -MP -MF .deps/os_linux.Tpo -c os_linux.cpp -o os_linux.o
+depbase=`echo cciss.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT cciss.lo -MD -MP -MF $depbase.Tpo -c -o cciss.lo cciss.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT cciss.lo -MD -MP -MF .deps/cciss.Tpo -c cciss.cpp -o cciss.o
+depbase=`echo dev_areca.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_areca.lo -MD -MP -MF $depbase.Tpo -c -o dev_areca.lo dev_areca.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT dev_areca.lo -MD -MP -MF .deps/dev_areca.Tpo -c dev_areca.cpp -o dev_areca.o
+depbase=`echo knowndrives.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'   -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT knowndrives.lo -MD -MP -MF $depbase.Tpo -c -o knowndrives.lo knowndrives.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. "-DBUILD_INFO=\"(local build)\"" -DSMARTMONTOOLS_SYSCONFDIR=\"/etc\" -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR=\"/usr/share/smartmontools\" -D_FORTIFY_SOURCE=3 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT knowndrives.lo -MD -MP -MF .deps/knowndrives.Tpo -c knowndrives.cpp -o knowndrives.o
+/bin/sh ../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -version-info 0:0:0    -o libsmartmon.la -rpath /usr/lib append_sprintf.lo atacmdnames.lo atacmds.lo dev_ata_cmd_set.lo dev_intelliprop.lo dev_interface.lo dev_jmb39x_raid.lo dev_parse_debug.lo farmcmds.lo hexdump.lo knowndrives.lo nvmecmds.lo json.lo scsicmds.lo scsiata.lo scsinvme.lo utility.lo    os_linux.lo cciss.lo dev_areca.lo 
+libtool: link: ar cr .libs/libsmartmon.a  append_sprintf.o atacmdnames.o atacmds.o dev_ata_cmd_set.o dev_intelliprop.o dev_interface.o dev_jmb39x_raid.o dev_parse_debug.o farmcmds.o hexdump.o knowndrives.o nvmecmds.o json.o scsicmds.o scsiata.o scsinvme.o utility.o os_linux.o cciss.o dev_areca.o
+libtool: link: ranlib .libs/libsmartmon.a
+libtool: link: ( cd ".libs" && rm -f "libsmartmon.la" && ln -s "../libsmartmon.la" "libsmartmon.la" )
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+Making all in src
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src'
+depbase=`echo smartctl.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT smartctl.o -MD -MP -MF $depbase.Tpo -c -o smartctl.o smartctl.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo ataidentify.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT ataidentify.o -MD -MP -MF $depbase.Tpo -c -o ataidentify.o ataidentify.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo ataprint.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT ataprint.o -MD -MP -MF $depbase.Tpo -c -o ataprint.o ataprint.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo farmprint.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT farmprint.o -MD -MP -MF $depbase.Tpo -c -o farmprint.o farmprint.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo nvmeprint.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT nvmeprint.o -MD -MP -MF $depbase.Tpo -c -o nvmeprint.o nvmeprint.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo scsiprint.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT scsiprint.o -MD -MP -MF $depbase.Tpo -c -o scsiprint.o scsiprint.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo smartd.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT smartd.o -MD -MP -MF $depbase.Tpo -c -o smartd.o smartd.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo popen_as_ugid.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -DBUILD_INFO='"(local build)"' -DSMARTMONTOOLS_SYSCONFDIR='"/etc"' -DSMARTMONTOOLS_SMARTDSCRIPTDIR='"/etc"' -I ../include -I../include -DSMARTMONTOOLS_DRIVEDBDIR='"/usr/share/smartmontools"'      -D_FORTIFY_SOURCE=3  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -MT popen_as_ugid.o -MD -MP -MF $depbase.Tpo -c -o popen_as_ugid.o popen_as_ugid.cpp &&\
+mv -f $depbase.Tpo $depbase.Po
+/bin/sh ../config.status -q --file=update-smart-drivedb:./update-smart-drivedb.in
+chmod +x update-smart-drivedb
+/bin/sh ../config.status -q --file=smartd_warning.sh:./smartd_warning.sh.in
+chmod +x smartd_warning.sh
+ $(MAN_FILTER) < ./smartd.conf.5.in > smartd.conf.5
+ $(MAN_FILTER) < ./smartctl.8.in > smartctl.8
+ $(MAN_FILTER) < ./smartd.8.in > smartd.8
+ $(MAN_FILTER) < ./update-smart-drivedb.8.in > update-smart-drivedb.8
+ $(SMARTD_SERVICE_FILTER) < ./smartd.service.in > smartd.service
+ $(CREATE_MAKE_SH) > examples/make.sh.tmp
+chmod +x examples/make.sh.tmp
+mv -f examples/make.sh.tmp examples/make.sh
+examples/make.sh V= clean
++ cd examples
++ exec make VPATH=/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples 'CXX=g++ -std=gnu++11' 'CPPFLAGS=-I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -D_FORTIFY_SOURCE=3' 'LDFLAGS=-L/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib/.libs ' SBINDIR=/usr/libexec/smartmontools/examples V= clean
+make[3]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples'
+rm -f ata-standby hexdump lsdisk
+make[3]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples'
+examples/make.sh V=
++ cd examples
++ exec make VPATH=/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples 'CXX=g++ -std=gnu++11' 'CPPFLAGS=-I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -D_FORTIFY_SOURCE=3' 'LDFLAGS=-L/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib/.libs ' SBINDIR=/usr/libexec/smartmontools/examples V=
+make[3]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples'
+g++ -std=gnu++11 -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -D_FORTIFY_SOURCE=3 -O2 -Wall -W -fstack-protector-strong -L/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib/.libs  -o ata-standby ata-standby.cpp -lsmartmon 
+g++ -std=gnu++11 -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -D_FORTIFY_SOURCE=3 -O2 -Wall -W -fstack-protector-strong -L/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib/.libs  -o hexdump hexdump.cpp -lsmartmon 
+g++ -std=gnu++11 -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -D_FORTIFY_SOURCE=3 -O2 -Wall -W -fstack-protector-strong -L/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib/.libs  -o lsdisk lsdisk.cpp -lsmartmon 
+/bin/sh ../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong   -o smartctl smartctl.o ataidentify.o ataprint.o farmprint.o nvmeprint.o scsiprint.o  ../lib/libsmartmon.la   
+libtool: link: g++ -std=gnu++11 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -o smartctl smartctl.o ataidentify.o ataprint.o farmprint.o nvmeprint.o scsiprint.o  ../lib/.libs/libsmartmon.a
+make[3]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples'
+touch examples.stamp
+/bin/sh ../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong   -o smartd smartd.o popen_as_ugid.o   ../lib/libsmartmon.la   -lsystemd  
+libtool: link: g++ -std=gnu++11 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -o smartd smartd.o popen_as_ugid.o  ../lib/.libs/libsmartmon.a -lsystemd
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src'
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+Making install in include
+make[1]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include'
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/include/smartmon'
+ /usr/bin/install -c -m 644 smartmon/ata.h smartmon/atacmds.h smartmon/byteorder.h smartmon/dev_interface.h smartmon/farmcmds.h smartmon/hexdump.h smartmon/json.h smartmon/knowndrives.h smartmon/nvme.h smartmon/nvmecmds.h smartmon/scsicmds.h smartmon/sg_unaligned.h smartmon/smartmon_defs.h smartmon/utility.h smartmon/smartmon_config.h smartmon/version.h '/usr/include/smartmon'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include'
+Making install in lib
+make[1]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+ /usr/bin/mkdir -p '/usr/lib'
+ /bin/sh ../libtool   --mode=install /usr/bin/install -c   libsmartmon.la '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/libsmartmon.lai /usr/lib/libsmartmon.la
+libtool: install: /usr/bin/install -c .libs/libsmartmon.a /usr/lib/libsmartmon.a
+libtool: install: chmod 644 /usr/lib/libsmartmon.a
+libtool: install: ranlib /usr/lib/libsmartmon.a
+libtool: finish: PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /usr/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /usr/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make  install-exec-hook
+make[3]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+make[3]: Nothing to be done for 'install-exec-hook'.
+make[3]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+ /usr/bin/mkdir -p '/usr/share/smartmontools'
+ /usr/bin/install -c -m 644 drivedb.h '/usr/share/smartmontools'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib'
+Making install in src
+make[1]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src'
+/bin/sh ../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong   -o smartd smartd.o popen_as_ugid.o   ../lib/libsmartmon.la   -lsystemd  
+libtool: link: g++ -std=gnu++11 -g -O2 -Wall -W -Wformat=2 -Wsuggest-override -Werror=return-type -fstack-protector-strong -o smartd smartd.o popen_as_ugid.o  ../lib/.libs/libsmartmon.a -lsystemd
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src'
+examples/make.sh V= DESTDIR= install
++ cd examples
++ exec make VPATH=/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples 'CXX=g++ -std=gnu++11' 'CPPFLAGS=-I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -I/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/include -D_FORTIFY_SOURCE=3' 'LDFLAGS=-L/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/lib/.libs ' SBINDIR=/usr/libexec/smartmontools/examples V= DESTDIR= install
+make[3]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples'
+mkdir -p /usr/libexec/smartmontools/examples
+cp ata-standby /usr/libexec/smartmontools/examples
+cp hexdump /usr/libexec/smartmontools/examples
+cp lsdisk /usr/libexec/smartmontools/examples
+make[3]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src/examples'
+ /usr/bin/mkdir -p '/usr/sbin'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c smartctl smartd '/usr/sbin'
+libtool: install: /usr/bin/install -c smartctl /usr/sbin/smartctl
+libtool: install: /usr/bin/install -c smartd /usr/sbin/smartd
+ /usr/bin/mkdir -p '/usr/sbin'
+ /usr/bin/install -c update-smart-drivedb '/usr/sbin'
+/usr/bin/mkdir -p '/etc'
+ /usr/bin/install -c -m 644 './smartd.conf' '/etc/smartd.conf'
+ /usr/bin/mkdir -p '/etc/smartd_warning.d'
+ /usr/bin/mkdir -p '/usr/share/smartmontools'
+ /usr/bin/mkdir -p '/usr/share/doc/smartmontools-8.0/examplesrc'
+ /usr/bin/install -c -m 644 examples/Makefile examples/ata-standby.cpp examples/hexdump.cpp examples/lsdisk.cpp '/usr/share/doc/smartmontools-8.0/examplesrc'
+ /usr/bin/mkdir -p '/usr/share/doc/smartmontools-8.0'
+ /usr/bin/install -c -m 644 smartd.conf '/usr/share/doc/smartmontools-8.0'
+ /usr/bin/mkdir -p '/usr/share/man/man5'
+ /usr/bin/install -c -m 644 smartd.conf.5 '/usr/share/man/man5'
+ /usr/bin/mkdir -p '/usr/share/man/man8'
+ /usr/bin/install -c -m 644 smartctl.8 smartd.8 update-smart-drivedb.8 '/usr/share/man/man8'
+ /usr/bin/mkdir -p '/etc'
+ /usr/bin/install -c smartd_warning.sh '/etc'
+ /usr/bin/mkdir -p '/usr/lib/systemd/system'
+ /usr/bin/install -c -m 644 smartd.service '/usr/lib/systemd/system'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0/src'
+make[1]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+make[2]: Entering directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/usr/share/doc/smartmontools-8.0'
+ /usr/bin/install -c -m 644 doc/AUTHORS.md doc/CHANGELOG.md COPYING doc/INSTALL.md README.md '/usr/share/doc/smartmontools-8.0'
+ /usr/bin/mkdir -p '/usr/share/doc/smartmontools-8.0/old'
+ /usr/bin/install -c -m 644 doc/old/NEWS-5.0-7.5.txt '/usr/share/doc/smartmontools-8.0/old'
+ /usr/bin/mkdir -p '/usr/share/doc/smartmontools-8.0/examplescripts'
+ /usr/bin/install -c -m 644 doc/examplescripts/README '/usr/share/doc/smartmontools-8.0/examplescripts'
+ /usr/bin/mkdir -p '/usr/share/doc/smartmontools-8.0/examplescripts'
+ /usr/bin/install -c doc/examplescripts/Example1 doc/examplescripts/Example2 doc/examplescripts/Example3 doc/examplescripts/Example4 doc/examplescripts/Example5 doc/examplescripts/Example6 doc/examplescripts/Example7 doc/examplescripts/Example8 '/usr/share/doc/smartmontools-8.0/examplescripts'
+make[2]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+make[1]: Leaving directory '/home/fusion809/lfs_packaging/smartmontools/smartmontools-8.0'
+8.0
+Updated registry for smartmontools to version 8.0
+[VERSION] smartmontools: 8.0
+Parsing build log for additional files (Up-to-date/Installing)...
+Recorded installed files for custom package smartmontools in /var/lib/custom-packages/

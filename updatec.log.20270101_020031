@@ -1,0 +1,65 @@
+===== Update check started: 2027-01-01 02:00:31 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20270101_020031
+Packages needing attention: cargo-c smartmontools vim
+===== Starting updatec: 2027-01-01 02:00:34 AEST =====
+Checking for packages with missing file inventories...
+name=cargo-c
+local_ver=0.10.28
+remote_ver=0.10.29
+name=smartmontools
+local_ver=7.5
+remote_ver=8.0
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - cargo-c
+  - smartmontools
+  - vim
+
+Building custom package cargo-c...
+[02:00:35] Found custom package for cargo-c, bypassing BLFS aliases.
+[02:00:35] Custom package detected at /home/fusion809/lfs_packaging/cargo-c (package: cargo-c)
+[02:00:35] Extracting dependencies for custom package 'cargo-c'...
+[02:00:35] Required deps: brotli curl cyrus-sasl gcc glibc libidn2 libpsl libssh2 libunistring nghttp2 openldap openssl sqlite zlib zstd 
+[02:00:35] Dependency 'brotli' already installed.
+[02:00:35] Dependency 'curl' already installed.
+[02:00:35] Dependency 'cyrus-sasl' already installed.
+[02:00:35] Dependency 'gcc' already installed.
+[02:00:35] Dependency 'glibc' already installed.
+[02:00:35] Dependency 'libidn2' already installed.
+[02:00:35] Dependency 'libpsl' already installed.
+[02:00:35] Dependency 'libssh2' already installed.
+[02:00:35] Dependency 'libunistring' already installed.
+[02:00:35] Dependency 'nghttp2' already installed.
+[02:00:35] Dependency 'openldap' already installed.
+[02:00:35] Dependency 'openssl' already installed.
+[02:00:35] Dependency 'sqlite' already installed.
+[02:00:35] Dependency 'zlib' already installed.
+[02:00:35] Dependency 'zstd' already installed.
+[02:00:36] [LFS-AUTOBUILD] Skipping custom package cargo-c: version 0.10.29 already installed (use -f to force build).
+Building custom package smartmontools...
+[02:00:36] Found custom package for smartmontools, bypassing BLFS aliases.
+[02:00:36] Custom package detected at /home/fusion809/lfs_packaging/smartmontools (package: smartmontools)
+[02:00:36] Extracting dependencies for custom package 'smartmontools'...
+[02:00:36] Required deps: gcc glibc systemd 
+[02:00:36] Dependency 'gcc' already installed.
+[02:00:36] Dependency 'glibc' already installed.
+[02:00:36] Dependency 'systemd' already installed.
+[VERSION] smartmontools: 8.0
+[02:00:36] Installing smartmontools version: 8.0
+[02:00:36] Starting remote custom build for smartmontools...
+--2027-01-01 02:00:40--  https://sourceforge.net/projects/smartmontools/files/smartmontools/8.0/smartmontools-8.0.tar.gz
+Resolving sourceforge.net (sourceforge.net)... 104.18.13.149, 104.18.12.149, 2606:4700::6812:c95, ...
+Connecting to sourceforge.net (sourceforge.net)|104.18.13.149|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2027-01-01 02:00:40 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for smartmontools
+[ERROR] Custom build failed for smartmontools
+[02:00:41] ========================================
+[02:00:41] Build completed with 1 failure(s):
+[02:00:41]   - smartmontools
+[02:00:41] ========================================
+Error: Build failed for smartmontools. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2027-01-01 02:00:41 AEST
+Exit status: 1
