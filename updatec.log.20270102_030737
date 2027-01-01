@@ -1,0 +1,40 @@
+===== Update check started: 2027-01-02 03:07:37 AEST =====
+Run log: /home/fusion809/logs/updatec.log.20270102_030737
+Packages needing attention: iana-etc tesseract vim
+===== Starting updatec: 2027-01-02 03:07:40 AEST =====
+Checking for packages with missing file inventories...
+name=iana-etc
+local_ver=20261224
+remote_ver=20261229
+name=tesseract
+local_ver=5.5.6
+remote_ver=5.5.7
+Resolving dependencies and determining build order...
+Applying updates in dependency order:
+  - iana-etc
+  - tesseract
+  - vim
+
+Building custom package iana-etc...
+[03:07:41] Found custom package for iana-etc, bypassing BLFS aliases.
+[03:07:41] Custom package detected at /home/fusion809/lfs_packaging/iana-etc (package: iana-etc)
+[03:07:41] Extracting dependencies for custom package 'iana-etc'...
+[VERSION] iana-etc: 20261229
+[03:07:42] Installing iana-etc version: 20261229
+[03:07:42] Starting remote custom build for iana-etc...
+--2027-01-02 03:08:00--  https://github.com/Mic92/iana-etc/releases/download/20261229/iana-etc-20261229.tar.gz
+Resolving github.com (github.com)... 4.237.22.38
+Connecting to github.com (github.com)|4.237.22.38|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2027-01-02 03:08:01 ERROR 404: Not Found.
+
+[ERROR] build.sh exited with code 8 for iana-etc
+[ERROR] Custom build failed for iana-etc
+[03:08:01] ========================================
+[03:08:01] Build completed with 1 failure(s):
+[03:08:01]   - iana-etc
+[03:08:01] ========================================
+Error: Build failed for iana-etc. Aborting update loop.
+===== ERROR: updatec exited with status 1 =====
+Finished: 2027-01-02 03:08:01 AEST
+Exit status: 1
